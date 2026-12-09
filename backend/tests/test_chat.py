@@ -848,7 +848,7 @@ def test_purge_job_removes_expired_history_tokens_and_counters(chat, monkeypatch
     chat.seed_usage(4, day=NOW.date() - timedelta(days=5))
     chat.seed_account(4, user_id=chat.user_id, day=NOW.date() - timedelta(days=5))
     with chat.session_factory() as db:
-        assert jobs.dry_run(db, NOW + timedelta(days=70))["refresh_tokens"] == 1  # issued at real time, 60 days
+        assert jobs.dry_run(db, datetime.now(timezone.utc) + timedelta(days=70))["refresh_tokens"] == 1  # issued at real time, 60 days
         assert jobs.dry_run(db, NOW)["chat_messages"] == 1
         counts = jobs.purge(db, NOW)
         assert counts["chat_messages"] == 1 and counts["refresh_tokens"] == 0
