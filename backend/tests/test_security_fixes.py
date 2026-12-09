@@ -105,7 +105,7 @@ def test_m2_password_reset_kills_old_access_tokens(client, outbox, at, no_ip_lim
 def test_m2_google_link_kills_the_pre_registered_password_session(client, google, at, no_ip_limit):
     attacker = signup(client)  # D48: anyone can sign up with someone else's address
     at(60)
-    victim = client.post("/v1/auth/google", json={"id_token": google.token()}).json()
+    victim = client.post("/v1/auth/google", json={"id_token": google.token(hd="example.com")}).json()
     assert victim["user"]["has_google"] is True and victim["user"]["has_password"] is False
     err(client.get("/v1/me", headers=bearer(attacker)), 401, "unauthorized")
     err(client.delete("/v1/me", headers=bearer(attacker)), 401, "unauthorized")
@@ -131,6 +131,103 @@ def test_m2_a_user_never_revoked_keeps_working(client, seeded):
     with seeded() as db:
         assert db.get(User, uuid.UUID(d["user"]["id"])).tokens_valid_after is None
     assert client.get("/v1/me", headers=bearer(d)).status_code == 200
+
+
+# ---------- M4: Google takes a password account only where Google owns the address ----------
+
+def test_m4_gmail_address_links_and_drops_the_password(client, google, no_ip_limit):
+    squatter = signup(client, email="ada.l@gmail.com")
+    g = client.post("/v1/auth/google", json={"id_token": google.token(email="ada.l@gmail.com")}).json()
+    assert g["user"]["id"] == squatter["user"]["id"]
+    assert g["user"]["has_google"] is True and g["user"]["has_password"] is False
+
+
+def test_m4_workspace_address_links(client, google, no_ip_limit):
+    squatter = signup(client)
+    g = client.post("/v1/auth/google", json={"id_token": google.token(hd="example.com")}).json()
+    assert g["user"]["id"] == squatter["user"]["id"] and g["user"]["has_password"] is False
+
+
+@pytest.mark.parametrize("hd", [None, "", "   "])
+def test_m4_other_domains_never_take_a_password_account(client, google, seeded, no_ip_limit, hd):
+    """A Google account made long ago with an address its maker no longer controls (a former work address, a
+    lapsed domain) must not take the account of the address's current owner."""
+    owner = signup(client)
+    e = err(client.post("/v1/auth/google", json={"id_token": google.token(hd=hd)}), 409, "email_taken")
+    assert e["details"] == {"method": "password"}
+    with seeded() as db:
+        u = db.get(User, uuid.UUID(owner["user"]["id"]))
+        assert u.password_hash is not None and u.google_sub is None and u.tokens_valid_after is None
+    assert client.get("/v1/me", headers=bearer(owner)).status_code == 200
+    assert client.post("/v1/auth/signin", json={"email": "ada@example.com", "password": PASSWORD}).status_code == 200
+    assert client.post("/v1/auth/refresh", json={"refresh_token": owner["refresh_token"]}).status_code == 200
+
+
+def test_m4_other_domains_still_create_and_sign_in_google_accounts(client, google, no_ip_limit):
+    """Only linking to a password account is restricted: a new address, or a returning Google user, is fine."""
+    first = client.post("/v1/auth/google", json={"id_token": google.token(email="bo@example.org")})
+    assert first.status_code == 200 and first.json()["user"]["has_google"] is True
+    again = client.post("/v1/auth/google", json={"id_token": google.token(email="bo@example.org")})
+    assert again.status_code == 200 and again.json()["user"]["id"] == first.json()["user"]["id"]
+
+
+def test_m4_a_googlemail_lookalike_is_not_gmail(client, google, no_ip_limit):
+    signup(client, email="ada@gmail.com.example.com")
+    e = err(client.post("/v1/auth/google", json={"id_token": google.token(email="ada@gmail.com.example.com")}),
+            409, "email_taken")
+    assert e["details"] == {"method": "password"}
+
+
+# ---------- L5: nobody can lock another person out of email sign-in ----------
+
+def _signin_from(client, ip, password="bad bad bad", email="ada@example.com"):
+    return client.post("/v1/auth/signin", json={"email": email, "password": password},
+                       headers={"X-Forwarded-For": ip})
+
+
+def test_l5_failures_from_one_ip_do_not_lock_the_owner_elsewhere(client, monkeypatch, no_ip_limit):
+    monkeypatch.setattr(settings, "trusted_proxy_hops", 1)
+    signup(client)
+    for _ in range(5):
+        err(_signin_from(client, "198.51.100.66"), 401, "invalid_credentials")
+    e = err(_signin_from(client, "198.51.100.66", password=PASSWORD), 429, "rate_limited")
+    assert e["details"] == {"scope": "account"} and 0 < e["retry_after_s"] <= 900
+    assert _signin_from(client, "203.0.113.20", password=PASSWORD).status_code == 200  # the owner, elsewhere
+
+
+def test_l5_the_per_email_cap_stops_guessing_spread_over_many_ips(client, monkeypatch, no_ip_limit):
+    monkeypatch.setattr(settings, "trusted_proxy_hops", 1)
+    monkeypatch.setattr(limits.signin_email_failures, "limit", 12)
+    assert limits.signin_email_failures.window_s == 3600
+    signup(client)
+    for i in range(12):  # 3 IPs, 4 failures each: no (email, ip) pair reaches 5
+        err(_signin_from(client, f"198.51.100.{i % 3}"), 401, "invalid_credentials")
+    e = err(_signin_from(client, "203.0.113.30", password=PASSWORD), 429, "rate_limited")
+    assert e["details"] == {"scope": "account"} and 900 < e["retry_after_s"] <= 3600
+    # another address is not affected
+    err(_signin_from(client, "203.0.113.30", email="bob@example.com"), 401, "invalid_credentials")
+
+
+def test_l5_when_both_limits_are_full_retry_after_is_the_longer_wait(client, monkeypatch, no_ip_limit):
+    monkeypatch.setattr(settings, "trusted_proxy_hops", 1)
+    monkeypatch.setattr(limits.signin_email_failures, "limit", 5)
+    signup(client)
+    for _ in range(5):
+        err(_signin_from(client, "198.51.100.77"), 401, "invalid_credentials")
+    e = err(_signin_from(client, "198.51.100.77", password=PASSWORD), 429, "rate_limited")
+    assert 900 < e["retry_after_s"] <= 3600
+
+
+def test_l5_per_email_cap_is_50_an_hour():
+    assert limits.SIGNIN_EMAIL_HOURLY_FAILURES == 50
+    assert limits.signin_email_failures.limit == 50 and limits.signin_email_failures.window_s == 3600
+
+
+def test_l5_successful_signins_feed_neither_limiter(client, monkeypatch, no_ip_limit):
+    monkeypatch.setattr(limits.signin_email_failures, "limit", 3)
+    signup(client)
+    for _ in range(6):
+        assert _signin_from(client, "203.0.113.40", password=PASSWORD).status_code == 200
 
 
 # ---------- M1: throwaway accounts cannot drain the global chat cap ----------
