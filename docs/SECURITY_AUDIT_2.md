@@ -13,7 +13,7 @@ No secret was found in tracked files.
 | ID | Severity | Area | Title | Status |
 |---|---|---|---|---|
 | M5 | Medium | Auth / email | Anyone can use up the global 80-mail daily budget, which blocks every user's reset and deletion mails for 24 hours (M3 fix incomplete) | Fixed |
-| M6 | Medium (unverified) | Transport / limits | Per-IP limits key on the full IPv6 address, so one client with a /64 gets a fresh quota per address (gap in the H1 and M1 fixes) | Open |
+| M6 | Medium (unverified) | Transport / limits | Per-IP limits key on the full IPv6 address, so one client with a /64 gets a fresh quota per address (gap in the H1 and M1 fixes) | Fixed |
 | L13 | Low | Auth | A revoked refresh token can be replayed for up to 60 days to sign the real owner out of every session, even after a Google link or password reset | Open |
 | L14 | Low | Auth | `DELETE /v1/me` checks the password without the sign-in failure limits (about 3600 guesses an hour instead of 50) | Open |
 | L15 | Low | Chat / limits | Deleting an account erases that day's `chat_usage` rows, so the global daily chat cap stops limiting provider calls | Open |

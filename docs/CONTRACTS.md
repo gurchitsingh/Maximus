@@ -267,7 +267,7 @@ Base URL from build config: dev on the emulator `http://10.0.2.2:8000` (`--dart-
 | Served set | Production serves titles with `status: published` and, inside them, only quiz questions and feed facts with `status: reviewed`; counts reflect what is served. `SERVE_DRAFTS=true` (dev only) serves every title and item. Unserved title = 404 `title_not_found` |
 | ETag | `"` + first 16 hex of sha256 over the canonical JSON of the body without its top-level `generated_at` + `"`. Canonical JSON = keys sorted, no spaces, UTF-8, non-ASCII kept. Request `If-None-Match` equal → `304` with no body |
 | Pagination | None. About 80 titles; the catalogue stays under about 150 KB |
-| Rate limits | In-memory, per process. Per client IP: 120 GET/min across `/v1/*`. Chat: 6/min per install id, 20/min per IP. Over → `429 rate_limited` with `Retry-After`. Daily chat caps: section 4 |
+| Rate limits | In-memory, per process. Per client IP: 120 GET/min across `/v1/*`. A client IP is an IPv4 address or an IPv6 /64 (an IPv4-mapped IPv6 address counts as its IPv4 address; SECURITY_AUDIT_2 M6), for every per-IP limit. Chat: 6/min per install id, 20/min per IP. Over → `429 rate_limited` with `Retry-After`. Daily chat caps: section 4 |
 | Ordering | Everything deterministic: titles by `(rank, id)`, children by id unless stated |
 | Unknown query params | Ignored. Bad values of known params → `422 validation_error` |
 | CORS | Off. Dev only: `CORS_ORIGINS` lists localhost origins for the Flutter web preview |

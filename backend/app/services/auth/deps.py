@@ -2,6 +2,7 @@
 
 The user row is loaded on every request, so a deleted account's still-unexpired access token stops working at once.
 """
+import ipaddress
 import logging
 from dataclasses import dataclass
 
@@ -26,8 +27,11 @@ def client_ip(request: Request) -> str:
     """The key of every per-IP limit (SECURITY_AUDIT H1). uvicorn runs with --no-proxy-headers, so
     request.client is the TCP peer. With TRUSTED_PROXY_HOPS=n (Render: 1), the address comes from
     X-Forwarded-For counted n entries from the RIGHT: those entries were appended by our own proxies, while
-    anything to their left is whatever the client sent. With 0, or a header shorter than n, the peer is used."""
-    peer = request.client.host if request.client else "unknown"
+    anything to their left is whatever the client sent. With 0, or a header shorter than n, the peer is used.
+    The address is then normalised by ip_key (SECURITY_AUDIT_2 M6); an entry that does not parse falls back to the
+    peer."""
+    raw_peer = request.client.host if request.client else "unknown"
+    peer = ip_key(raw_peer) or raw_peer[:64]
     hops = settings.trusted_proxy_hops
     if hops <= 0:
         return peer
@@ -35,7 +39,22 @@ def client_ip(request: Request) -> str:
     _log_header_shape(len(entries))
     if len(entries) < hops:
         return peer
-    return entries[-hops][:64]
+    return ip_key(entries[-hops]) or peer
+
+
+def ip_key(addr: str) -> str | None:
+    """The limiter key of one address, or None when it does not parse. IPv4 as is (an IPv4-mapped IPv6 address is
+    its IPv4 client). IPv6 keys on its /64: one subscriber normally holds a whole /64 and can pick any source
+    address in it, so a per-address key would give that client a fresh quota on every request (M6)."""
+    try:
+        ip = ipaddress.ip_address(addr)
+    except ValueError:
+        return None
+    if ip.version == 6:
+        if ip.ipv4_mapped is not None:
+            return str(ip.ipv4_mapped)
+        return str(ipaddress.IPv6Network((int(ip) >> 64 << 64, 64)))  # int() drops a %zone suffix
+    return str(ip)
 
 
 _shape_logged = False

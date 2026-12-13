@@ -55,3 +55,51 @@ def test_m5_one_ip_cannot_drain_the_daily_mail_budget(client, outbox, monkeypatc
     assert client.post("/v1/auth/forgot-password", json={"email": "victim@example.org"},
                        headers=ip("198.51.100.201")).status_code == 202
     assert outbox.last("reset").to == "victim@example.org"
+
+
+# ---------- M6: per-IP limits key IPv6 clients on their /64 ----------
+
+def test_m6_addresses_in_one_ipv6_64_share_the_signup_count(client, monkeypatch, hops):
+    monkeypatch.setattr(limits.auth_ip, "limit", 10_000)
+    for i in range(1, 6):
+        signup_from(client, f"v6user{i}@example.com", f"2001:db8:1:2::{i}")
+    e = err(client.post("/v1/auth/signup", json={"email": "v6user6@example.com", "password": PASSWORD},
+                        headers=ip("2001:db8:1:2:ffff:ffff:ffff:ffff")), 429, "rate_limited")
+    assert e["details"] == {"scope": "ip"}
+    signup_from(client, "other64@example.com", "2001:db8:1:3::1")  # the next /64 is another client
+
+
+def test_m6_the_auth_limit_is_per_64_too(client, hops):
+    for i in range(10):
+        r = client.post("/v1/auth/signin", json={"email": f"spray{i}@example.com", "password": PASSWORD},
+                        headers=ip(f"198.51.100.1, 2001:db8:aa:bb:{i:x}::1"))
+        assert r.status_code == 401, r.text
+    err(client.post("/v1/auth/signin", json={"email": "spray10@example.com", "password": PASSWORD},
+                    headers=ip("2001:db8:aa:bb:cafe::99")), 429, "rate_limited")
+
+
+@pytest.mark.parametrize("entry, key", [
+    ("2001:db8:1:2:3:4:5:6", "2001:db8:1:2::/64"),
+    ("2001:DB8:1:2::1", "2001:db8:1:2::/64"),
+    ("fe80::1%eth0", "fe80::/64"),
+    ("::ffff:203.0.113.9", "203.0.113.9"),  # IPv4-mapped: the IPv4 client, not a /64
+    ("203.0.113.9", "203.0.113.9"),
+    ("not-an-ip", "192.0.2.10"),            # unparsable: the TCP peer
+    ("", "192.0.2.10"),
+])
+def test_m6_client_ip_normalises_the_chosen_entry(monkeypatch, entry, key):
+    from starlette.requests import Request
+
+    from app.services.auth.deps import client_ip
+    monkeypatch.setattr(settings, "trusted_proxy_hops", 1)
+    scope = {"type": "http", "headers": [(b"x-forwarded-for", entry.encode())], "client": ("192.0.2.10", 5000)}
+    assert client_ip(Request(scope)) == key
+
+
+def test_m6_an_ipv6_peer_is_grouped_without_proxy_hops(monkeypatch):
+    from starlette.requests import Request
+
+    from app.services.auth.deps import client_ip
+    monkeypatch.setattr(settings, "trusted_proxy_hops", 0)
+    scope = {"type": "http", "headers": [], "client": ("2001:db8:5:6::7", 5000)}
+    assert client_ip(Request(scope)) == "2001:db8:5:6::/64"
