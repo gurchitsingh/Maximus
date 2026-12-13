@@ -1,6 +1,12 @@
 # Account deletion (Play requirement)
 
-**Source status.** My fetch of https://support.google.com/googleplay/android-developer/answer/13327111 returned an error stub, so I did not read it. The URL is only where to check. UNVERIFIED, as recalled: an app that lets users create an account needs an in-app deletion path and a web link for deletion requests; the web link must work without reinstalling and refer to the app or developer name; retained data must be explained to users, for example in the privacy policy; temporary deactivation does not count.
+**Source status.** VERIFIED 2026-12-10 on https://support.google.com/googleplay/android-developer/answer/13327111: an app that
+lets users create an account needs an in-app deletion path and a web link for deletion requests. The web link must
+load without error, feature the deletion path prominently, name the app or developer as on the store listing, and not
+send the user back to the app. Associated user data must be deleted; data kept for legitimate reasons (security, fraud
+prevention, compliance) must be clearly explained, for example in the privacy policy. With service providers, delete
+your own copy and ask them to delete theirs. Freezing an account is not deletion
+(https://support.google.com/googleplay/android-developer/answer/10144311).
 
 ## In-app steps (code: `app/lib/features/settings/account_section.dart`)
 
@@ -22,7 +28,7 @@
   button posts and deletes. Works for Google and email accounts. It needs working email sending in production
   (`EMAIL_PROVIDER=resend` with a verified sender); with the default `console` provider no email is sent.
 - Page title today: "Delete your Maximus account" (the working name). If the app is renamed, the page must be
-  updated (Play wants the app or developer name on it: UNVERIFIED).
+  updated (Play requires the app or developer name as on the store listing).
 
 ## What is deleted, what is kept
 
@@ -32,9 +38,15 @@ No soft delete.
 
 Kept for a while (must be disclosed, and is in `PRIVACY_POLICY.md`):
 - Backups made by the owner with `backend/tools/backup.ps1`: up to 28 days, and only when the script is run.
-- Neon's restore window: about 6 hours (free plan, per DEPLOY.md; re-check).
-- Emails already sent (Resend): UNVERIFIED retention.
-- Chat text at OpenRouter / Google Gemini: UNVERIFIED.
+- Neon's history (restore) window: 6 hours on the Free plan, capped at 1 GB of changes
+  (https://neon.com/docs/introduction/plans, checked 2026-12-10).
+- Emails already sent (Resend): email and log data 30 days on the Free plan, backups 7 days
+  (https://resend.com/security).
+- Chat text at Google Gemini: abuse-monitoring copies 55 days
+  (https://ai.google.dev/gemini-api/docs/usage-policies); on the free tier Google may also use it to improve products,
+  with no period stated (https://ai.google.dev/gemini-api/terms).
+- Chat text at OpenRouter: not stored unless opted in (https://openrouter.ai/docs/guides/privacy/data-collection).
+  UNVERIFIED: the model provider behind it, because the configured free model had no endpoints on 2026-12-10.
 
 ## Text for the Play Console form (App content, Data safety, Data deletion questions)
 
