@@ -238,6 +238,7 @@ Order: titles by `(rank, id)`, then sources and images by id. **Credits screen**
 | `sources` | `id`, `title_id` FK, `title`, `url`, `publisher`, `role`, `license`, `confidence` | |
 | `on_this_day_cache` | `date` (`MM-DD`), `payload` JSON, `fetched_at` | One row per calendar day |
 | `chat_usage` | (`day`, `install_hash`), `count` | `install_hash` = sha256(`INSTALL_ID_SALT` + install_id). Rows older than yesterday are purged on the first chat of each UTC day per process (D31 d). **V3: keyed by `user_id` (16, 18)** |
+| `chat_usage_global` | `day` PK, `count` | The day's server-wide chat count for the global cap, owned by no account, so account deletion never lowers it (SECURITY_AUDIT_2 L15, migration 0005). Purged with `chat_usage` |
 | V3 user tables | `users`, `refresh_tokens`, `email_tokens`, `user_records`, `user_chat_messages` | Defined in 15.4, 16 and 18 |
 | `ingest_runs` | `id`, `title_id`, `kind` (`wikipedia`\|`import`), `started_at`, `finished_at`, `status`, `notes` | Audit of imports |
 
@@ -919,7 +920,7 @@ Chat requires a signed-in user (`Authorization` bearer). This **replaces** the r
 |---|---|
 | `POST /v1/titles/{id}/chat` request | `{message}` only (1..500 chars). `install_id` and `history` are removed: the server builds the last 6 turns from the stored history. 401 `unauthorized` if signed out |
 | Reply | Unchanged (`kind`, `text`, `lesson_refs`, `remaining_today`), plus `message_id` (the stored assistant message) |
-| Caps | Per account `CHAT_ACCOUNT_DAILY_CAP` (default 20 per UTC day, counted in `chat_usage` keyed by `user_id`); the global cap stays. `chat_daily_cap` now means "this account used its daily chats" |
+| Caps | Per account `CHAT_ACCOUNT_DAILY_CAP` (default 20 per UTC day, counted in `chat_usage` keyed by `user_id`); the global cap stays, counted in `chat_usage_global` (2.10), which deleting an account does not lower (SECURITY_AUDIT_2 L15). `chat_daily_cap` now means "this account used its daily chats" |
 | Stored | Both turns are saved after a successful answer. Refusals (`out_of_scope`) are saved too, so the history reads naturally. Failures (`chat_resting`, 4xx) save nothing |
 | Retention | `CHAT_RETENTION_DAYS`, default **5**, rolling per message (D46): each message expires 5 days after its own `created_at`, not after the last message of the chat. A daily job (and a lazy check on the first chat of the day) hard-deletes older rows |
 | Privacy | Chat text is personal data: not written to server logs, included in account deletion, disclosed in the privacy policy |

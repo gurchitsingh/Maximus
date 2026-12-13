@@ -3,7 +3,8 @@
 - per account: chat_usage keyed by (day, user_id); CHAT_ACCOUNT_DAILY_CAP
 - per install (only when the app sends install_id): chat_install_usage keyed by the salted install hash;
   CHAT_DAILY_CAP. An extra abuse signal: a new account on the same phone does not get a fresh allowance.
-- global: SUM(chat_usage.count) for the day; CHAT_GLOBAL_DAILY_CAP. Every chat is signed in, so each counts once.
+- global: chat_usage_global for the day (no account owns it, so deleting an account cannot lower it; SECURITY_AUDIT_2
+  L15); CHAT_GLOBAL_DAILY_CAP. Every chat is signed in, so each counts once.
 Rows are kept for today and yesterday only.
 """
 import hashlib
@@ -14,7 +15,7 @@ from sqlalchemy import delete, func, select
 from sqlalchemy.orm import Session
 
 from app.config import settings
-from app.models import ChatInstallUsage, ChatUsage
+from app.models import ChatInstallUsage, ChatUsage, ChatUsageGlobal
 
 
 def utcnow() -> datetime:  # tests patch this
@@ -46,6 +47,7 @@ def purge_old(db: Session, now: datetime, force: bool = False) -> bool:
     cutoff = (now.date() - timedelta(days=1)).isoformat()
     db.execute(delete(ChatUsage).where(ChatUsage.day < cutoff))
     db.execute(delete(ChatInstallUsage).where(ChatInstallUsage.day < cutoff))
+    db.execute(delete(ChatUsageGlobal).where(ChatUsageGlobal.day < cutoff))
     db.commit()
     _last_purge = now.date()
     return True
@@ -62,7 +64,11 @@ def used_by_install(db: Session, ihash: str, now: datetime) -> int:
 
 
 def used_today_all(db: Session, now: datetime) -> int:
-    return db.scalar(select(func.coalesce(func.sum(ChatUsage.count), 0)).where(ChatUsage.day == day_key(now))) or 0
+    """The global counter. Taking the max with the per-account SUM covers the day this counter was deployed, when
+    today's earlier chats are only in chat_usage."""
+    row = db.get(ChatUsageGlobal, day_key(now))
+    total = db.scalar(select(func.coalesce(func.sum(ChatUsage.count), 0)).where(ChatUsage.day == day_key(now))) or 0
+    return max(row.count if row else 0, total)
 
 
 def _insert(db: Session):
@@ -79,6 +85,8 @@ def add_one(db: Session, user_id: uuid.UUID, ihash: str | None, now: datetime) -
     insert = _insert(db)
     stmt = insert(ChatUsage).values(day=day_key(now), user_id=user_id, count=1)
     db.execute(stmt.on_conflict_do_update(index_elements=["day", "user_id"], set_={"count": ChatUsage.count + 1}))
+    stmt = insert(ChatUsageGlobal).values(day=day_key(now), count=1)
+    db.execute(stmt.on_conflict_do_update(index_elements=["day"], set_={"count": ChatUsageGlobal.count + 1}))
     if ihash is not None:
         stmt = insert(ChatInstallUsage).values(day=day_key(now), install_hash=ihash, count=1)
         db.execute(stmt.on_conflict_do_update(index_elements=["day", "install_hash"],

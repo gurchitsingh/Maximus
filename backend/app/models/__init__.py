@@ -127,5 +127,5 @@ class IngestRun(Base):
     notes: Mapped[str | None] = mapped_column(Text)
 
 
-from app.models.chat_usage import ChatInstallUsage, ChatUsage  # noqa: E402,F401  (S14 0002, S17 0003)
+from app.models.chat_usage import ChatInstallUsage, ChatUsage, ChatUsageGlobal  # noqa: E402,F401  (0002, 0003, 0005)
 from app.models.accounts import EmailToken, RefreshToken, User, UserChatMessage, UserRecord  # noqa: E402,F401  (S17, 0003)

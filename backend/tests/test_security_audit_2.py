@@ -6,6 +6,7 @@ import pytest
 from app.config import settings
 from app.services.auth import limits, tokens
 from tests.auth_helpers import PASSWORD, bearer, signup
+from tests.test_chat import chat  # noqa: F401 (the chat fixture, used through chat_h)
 
 
 def err(r, status, code):
@@ -210,3 +211,52 @@ def test_l14_right_password_still_deletes_after_a_few_mistakes(client, hops, no_
     for _ in range(4):
         err(delete_me(client, d, "wrong guess 123"), 401, "invalid_credentials")
     assert delete_me(client, d, PASSWORD).status_code == 204
+
+
+# ---------- L15: deleting an account does not give back the day's global chat count ----------
+
+@pytest.fixture
+def chat_h(request):
+    """test_chat's harness (a signed-in account, fake providers, a frozen chat clock)."""
+    return request.getfixturevalue("chat")
+
+
+def test_l15_deleting_the_account_keeps_the_global_count(chat_h, seeded):
+    from app.services.chat import usage
+    for _ in range(3):
+        assert chat_h.post(install_id=None).status_code == 200
+    assert chat_h.client.request("DELETE", "/v1/me", json={"password": PASSWORD},
+                                 headers=chat_h.headers).status_code == 204
+    with seeded() as db:
+        assert usage.used_today_all(db, chat_h.now) == 3
+
+
+def test_l15_delete_and_sign_up_again_cannot_skip_the_global_cap(chat_h, monkeypatch, no_ip_limit):
+    monkeypatch.setattr(settings, "chat_global_daily_cap", 3)
+    for _ in range(3):
+        assert chat_h.post(install_id=None).status_code == 200
+    assert chat_h.client.request("DELETE", "/v1/me", json={"password": PASSWORD},
+                                 headers=chat_h.headers).status_code == 204
+    again = bearer(signup(chat_h.client, email="again@example.com"))
+    e = err(chat_h.post(install_id=None, headers=again), 503, "chat_resting")
+    assert e["details"] == {"reason": "global_cap"}
+
+
+def test_l15_migration_0005_creates_only_chat_usage_global(tmp_path):
+    from alembic import command
+    from alembic.config import Config
+    from sqlalchemy import create_engine, inspect
+
+    from app.config import BACKEND_DIR
+    url = f"sqlite:///{(tmp_path / 'm.db').as_posix()}"
+    cfg = Config(str(BACKEND_DIR / "alembic.ini"))
+    cfg.set_main_option("script_location", str(BACKEND_DIR / "alembic"))
+    cfg.set_main_option("sqlalchemy.url", url)
+    command.upgrade(cfg, "0004")
+    before = set(inspect(create_engine(url)).get_table_names())
+    command.upgrade(cfg, "0005")
+    insp = inspect(create_engine(url))
+    assert set(insp.get_table_names()) - before == {"chat_usage_global"}
+    assert insp.get_pk_constraint("chat_usage_global")["constrained_columns"] == ["day"]
+    command.downgrade(cfg, "0004")
+    assert set(inspect(create_engine(url)).get_table_names()) == before
