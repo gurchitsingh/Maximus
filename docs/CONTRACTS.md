@@ -195,7 +195,7 @@ About 25 per title (Gemini brief).
 |---|---|---|
 | `date` | `MM-DD` | Date asked for (the device's local date) |
 | `fetched_at` | datetime | When the server got it from Wikipedia |
-| `stale` | bool | `true` = Wikipedia failed and this is an older cached copy |
+| `stale` | bool | `true` = Wikipedia failed and this is an older cached copy. After a failed fetch the server does not ask Wikipedia again for that date for 5 minutes (stale copy or 503 meanwhile; SECURITY_AUDIT_2 L16) |
 | `items[1..10]` | `{year, text ≤400, page_title, page_url (https), linked_title_id}` | From Wikipedia `feed/onthisday/selected/MM/DD`, in Wikipedia's order. `linked_title_id` = a served title whose `role: text` source is the same Wikipedia page, else `null` |
 | `source` | `{name: "Wikipedia", url, license: "CC BY-SA 4.0"}` | Attribution, shown on the card |
 
@@ -257,7 +257,7 @@ Base URL from build config: dev on the emulator `http://10.0.2.2:8000` (`--dart-
 | GET | `/v1/catalogue` | none | `catalogue.schema.json` | `ETag`, `Cache-Control: no-cache` | 429 |
 | GET | `/v1/titles/{id}` | none | `title.schema.json` | `ETag`, `Cache-Control: no-cache` | 404 `title_not_found`, 429 |
 | GET | `/v1/feed` | `title_ids` (required, comma list of 1..30 slugs), `limit` (1..50, default 20), `seed` (0..2³¹-1, optional) | `feed.schema.json` | `Cache-Control: no-store` | 422, 429 |
-| GET | `/v1/on-this-day` | `date` (`MM-DD`, default server UTC date) | `on-this-day.schema.json` | `ETag`, `Cache-Control: max-age=3600` | 422, 429, 503 `upstream_unavailable` |
+| GET | `/v1/on-this-day` | `date` (`MM-DD`, a real calendar date with `02-29` allowed, so `02-30` is 422; default server UTC date) | `on-this-day.schema.json` | `ETag`, `Cache-Control: max-age=3600` | 422, 429, 503 `upstream_unavailable` |
 | POST | `/v1/titles/{id}/chat` | `chat-request.schema.json` (≤8 KB) | `chat-response.schema.json` | `Cache-Control: no-store` | 400, 404, 422, 429 `rate_limited`/`chat_daily_cap`, 503 `chat_resting` |
 | GET | `/v1/credits` | none | `credits.schema.json` | `ETag`, `Cache-Control: no-cache` | 429 |
 | GET | `/healthz` | none | `health.schema.json` `{"status":"ok","version":"0.1.0"}` | `Cache-Control: no-store` | none |

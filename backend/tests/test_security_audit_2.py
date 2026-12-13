@@ -260,3 +260,51 @@ def test_l15_migration_0005_creates_only_chat_usage_global(tmp_path):
     assert insp.get_pk_constraint("chat_usage_global")["constrained_columns"] == ["day"]
     command.downgrade(cfg, "0004")
     assert set(inspect(create_engine(url)).get_table_names()) == before
+
+
+# ---------- L16: /v1/on-this-day holds no DB connection across Wikipedia, and failures are remembered ----------
+
+from app.services import otd  # noqa: E402
+from tests.test_api import WIKI  # noqa: E402
+
+
+@pytest.mark.parametrize("date", ["02-30", "02-31", "04-31", "06-31", "09-31", "11-31"])
+def test_l16_impossible_dates_are_422_without_a_fetch(client, monkeypatch, date):
+    calls = []
+    monkeypatch.setattr(otd, "fetch_wikipedia", lambda d: calls.append(d) or WIKI)
+    r = client.get("/v1/on-this-day", params={"date": date})
+    err(r, 422, "validation_error")
+    assert calls == []
+
+
+def test_l16_leap_day_is_a_real_date(client, monkeypatch):
+    monkeypatch.setattr(otd, "fetch_wikipedia", lambda d: WIKI)
+    assert client.get("/v1/on-this-day", params={"date": "02-29"}).status_code == 200
+
+
+def test_l16_no_connection_is_held_during_the_wikipedia_call(client, monkeypatch, seeded):
+    pool = seeded.kw["bind"].pool
+    seen = []
+
+    def fetch(d):
+        seen.append(pool.checkedout())
+        return WIKI
+    monkeypatch.setattr(otd, "fetch_wikipedia", fetch)
+    assert client.get("/v1/on-this-day", params={"date": "11-21"}).status_code == 200
+    assert seen == [0]
+
+
+def test_l16_a_failed_fetch_is_remembered_for_a_few_minutes(client, monkeypatch):
+    calls = []
+
+    def boom(d):
+        calls.append(d)
+        raise RuntimeError("wikipedia down")
+    monkeypatch.setattr(otd, "fetch_wikipedia", boom)
+    for _ in range(3):
+        err(client.get("/v1/on-this-day", params={"date": "03-05"}), 503, "upstream_unavailable")
+    assert calls == ["03-05"]
+    clock = otd.time.monotonic() + otd.FAILED_FOR_S + 1
+    monkeypatch.setattr(otd.time, "monotonic", lambda: clock)
+    err(client.get("/v1/on-this-day", params={"date": "03-05"}), 503, "upstream_unavailable")
+    assert calls == ["03-05", "03-05"]  # tried again once the window is over

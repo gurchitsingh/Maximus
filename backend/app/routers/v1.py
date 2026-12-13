@@ -58,6 +58,12 @@ def feed(title_ids: str = Query(...), limit: int = Query(20, ge=1, le=50),
 
 @v1.get("/on-this-day")
 def on_this_day(request: Request, date: str | None = Query(None, pattern=DATE_RE), db: Session = Depends(get_db)):
+    if date is not None:
+        try:  # SECURITY_AUDIT_2 L16: 02-30 and the like match the pattern but never exist (2000 is a leap year)
+            datetime.strptime(f"2000-{date}", "%Y-%m-%d")
+        except ValueError:
+            raise ApiError(422, "validation_error", "Invalid request.",
+                           details={"fields": [{"loc": "query.date", "msg": "not a calendar date"}]})
     date = date or datetime.now(timezone.utc).strftime("%m-%d")
     return etag_response(request, otd.on_this_day(db, date), cache_control="max-age=3600")
 

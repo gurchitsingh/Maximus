@@ -1,5 +1,10 @@
-"""On This Day (CONTRACTS 2.7): Wikipedia feed/onthisday/selected, cached per MM-DD for 24 h, stale copy on failure."""
+"""On This Day (CONTRACTS 2.7): Wikipedia feed/onthisday/selected, cached per MM-DD for 24 h, stale copy on failure.
+
+SECURITY_AUDIT_2 L16: no pooled DB connection is held during the Wikipedia call, and a failed fetch is remembered per
+date for FAILED_FOR_S in memory, so a Wikipedia outage does not turn every request into another outbound call.
+"""
 import calendar
+import time
 from datetime import datetime, timedelta, timezone
 
 import httpx
@@ -12,6 +17,12 @@ from app.services.store import now_iso, served_titles
 
 WIKI_URL = "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/{mm}/{dd}"
 FRESH_FOR = timedelta(hours=24)
+FAILED_FOR_S = 300
+_failed: dict[str, float] = {}  # MM-DD -> monotonic time of the last failed fetch; at most 366 keys
+
+
+def reset() -> None:
+    _failed.clear()
 
 
 def _parse(ts: str) -> datetime:
@@ -50,10 +61,18 @@ def on_this_day(db: Session, date: str) -> dict:
     if row and datetime.now(timezone.utc) - _parse(row.fetched_at) < FRESH_FOR:
         return {**row.payload, "stale": False}
     text_pages = {s["url"]: t["id"] for t in served_titles(db) for s in t["sources"] if s["role"] == "text"}
-    try:
-        items = _items(fetch_wikipedia(date), text_pages)
-    except Exception:
-        items = []
+    db.commit()  # end the read transaction: the connection goes back to the pool during the call (as chat, L4)
+    items = []
+    failed_at = _failed.get(date)
+    if failed_at is None or time.monotonic() - failed_at >= FAILED_FOR_S:
+        try:
+            items = _items(fetch_wikipedia(date), text_pages)
+        except Exception:
+            items = []
+        if items:
+            _failed.pop(date, None)
+        else:
+            _failed[date] = time.monotonic()
     if items:
         mm, dd = date.split("-")
         payload = {"date": date, "fetched_at": now_iso(), "stale": False, "items": items,
