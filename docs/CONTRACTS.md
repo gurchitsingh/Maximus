@@ -195,7 +195,7 @@ About 25 per title (Gemini brief).
 |---|---|---|
 | `date` | `MM-DD` | Date asked for (the device's local date) |
 | `fetched_at` | datetime | When the server got it from Wikipedia |
-| `stale` | bool | `true` = Wikipedia failed and this is an older cached copy |
+| `stale` | bool | `true` = Wikipedia failed and this is an older cached copy. After a failed fetch the server does not ask Wikipedia again for that date for 5 minutes (stale copy or 503 meanwhile; SECURITY_AUDIT_2 L16) |
 | `items[1..10]` | `{year, text ≤400, page_title, page_url (https), linked_title_id}` | From Wikipedia `feed/onthisday/selected/MM/DD`, in Wikipedia's order. `linked_title_id` = a served title whose `role: text` source is the same Wikipedia page, else `null` |
 | `source` | `{name: "Wikipedia", url, license: "CC BY-SA 4.0"}` | Attribution, shown on the card |
 
@@ -238,6 +238,7 @@ Order: titles by `(rank, id)`, then sources and images by id. **Credits screen**
 | `sources` | `id`, `title_id` FK, `title`, `url`, `publisher`, `role`, `license`, `confidence` | |
 | `on_this_day_cache` | `date` (`MM-DD`), `payload` JSON, `fetched_at` | One row per calendar day |
 | `chat_usage` | (`day`, `install_hash`), `count` | `install_hash` = sha256(`INSTALL_ID_SALT` + install_id). Rows older than yesterday are purged on the first chat of each UTC day per process (D31 d). **V3: keyed by `user_id` (16, 18)** |
+| `chat_usage_global` | `day` PK, `count` | The day's server-wide chat count for the global cap, owned by no account, so account deletion never lowers it (SECURITY_AUDIT_2 L15, migration 0005). Purged with `chat_usage` |
 | V3 user tables | `users`, `refresh_tokens`, `email_tokens`, `user_records`, `user_chat_messages` | Defined in 15.4, 16 and 18 |
 | `ingest_runs` | `id`, `title_id`, `kind` (`wikipedia`\|`import`), `started_at`, `finished_at`, `status`, `notes` | Audit of imports |
 
@@ -256,7 +257,7 @@ Base URL from build config: dev on the emulator `http://10.0.2.2:8000` (`--dart-
 | GET | `/v1/catalogue` | none | `catalogue.schema.json` | `ETag`, `Cache-Control: no-cache` | 429 |
 | GET | `/v1/titles/{id}` | none | `title.schema.json` | `ETag`, `Cache-Control: no-cache` | 404 `title_not_found`, 429 |
 | GET | `/v1/feed` | `title_ids` (required, comma list of 1..30 slugs), `limit` (1..50, default 20), `seed` (0..2³¹-1, optional) | `feed.schema.json` | `Cache-Control: no-store` | 422, 429 |
-| GET | `/v1/on-this-day` | `date` (`MM-DD`, default server UTC date) | `on-this-day.schema.json` | `ETag`, `Cache-Control: max-age=3600` | 422, 429, 503 `upstream_unavailable` |
+| GET | `/v1/on-this-day` | `date` (`MM-DD`, a real calendar date with `02-29` allowed, so `02-30` is 422; default server UTC date) | `on-this-day.schema.json` | `ETag`, `Cache-Control: max-age=3600` | 422, 429, 503 `upstream_unavailable` |
 | POST | `/v1/titles/{id}/chat` | `chat-request.schema.json` (≤8 KB) | `chat-response.schema.json` | `Cache-Control: no-store` | 400, 404, 422, 429 `rate_limited`/`chat_daily_cap`, 503 `chat_resting` |
 | GET | `/v1/credits` | none | `credits.schema.json` | `ETag`, `Cache-Control: no-cache` | 429 |
 | GET | `/healthz` | none | `health.schema.json` `{"status":"ok","version":"0.1.0"}` | `Cache-Control: no-store` | none |
@@ -267,7 +268,7 @@ Base URL from build config: dev on the emulator `http://10.0.2.2:8000` (`--dart-
 | Served set | Production serves titles with `status: published` and, inside them, only quiz questions and feed facts with `status: reviewed`; counts reflect what is served. `SERVE_DRAFTS=true` (dev only) serves every title and item. Unserved title = 404 `title_not_found` |
 | ETag | `"` + first 16 hex of sha256 over the canonical JSON of the body without its top-level `generated_at` + `"`. Canonical JSON = keys sorted, no spaces, UTF-8, non-ASCII kept. Request `If-None-Match` equal → `304` with no body |
 | Pagination | None. About 80 titles; the catalogue stays under about 150 KB |
-| Rate limits | In-memory, per process. Per client IP: 120 GET/min across `/v1/*`. Chat: 6/min per install id, 20/min per IP. Over → `429 rate_limited` with `Retry-After`. Daily chat caps: section 4 |
+| Rate limits | In-memory, per process. Per client IP: 120 GET/min across `/v1/*`. A client IP is an IPv4 address or an IPv6 /64 (an IPv4-mapped IPv6 address counts as its IPv4 address; SECURITY_AUDIT_2 M6), for every per-IP limit. Chat: 6/min per install id, 20/min per IP. Over → `429 rate_limited` with `Retry-After`. Daily chat caps: section 4 |
 | Ordering | Everything deterministic: titles by `(rank, id)`, children by id unless stated |
 | Unknown query params | Ignored. Bad values of known params → `422 validation_error` |
 | CORS | Off. Dev only: `CORS_ORIGINS` lists localhost origins for the Flutter web preview |
@@ -768,7 +769,7 @@ All under `/v1`, JSON, same error shape as 3.5. Auth is `Authorization: Bearer <
 | POST | `/v1/auth/forgot-password` | `{email}` | 202 always | none | Never reveals whether the email exists. Google-only accounts get an email saying so |
 | POST | `/v1/auth/reset-password` | `{token, new_password}` | 204 | none | One use. Revokes every refresh token of the user |
 | GET | `/v1/me` | none | 200 `User` | bearer | |
-| DELETE | `/v1/me` | `{password?}` | 204 | bearer | Account deletion (section 17). Email accounts must send `password`; Google accounts need an access token younger than 5 minutes (`iat`), else `reauth_required` |
+| DELETE | `/v1/me` | `{password?}` | 204 | bearer | Account deletion (section 17). Email accounts must send `password`; Google accounts need an access token younger than 5 minutes (`iat`), else `reauth_required`. A wrong `password` counts as a sign-in failure for that email and client IP, and a full sign-in lock answers 429 (SECURITY_AUDIT_2 L14) |
 
 ```
 AuthResult = { user: User, access_token: string, refresh_token: string, expires_in: 900 }
@@ -786,7 +787,7 @@ Email-account sign-up requires `password` 10 to 128 characters; no other composi
 | Password reset | Opaque, 256 bits | **1 hour**, one use | Server: hash in `email_tokens` |
 | Account-deletion link | Opaque, 256 bits | **1 hour**, one use | Server: hash in `email_tokens` |
 
-- **Refresh reuse detection:** presenting a refresh token that is already revoked revokes every refresh token of that user and returns `token_reused`. The app then signs out locally.
+- **Refresh reuse detection:** presenting a refresh token that is already revoked returns `token_reused`. If its chain (`family_id`: one sign-in and its rotations) still has a live token, that chain is revoked and every access token issued before now is refused (the user's other sign-ins refresh and carry on). A chain with nothing live left (signed out, or ended by a password reset, a Google link or an earlier reuse) changes nothing, so a replayed old token cannot sign the owner out (SECURITY_AUDIT_2 L13). The app then signs out locally.
 - Passwords: Argon2id via `argon2-cffi` (memory 19 MiB, 2 iterations, 1 lane; the OWASP minimum), re-hashed on sign-in when parameters change.
 - `JWT_SECRET` and `INSTALL_ID_SALT` must be non-empty in production or the server refuses to start (D31 f).
 - Clock: the server alone judges expiry. Allowed skew for `iat` checks: 60 s.
@@ -807,7 +808,7 @@ New codes for the 3.5 table (same body shape; the app shows its own copy keyed b
 | `unauthorized` | 401 | Missing or malformed bearer, or the access token is invalid |
 | `token_expired` | 401 | Access token past `exp`. The app refreshes once and retries |
 | `token_invalid` | 401 | Reset, delete or refresh token unknown, expired or used |
-| `token_reused` | 401 | Revoked refresh token presented (all of the user's tokens are now revoked) |
+| `token_reused` | 401 | Revoked refresh token presented (its chain is revoked if it was still live, 14.2) |
 | `invalid_credentials` | 401 | Wrong email or password |
 | `google_token_invalid` | 401 | Google ID token failed any check in 14.3 |
 | `email_taken` | 409 | Sign-up with an email that already has a password account. (A Google-only account with that email: sign-up returns this too, with `details: {method: "google"}` so the app can say "Use Google to sign in". Google sign-in returns it when 14.3 does not link, with `method` "google" or "password") |
@@ -815,7 +816,7 @@ New codes for the 3.5 table (same body shape; the app shows its own copy keyed b
 | `reauth_required` | 403 | `DELETE /v1/me` for a Google account with an old access token |
 | `forbidden` | 403 | Valid token, not allowed |
 
-`rate_limited` `details.scope` gains `"account"`. Limits (in memory per process, as 3.1): all `/v1/auth/*` per IP 10 per minute; `signin` also 5 failures per 15 minutes per email and client IP, and 50 failures per hour per email from all IPs (both `scope: "account"`, `Retry-After` set to the longer wait, D59); `forgot-password` 3 per hour per email. Signed-in `/v1/*` reads stay 120 per minute per IP.
+`rate_limited` `details.scope` gains `"account"`. Limits (in memory per process, as 3.1): all `/v1/auth/*` per IP 10 per minute; `signin` (and the password of `DELETE /v1/me`, which shares the counts) also 5 failures per 15 minutes per email and client IP, and 50 failures per hour per email from all IPs (both `scope: "account"`, `Retry-After` set to the longer wait, D59); `forgot-password` 3 per hour per email, and 10 mail requests per 24 h per client IP shared with the deletion form (`scope: "ip"`, SECURITY_AUDIT_2 M5). Signed-in `/v1/*` reads stay 120 per minute per IP.
 
 ### 14.5 App behaviour
 
@@ -919,7 +920,7 @@ Chat requires a signed-in user (`Authorization` bearer). This **replaces** the r
 |---|---|
 | `POST /v1/titles/{id}/chat` request | `{message}` only (1..500 chars). `install_id` and `history` are removed: the server builds the last 6 turns from the stored history. 401 `unauthorized` if signed out |
 | Reply | Unchanged (`kind`, `text`, `lesson_refs`, `remaining_today`), plus `message_id` (the stored assistant message) |
-| Caps | Per account `CHAT_ACCOUNT_DAILY_CAP` (default 20 per UTC day, counted in `chat_usage` keyed by `user_id`); the global cap stays. `chat_daily_cap` now means "this account used its daily chats" |
+| Caps | Per account `CHAT_ACCOUNT_DAILY_CAP` (default 20 per UTC day, counted in `chat_usage` keyed by `user_id`); the global cap stays, counted in `chat_usage_global` (2.10), which deleting an account does not lower (SECURITY_AUDIT_2 L15). `chat_daily_cap` now means "this account used its daily chats" |
 | Stored | Both turns are saved after a successful answer. Refusals (`out_of_scope`) are saved too, so the history reads naturally. Failures (`chat_resting`, 4xx) save nothing |
 | Retention | `CHAT_RETENTION_DAYS`, default **5**, rolling per message (D46): each message expires 5 days after its own `created_at`, not after the last message of the chat. A daily job (and a lazy check on the first chat of the day) hard-deletes older rows |
 | Privacy | Chat text is personal data: not written to server logs, included in account deletion, disclosed in the privacy policy |
@@ -943,7 +944,7 @@ Table `user_chat_messages`: `id` (uuid), `user_id` FK, `title_id`, `role`, `text
 | Server | One transaction hard-deletes: `refresh_tokens`, `email_tokens`, `user_records`, `user_chat_messages`, `chat_usage` rows for the user, then the `users` row. No soft delete and no copy kept. Server logs hold no personal data to purge |
 | Public web page | `GET /account/delete` (server-rendered HTML, no app needed, linked from the Play Console and the privacy policy). Asks for the account email → `POST /account/delete/request` → always shows "If an account exists, we sent a link" and emails a one-hour link. The link opens `GET /account/delete/confirm?token=...`, which shows a **Delete my account** button; `POST /account/delete/confirm` performs the deletion and shows "Your account and data are deleted". Works for Google and email accounts (no password or Google flow on the web) |
 | Pages | `GET /privacy` (privacy policy) and `GET /account/delete` are plain HTML templates in `backend/app/templates/`, text kept in `docs/` until S22 |
-| Limits | Request form: 3 per hour per email and 10 per minute per IP |
+| Limits | Request form: 3 per hour per email and 10 per minute per IP; with forgot-password, 10 mail requests per 24 h per client IP (SECURITY_AUDIT_2 M5) |
 | What the policy must say | Data collected (email, display name, study data, chat text), why, retention (chat 5 days, rolling per message, everything else until the user deletes), the deletion page, processors (Render, the Postgres host, the email provider, OpenRouter and Google Gemini for chat text), no ads, no analytics SDK |
 
 ---

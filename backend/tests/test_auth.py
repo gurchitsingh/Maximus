@@ -210,14 +210,18 @@ def test_refresh_rotates(client, seeded, no_ip_limit):
     assert all(t.token_hash != d["refresh_token"] and len(t.token_hash) == 64 for t in stored)  # hashes only
 
 
-def test_refresh_reuse_revokes_every_session(client, seeded, no_ip_limit):
+def test_refresh_reuse_revokes_the_token_family(client, seeded, no_ip_limit):
+    """SECURITY_AUDIT_2 L13: reuse ends the chain the token belongs to; another sign-in's chain keeps refreshing."""
     d = signup(client)
     other = client.post("/v1/auth/signin", json={"email": "ada@example.com", "password": PASSWORD}).json()
     n = client.post("/v1/auth/refresh", json={"refresh_token": d["refresh_token"]}).json()
     err(client.post("/v1/auth/refresh", json={"refresh_token": d["refresh_token"]}), 401, "token_reused")
     err(client.post("/v1/auth/refresh", json={"refresh_token": n["refresh_token"]}), 401, "token_reused")
-    err(client.post("/v1/auth/refresh", json={"refresh_token": other["refresh_token"]}), 401, "token_reused")
-    assert all(t.revoked_at is not None for t in rows(seeded, RefreshToken))
+    assert client.post("/v1/auth/refresh", json={"refresh_token": other["refresh_token"]}).status_code == 200
+    by_hash = {t.token_hash: t for t in rows(seeded, RefreshToken)}
+    stolen = by_hash[tokens.hash_opaque(d["refresh_token"])].family_id
+    assert all(t.revoked_at is not None for t in by_hash.values() if t.family_id == stolen)
+    assert [t for t in by_hash.values() if t.revoked_at is None and t.family_id != stolen]
 
 
 def test_refresh_unknown_or_expired_is_token_invalid(client, at, no_ip_limit):

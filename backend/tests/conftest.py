@@ -20,6 +20,7 @@ from app import main
 from app.config import BACKEND_DIR, settings
 from app.db import Base, get_db, make_engine
 from app.routers.auth import get_google, get_mailer
+from app.services import otd
 from app.services.auth import limits as auth_limits
 from ingest.import_title import import_file
 from tests.auth_helpers import CLIENT_ID, FakeGoogle, Outbox
@@ -116,6 +117,7 @@ def client(seeded, monkeypatch):
     OUTBOX.mails.clear()
     main.limiter.reset()
     auth_limits.reset_all()
+    otd.reset()
     with TestClient(main.app, raise_server_exceptions=False) as c:
         yield c
     main.app.dependency_overrides.clear()

@@ -12,14 +12,14 @@ No secret was found in tracked files.
 
 | ID | Severity | Area | Title | Status |
 |---|---|---|---|---|
-| M5 | Medium | Auth / email | Anyone can use up the global 80-mail daily budget, which blocks every user's reset and deletion mails for 24 hours (M3 fix incomplete) | Open |
-| M6 | Medium (unverified) | Transport / limits | Per-IP limits key on the full IPv6 address, so one client with a /64 gets a fresh quota per address (gap in the H1 and M1 fixes) | Open |
-| L13 | Low | Auth | A revoked refresh token can be replayed for up to 60 days to sign the real owner out of every session, even after a Google link or password reset | Open |
-| L14 | Low | Auth | `DELETE /v1/me` checks the password without the sign-in failure limits (about 3600 guesses an hour instead of 50) | Open |
-| L15 | Low | Chat / limits | Deleting an account erases that day's `chat_usage` rows, so the global daily chat cap stops limiting provider calls | Open |
-| L16 | Low | Availability | `GET /v1/on-this-day` holds a DB connection during the Wikipedia call and never caches failures; impossible dates such as `02-30` are accepted (L4 variant) | Open |
-| L17 | Low | Account transfer | Sync records and chat planted by a pre-registrant (D48) stay in the account after the real owner takes it over | Open |
-| L18 | Low | Android | A refresh that finishes after sign-out writes a live refresh token back, so the app opens signed in again | Open |
+| M5 | Medium | Auth / email | Anyone can use up the global 80-mail daily budget, which blocks every user's reset and deletion mails for 24 hours (M3 fix incomplete) | Fixed |
+| M6 | Medium (unverified) | Transport / limits | Per-IP limits key on the full IPv6 address, so one client with a /64 gets a fresh quota per address (gap in the H1 and M1 fixes) | Fixed |
+| L13 | Low | Auth | A revoked refresh token can be replayed for up to 60 days to sign the real owner out of every session, even after a Google link or password reset | Fixed |
+| L14 | Low | Auth | `DELETE /v1/me` checks the password without the sign-in failure limits (about 3600 guesses an hour instead of 50) | Fixed |
+| L15 | Low | Chat / limits | Deleting an account erases that day's `chat_usage` rows, so the global daily chat cap stops limiting provider calls | Fixed |
+| L16 | Low | Availability | `GET /v1/on-this-day` holds a DB connection during the Wikipedia call and never caches failures; impossible dates such as `02-30` are accepted (L4 variant) | Fixed |
+| L17 | Low | Account transfer | Sync records and chat planted by a pre-registrant (D48) stay in the account after the real owner takes it over | Accepted (D48): the owner chose not to wipe data on a Google link |
+| L18 | Low | Android | A refresh that finishes after sign-out writes a live refresh token back, so the app opens signed in again | Open. Plan: server signout revokes the presented token's whole `family_id`; the app adds a session generation that `clear()` bumps and `_refresh`/`refreshUser` check before saving (D61) |
 
 Counts: Critical 0, High 0, Medium 2, Low 6. IDs continue from the first audit.
 

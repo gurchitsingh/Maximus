@@ -109,9 +109,10 @@ def signout(body: RefreshBody, db: Session = Depends(get_db)):
 
 
 @auth.post("/forgot-password", status_code=202)
-def forgot_password(body: EmailBody, bg: BackgroundTasks, db: Session = Depends(get_db),
+def forgot_password(body: EmailBody, request: Request, bg: BackgroundTasks, db: Session = Depends(get_db),
                     m: mailer.Mailer = Depends(get_mailer)):
     email = service.normalise_email(body.email)
+    limits.mail_ip_daily.check(client_ip(request))  # M5 (audit 2): shared with the deletion form
     limits.mail_per_email.check(email)
     limits.mail_email_daily.check(email)  # M3: shared with the deletion form
     _send(bg, m, service.forgot_password(db, email, tokens.utcnow()))
@@ -130,10 +131,12 @@ def get_me(user: User = Depends(current_user)):
 
 
 @me.delete("/me", status_code=204)
-def delete_me(body: DeleteMe | None = None, p: Principal = Depends(current_principal), db: Session = Depends(get_db)):
+def delete_me(request: Request, body: DeleteMe | None = None, p: Principal = Depends(current_principal),
+              db: Session = Depends(get_db)):
     limits.account_writes.check(str(p.user.id))
     password = body.password if body else None
-    service.check_delete_allowed(p.user, password, p.claims, tokens.utcnow())
+    ip = client_ip(request)
+    service.check_delete_allowed(p.user, password, p.claims, tokens.utcnow(), lambda key: limits.signin_keys(key, ip))
     service.delete_user(db, p.user.id)
     return Response(status_code=204)
 
