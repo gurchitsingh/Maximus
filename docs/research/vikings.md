@@ -1,7 +1,7 @@
 # Research: vikings (Vikings, c. 793 to 1066)
 
 Source ids are from `backend/data/titles/vikings.json`. Each id maps to a Wikipedia article:
-s01 Viking_Age, s02 Sack_of_Lindisfarne, s03 Longship, s04 Viking_expansion, s05 Danelaw, s06 Varangians, s07 Leif_Erikson, s08 L%27Anse_aux_Meadows, s09 Rollo, s10 Battle_of_Stamford_Bridge. URL pattern: `https://en.wikipedia.org/wiki/<name>`. (s10 is inferred from the lesson l06 text, so confirm the id in the JSON before citing it.)
+s01 Viking_Age, s02 Sack_of_Lindisfarne, s03 Longship, s04 Viking_expansion, s05 Danelaw, s06 Varangians, s07 Leif_Erikson, s08 L%27Anse_aux_Meadows, s09 Rollo, s10 Battle_of_Stamford_Bridge. URL pattern: `https://en.wikipedia.org/wiki/<name>`.
 
 ## 1. Twelve turning points (time order)
 
