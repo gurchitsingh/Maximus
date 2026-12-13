@@ -109,9 +109,10 @@ def signout(body: RefreshBody, db: Session = Depends(get_db)):
 
 
 @auth.post("/forgot-password", status_code=202)
-def forgot_password(body: EmailBody, bg: BackgroundTasks, db: Session = Depends(get_db),
+def forgot_password(body: EmailBody, request: Request, bg: BackgroundTasks, db: Session = Depends(get_db),
                     m: mailer.Mailer = Depends(get_mailer)):
     email = service.normalise_email(body.email)
+    limits.mail_ip_daily.check(client_ip(request))  # M5 (audit 2): shared with the deletion form
     limits.mail_per_email.check(email)
     limits.mail_email_daily.check(email)  # M3: shared with the deletion form
     _send(bg, m, service.forgot_password(db, email, tokens.utcnow()))

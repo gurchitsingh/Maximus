@@ -105,6 +105,7 @@ async def delete_request(request: Request, bg: BackgroundTasks, db: Session = De
         return render("Delete your account", "delete_request.html", 422,
                       raw=error_line("Enter a valid email address."))
     try:
+        limits.mail_ip_daily.check(client_ip(request))  # M5 (audit 2): shared with forgot-password
         limits.delete_form_email.check(email)
         limits.mail_email_daily.check(email)  # M3: shared with forgot-password
     except ApiError:

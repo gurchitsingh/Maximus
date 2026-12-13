@@ -815,7 +815,7 @@ New codes for the 3.5 table (same body shape; the app shows its own copy keyed b
 | `reauth_required` | 403 | `DELETE /v1/me` for a Google account with an old access token |
 | `forbidden` | 403 | Valid token, not allowed |
 
-`rate_limited` `details.scope` gains `"account"`. Limits (in memory per process, as 3.1): all `/v1/auth/*` per IP 10 per minute; `signin` also 5 failures per 15 minutes per email and client IP, and 50 failures per hour per email from all IPs (both `scope: "account"`, `Retry-After` set to the longer wait, D59); `forgot-password` 3 per hour per email. Signed-in `/v1/*` reads stay 120 per minute per IP.
+`rate_limited` `details.scope` gains `"account"`. Limits (in memory per process, as 3.1): all `/v1/auth/*` per IP 10 per minute; `signin` also 5 failures per 15 minutes per email and client IP, and 50 failures per hour per email from all IPs (both `scope: "account"`, `Retry-After` set to the longer wait, D59); `forgot-password` 3 per hour per email, and 10 mail requests per 24 h per client IP shared with the deletion form (`scope: "ip"`, SECURITY_AUDIT_2 M5). Signed-in `/v1/*` reads stay 120 per minute per IP.
 
 ### 14.5 App behaviour
 
@@ -943,7 +943,7 @@ Table `user_chat_messages`: `id` (uuid), `user_id` FK, `title_id`, `role`, `text
 | Server | One transaction hard-deletes: `refresh_tokens`, `email_tokens`, `user_records`, `user_chat_messages`, `chat_usage` rows for the user, then the `users` row. No soft delete and no copy kept. Server logs hold no personal data to purge |
 | Public web page | `GET /account/delete` (server-rendered HTML, no app needed, linked from the Play Console and the privacy policy). Asks for the account email → `POST /account/delete/request` → always shows "If an account exists, we sent a link" and emails a one-hour link. The link opens `GET /account/delete/confirm?token=...`, which shows a **Delete my account** button; `POST /account/delete/confirm` performs the deletion and shows "Your account and data are deleted". Works for Google and email accounts (no password or Google flow on the web) |
 | Pages | `GET /privacy` (privacy policy) and `GET /account/delete` are plain HTML templates in `backend/app/templates/`, text kept in `docs/` until S22 |
-| Limits | Request form: 3 per hour per email and 10 per minute per IP |
+| Limits | Request form: 3 per hour per email and 10 per minute per IP; with forgot-password, 10 mail requests per 24 h per client IP (SECURITY_AUDIT_2 M5) |
 | What the policy must say | Data collected (email, display name, study data, chat text), why, retention (chat 5 days, rolling per message, everything else until the user deletes), the deletion page, processors (Render, the Postgres host, the email provider, OpenRouter and Google Gemini for chat text), no ads, no analytics SDK |
 
 ---
