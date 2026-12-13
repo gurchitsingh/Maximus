@@ -131,10 +131,12 @@ def get_me(user: User = Depends(current_user)):
 
 
 @me.delete("/me", status_code=204)
-def delete_me(body: DeleteMe | None = None, p: Principal = Depends(current_principal), db: Session = Depends(get_db)):
+def delete_me(request: Request, body: DeleteMe | None = None, p: Principal = Depends(current_principal),
+              db: Session = Depends(get_db)):
     limits.account_writes.check(str(p.user.id))
     password = body.password if body else None
-    service.check_delete_allowed(p.user, password, p.claims, tokens.utcnow())
+    ip = client_ip(request)
+    service.check_delete_allowed(p.user, password, p.claims, tokens.utcnow(), lambda key: limits.signin_keys(key, ip))
     service.delete_user(db, p.user.id)
     return Response(status_code=204)
 

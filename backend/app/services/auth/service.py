@@ -112,6 +112,18 @@ def signin(db: Session, email, password, now: datetime, failure_limits) -> dict:
     except ApiError:
         raise ApiError(401, "invalid_credentials", "Wrong email or password.")
     locks = failure_limits(email)
+    _ensure_unlocked(locks)
+    user = find_by_email(db, email)
+    ok = passwords.verify(user.password_hash if user else None, password if isinstance(password, str) else "")
+    if not ok or user is None:
+        _count_failure(locks)
+        raise ApiError(401, "invalid_credentials", "Wrong email or password.")
+    if passwords.needs_rehash(user.password_hash):
+        user.password_hash = passwords.hash_password(password)
+    return _issue(db, user, now)
+
+
+def _ensure_unlocked(locks) -> None:
     full = []
     for limiter, key in locks:
         try:
@@ -120,15 +132,11 @@ def signin(db: Session, email, password, now: datetime, failure_limits) -> dict:
             full.append(e)
     if full:
         raise max(full, key=lambda e: e.retry_after_s or 0)
-    user = find_by_email(db, email)
-    ok = passwords.verify(user.password_hash if user else None, password if isinstance(password, str) else "")
-    if not ok or user is None:
-        for limiter, key in locks:
-            limiter.add(key)
-        raise ApiError(401, "invalid_credentials", "Wrong email or password.")
-    if passwords.needs_rehash(user.password_hash):
-        user.password_hash = passwords.hash_password(password)
-    return _issue(db, user, now)
+
+
+def _count_failure(locks) -> None:
+    for limiter, key in locks:
+        limiter.add(key)
 
 
 def google_signin(db: Session, ident: GoogleIdentity, now: datetime) -> dict:
@@ -256,10 +264,15 @@ def reset_password(db: Session, raw, new_password, now: datetime) -> None:
 
 # ---------- deletion (17) ----------
 
-def check_delete_allowed(user: User, password, claims: dict, now: datetime) -> None:
-    """Email accounts send their password; Google accounts need an access token younger than 5 minutes."""
+def check_delete_allowed(user: User, password, claims: dict, now: datetime, failure_limits) -> None:
+    """Email accounts send their password; Google accounts need an access token younger than 5 minutes. A password
+    check goes through the sign-in failure limits (`failure_limits(email)`, as signin; SECURITY_AUDIT_2 L14), so this
+    is not a second password oracle without the lockout."""
     if password is not None:
+        locks = failure_limits(user.email or str(user.id))
+        _ensure_unlocked(locks)
         if user.password_hash is None or not passwords.verify(user.password_hash, password):
+            _count_failure(locks)
             raise ApiError(401, "invalid_credentials", "Wrong password.")
         return
     if user.password_hash is not None and user.google_sub is None:

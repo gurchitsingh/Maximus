@@ -177,3 +177,36 @@ def test_l13_theft_still_ends_the_stolen_chain_and_its_access_tokens(client, at,
     again = refresh(client, tablet)
     assert again.status_code == 200, again.text
     assert client.get("/v1/me", headers=bearer(again.json())).status_code == 200
+
+
+# ---------- L14: DELETE /v1/me is no side door around the sign-in failure limits ----------
+
+def delete_me(client, d, password, addr="203.0.113.70"):
+    return client.request("DELETE", "/v1/me", json={"password": password}, headers={**bearer(d), **ip(addr)})
+
+
+def test_l14_sixth_wrong_delete_password_from_one_ip_is_429(client, seeded, hops, no_ip_limit):
+    d = signup(client)
+    for _ in range(5):
+        err(delete_me(client, d, "wrong guess 123"), 401, "invalid_credentials")
+    e = err(delete_me(client, d, PASSWORD), 429, "rate_limited")  # even the right password waits
+    assert e["details"] == {"scope": "account"}
+    assert client.get("/v1/me", headers=bearer(d)).status_code == 200  # nothing deleted
+    # the failures are the sign-in ones: that IP is locked out of password sign-in too
+    err(client.post("/v1/auth/signin", json={"email": "ada@example.com", "password": PASSWORD},
+                    headers=ip("203.0.113.70")), 429, "rate_limited")
+
+
+def test_l14_delete_failures_count_toward_the_per_email_cap(client, monkeypatch, hops, no_ip_limit):
+    monkeypatch.setattr(limits.signin_email_failures, "limit", 3)
+    d = signup(client)
+    for i in range(3):
+        err(delete_me(client, d, "wrong guess 123", addr=f"198.51.100.{i}"), 401, "invalid_credentials")
+    err(delete_me(client, d, "wrong guess 123", addr="198.51.100.9"), 429, "rate_limited")
+
+
+def test_l14_right_password_still_deletes_after_a_few_mistakes(client, hops, no_ip_limit):
+    d = signup(client)
+    for _ in range(4):
+        err(delete_me(client, d, "wrong guess 123"), 401, "invalid_credentials")
+    assert delete_me(client, d, PASSWORD).status_code == 204

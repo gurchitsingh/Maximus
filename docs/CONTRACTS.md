@@ -768,7 +768,7 @@ All under `/v1`, JSON, same error shape as 3.5. Auth is `Authorization: Bearer <
 | POST | `/v1/auth/forgot-password` | `{email}` | 202 always | none | Never reveals whether the email exists. Google-only accounts get an email saying so |
 | POST | `/v1/auth/reset-password` | `{token, new_password}` | 204 | none | One use. Revokes every refresh token of the user |
 | GET | `/v1/me` | none | 200 `User` | bearer | |
-| DELETE | `/v1/me` | `{password?}` | 204 | bearer | Account deletion (section 17). Email accounts must send `password`; Google accounts need an access token younger than 5 minutes (`iat`), else `reauth_required` |
+| DELETE | `/v1/me` | `{password?}` | 204 | bearer | Account deletion (section 17). Email accounts must send `password`; Google accounts need an access token younger than 5 minutes (`iat`), else `reauth_required`. A wrong `password` counts as a sign-in failure for that email and client IP, and a full sign-in lock answers 429 (SECURITY_AUDIT_2 L14) |
 
 ```
 AuthResult = { user: User, access_token: string, refresh_token: string, expires_in: 900 }
@@ -815,7 +815,7 @@ New codes for the 3.5 table (same body shape; the app shows its own copy keyed b
 | `reauth_required` | 403 | `DELETE /v1/me` for a Google account with an old access token |
 | `forbidden` | 403 | Valid token, not allowed |
 
-`rate_limited` `details.scope` gains `"account"`. Limits (in memory per process, as 3.1): all `/v1/auth/*` per IP 10 per minute; `signin` also 5 failures per 15 minutes per email and client IP, and 50 failures per hour per email from all IPs (both `scope: "account"`, `Retry-After` set to the longer wait, D59); `forgot-password` 3 per hour per email, and 10 mail requests per 24 h per client IP shared with the deletion form (`scope: "ip"`, SECURITY_AUDIT_2 M5). Signed-in `/v1/*` reads stay 120 per minute per IP.
+`rate_limited` `details.scope` gains `"account"`. Limits (in memory per process, as 3.1): all `/v1/auth/*` per IP 10 per minute; `signin` (and the password of `DELETE /v1/me`, which shares the counts) also 5 failures per 15 minutes per email and client IP, and 50 failures per hour per email from all IPs (both `scope: "account"`, `Retry-After` set to the longer wait, D59); `forgot-password` 3 per hour per email, and 10 mail requests per 24 h per client IP shared with the deletion form (`scope: "ip"`, SECURITY_AUDIT_2 M5). Signed-in `/v1/*` reads stay 120 per minute per IP.
 
 ### 14.5 App behaviour
 
