@@ -177,9 +177,7 @@ def refresh(db: Session, raw, now: datetime) -> dict:
     if row is None or row.expires_at <= now:
         raise _token_invalid()
     if row.revoked_at is not None:
-        revoke_all(db, row.user_id, now)
-        db.commit()
-        log.warning("refresh token reused: all sessions of the user revoked")
+        _reused(db, row, now)
         raise ApiError(401, "token_reused", "This session was signed out. Sign in again.")
     # Revoke exactly once: of two concurrent refreshes with one token, only one wins.
     won = db.execute(update(RefreshToken).where(RefreshToken.id == row.id, RefreshToken.revoked_at.is_(None))
@@ -189,6 +187,22 @@ def refresh(db: Session, raw, now: datetime) -> dict:
         raise ApiError(401, "token_reused", "This session was signed out. Sign in again.")
     user = db.get(User, row.user_id)
     return _issue(db, user, now, family_id=row.family_id)
+
+
+def _reused(db: Session, row: RefreshToken, now: datetime) -> None:
+    """A revoked refresh token came back (SECURITY_AUDIT_2 L13). Only a chain that is still alive means theft: someone
+    else rotated this token, and one of the two holders has the live successor. Then that chain (family) dies, and
+    every access token issued before now (M2); the user's other devices refresh and carry on. A chain with nothing
+    live left (signed out, or ended by a password reset, a Google link or an earlier reuse) changes nothing, so a
+    replayed old token is never a lever to sign the owner out."""
+    live = db.execute(update(RefreshToken).where(RefreshToken.user_id == row.user_id,
+                                                 RefreshToken.family_id == row.family_id,
+                                                 RefreshToken.revoked_at.is_(None),
+                                                 RefreshToken.expires_at > now).values(revoked_at=now)).rowcount
+    if live:
+        db.execute(update(User).where(User.id == row.user_id).values(tokens_valid_after=now))
+        log.warning("refresh token reused: its session chain revoked")
+    db.commit()
 
 
 def signout(db: Session, raw, now: datetime) -> None:

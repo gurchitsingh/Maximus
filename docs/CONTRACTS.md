@@ -786,7 +786,7 @@ Email-account sign-up requires `password` 10 to 128 characters; no other composi
 | Password reset | Opaque, 256 bits | **1 hour**, one use | Server: hash in `email_tokens` |
 | Account-deletion link | Opaque, 256 bits | **1 hour**, one use | Server: hash in `email_tokens` |
 
-- **Refresh reuse detection:** presenting a refresh token that is already revoked revokes every refresh token of that user and returns `token_reused`. The app then signs out locally.
+- **Refresh reuse detection:** presenting a refresh token that is already revoked returns `token_reused`. If its chain (`family_id`: one sign-in and its rotations) still has a live token, that chain is revoked and every access token issued before now is refused (the user's other sign-ins refresh and carry on). A chain with nothing live left (signed out, or ended by a password reset, a Google link or an earlier reuse) changes nothing, so a replayed old token cannot sign the owner out (SECURITY_AUDIT_2 L13). The app then signs out locally.
 - Passwords: Argon2id via `argon2-cffi` (memory 19 MiB, 2 iterations, 1 lane; the OWASP minimum), re-hashed on sign-in when parameters change.
 - `JWT_SECRET` and `INSTALL_ID_SALT` must be non-empty in production or the server refuses to start (D31 f).
 - Clock: the server alone judges expiry. Allowed skew for `iat` checks: 60 s.
@@ -807,7 +807,7 @@ New codes for the 3.5 table (same body shape; the app shows its own copy keyed b
 | `unauthorized` | 401 | Missing or malformed bearer, or the access token is invalid |
 | `token_expired` | 401 | Access token past `exp`. The app refreshes once and retries |
 | `token_invalid` | 401 | Reset, delete or refresh token unknown, expired or used |
-| `token_reused` | 401 | Revoked refresh token presented (all of the user's tokens are now revoked) |
+| `token_reused` | 401 | Revoked refresh token presented (its chain is revoked if it was still live, 14.2) |
 | `invalid_credentials` | 401 | Wrong email or password |
 | `google_token_invalid` | 401 | Google ID token failed any check in 14.3 |
 | `email_taken` | 409 | Sign-up with an email that already has a password account. (A Google-only account with that email: sign-up returns this too, with `details: {method: "google"}` so the app can say "Use Google to sign in". Google sign-in returns it when 14.3 does not link, with `method` "google" or "password") |

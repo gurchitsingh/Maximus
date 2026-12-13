@@ -1,9 +1,11 @@
 """Fixes from docs/SECURITY_AUDIT_2.md (M5, M6, L13, L14, L15, L16). Addresses are RFC 2606 / RFC 3849 / RFC 5737."""
+from datetime import timedelta
+
 import pytest
 
 from app.config import settings
-from app.services.auth import limits
-from tests.auth_helpers import PASSWORD
+from app.services.auth import limits, tokens
+from tests.auth_helpers import PASSWORD, bearer, signup
 
 
 def err(r, status, code):
@@ -20,6 +22,23 @@ def hops(monkeypatch):
 
 def ip(addr: str) -> dict:
     return {"X-Forwarded-For": addr}
+
+
+@pytest.fixture
+def at(monkeypatch):
+    """Freeze the server clock; at(seconds) moves it forward from the frozen start."""
+    base = tokens.utcnow()
+    shift = {"s": 0}
+    monkeypatch.setattr(tokens, "utcnow", lambda: base + timedelta(seconds=shift["s"]))
+
+    def move(seconds):
+        shift["s"] = seconds
+    return move
+
+
+@pytest.fixture
+def no_ip_limit(monkeypatch):
+    monkeypatch.setattr(limits.auth_ip, "limit", 10_000)
 
 
 def signup_from(client, email, addr):
@@ -103,3 +122,58 @@ def test_m6_an_ipv6_peer_is_grouped_without_proxy_hops(monkeypatch):
     monkeypatch.setattr(settings, "trusted_proxy_hops", 0)
     scope = {"type": "http", "headers": [], "client": ("2001:db8:5:6::7", 5000)}
     assert client_ip(Request(scope)) == "2001:db8:5:6::/64"
+
+
+# ---------- L13: replaying a revoked refresh token cannot sign the owner out again and again ----------
+
+def refresh(client, d):
+    return client.post("/v1/auth/refresh", json={"refresh_token": d["refresh_token"]})
+
+
+def test_l13_pre_registrant_replay_after_a_google_link_leaves_the_owner_signed_in(client, google, at, no_ip_limit):
+    attacker = signup(client)  # D48: anyone can sign up with someone else's address
+    at(60)
+    victim = client.post("/v1/auth/google", json={"id_token": google.token(hd="example.com")}).json()
+    for minute in range(2, 5):
+        at(60 * minute)
+        err(refresh(client, attacker), 401, "token_reused")
+    assert client.get("/v1/me", headers=bearer(victim)).status_code == 200
+    assert refresh(client, victim).status_code == 200
+
+
+def test_l13_replay_after_a_password_reset_leaves_the_new_session(client, outbox, at, no_ip_limit):
+    stolen = signup(client)
+    client.post("/v1/auth/forgot-password", json={"email": "ada@example.com"})
+    at(30)
+    client.post("/v1/auth/reset-password", json={"token": outbox.token("reset"), "new_password": "a new long password"})
+    owner = client.post("/v1/auth/signin", json={"email": "ada@example.com", "password": "a new long password"}).json()
+    at(90)
+    err(refresh(client, stolen), 401, "token_reused")
+    assert client.get("/v1/me", headers=bearer(owner)).status_code == 200
+    assert refresh(client, owner).status_code == 200
+
+
+def test_l13_replay_of_a_signed_out_token_ends_no_other_session(client, at, no_ip_limit):
+    phone = signup(client)
+    tablet = client.post("/v1/auth/signin", json={"email": "ada@example.com", "password": PASSWORD}).json()
+    assert client.post("/v1/auth/signout", json={"refresh_token": phone["refresh_token"]}).status_code == 204
+    at(30)
+    err(refresh(client, phone), 401, "token_reused")
+    assert client.get("/v1/me", headers=bearer(tablet)).status_code == 200
+    assert refresh(client, tablet).status_code == 200
+
+
+def test_l13_theft_still_ends_the_stolen_chain_and_its_access_tokens(client, at, no_ip_limit):
+    phone = signup(client)
+    tablet = client.post("/v1/auth/signin", json={"email": "ada@example.com", "password": PASSWORD}).json()
+    at(10)
+    thief = refresh(client, phone).json()  # the thief rotated the phone's token first
+    at(20)
+    err(refresh(client, phone), 401, "token_reused")  # the phone presents its (now revoked) token
+    err(refresh(client, thief), 401, "token_reused")   # the thief's live chain is dead
+    err(client.get("/v1/me", headers=bearer(thief)), 401, "unauthorized")
+    # another device's chain survives: its access token is refused once, its refresh token still works
+    err(client.get("/v1/me", headers=bearer(tablet)), 401, "unauthorized")
+    again = refresh(client, tablet)
+    assert again.status_code == 200, again.text
+    assert client.get("/v1/me", headers=bearer(again.json())).status_code == 200
