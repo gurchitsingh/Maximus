@@ -30,6 +30,7 @@ class PosterTest(unittest.TestCase):
         self.titles = self.root / "titles"
         self.posters.mkdir()
         self.titles.mkdir()
+        self.put("manifest.json", '{"ww1": {"mode": "pair"}}')
         (self.titles / "ww1.json").write_text('{"id": "ww1"}', encoding="utf-8")
 
     def put(self, name, content):
@@ -88,11 +89,18 @@ class PosterTest(unittest.TestCase):
         self.assertEqual("FAIL", row.status)
         self.assertIn("no title id 'roman'", row.notes)
 
-    def test_under_15_kb_fails(self):
-        self.assertProblem(svg(size=15 * 1024 - 1), "under 15 KB")
+    def test_small_file_passes(self):
+        self.pair(svg(size=300))
+        self.assertEqual(
+            ["PASS", "PASS"], [r.status for r in self.rows().values()]
+        )
+
+    def test_not_in_manifest_fails(self):
+        self.put("manifest.json", "{}")
+        self.assertProblem(svg(), "not in manifest.json")
 
     def test_size_limits_are_inclusive(self):
-        self.put("ww1.day.svg", svg(size=15 * 1024))
+        self.put("ww1.day.svg", svg(size=300))
         self.put("ww1.evening.svg", svg(size=40 * 1024))
         self.assertEqual(
             ["PASS", "PASS"], [r.status for r in self.rows().values()]
@@ -141,7 +149,7 @@ class PosterTest(unittest.TestCase):
             with self.subTest(body=body):
                 self.assertProblem(svg(body), expected)
 
-    def test_app_test_rules_only_warn(self):
+    def test_app_test_rules_fail(self):
         cases = {
             "<defs/>": "<defs>",
             "<linearGradient/>": "<linearGradient>",
@@ -151,13 +159,11 @@ class PosterTest(unittest.TestCase):
         }
         for body, expected in cases.items():
             with self.subTest(body=body):
-                row = self.day(svg(body))
-                self.assertEqual("WARN", row.status, row.notes)
-                self.assertIn(expected, "; ".join(row.notes))
+                self.assertProblem(svg(body), expected)
 
-    def test_other_artboard_warns(self):
+    def test_other_artboard_fails(self):
         row = self.day(svg(attrs='viewBox="0 0 100 150"'))
-        self.assertEqual("WARN", row.status)
+        self.assertEqual("FAIL", row.status)
         self.assertIn('app test: viewBox is not "0 0 200 300"', row.notes)
 
     def test_main_exit_code_and_table(self):
@@ -168,7 +174,7 @@ class PosterTest(unittest.TestCase):
             self.assertEqual(0, vp.main(argv))  # warnings do not fail
         self.assertIn("ww1.day.svg", out.getvalue())
         self.assertIn("WARN", out.getvalue())
-        self.put("ww1.day.svg", svg(size=10))
+        self.put("ww1.day.svg", "<svg>")
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(1, vp.main(argv))
 
