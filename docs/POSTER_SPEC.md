@@ -92,3 +92,17 @@ Traps for non-Latin scripts:
 * The `lettering` enum has no per-language switch. If titles are to be translated later, that is a data model change, not a font change.
 * Older app builds draw a new value as `carved`, in Figtree, which has no Indic or Arabic glyphs (system fallback font).
 * Bundled fonts add to the APK size. Subset only if the licence's Reserved Font Name terms allow it.
+
+## 6. Making a poster SVG from an image model's PNG
+
+`tools/png_to_poster_svg.py` turns a 2:3 PNG or JPG into an SVG that follows sections 1 and 2. Needs `pip install vtracer pillow numpy` (the validator itself stays standard library only).
+
+```
+python tools/png_to_poster_svg.py art.png -o out.svg [--colors 10] [--max-kb 40]
+python tools/png_to_poster_svg.py --pair day.png evening.png -o stem   # stem.day.svg + stem.evening.svg
+```
+
+* It crops to 2:3, quantizes to `--colors` flat colours, traces with vtracer, drops tiny shapes, rounds to the 200 x 300 artboard, and shrinks (coarser numbers, bigger speckle filter, fewer colours) until the file is at most `--max-kb` (limit 40).
+* `--pair` traces the day image once and reuses the shapes, so both files have identical geometry and palette slots. The evening colour of each slot is the mean evening colour under it, so the two images should share a composition.
+* It runs the validator's checks on every output. Exit `1` on a failed rule or a file it cannot shrink, `2` on an unreadable image. A file under 15 KB prints a WARN (simple art can be small; see section 3), not a failure.
+* The lower 30% is not checked: keep it calm in the source image.
