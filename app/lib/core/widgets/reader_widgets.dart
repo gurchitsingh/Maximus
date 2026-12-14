@@ -154,8 +154,8 @@ class CelebrationOverlay extends StatelessWidget {
               child: const SizedBox.expand(),
             ),
           ),
-          if (!MxMotion.reduced(context))
-            IgnorePointer(child: Confetti(extra: tint)),
+          // Long shower; reduced motion gets the short burst inside Confetti.
+          IgnorePointer(child: Confetti(extra: tint, shower: true)),
           SafeArea(
             child: Center(
               child: Padding(
@@ -222,13 +222,97 @@ class CelebrationOverlay extends StatelessWidget {
   }
 }
 
-/// 36 pieces in bronze and poster tints drifting down for 1.6 s, then gone.
+/// One confetti piece. Times are in seconds from the start of the effect.
+@visibleForTesting
+class ConfettiPiece {
+  const ConfettiPiece({
+    required this.x,
+    required this.start,
+    required this.fall,
+    required this.drift,
+    required this.swayAmp,
+    required this.swayFreq,
+    required this.swayPhase,
+    required this.spin,
+    required this.flip,
+    required this.w,
+    required this.h,
+    required this.color,
+  });
+
+  /// Start column (0..1 of the width), sideways drift over the fall (width
+  /// fraction), sway amplitude (width fraction) and speed (radians per fall).
+  final double x, drift, swayAmp, swayFreq, swayPhase;
+
+  /// When it leaves the top, and how long it takes to reach the bottom.
+  final double start, fall;
+
+  /// Rotation (radians over the fall) and edge-on flutter (radians).
+  final double spin, flip;
+  final double w, h;
+  final Color color;
+
+  double get end => start + fall;
+}
+
+/// Length of the long shower on the topic-finished screen.
+const kConfettiShower = Duration(seconds: 25);
+
+/// The short burst, also used for reduced motion and the quiz result.
+const kConfettiBurst = Duration(milliseconds: 1600);
+
+/// Builds the pieces. The shower starts gently, peaks around 40 percent of the
+/// way, thins out, and every piece has left the screen by the end.
+@visibleForTesting
+List<ConfettiPiece> buildConfettiPieces({
+  required int seed,
+  required bool shower,
+  required List<Color> colors,
+}) {
+  final r = math.Random(seed);
+  final total =
+      (shower ? kConfettiShower : kConfettiBurst).inMilliseconds / 1000.0;
+  final count = shower ? 150 : 36;
+  const mode = 0.4;
+  return List.generate(count, (i) {
+    final size = shower ? 0.6 + r.nextDouble() * 0.9 : 1.0;
+    // Each piece has its own fall time: slow and big, or fast and small.
+    final fall = shower ? 3.5 + r.nextDouble() * 5.5 : 1.2;
+    final room = total - fall;
+    // Triangular spread: no pieces right at the start, most near the peak,
+    // few at the end.
+    final u = r.nextDouble();
+    final tri = u < mode
+        ? math.sqrt(u * mode)
+        : 1 - math.sqrt((1 - u) * (1 - mode));
+    final start = shower ? tri * room : r.nextDouble() * 0.4;
+    return ConfettiPiece(
+      x: r.nextDouble(),
+      start: start,
+      fall: fall,
+      drift: (r.nextDouble() - 0.5) * (shower ? 0.3 : 0.18),
+      swayAmp: shower ? r.nextDouble() * 0.03 : 0,
+      swayFreq: 2 + r.nextDouble() * 5,
+      swayPhase: r.nextDouble() * math.pi * 2,
+      spin: (r.nextDouble() - 0.5) * (shower ? 14 : 8) * (fall / 6),
+      flip: shower ? 2 + r.nextDouble() * 10 : 0,
+      w: (6 + r.nextDouble() * 6) * size,
+      h: (10 + r.nextDouble() * 8) * size,
+      color: colors[i % colors.length],
+    );
+  });
+}
+
+/// Confetti in bronze and poster tints. By default a 1.6 s burst of 36 pieces.
+/// With [shower] it pours for 25 s, unevenly (gentle start, building, thinning
+/// out), unless the system asks for reduced motion, which keeps the burst.
 class Confetti extends StatefulWidget {
-  const Confetti({super.key, this.extra, this.seed = 7});
+  const Confetti({super.key, this.extra, this.seed = 7, this.shower = false});
 
   /// The topic tint, mixed in with the fixed confetti colours.
   final Color? extra;
   final int seed;
+  final bool shower;
 
   @override
   State<Confetti> createState() => _ConfettiState();
@@ -236,27 +320,28 @@ class Confetti extends StatefulWidget {
 
 class _ConfettiState extends State<Confetti>
     with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(
-    vsync: this,
-    duration: MxMotion.celebration,
-  )..forward();
+  late final AnimationController _c = AnimationController(vsync: this);
+  List<ConfettiPiece> _pieces = const [];
+  double _seconds = 0;
+  bool _started = false;
 
-  late final List<_Piece> _pieces = () {
-    final r = math.Random(widget.seed);
-    final colors = [...MxFixed.confetti, ?widget.extra];
-    return List.generate(
-      36,
-      (i) => _Piece(
-        x: r.nextDouble(),
-        delay: r.nextDouble() * 0.25,
-        drift: (r.nextDouble() - 0.5) * 0.18,
-        spin: (r.nextDouble() - 0.5) * 8,
-        w: 6 + r.nextDouble() * 6,
-        h: 10 + r.nextDouble() * 8,
-        color: colors[i % colors.length],
-      ),
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_started) return;
+    _started = true;
+    // Decided once: reduced motion keeps the short version only.
+    final shower = widget.shower && !MxMotion.reduced(context);
+    final d = shower ? kConfettiShower : kConfettiBurst;
+    _seconds = d.inMilliseconds / 1000.0;
+    _pieces = buildConfettiPieces(
+      seed: widget.seed,
+      shower: shower,
+      colors: [...MxFixed.confetti, ?widget.extra],
     );
-  }();
+    _c.duration = d;
+    _c.forward();
+  }
 
   @override
   void dispose() {
@@ -266,57 +351,50 @@ class _ConfettiState extends State<Confetti>
 
   @override
   Widget build(BuildContext context) {
-    return AnimatedBuilder(
-      animation: _c,
+    // The painter repaints off the controller: no widget rebuild per frame.
+    return ListenableBuilder(
+      listenable: _c.view,
       builder: (_, _) => _c.isCompleted
           ? const SizedBox.expand()
-          : CustomPaint(
-              size: Size.infinite,
-              painter: _ConfettiPainter(_pieces, _c.value),
+          : RepaintBoundary(
+              child: CustomPaint(
+                size: Size.infinite,
+                painter: _ConfettiPainter(_pieces, _c, _seconds),
+              ),
             ),
     );
   }
 }
 
-class _Piece {
-  const _Piece({
-    required this.x,
-    required this.delay,
-    required this.drift,
-    required this.spin,
-    required this.w,
-    required this.h,
-    required this.color,
-  });
-  final double x, delay, drift, spin, w, h;
-  final Color color;
-}
-
 class _ConfettiPainter extends CustomPainter {
-  _ConfettiPainter(this.pieces, this.t);
-  final List<_Piece> pieces;
-  final double t;
+  _ConfettiPainter(this.pieces, this.progress, this.seconds)
+    : super(repaint: progress);
+  final List<ConfettiPiece> pieces;
+  final Animation<double> progress;
+  final double seconds;
 
   @override
   void paint(Canvas canvas, Size size) {
+    final now = progress.value * seconds;
     final paint = Paint();
     for (final p in pieces) {
-      final local = ((t - p.delay) / (1 - p.delay)).clamp(0.0, 1.0);
-      if (local == 0) continue;
-      final y = -20 + Curves.easeIn.transform(local) * (size.height * 0.9);
-      final x = (p.x + p.drift * local) * size.width;
-      // Fade out over the last fifth.
-      final alpha = local > 0.8 ? (1 - local) / 0.2 : 1.0;
-      paint.color = p.color.withValues(alpha: alpha);
+      if (now < p.start) continue;
+      final local = (now - p.start) / p.fall;
+      if (local >= 1) continue;
+      final y = -20 + local * (size.height + 50);
+      final sway = p.swayAmp * math.sin(p.swayPhase + p.swayFreq * local);
+      final x = (p.x + p.drift * local + sway) * size.width;
+      // Edge-on flutter: the piece narrows and widens as it turns.
+      final w = p.flip == 0
+          ? p.w
+          : p.w * (0.25 + 0.75 * math.cos(p.flip * local).abs());
+      paint.color = p.color;
       canvas
         ..save()
         ..translate(x, y)
         ..rotate(p.spin * local)
-        ..drawRRect(
-          RRect.fromRectAndRadius(
-            Rect.fromCenter(center: Offset.zero, width: p.w, height: p.h),
-            const Radius.circular(2),
-          ),
+        ..drawRect(
+          Rect.fromCenter(center: Offset.zero, width: w, height: p.h),
           paint,
         )
         ..restore();
@@ -324,5 +402,6 @@ class _ConfettiPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_ConfettiPainter old) => old.t != t;
+  bool shouldRepaint(_ConfettiPainter old) =>
+      old.pieces != pieces || old.seconds != seconds;
 }

@@ -62,7 +62,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
         child: GestureDetector(
           behavior: HitTestBehavior.opaque,
           onTap: _next,
-          child: const Center(child: MxLogo(size: 168, color: MxFixed.ring)),
+          child: const Center(child: MxLogo(size: 118, color: MxFixed.ring)),
         ),
       ),
     );
