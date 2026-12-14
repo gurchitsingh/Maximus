@@ -1,5 +1,8 @@
 # Deploying the Maximus backend (Render free + Neon Postgres)
 
+See also `docs/DEPLOY.md`: every env var, Neon pooled vs direct, monitoring, the first-deploy checklist, the IPv6
+check (SECURITY_AUDIT_2 M6) and rollback.
+
 This is a checklist for **you**. Nothing here has been run yet: the accounts do not exist. The repo is public, so
 no secret ever goes in a file you commit; every secret is typed into the Render or GitHub dashboard.
 
