@@ -4,6 +4,7 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/tokens.dart';
+import '../util/decode_size.dart';
 import '../util/image_cache.dart';
 import 'buttons.dart';
 import 'match_badge.dart';
@@ -154,14 +155,21 @@ class PosterArt extends StatelessWidget {
 
   static Widget _network(String? url, Widget fallback) {
     if (url == null) return fallback;
-    return CachedNetworkImage(
-      imageUrl: url,
-      cacheManager: mxImageCache,
-      fit: BoxFit.cover,
-      alignment: Alignment.topCenter, // xMidYMin slice
-      placeholder: (_, _) => fallback,
-      errorWidget: (_, _, _) => fallback,
-      fadeInDuration: MxMotion.fade,
+    return LayoutBuilder(
+      builder: (context, box) {
+        final size = DecodeSize.of(box, MediaQuery.devicePixelRatioOf(context));
+        return CachedNetworkImage(
+          imageUrl: url,
+          cacheManager: mxImageCache,
+          memCacheWidth: size.width,
+          memCacheHeight: size.height,
+          fit: BoxFit.cover,
+          alignment: Alignment.topCenter, // xMidYMin slice
+          placeholder: (_, _) => fallback,
+          errorWidget: (_, _, _) => fallback,
+          fadeInDuration: MxMotion.fade,
+        );
+      },
     );
   }
 }

@@ -29,20 +29,29 @@ class SegmentedChoice<T> extends StatelessWidget {
     final c = context.mx;
     Widget segment(T o) {
       final selected = o == value;
-      return SizedBox(
-        height: compact ? 44 : 48,
+      // Grows with the label (text scale up to 200%); the Row below keeps
+      // all segments the same height.
+      return ConstrainedBox(
+        constraints: BoxConstraints(minHeight: compact ? 44 : 48),
         child: MxPressable(
           onPressed: onChanged == null ? null : () => onChanged!(o),
           toggled: selected,
           fill: selected ? c.accent : null,
-          border: BorderSide(color: selected ? c.accent : c.divider, width: 2),
+          border: BorderSide(
+            color: selected ? c.accentOnLight : c.divider,
+            width: 2,
+          ),
           child: Padding(
-            padding: EdgeInsets.symmetric(horizontal: compact ? 18 : 8),
+            padding: EdgeInsets.symmetric(
+              horizontal: compact ? 18 : 8,
+              vertical: 8,
+            ),
             child: Center(
               widthFactor: compact ? 1 : null,
+              heightFactor: 1,
               child: Text(
                 labelOf(o),
-                maxLines: 1,
+                textAlign: TextAlign.center,
                 style: MxText.segment.copyWith(
                   color: selected ? c.onAccent : c.text,
                 ),
@@ -58,9 +67,12 @@ class SegmentedChoice<T> extends StatelessWidget {
       if (children.isNotEmpty) children.add(const SizedBox(width: 8));
       children.add(compact ? segment(o) : Expanded(child: segment(o)));
     }
-    return Row(
-      mainAxisSize: compact ? MainAxisSize.min : MainAxisSize.max,
-      children: children,
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        mainAxisSize: compact ? MainAxisSize.min : MainAxisSize.max,
+        children: children,
+      ),
     );
   }
 }

@@ -146,7 +146,7 @@ class AuthField extends StatelessWidget {
         onSubmitted: onSubmitted,
         inputFormatters: [LengthLimitingTextInputFormatter(320)],
         style: MxText.input.copyWith(color: c.text),
-        cursorColor: c.accent,
+        cursorColor: c.accentOnLight,
         decoration: InputDecoration(
           hintText: hint,
           hintStyle: MxText.input.copyWith(color: c.textMuted),
@@ -159,7 +159,7 @@ class AuthField extends StatelessWidget {
           ),
           enabledBorder: b(c.divider),
           disabledBorder: b(c.divider),
-          focusedBorder: b(c.accent),
+          focusedBorder: b(c.accentOnLight),
         ),
       ),
     );
@@ -284,7 +284,7 @@ class BusyPrimaryButton extends StatelessWidget {
     return Semantics(
       label: '$label, working',
       child: Container(
-        height: 56,
+        constraints: const BoxConstraints(minHeight: 56),
         decoration: ShapeDecoration(
           color: c.accent,
           shape: const StadiumBorder(),

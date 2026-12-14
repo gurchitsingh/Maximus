@@ -112,7 +112,9 @@ class MxColors extends ThemeExtension<MxColors> {
     textMuted: Color(0xFF63523D),
     accent: Color(0xFFC8933A),
     accentText: Color(0xFF7E520B),
-    accentOnLight: Color(0xFFC8933A), // unchanged: sepia is out of scope
+    accentOnLight: Color(
+      0xFF946410,
+    ), // 4.08 on bg, 4.46 on surface, 3.56 on raised
     accentContainer: Color(0x40C8933A),
     onAccent: Color(0xFF1A1208),
     success: Color(0xFF1D6B3E),

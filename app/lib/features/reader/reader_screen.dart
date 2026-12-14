@@ -367,7 +367,7 @@ class _LessonRow extends StatelessWidget {
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: done ? c.accent : null,
+                  color: done ? c.accentOnLight : null,
                   border: Border.all(
                     color: current ? c.accentText : c.divider,
                     width: 2,
