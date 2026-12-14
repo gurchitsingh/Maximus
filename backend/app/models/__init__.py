@@ -31,6 +31,7 @@ class Title(Base):
     updated_at: Mapped[str] = mapped_column(String)  # UTC ISO 8601 with Z
     payload_hash: Mapped[str] = mapped_column(String)
     person: Mapped[dict | None] = mapped_column(JSONType)
+    lesson_format: Mapped[int] = mapped_column(Integer, default=1, server_default="1")  # docs/LESSON_FORMAT.md
 
     lessons = relationship("Lesson", cascade="all, delete-orphan", order_by="Lesson.idx")
     images = relationship("Image", cascade="all, delete-orphan", order_by="Image.id")
@@ -50,6 +51,7 @@ class Lesson(Base):
     image_ids: Mapped[list] = mapped_column(JSONType)
     read_aloud_text: Mapped[str | None] = mapped_column(Text)
     source_ids: Mapped[list] = mapped_column(JSONType)
+    pages: Mapped[list | None] = mapped_column(JSONType)  # v2 pages as imported (with image briefs); NULL/[] = v1
 
 
 class Image(Base):
@@ -84,6 +86,9 @@ class QuizQuestion(Base):
     difficulty: Mapped[str] = mapped_column(String)
     status: Mapped[str] = mapped_column(String)
     review_note: Mapped[str | None] = mapped_column(String)
+    quiz_set: Mapped[str | None] = mapped_column(String)   # mini | final | NULL (v1)
+    page: Mapped[int | None] = mapped_column(Integer)
+    quote: Mapped[str | None] = mapped_column(String)
 
 
 class FeedFact(Base):

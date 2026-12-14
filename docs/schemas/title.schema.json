@@ -14,7 +14,7 @@
     "period_start", "period_end", "themes", "bg", "tint", "lettering",
     "poster_image_id", "hero_image_id", "brief", "reading_minutes", "lesson_count",
     "quiz_count", "linked_title_ids", "rank", "status", "content_version", "updated_at",
-    "lessons", "images", "quiz", "feed_facts", "person", "sources"
+    "lessons", "images", "quiz", "feed_facts", "person", "sources", "lesson_format"
   ],
   "unevaluatedProperties": false,
   "$defs": {
@@ -70,8 +70,13 @@
         "quiz": { "type": "array", "maxItems": 80, "items": { "$ref": "#/$defs/quiz_question" } },
         "feed_facts": { "type": "array", "maxItems": 60, "items": { "$ref": "#/$defs/feed_fact" } },
         "person": { "oneOf": [{ "$ref": "#/$defs/person" }, { "type": "null" }] },
-        "sources": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/source" } }
+        "sources": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/source" } },
+        "lesson_format": { "$ref": "#/$defs/lesson_format" }
       }
+    },
+    "lesson_format": {
+      "$comment": "1 = one markdown body per lesson. 2 = two pages per lesson (docs/LESSON_FORMAT.md).",
+      "enum": [1, 2]
     },
     "kind_rules": {
       "allOf": [
@@ -91,12 +96,50 @@
       ]
     },
     "lesson": {
+      "$comment": "Wire lesson. pages is [] in a v1 title and 2 pages in a v2 title; body, reading_minutes, image_ids and source_ids are then built from the pages.",
+      "allOf": [
+        { "$ref": "#/$defs/lesson_fields" },
+        {
+          "required": [
+            "id", "title_id", "index", "heading", "body", "reading_minutes",
+            "image_ids", "read_aloud_text", "source_ids", "pages"
+          ],
+          "properties": { "pages": { "items": { "$ref": "#/$defs/page" } } }
+        }
+      ]
+    },
+    "lesson_v1_import": {
+      "$comment": "A v1 lesson in an import file: pages may be left out (default []).",
+      "allOf": [
+        { "$ref": "#/$defs/lesson_fields" },
+        {
+          "required": [
+            "id", "title_id", "index", "heading", "body", "reading_minutes",
+            "image_ids", "read_aloud_text", "source_ids"
+          ],
+          "properties": { "pages": { "maxItems": 0 } }
+        }
+      ]
+    },
+    "lesson_v2_import": {
+      "$comment": "A v2 lesson in an import file: the importer builds body, reading_minutes, image_ids and source_ids, so the file must not carry them.",
+      "allOf": [
+        { "$ref": "#/$defs/lesson_fields" },
+        {
+          "required": ["id", "title_id", "index", "heading", "pages"],
+          "properties": { "pages": { "minItems": 2, "items": { "$ref": "#/$defs/page_import" } } },
+          "not": {
+            "anyOf": [
+              { "required": ["body"] }, { "required": ["reading_minutes"] },
+              { "required": ["image_ids"] }, { "required": ["source_ids"] }
+            ]
+          }
+        }
+      ]
+    },
+    "lesson_fields": {
       "type": "object",
       "additionalProperties": false,
-      "required": [
-        "id", "title_id", "index", "heading", "body", "reading_minutes",
-        "image_ids", "read_aloud_text", "source_ids"
-      ],
       "properties": {
         "id": { "$ref": "common.schema.json#/$defs/lesson_id" },
         "title_id": { "$ref": "common.schema.json#/$defs/slug" },
@@ -121,10 +164,99 @@
           "type": "array",
           "uniqueItems": true,
           "items": { "$ref": "common.schema.json#/$defs/source_id" }
-        }
+        },
+        "pages": { "type": "array", "maxItems": 2 }
       }
     },
+    "page_common": {
+      "type": "object",
+      "required": ["n", "role", "body", "blocks", "names", "source_ids"],
+      "properties": {
+        "n": { "enum": [1, 2] },
+        "role": { "enum": ["before_and_cause", "event_and_result", "situation_and_drive", "deeds_and_result"] },
+        "body": {
+          "$comment": "Plain text, 1 or 2 paragraphs split by a blank line. Word and sentence rules: tools/validate_lessons.py.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "blocks": { "type": "array", "maxItems": 1, "items": { "$ref": "#/$defs/block" } },
+        "names": { "type": "array", "maxItems": 3, "items": { "$ref": "#/$defs/name_chip" } },
+        "source_ids": { "$ref": "#/$defs/source_ids_min1" }
+      }
+    },
+    "page": {
+      "$comment": "Wire page: the image brief stays on the server, only the made image id is sent.",
+      "allOf": [
+        { "$ref": "#/$defs/page_common" },
+        {
+          "required": ["image_id"],
+          "properties": { "image_id": { "$ref": "common.schema.json#/$defs/image_ref" } }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "page_import": {
+      "allOf": [
+        { "$ref": "#/$defs/page_common" },
+        {
+          "required": ["image"],
+          "properties": { "image": { "oneOf": [{ "$ref": "#/$defs/page_image" }, { "type": "null" }] } }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "page_image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scene_brief", "characters", "setting", "image_id"],
+      "properties": {
+        "scene_brief": { "type": "string", "minLength": 1, "maxLength": 240 },
+        "characters": {
+          "type": "array",
+          "maxItems": 6,
+          "uniqueItems": true,
+          "items": { "$ref": "common.schema.json#/$defs/slug" }
+        },
+        "setting": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "image_id": { "$ref": "common.schema.json#/$defs/image_ref" }
+      }
+    },
+    "block": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "text", "source_ids"],
+      "properties": {
+        "type": { "enum": ["key", "context"] },
+        "text": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "source_ids": { "$ref": "#/$defs/source_ids_min1" }
+      }
+    },
+    "name_chip": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "tag", "source_ids"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "tag": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "source_ids": { "$ref": "#/$defs/source_ids_min1" }
+      }
+    },
+    "source_ids_min1": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/source_id" }
+    },
     "quiz_question": {
+      "$comment": "Wire question. quiz_set, page and quote are null in v1 titles (docs/LESSON_FORMAT.md 2.3).",
+      "allOf": [
+        { "$ref": "#/$defs/quiz_question_fields" },
+        { "required": ["quiz_set", "page", "quote"] }
+      ]
+    },
+    "quiz_question_fields": {
+      "$comment": "Import files and drafts may leave out quiz_set, page and quote (default null).",
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -147,7 +279,10 @@
         "explanation": { "type": "string", "minLength": 1, "maxLength": 240 },
         "difficulty": { "enum": ["easy", "medium", "hard"] },
         "status": { "$ref": "common.schema.json#/$defs/item_status" },
-        "review_note": { "type": ["string", "null"], "maxLength": 300 }
+        "review_note": { "type": ["string", "null"], "maxLength": 300 },
+        "quiz_set": { "enum": ["mini", "final", null] },
+        "page": { "enum": [1, 2, null] },
+        "quote": { "type": ["string", "null"], "minLength": 1, "maxLength": 200 }
       }
     },
     "feed_fact": {

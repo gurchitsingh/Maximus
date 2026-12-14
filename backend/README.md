@@ -30,9 +30,14 @@ Get-ChildItem data\titles\*.json | % { .venv\Scripts\python -m ingest.cli import
 
 ```powershell
 .venv\Scripts\python -m ingest.cli wiki roman-history        # or: wiki --all  (titles in ingest/seed.json)
-.venv\Scripts\python -m ingest.cli check roman-history       # publish gate G1 to G10, exit 1 on failure
+.venv\Scripts\python -m ingest.cli check roman-history       # publish gate G1 to G11, exit 1 on failure
 .venv\Scripts\python -m ingest.cli import data/titles/roman-history.json
 ```
+
+Lesson format v2 (`docs/LESSON_FORMAT.md`): before rewriting a title, store its Wikipedia lesson text with
+`python -m ingest.cli keep-source-text <id>` (writes `data/source_text/<id>.json`, never overwrites). After the
+rewrite, `python ..\tools\validate_lessons.py <id>` must show 0 FAIL; the gate runs the same checks as G11.
+`wiki` refuses to overwrite a `lesson_format: 2` title without `--force`.
 
 - `wiki` reads the seed entry, fetches each page's text (Action API extracts) and the images its sections
   show (parse HTML), Wikidata facts, and Commons licences; it writes `data/titles/<id>.json` with

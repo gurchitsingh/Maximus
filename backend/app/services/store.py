@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session, selectinload
 from app.config import BACKEND_DIR, settings
 from app.models import Title
 from app.services.etag import short_hash
+from ingest.lesson_format import wire_page
 
 SUMMARY_KEYS = ["id", "kind", "name", "subtitle", "poster_lines", "group", "era", "region", "period_start",
                 "period_end", "themes", "bg", "tint", "lettering", "poster_image_id", "hero_image_id", "brief",
@@ -49,13 +50,16 @@ def title_detail(t: Title, serve_drafts: bool) -> dict:
         reading_minutes=sum(l.reading_minutes for l in t.lessons), lesson_count=len(t.lessons), quiz_count=len(quiz),
         lessons=[{"id": l.id, "title_id": l.title_id, "index": l.idx, "heading": l.heading, "body": l.body,
                   "reading_minutes": l.reading_minutes, "image_ids": l.image_ids,
-                  "read_aloud_text": l.read_aloud_text, "source_ids": l.source_ids} for l in t.lessons],
+                  "read_aloud_text": l.read_aloud_text, "source_ids": l.source_ids,
+                  "pages": [wire_page(p) for p in (l.pages or [])]} for l in t.lessons],
         images=[_image(i) for i in t.images],
         quiz=[{k: getattr(q, k) for k in ["id", "title_id", "lesson_id", "prompt", "options", "correct_index",
-                                          "explanation", "difficulty", "status", "review_note"]} for q in quiz],
+                                          "explanation", "difficulty", "status", "review_note", "quiz_set",
+                                          "page", "quote"]} for q in quiz],
         feed_facts=[{k: getattr(f, k) for k in ["id", "title_id", "lesson_id", "text", "image_id", "status",
                                                 "review_note"]} for f in facts],
         person=t.person,
+        lesson_format=t.lesson_format or 1,
         sources=[{k: getattr(s, k) for k in ["id", "title", "url", "publisher", "role", "license",
                                              "confidence"]} for s in t.sources],
     )
