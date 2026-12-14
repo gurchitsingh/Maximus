@@ -1,0 +1,1714 @@
+{
+  "version": 1,
+  "updated": "2026-12-14",
+  "about": "Recurring figures for lesson images. Companion to docs/IMAGE_STYLE.md. Facts come only from docs/research and docs/TOPICS.md.",
+  "conventions": {
+    "unknown": "The research files do not say. Fill from a checked source before generating an image. Never guess.",
+    "has_reliable_likeness": "true only where research names a basis. false means none is named in docs/research, not proof that none exists.",
+    "appearance_basis": "museum art, coin, bust or period painting, only where docs/research names one; otherwise unknown.",
+    "sikh_guru": "true means do not depict in any form.",
+    "figure_limit": "At most 6 figures per title."
+  },
+  "titles": [
+    {
+      "title_id": "roman-history",
+      "title": "Roman history: 753 BCE to 476 CE",
+      "figures": [],
+      "note": "No docs/research file exists for this title yet, so no figures are listed. Title id is assumed (not confirmed in backend data)."
+    },
+    {
+      "title_id": "ancient-greece",
+      "title": "Ancient Greece: c. 800 to 146 BCE",
+      "figures": [
+        {
+          "id": "solon",
+          "display_name": "Solon",
+          "role": "Athenian who began Athens' first democratic institutions, 594 BC",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "cleisthenes",
+          "display_name": "Cleisthenes",
+          "role": "Athenian who grouped citizens into ten units by residence, 508-07 BC",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "xerxes-i",
+          "display_name": "Xerxes",
+          "role": "Persian king whose invasion took Athens after Thermopylae, 480 BC",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "pericles",
+          "display_name": "Pericles",
+          "role": "Led Athens from 461 to 429 BC",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "archidamus-ii",
+          "display_name": "Archidamus II",
+          "role": "Spartan king who invaded Attica, 431 BC",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "alexander-the-great",
+          "display_name": "Alexander the Great",
+          "role": "King at 20, invaded the Persian Empire in 334 BC",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "ancient-egypt",
+      "title": "Ancient Egypt: c. 3100 to 30 BCE",
+      "figures": [
+        {
+          "id": "imhotep",
+          "display_name": "Imhotep",
+          "role": "Architect of Djoser, credited with stone building and the step pyramid",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "khufu",
+          "display_name": "Khufu",
+          "role": "Pharaoh of the Great Pyramid of Giza, c. 2600 BC",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "akhenaten",
+          "display_name": "Akhenaten",
+          "role": "Pharaoh who moved worship to the Aten and founded Akhetaten (Amarna)",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "tutankhamun",
+          "display_name": "Tutankhamun",
+          "role": "Pharaoh who restored the old gods and moved the court back to Memphis",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "ramesses-ii",
+          "display_name": "Ramesses II",
+          "role": "Pharaoh with the longest recorded reign (66 years)",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "cleopatra-vii",
+          "display_name": "Cleopatra VII",
+          "role": "Last Ptolemaic ruler; Egypt became a Roman province after Actium",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false,
+          "notes": "Research says Roman sources were critical of her, so avoid their portrait."
+        }
+      ]
+    },
+    {
+      "title_id": "ancient-india",
+      "title": "Ancient India (Maurya and Gupta): c. 322 BCE to 550 CE",
+      "figures": [
+        {
+          "id": "chandragupta-maurya",
+          "display_name": "Chandragupta Maurya",
+          "role": "Founded the Maurya Empire after defeating the Nanda dynasty",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "seleucus-i",
+          "display_name": "Seleucus I",
+          "role": "Ruler allied with Chandragupta by a dynastic marriage",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "ashoka",
+          "display_name": "Ashoka",
+          "role": "Third Maurya ruler; turned to dhamma and Buddhism after the Kalinga War",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "chandragupta-ii",
+          "display_name": "Chandragupta II",
+          "role": "Gupta ruler at the empire's peak, c. 375-415 CE",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "faxian",
+          "display_name": "Faxian",
+          "role": "Chinese pilgrim who described a peaceful Gupta kingdom",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "aryabhata",
+          "display_name": "Aryabhata",
+          "role": "Mathematician-astronomer; wrote the Aryabhatiya in 499 CE",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "vikings",
+      "title": "Vikings: c. 793 to 1066",
+      "figures": [
+        {
+          "id": "rurik",
+          "display_name": "Rurik",
+          "role": "Leader of the Rus' (Varangians) who settled at Novgorod, 862 (per the Primary Chronicle)",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "alfred-of-wessex",
+          "display_name": "Alfred of Wessex",
+          "role": "Defeated Guthrum at Edington, 878",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "guthrum",
+          "display_name": "Guthrum",
+          "role": "Danish warlord beaten at Edington",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "rollo",
+          "display_name": "Rollo",
+          "role": "Viking leader granted land that became Normandy, 911",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "leif-erikson",
+          "display_name": "Leif Erikson",
+          "role": "Set up a settlement at Vinland, c. 1000",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "harald-hardrada",
+          "display_name": "Harald Hardrada",
+          "role": "Norwegian king killed at Stamford Bridge, 1066",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "mongol-empire",
+      "title": "Mongol Empire: 1206 to 1368",
+      "figures": [
+        {
+          "id": "genghis-khan",
+          "display_name": "Genghis Khan",
+          "role": "Temujin; proclaimed ruler of all Mongols in 1206",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "ogedei",
+          "display_name": "Ogedei",
+          "role": "Third son of Genghis; took the throne in 1229",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "subutai",
+          "display_name": "Subutai",
+          "role": "Planned the 1241 campaign into Europe",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "batu-khan",
+          "display_name": "Batu Khan",
+          "role": "Commanded the 1241 operation with Kadan",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "hulegu",
+          "display_name": "Hulegu",
+          "role": "Led the army that sacked Baghdad in 1258",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "kublai-khan",
+          "display_name": "Kublai Khan",
+          "role": "Won the Toluid civil war; proclaimed the Yuan dynasty in 1271",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "renaissance",
+      "title": "Renaissance: c. 1300 to 1600",
+      "figures": [
+        {
+          "id": "petrarch",
+          "display_name": "Petrarch",
+          "role": "Credited by contemporaries with reviving classical learning",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "johannes-gutenberg",
+          "display_name": "Johannes Gutenberg",
+          "role": "Maker of the movable-type press; printed the Gutenberg Bible",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "leonardo-da-vinci",
+          "display_name": "Leonardo da Vinci",
+          "role": "Artist (1452-1519); died in France after Francis I's invitation",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "michelangelo",
+          "display_name": "Michelangelo",
+          "role": "Made the Pieta and David before he was 30",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "francis-i",
+          "display_name": "Francis I",
+          "role": "French king who invited Leonardo and began the French Renaissance",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "galileo-galilei",
+          "display_name": "Galileo Galilei",
+          "role": "Investigated by the Inquisition in 1615; tried after his 1632 Dialogue",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "ottoman-empire",
+      "title": "Ottoman Empire: c. 1299 to 1922",
+      "figures": [
+        {
+          "id": "osman-i",
+          "display_name": "Osman I",
+          "role": "Founder of the beylik c. 1299",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "mehmed-ii",
+          "display_name": "Mehmed II",
+          "role": "Took Constantinople on 29 May 1453",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "selim-i",
+          "display_name": "Selim I",
+          "role": "Conquered the Mamluk Sultanate, 1516-17",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "suleiman-the-magnificent",
+          "display_name": "Suleiman the Magnificent",
+          "role": "Ruled 1520-1566 at the empire's peak",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "mahmud-ii",
+          "display_name": "Mahmud II",
+          "role": "Abolished the Janissaries in 1826",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "abdul-hamid-ii",
+          "display_name": "Abdul Hamid II",
+          "role": "Reverted to absolute rule; forced to restore the constitution in 1908",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "black-death",
+      "title": "Black Death and the Great Plagues: 1347 onward (incl. London 1665)",
+      "figures": [
+        {
+          "id": "jani-beg",
+          "display_name": "Jani Beg",
+          "role": "Golden Horde ruler who besieged Caffa, 1343-45",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "gabriele-de-mussi",
+          "display_name": "Gabriele de' Mussi",
+          "role": "Notary whose account tells of plague corpses launched over Caffa's walls",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false,
+          "notes": "Research marks the Caffa story as an account by this notary, not settled fact."
+        },
+        {
+          "id": "alexandre-yersin",
+          "display_name": "Alexandre Yersin",
+          "role": "Linked plague to a bacillus during the 1894 Hong Kong epidemic",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "plague-doctor-1665",
+          "display_name": "Plague doctor (17th century)",
+          "role": "Generic figure for London 1665 scenes only",
+          "costume_notes": "Beaked mask is a 17th-century item only (research); never use it in 14th-century scenes. Other costume: unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false,
+          "notes": "A generic figure, not a named person. Research: many were poorly trained and rarely cured patients."
+        }
+      ]
+    },
+    {
+      "title_id": "sikh-history",
+      "title": "Sikh history",
+      "figures": [
+        {
+          "id": "guru-nanak",
+          "display_name": "Guru Nanak",
+          "role": "Founder of Sikhism and first guru, born 1469",
+          "costume_notes": "not applicable (Sikh Guru, do not depict)",
+          "head_covering": "not applicable (Sikh Guru, do not depict)",
+          "distinguishing_prop": "not applicable (Sikh Guru, do not depict)",
+          "has_reliable_likeness": false,
+          "appearance_basis": "not applicable (Sikh Guru, do not depict)",
+          "sikh_guru": true,
+          "notes": "Never draw, even as a silhouette, shadow or hand. Show a place or object instead."
+        },
+        {
+          "id": "guru-arjan",
+          "display_name": "Guru Arjan",
+          "role": "Compiled the Adi Granth, installed 1604; executed 1606",
+          "costume_notes": "not applicable (Sikh Guru, do not depict)",
+          "head_covering": "not applicable (Sikh Guru, do not depict)",
+          "distinguishing_prop": "not applicable (Sikh Guru, do not depict)",
+          "has_reliable_likeness": false,
+          "appearance_basis": "not applicable (Sikh Guru, do not depict)",
+          "sikh_guru": true,
+          "notes": "Never draw, even as a silhouette, shadow or hand. Show a place or object instead."
+        },
+        {
+          "id": "guru-tegh-bahadur",
+          "display_name": "Guru Tegh Bahadur",
+          "role": "Executed in 1675 on Aurangzeb's order",
+          "costume_notes": "not applicable (Sikh Guru, do not depict)",
+          "head_covering": "not applicable (Sikh Guru, do not depict)",
+          "distinguishing_prop": "not applicable (Sikh Guru, do not depict)",
+          "has_reliable_likeness": false,
+          "appearance_basis": "not applicable (Sikh Guru, do not depict)",
+          "sikh_guru": true,
+          "notes": "Never draw, even as a silhouette, shadow or hand. Show a place or object instead."
+        },
+        {
+          "id": "guru-gobind-singh",
+          "display_name": "Guru Gobind Singh",
+          "role": "Founded the Khalsa in 1699; named the Guru Granth Sahib his successor in 1708",
+          "costume_notes": "not applicable (Sikh Guru, do not depict)",
+          "head_covering": "not applicable (Sikh Guru, do not depict)",
+          "distinguishing_prop": "not applicable (Sikh Guru, do not depict)",
+          "has_reliable_likeness": false,
+          "appearance_basis": "not applicable (Sikh Guru, do not depict)",
+          "sikh_guru": true,
+          "notes": "Never draw, even as a silhouette, shadow or hand. Show a place or object instead."
+        },
+        {
+          "id": "banda-singh-bahadur",
+          "display_name": "Banda Singh Bahadur",
+          "role": "Led a rebellion from 1709; sacked Samana; captured 1715-16",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false,
+          "notes": "Not a Guru. Handle with care and check Sikh sources before generating."
+        },
+        {
+          "id": "maharaja-ranjit-singh",
+          "display_name": "Maharaja Ranjit Singh",
+          "role": "Took Lahore in 1799; crowned maharaja on 12 April 1801; ruled to 1839",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "maratha-empire",
+      "title": "Maratha Empire",
+      "figures": [
+        {
+          "id": "chhatrapati-shivaji-maharaj",
+          "display_name": "Chhatrapati Shivaji Maharaj",
+          "role": "Founder of the Maratha realm; crowned at Raigad on 6 June 1674",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "aurangzeb",
+          "display_name": "Aurangzeb",
+          "role": "Mughal emperor Shivaji clashed with; died 1707",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "sambhaji",
+          "display_name": "Sambhaji",
+          "role": "Took the throne after Shivaji; captured and executed in 1689",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "baji-rao-i",
+          "display_name": "Baji Rao I",
+          "role": "Peshwa from 1720; beat a combined force at Bhopal in 1737",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "sadashivrao-bhau",
+          "display_name": "Sadashivrao Bhau",
+          "role": "Commanded the Maratha army at Panipat, 1761",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "mahadji-shinde",
+          "display_name": "Mahadji Shinde",
+          "role": "Rebuilt Maratha power in the north after 1761",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "rajput-history",
+      "title": "Rajput history",
+      "figures": [
+        {
+          "id": "prithviraj-chauhan",
+          "display_name": "Prithviraj Chauhan",
+          "role": "Beat the Ghurids at the First Battle of Tarain, 1191; lost in 1192",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "muhammad-of-ghor",
+          "display_name": "Muhammad of Ghor",
+          "role": "Ghurid ruler who won the Second Battle of Tarain",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "rana-sanga",
+          "display_name": "Rana Sanga",
+          "role": "Maharana of Mewar from 1509; lost to Babur at Khanwa, 1527",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "babur",
+          "display_name": "Babur",
+          "role": "Mughal founder who beat Sanga at Khanwa",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "akbar",
+          "display_name": "Akbar",
+          "role": "Mughal emperor who took Chittor in 1568 and sent envoys to Pratap",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "maharana-pratap",
+          "display_name": "Maharana Pratap",
+          "role": "Rana from 1572; refused vassalage; fought at Haldighati, 1576",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "indian-independence",
+      "title": "Indian independence movement: 1857 to 1947",
+      "figures": [
+        {
+          "id": "mohandas-gandhi",
+          "display_name": "Mohandas Gandhi",
+          "role": "Led non-cooperation and the 1930 Salt March; called 'Do or Die' in 1942",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "subhas-chandra-bose",
+          "display_name": "Subhas Chandra Bose",
+          "role": "Refounded the Indian National Army in 1943",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "lord-curzon",
+          "display_name": "Lord Curzon",
+          "role": "Announced the Partition of Bengal on 16 October 1905",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "general-dyer",
+          "display_name": "General Dyer",
+          "role": "Commanded the troops at Jallianwala Bagh, 1919",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false,
+          "notes": "First name not given in research."
+        },
+        {
+          "id": "lord-mountbatten",
+          "display_name": "Lord Mountbatten",
+          "role": "Viceroy who moved the transfer date up in 1947",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "wc-bonnerjee",
+          "display_name": "W. C. Bonnerjee",
+          "role": "Presided at the first Indian National Congress session, 1885",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "green-revolution",
+      "title": "Green Revolution in India: 1960s onward",
+      "figures": [
+        {
+          "id": "norman-borlaug",
+          "display_name": "Norman Borlaug",
+          "role": "Plant scientist; supplied seed to India from 1963; Nobel Peace Prize 1970",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "ms-swaminathan",
+          "display_name": "M. S. Swaminathan",
+          "role": "Invited Borlaug to India in 1961",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "indira-gandhi",
+          "display_name": "Indira Gandhi",
+          "role": "Prime minister when India's programme began in 1968 (per Wikipedia)",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "verghese-kurien",
+          "display_name": "Verghese Kurien",
+          "role": "Led Operation Flood at the NDDB from 1970",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "william-gaud",
+          "display_name": "William Gaud",
+          "role": "USAID chief who first used the term 'Green Revolution' on 8 March 1968",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "industrial-revolution",
+      "title": "Industrial Revolution: c. 1760 to 1840",
+      "figures": [
+        {
+          "id": "abraham-darby",
+          "display_name": "Abraham Darby",
+          "role": "Used coke at Coalbrookdale, 1709",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "james-watt",
+          "display_name": "James Watt",
+          "role": "Separate condenser patent 1769; partner of Matthew Boulton from 1775",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "james-hargreaves",
+          "display_name": "James Hargreaves",
+          "role": "Invented the spinning jenny, 1764",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "richard-arkwright",
+          "display_name": "Richard Arkwright",
+          "role": "Patented the water frame, 1769; built Cromford Mill, 1771",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "george-stephenson",
+          "display_name": "George Stephenson",
+          "role": "Designed the Liverpool and Manchester Railway, opened 1830",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "joseph-paxton",
+          "display_name": "Joseph Paxton",
+          "role": "Designed the glass Crystal Palace for the 1851 Great Exhibition",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "american-revolution",
+      "title": "American Revolution: 1765 to 1783",
+      "figures": [
+        {
+          "id": "george-washington",
+          "display_name": "George Washington",
+          "role": "Commander at Yorktown, 1781",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "john-adams",
+          "display_name": "John Adams",
+          "role": "Defended the British soldiers after the Boston Massacre",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "john-burgoyne",
+          "display_name": "John Burgoyne",
+          "role": "British general who surrendered at Saratoga, 1777",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "horatio-gates",
+          "display_name": "Horatio Gates",
+          "role": "American general who received Burgoyne's surrender",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "comte-de-rochambeau",
+          "display_name": "Rochambeau",
+          "role": "French commander who joined Washington at Yorktown",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "lord-cornwallis",
+          "display_name": "Lord Cornwallis",
+          "role": "British commander trapped at Yorktown; over 7,000 captured",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "french-revolution",
+      "title": "French Revolution: 1789 to 1799",
+      "figures": [
+        {
+          "id": "louis-xvi",
+          "display_name": "Louis XVI",
+          "role": "King; stopped at Varennes in 1791; executed 21 January 1793",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "jacques-necker",
+          "display_name": "Jacques Necker",
+          "role": "Finance director who published the Compte rendu in 1781 (web research)",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "maximilien-robespierre",
+          "display_name": "Maximilien Robespierre",
+          "role": "Ousted and executed on 9 Thermidor (27 July 1794)",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "napoleon",
+          "display_name": "Napoleon Bonaparte",
+          "role": "Overthrew the Directory on 9 November 1799",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "napoleon",
+      "title": "Napoleon: 1799 to 1815",
+      "figures": [
+        {
+          "id": "napoleon",
+          "display_name": "Napoleon Bonaparte",
+          "role": "First Consul 1799; crowned Emperor 2 December 1804",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "period painting (named in docs/research/web: David's Napoleon crossing the Alps, and The Coronation of Napoleon); research says the Alps horse was not accurate and does not rate the likeness",
+          "sikh_guru": false,
+          "notes": "has_reliable_likeness stays false because research names paintings but does not assess the likeness."
+        },
+        {
+          "id": "josephine",
+          "display_name": "Josephine",
+          "role": "Crowned by Napoleon at the 1804 coronation",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "pope-pius-vii",
+          "display_name": "Pope Pius VII",
+          "role": "Present at the 1804 coronation at Notre Dame",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "wellington",
+          "display_name": "Wellington",
+          "role": "Defeated Napoleon at Waterloo with Blucher, 18 June 1815",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "blucher",
+          "display_name": "Blucher",
+          "role": "Defeated Napoleon at Waterloo with Wellington; Prussians arrived in the evening",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "rostopchin",
+          "display_name": "Rostopchin",
+          "role": "Governor of Moscow when the city burned in 1812; who set it alight is debated",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "russian-revolution",
+      "title": "Russian Revolution: 1905 to 1923",
+      "figures": [
+        {
+          "id": "nicholas-ii",
+          "display_name": "Nicholas II",
+          "role": "Tsar; abdicated in 1917; shot at Yekaterinburg in 1918",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "georgy-gapon",
+          "display_name": "Father Georgy Gapon",
+          "role": "Led the Bloody Sunday march, 1905",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "rasputin",
+          "display_name": "Rasputin",
+          "role": "Critics said the empress relied on him; assassinated by nobles in December 1916",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "alexander-kerensky",
+          "display_name": "Alexander Kerensky",
+          "role": "Head of the Provisional Government after the July Days",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "vladimir-lenin",
+          "display_name": "Vladimir Lenin",
+          "role": "Returned to Petrograd on 3 April 1917; issued the April Theses",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "leon-trotsky",
+          "display_name": "Leon Trotsky",
+          "role": "Led the Petrograd Soviet that backed the October uprising",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "british-empire",
+      "title": "British Empire: c. 1600 to 1997",
+      "figures": [],
+      "note": "No named people in docs/research for this title; add figures only after research names them."
+    },
+    {
+      "title_id": "american-civil-war",
+      "title": "American Civil War: 1861 to 1865",
+      "figures": [
+        {
+          "id": "abraham-lincoln",
+          "display_name": "Abraham Lincoln",
+          "role": "President; gave the 271-word Gettysburg Address; shot at Ford's Theatre",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "ulysses-grant",
+          "display_name": "Ulysses S. Grant",
+          "role": "Given command of all Union armies in 1864; cornered Lee at Appomattox",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "robert-e-lee",
+          "display_name": "Robert E. Lee",
+          "role": "Confederate general; surrendered at Appomattox Court House, 9 April 1865",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "william-sherman",
+          "display_name": "William Sherman",
+          "role": "Took Atlanta; led the March to the Sea",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "george-meade",
+          "display_name": "George Meade",
+          "role": "Union commander who stopped Lee at Gettysburg",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "john-wilkes-booth",
+          "display_name": "John Wilkes Booth",
+          "role": "Shot Lincoln, 14 April 1865",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false,
+          "notes": "Consider whether to depict at all; no violence close-up under IMAGE_STYLE.md."
+        }
+      ]
+    },
+    {
+      "title_id": "ww1",
+      "title": "WW1: 1914 to 1918",
+      "figures": [
+        {
+          "id": "gavrilo-princip",
+          "display_name": "Gavrilo Princip",
+          "role": "Bosnian Serb who shot Archduke Franz Ferdinand, 28 June 1914",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "franz-ferdinand",
+          "display_name": "Archduke Franz Ferdinand",
+          "role": "Heir shot with his wife Sophie in Sarajevo",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "sophie-duchess-of-hohenberg",
+          "display_name": "Sophie",
+          "role": "Wife of Franz Ferdinand, shot with him",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "wilhelm-ii",
+          "display_name": "Wilhelm II",
+          "role": "Kaiser who abdicated on 9 November 1918",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "ww2",
+      "title": "WW2: 1939 to 1945",
+      "figures": [],
+      "note": "No named people in docs/research for this title; add figures only after research names them."
+    },
+    {
+      "title_id": "cold-war",
+      "title": "Cold War: 1947 to 1991",
+      "figures": [
+        {
+          "id": "harry-truman",
+          "display_name": "Harry Truman",
+          "role": "Pledged support to free peoples on 12 March 1947 (Truman Doctrine)",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "lyndon-johnson",
+          "display_name": "Lyndon Johnson",
+          "role": "Given authority to increase forces in Vietnam after the Gulf of Tonkin",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "richard-nixon",
+          "display_name": "Richard Nixon",
+          "role": "Promoted dialogue with the USSR; US opened contact with China in 1972",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "mikhail-gorbachev",
+          "display_name": "Mikhail Gorbachev",
+          "role": "Took power in 1985; resigned on 25 December 1991",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ]
+    },
+    {
+      "title_id": "space-history",
+      "title": "Space history",
+      "figures": [
+        {
+          "id": "yuri-gagarin",
+          "display_name": "Yuri Gagarin",
+          "role": "First human in orbit, 12 April 1961, Vostok 1",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "john-f-kennedy",
+          "display_name": "John F. Kennedy",
+          "role": "Set the Moon goal on 25 May 1961",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "neil-armstrong",
+          "display_name": "Neil Armstrong",
+          "role": "Landed on the Moon with Aldrin, 20 July 1969",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "buzz-aldrin",
+          "display_name": "Buzz Aldrin",
+          "role": "Landed on the Moon with Armstrong, 20 July 1969",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "michael-collins",
+          "display_name": "Michael Collins",
+          "role": "Orbited the Moon during Apollo 11",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "valeri-polyakov",
+          "display_name": "Valeri Polyakov",
+          "role": "Named in the space research file; role not stated there",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false,
+          "notes": "Role unknown in research; check docs/research/space-history.md before use."
+        }
+      ]
+    },
+    {
+      "title_id": "great-depression",
+      "title": "Great Depression: 1929 to 1939",
+      "figures": [
+        {
+          "id": "herbert-hoover",
+          "display_name": "Herbert Hoover",
+          "role": "President who signed the Smoot-Hawley Tariff in 1930; lost in 1932",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "franklin-roosevelt",
+          "display_name": "Franklin Roosevelt",
+          "role": "Won in 1932; launched the New Deal",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "frances-perkins",
+          "display_name": "Frances Perkins",
+          "role": "Led the committee behind Social Security, 1935",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "dorothea-lange",
+          "display_name": "Dorothea Lange",
+          "role": "Named in the Depression research; role not stated in the main notes",
+          "costume_notes": "unknown",
+          "head_covering": "unknown",
+          "distinguishing_prop": "unknown",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false,
+          "notes": "Role unknown in the main notes; check docs/research/great-depression.md."
+        }
+      ]
+    },
+    {
+      "title_id": "dotcom-bubble",
+      "title": "Dotcom bubble: c. 1995 to 2002",
+      "figures": [],
+      "note": "No named people in docs/research for this title; add figures only after research names them."
+    },
+    {
+      "title_id": "housing-crisis",
+      "title": "Housing crisis (US subprime, 2008 financial crisis): c. 2007 to 2009",
+      "figures": [],
+      "note": "No named people in docs/research for this title; add figures only after research names them."
+    }
+  ],
+  "onboarding_leaders": [
+    {
+      "id": "alexander-the-great",
+      "display_name": "Alexander the Great",
+      "role": "King; became king at 20 and invaded the Persian Empire in 334 BC (ancient-greece research)",
+      "costume_notes": "unknown",
+      "head_covering": "unknown",
+      "distinguishing_prop": "unknown",
+      "has_reliable_likeness": false,
+      "appearance_basis": "unknown",
+      "sikh_guru": false,
+      "notes": "Onboarding portrait set is realistic and separate from lesson images. This entry is for consistency when the same person appears as a puppet in a lesson."
+    },
+    {
+      "id": "julius-caesar",
+      "display_name": "Julius Caesar",
+      "role": "Roman leader (TOPICS.md, Rome leaders); no research file yet",
+      "costume_notes": "unknown",
+      "head_covering": "unknown",
+      "distinguishing_prop": "unknown",
+      "has_reliable_likeness": false,
+      "appearance_basis": "unknown",
+      "sikh_guru": false,
+      "notes": "Onboarding portrait set is realistic and separate from lesson images. This entry is for consistency when the same person appears as a puppet in a lesson."
+    },
+    {
+      "id": "cleopatra-vii",
+      "display_name": "Cleopatra VII",
+      "role": "Last Ptolemaic ruler of Egypt (ancient-egypt research)",
+      "costume_notes": "unknown",
+      "head_covering": "unknown",
+      "distinguishing_prop": "unknown",
+      "has_reliable_likeness": false,
+      "appearance_basis": "unknown",
+      "sikh_guru": false,
+      "notes": "Research says Roman sources were critical of her, so avoid their portrait. Onboarding portrait set is realistic and separate from lesson images. This entry is for consistency when the same person appears as a puppet in a lesson."
+    },
+    {
+      "id": "marcus-aurelius",
+      "display_name": "Marcus Aurelius",
+      "role": "Roman leader and philosopher (TOPICS.md note); no research file yet",
+      "costume_notes": "unknown",
+      "head_covering": "unknown",
+      "distinguishing_prop": "unknown",
+      "has_reliable_likeness": false,
+      "appearance_basis": "unknown",
+      "sikh_guru": false,
+      "notes": "Onboarding portrait set is realistic and separate from lesson images. This entry is for consistency when the same person appears as a puppet in a lesson."
+    },
+    {
+      "id": "genghis-khan",
+      "display_name": "Genghis Khan",
+      "role": "Temujin; proclaimed ruler of all Mongols in 1206 (mongol-empire research)",
+      "costume_notes": "unknown",
+      "head_covering": "unknown",
+      "distinguishing_prop": "unknown",
+      "has_reliable_likeness": false,
+      "appearance_basis": "unknown",
+      "sikh_guru": false,
+      "notes": "Onboarding portrait set is realistic and separate from lesson images. This entry is for consistency when the same person appears as a puppet in a lesson."
+    },
+    {
+      "id": "napoleon",
+      "display_name": "Napoleon Bonaparte",
+      "role": "First Consul 1799, Emperor from 1804 (napoleon research)",
+      "costume_notes": "unknown",
+      "head_covering": "unknown",
+      "distinguishing_prop": "unknown",
+      "has_reliable_likeness": false,
+      "appearance_basis": "period painting (named in docs/research/web: David's Napoleon crossing the Alps, and The Coronation of Napoleon); research does not assess the likeness",
+      "sikh_guru": false,
+      "notes": "Onboarding portrait set is realistic and separate from lesson images. This entry is for consistency when the same person appears as a puppet in a lesson."
+    },
+    {
+      "id": "ashoka",
+      "display_name": "Ashoka",
+      "role": "Third Maurya ruler; dhamma and Buddhism after Kalinga (ancient-india research)",
+      "costume_notes": "unknown",
+      "head_covering": "unknown",
+      "distinguishing_prop": "unknown",
+      "has_reliable_likeness": false,
+      "appearance_basis": "unknown",
+      "sikh_guru": false,
+      "notes": "Onboarding portrait set is realistic and separate from lesson images. This entry is for consistency when the same person appears as a puppet in a lesson."
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj",
+      "display_name": "Chhatrapati Shivaji Maharaj",
+      "role": "Crowned Chhatrapati at Raigad on 6 June 1674 (maratha-empire research)",
+      "costume_notes": "unknown",
+      "head_covering": "unknown",
+      "distinguishing_prop": "unknown",
+      "has_reliable_likeness": false,
+      "appearance_basis": "unknown",
+      "sikh_guru": false,
+      "notes": "Onboarding portrait set is realistic and separate from lesson images. This entry is for consistency when the same person appears as a puppet in a lesson."
+    },
+    {
+      "id": "maharaja-ranjit-singh",
+      "display_name": "Maharaja Ranjit Singh",
+      "role": "Crowned maharaja 12 April 1801; ruled to 1839 (sikh-history research). Not a Guru",
+      "costume_notes": "unknown",
+      "head_covering": "unknown",
+      "distinguishing_prop": "unknown",
+      "has_reliable_likeness": false,
+      "appearance_basis": "unknown",
+      "sikh_guru": false,
+      "notes": "Onboarding portrait set is realistic and separate from lesson images. This entry is for consistency when the same person appears as a puppet in a lesson."
+    },
+    {
+      "id": "elizabeth-i",
+      "display_name": "Elizabeth I",
+      "role": "Leader, Europe early modern (TOPICS.md); no research file yet",
+      "costume_notes": "unknown",
+      "head_covering": "unknown",
+      "distinguishing_prop": "unknown",
+      "has_reliable_likeness": false,
+      "appearance_basis": "unknown",
+      "sikh_guru": false,
+      "notes": "Onboarding portrait set is realistic and separate from lesson images. This entry is for consistency when the same person appears as a puppet in a lesson."
+    }
+  ]
+}
