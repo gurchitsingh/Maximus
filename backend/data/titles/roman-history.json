@@ -255,7 +255,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After 201 BCE Carthage was bound by its treaty with Rome. It could not go to war without Roman permission. Meanwhile Rome kept growing. It had begun a long series of difficult conquests. In the decades after its victory at Zama, it became the dominant power in the ancient Mediterranean.\n\nCarthage's neighbours, the Numidians, kept pushing into its lands. In 151 BCE Carthage tried to defend itself against them. Rome used this as a justification for war. In 149 BCE Rome declared war, and the Third Punic War began. This time every battle was fought on Carthaginian soil, in modern Tunisia.",
+          "body": "After 201 BCE Carthage was bound by its treaty with Rome. It could not go to war without Roman permission. Carthage had ceased to be a military threat to Rome. Meanwhile Rome kept growing. It had begun a long series of difficult conquests. In the decades after its victory at Zama, it became the dominant power in the ancient Mediterranean.\n\nIn 151 BCE Carthage tried to defend itself against Numidian encroachments. Rome used this as a justification for war. In 149 BCE Rome declared war, and the Third Punic War began. This time every battle was fought on Carthaginian soil, in modern Tunisia.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -361,7 +361,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By 100 BCE Rome ruled from the Italian peninsula to most of the Mediterranean and beyond. Civil wars and political conflicts then badly shook the Republic for decades. After Caesar's murder in 44 BCE, his heir Octavian and his lieutenant Mark Antony defeated the assassins in 42 BCE. Then the two men split.\n\nAntony's ally and lover was Cleopatra, the queen of Egypt. In 31 BCE Octavian defeated Antony and Cleopatra at the Battle of Actium. He then conquered the Ptolemaic Kingdom in Egypt. The long civil wars ended with his victory. Octavian, the victor, then became the dominant force in Roman politics.",
+          "body": "By 100 BCE Rome ruled from the Italian peninsula to most of the Mediterranean and beyond. Civil wars and political conflicts then severely destabilised the Republic. After Caesar's murder in 44 BCE, his heir Octavian and his lieutenant Mark Antony defeated the assassins in 42 BCE. Then the two men split.\n\nAntony's ally and lover was Cleopatra, the queen of Egypt. In 31 BCE Octavian defeated Antony and Cleopatra at the Battle of Actium. He then conquered the Ptolemaic Kingdom in Egypt. The long civil wars ended with his victory. Octavian, the victor, then became the dominant force in Roman politics.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -806,7 +806,7 @@
         "A revolt in Iberia"
       ],
       "correct_index": 0,
-      "explanation": "In 151 BCE Carthage tried to defend itself against the Numidians, and Rome used this as a justification for war.",
+      "explanation": "In 151 BCE Carthage tried to defend itself against Numidian encroachments, and Rome used this as a justification for war.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
