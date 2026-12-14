@@ -194,7 +194,8 @@ def test_title_figures_win_over_other_titles(tmp_path):
 
 
 ROMAN_IDS = ["julius-caesar", "augustus", "roman-senator", "roman-legionary",
-             "hannibal", "aurelian", "odoacer", "romulus-augustulus"]
+             "hannibal", "aurelian", "odoacer", "romulus-augustulus",
+             "roman-citizen", "carthaginian-soldier", "germanic-warrior"]
 
 
 def test_real_roman_figures_are_complete():
@@ -203,7 +204,7 @@ def test_real_roman_figures_are_complete():
         f = figs[cid]
         assert not [k for k in mip.COSTUME_FIELDS if mip._blank(f.get(k))], cid
         assert f["sikh_guru"] is False
-    assert "laurel wreath only in scenes from 46 BCE" in figs["julius-caesar"]["head_covering"]
+    assert figs["julius-caesar"]["head_covering"] == "laurel wreath of gold leaves, worn from 46 BCE onward"
     assert "thin gold" in figs["augustus"]["head_covering"]
     sen = figs["roman-senator"]["costume_notes"]
     assert "white toga" in sen and "broad purple stripe" in sen and "red" in sen

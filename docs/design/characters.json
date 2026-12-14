@@ -19,7 +19,7 @@
           "display_name": "Julius Caesar",
           "role": "Roman general and dictator, killed 44 BCE",
           "costume_notes": "white wool toga with a purple border over a plain tunic, simple leather sandals",
-          "head_covering": "bare head; a plain laurel wreath only in scenes from 46 BCE onward",
+          "head_covering": "laurel wreath of gold leaves, worn from 46 BCE onward",
           "distinguishing_prop": "a rolled scroll held in one hand",
           "has_reliable_likeness": false,
           "appearance_basis": "unknown",
@@ -101,9 +101,42 @@
           "has_reliable_likeness": false,
           "appearance_basis": "unknown",
           "sikh_guru": false
+        },
+        {
+          "id": "roman-citizen",
+          "display_name": "Roman citizen",
+          "role": "Ordinary Latin villager or townsperson of early Rome",
+          "costume_notes": "plain Latin villager tunic tied with a rope belt, simple leather sandals",
+          "head_covering": "bare head",
+          "distinguishing_prop": "none, hands empty",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "carthaginian-soldier",
+          "display_name": "Carthaginian soldier",
+          "role": "Soldier or sailor of Carthage",
+          "costume_notes": "cream linen tunic with a dark blue sash, simple leather sandals",
+          "head_covering": "bare head",
+          "distinguishing_prop": "a round bronze shield",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "germanic-warrior",
+          "display_name": "Germanic warrior",
+          "role": "Warrior of a Germanic people in the late western empire",
+          "costume_notes": "fur-trimmed cloak over a wool tunic, trousers and leather boots",
+          "head_covering": "bare head, long fair hair",
+          "distinguishing_prop": "a plain wooden spear held upright",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
         }
       ],
-      "note": "Costume fields come from the owner brief of 15 Dec 2026 (Caesar, Octavian, senator, Republic legionary) and general period knowledge (the rest). No docs/research file exists for this title yet, so check them against a source before the first image batch. This title lists 8 figures, above the usual limit of 6. Title id roman-history is confirmed by backend/data/titles."
+      "note": "Costume fields come from the owner brief of 15 Dec 2026 (Caesar, Octavian, senator, Republic legionary) and general period knowledge (the rest). No docs/research file exists for this title yet, so check them against a source before the first image batch. This title lists 11 figures, above the usual limit of 6. Title id roman-history is confirmed by backend/data/titles."
     },
     {
       "title_id": "ancient-greece",
