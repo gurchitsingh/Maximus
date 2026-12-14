@@ -33,6 +33,8 @@ jobs:
         run: python -m pytest
       - name: Validate samples
         run: python tools/validate_samples.py
+      - name: Validate lessons (format v2)
+        run: python tools/validate_lessons.py --quiet
 
   # CONTRACTS 18: production is Postgres. Same suite, plus the Alembic chain up, down and up again.
   postgres:

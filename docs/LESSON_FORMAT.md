@@ -245,7 +245,7 @@ Per title, in order:
 
 Lesson ids: v2 lessons are numbered again from `l01`. That is safe now because nothing is published and the stored progress of testers points at draft content (CONTRACTS 3.6: rows whose id no longer exists are ignored). After a title is published, its lesson ids follow P1 (never reused).
 
-Images: the title's `hero_image_id` and its Commons images stay in `images`. A v2 lesson no longer points at the old lesson images, so they only appear on the Credits screen until the owner keeps or drops them. Page images come later as `OWN` puppet art (rules 11).
+Images: the title's `hero_image_id` and its Commons images stay in `images`. A v2 lesson no longer points at the old lesson images, so the rewrite removes them from `images` and keeps only the hero (owner decision for the pilot, 14 Dec 2026). Page images come later as `OWN` puppet art (rules 11).
 
 Order: roman-history (pilot, this branch), then the titles whose research is web-checked (`docs/research/web`), then the rest. One branch per batch of about 4 titles. Feed facts (Gemini step) are drafted after the rewrite, from the pages.
 

@@ -42,7 +42,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Rome began as a group of settlements around the Palatine Hill. The hill stood beside the river Tiber in central Italy. According to tradition, the city was founded around 753 BCE.\n\nThe site had clear strengths. A ford let people cross the Tiber at this spot. The Palatine and the hills around it were easy to defend. Around them spread a wide and fertile plain. Each of these features helped the young city to succeed. In those first centuries, Rome and its land were ruled by kings. This age is known as the Roman Kingdom, or the Roman monarchy. It was the earliest period of Roman history.",
+          "body": "Rome began as a group of settlements around the Palatine Hill, beside the river Tiber in central Italy. According to tradition, the city was founded around 753 BCE. In its first period, the city and its land were ruled by kings. This period was the Roman Kingdom, also called the Roman monarchy or the regal period.\n\nThe site had a ford where people could cross the Tiber. The Palatine and the hills around it were easy to defend. Around them spread a wide and fertile plain. Each of these features helped the city to succeed. The story of its kings came down mainly through three later writers, Livy, Plutarch and Dionysius of Halicarnassus.",
           "blocks": [],
           "names": [],
           "image": {
@@ -60,7 +60,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Tradition says that seven kings ruled Rome in its first centuries. Later writers such as Livy and Plutarch told their stories. The traditional dates give the kings 243 years in all, almost 35 years each. Since the work of Barthold Georg Niebuhr, modern scholars have generally doubted this scheme.\n\nThe kings were overthrown around 509 BCE, and the Roman Republic began. Little is certain about the age before it. Few inscriptions from the time of the kings survived. The Gauls destroyed many records when they sacked Rome. Time and theft took most of the rest.",
+          "body": "Tradition said that seven kings ruled Rome in its first centuries. The traditional dates gave the kings 243 years in all, almost 35 years each. These accounts were written during the Republic and the Empire. They were thought to rest largely on oral tradition. After the work of Barthold Georg Niebuhr, modern scholars generally discounted this scheme.\n\nThe kings were overthrown around 509 BCE, and the Roman Republic began. Few inscriptions from the time of the kings survived. The Gauls destroyed many records when they sacked Rome. Time and theft took most of the rest.",
           "blocks": [
             {
               "type": "key",
@@ -88,7 +88,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Around 509 BCE the Romans overthrew their kings. The Roman Republic began. This era of classical Roman civilisation lasted until 27 BCE.\n\nRoman society was a mix of Latin and Etruscan cultures, with Sabine, Oscan and Greek elements. Its religion and gods show this mix most clearly. The new state was run by magistrates who held office together for one year at a time. A senate oversaw them. Elections were held every year. This system grew up around the same time as direct democracy in ancient Greece. During the Republic, Rome's control grew from the city's surroundings to the whole Mediterranean world.",
+          "body": "Around 509 BCE the Romans overthrew their kings. The Roman Republic began. This era of classical Roman civilisation lasted until 27 BCE.\n\nRoman society was a mix of Latin and Etruscan cultures, with Sabine, Oscan and Greek elements. This mix was clearest in its religion and gods. The new state was run by magistrates who held office together for one year at a time. A senate oversaw them. Elections were held every year. This system grew up around the same time as direct democracy in ancient Greece. During the Republic, Rome's control grew from the city's surroundings to the whole Mediterranean world.",
           "blocks": [],
           "names": [
             {
@@ -115,7 +115,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Power in the Republic was not shared equally. A number of powerful families largely held the senior offices. The patricians were a closed elite of old families. They came into conflict with the more numerous plebs. This long struggle is called the Conflict of the Orders. It was settled peacefully. By the 4th century BCE, the plebs had won political equality.\n\nThe Republic's institutions kept changing to meet new problems. Promagistrates were created to rule its conquered provinces. Much later, after the Social War, the Republic also made the peoples of Italy citizens and senators.",
+          "body": "Power in the Republic was not shared equally. A number of powerful families largely held the senior offices. The patricians were a closed elite of old families. They came into conflict with the more numerous plebs. This long struggle became known as the Conflict of the Orders. It was settled peacefully. By the 4th century BCE, the plebs had won political equality.\n\nThe Republic's institutions kept changing to meet new problems. Promagistrates were created to rule its conquered provinces. Much later, after the Social War, the Republic also made the peoples of Italy citizens and senators.",
           "blocks": [
             {
               "type": "key",
@@ -200,7 +200,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Carthage had lost Sicily to Rome in 241 BCE. In 218 BCE the Second Punic War began. It was the second of three wars between Rome and Carthage.\n\nThe Carthaginian general Hannibal crossed the Alps and invaded mainland Italy. The war now reached Rome's own peninsula. His expedition enjoyed considerable early success. Hannibal and his army went on to campaign in Italy for fourteen years. In the end the survivors withdrew. The war also spread far beyond Italy. There was heavy fighting in Iberia, the land of modern Spain and Portugal. Armies also fought in Sicily, Sardinia and North Africa.",
+          "body": "Carthage lost Sicily to Rome in 241 BCE, after twenty-three years of war, and paid large reparations. Sicily became the first Roman province. A four-year revolt inside its own lands followed, the Mercenary War. The revolt failed, and Carthage held on.\n\nIn 218 BCE the Second Punic War began. The Carthaginian general Hannibal crossed the Alps and invaded mainland Italy. His expedition enjoyed considerable early success. Hannibal's army campaigned in Italy for fourteen years before the survivors withdrew. There was also extensive fighting in Iberia, the land of modern Spain and Portugal. Armies fought in Sicily, Sardinia and North Africa as well.",
           "blocks": [],
           "names": [
             {
@@ -255,7 +255,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After 201 BCE Carthage was bound by its treaty with Rome. It could not go to war without Roman permission. Meanwhile Rome kept growing. It had begun a long series of difficult conquests. In the decades after its victory at Zama, it became the dominant power in the ancient Mediterranean.\n\nCarthage's neighbours, the Numidians, kept pushing into its lands. In 151 BCE Carthage tried to defend itself against them. Rome used this as a justification for war. In 149 BCE Rome declared war, and the Third Punic War began. This time every battle was fought on Carthaginian soil, in what is now Tunisia.",
+          "body": "After 201 BCE Carthage was bound by its treaty with Rome. It could not go to war without Roman permission. Meanwhile Rome kept growing. It had begun a long series of difficult conquests. In the decades after its victory at Zama, it became the dominant power in the ancient Mediterranean.\n\nCarthage's neighbours, the Numidians, kept pushing into its lands. In 151 BCE Carthage tried to defend itself against them. Rome used this as a justification for war. In 149 BCE Rome declared war, and the Third Punic War began. This time every battle was fought on Carthaginian soil, in modern Tunisia.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -267,7 +267,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The Third Punic War centred on a siege of the city of Carthage. In 146 BCE the Romans stormed the city and sacked it. Its people were slaughtered or enslaved. The Carthaginian lands became the Roman province of Africa. The ruins lie east of modern Tunis, on the North African coast.\n\nThe Punic Wars had run from 264 to 146 BCE. They held forty-three years of war on land and sea. Rome went on to defeat many more rivals. They included Philip V of Macedon, Mithridates VI of Pontus and Cleopatra of Egypt.",
+          "body": "The Third Punic War centred on a siege of the city of Carthage. In 146 BCE the Romans stormed the city and sacked it. Its people were slaughtered or enslaved. The Carthaginian lands became the Roman province of Africa. The city stood east of modern Tunis, on the North African coast.\n\nThe Punic Wars had run from 264 to 146 BCE. They held forty-three years of war on land and sea. Rome went on to defeat many more rivals. They included Philip V of Macedon, Mithridates VI of Pontus and Cleopatra of Egypt.",
           "blocks": [
             {
               "type": "key",
@@ -323,7 +323,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Political violence at home and powerful generals led to civil wars. The first was fought between Marius and Sulla. A generation later, in 49 BCE, civil war broke out again, between Julius Caesar and Pompey. Caesar won and was named dictator for life. In 44 BCE he was assassinated. Caesar's heir Octavian and his lieutenant Mark Antony defeated the assassins in 42 BCE. Then the two men split. These civil wars broke the Republic.\n\nHistorians such as Sallust and Edward Gibbon saw the spread of citizenship as a cause of the unrest. Other scholars argue that the poor cannot be blamed for seeking to redress their legal grievances.",
+          "body": "Political violence at home and powerful generals led to civil wars. The first was fought between Marius and Sulla. A generation later, in 49 BCE, civil war broke out again, between Julius Caesar and Pompey. Caesar won and was named dictator for life. In 44 BCE he was assassinated. Caesar's heir Octavian and his lieutenant Mark Antony defeated the assassins in 42 BCE. Then the two men split. These civil wars broke the Republic.\n\nHistorians such as Sallust and Edward Gibbon saw the spread of citizenship as a cause of the unrest. Other scholars argued that the poor could not be blamed for seeking to redress their legal grievances.",
           "blocks": [],
           "names": [
             {
@@ -361,7 +361,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Octavian was Caesar's heir. Mark Antony had been Caesar's lieutenant. The two had split after their victory. Antony's ally and lover was Cleopatra, the queen of Egypt.\n\nIn 31 BCE Octavian defeated Antony and Cleopatra at the Battle of Actium. He then conquered the Ptolemaic Kingdom in Egypt. Already by 100 BCE, Rome ruled the Italian peninsula, most of the Mediterranean and beyond. Yet civil wars and political conflict had badly shaken it. Octavian, the victor, became the dominant force in Roman politics. His victory ended years of civil war. Four years later, the Senate would give him a new title.",
+          "body": "By 100 BCE Rome ruled from the Italian peninsula to most of the Mediterranean and beyond. Civil wars and political conflicts then badly shook the Republic for decades. After Caesar's murder in 44 BCE, his heir Octavian and his lieutenant Mark Antony defeated the assassins in 42 BCE. Then the two men split.\n\nAntony's ally and lover was Cleopatra, the queen of Egypt. In 31 BCE Octavian defeated Antony and Cleopatra at the Battle of Actium. He then conquered the Ptolemaic Kingdom in Egypt. The long civil wars ended with his victory. Octavian, the victor, then became the dominant force in Roman politics.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -373,7 +373,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In 27 BCE the Roman Senate gave Octavian overarching military power, called imperium. It also gave him a new title, Augustus. He became the first Roman emperor. His system of rule became known as the Augustan Principate. This moment is often seen as the end of the Republic and the start of the Roman Empire.\n\nThe empire's vast lands were organised into two kinds of province. Senatorial provinces were run by proconsuls, chosen by lot each year. Imperial provinces belonged to the emperor and were governed by his legates.",
+          "body": "In 27 BCE the Roman Senate gave Octavian overarching military power, called imperium. It also gave him a new title, Augustus. He became the first Roman emperor. His system of rule became known as the Augustan Principate. This moment was later often seen as the end of the Republic and the start of the Roman Empire.\n\nThe empire's vast lands were organised into two kinds of province. Senatorial provinces were run by proconsuls, chosen by lot each year. Imperial provinces belonged to the emperor and were governed by his legates.",
           "blocks": [
             {
               "type": "key",
@@ -418,7 +418,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The rise of Augustus opened a long age of calm. It is known as the Pax Romana, the Roman Peace. It lasted about 200 years, from 27 BCE to 180 CE. It is seen as a golden age of prosperity, stability and expansion.\n\nThe peace was never complete. There were still revolts inside the empire and wars beyond it, including wars with Persia. The first known record of the term Pax Romana comes from the writer Seneca the Younger, in 55 CE.",
+          "body": "The rise of Augustus opened a long age of calm. It became known as the Pax Romana, the Roman Peace. It lasted about 200 years, from 27 BCE to 180 CE. It was later seen as a golden age of prosperity, stability and expansion.\n\nThe peace was never complete. There were still revolts inside the empire and wars beyond it, including wars with Persia. The earliest known use of the term Pax Romana was by the writer Seneca the Younger, in 55 CE.",
           "blocks": [
             {
               "type": "context",
@@ -475,7 +475,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 235 CE Emperor Severus Alexander was killed by his own troops. His death began a crisis of about fifty years. It is also called the Military Anarchy, and it nearly destroyed the empire. Invaders and migrants crossed into Roman land. Civil wars, peasant revolts and unrest followed.\n\nThe money was debased, and trade and production broke down. A plague, the Plague of Cyprian, added to the disorder. Armies relied more and more on barbarian mercenaries called foederati. Generals in the field grew increasingly independent of Rome.",
+          "body": "In 235 CE Emperor Severus Alexander was killed by his own troops. His death began a crisis of about fifty years. It became known as the Military Anarchy, and it nearly destroyed the empire. Invaders and migrants crossed into Roman land. Civil wars, peasant revolts and unrest followed.\n\nThe money was debased, and trade and production broke down. A plague, the Plague of Cyprian, added to the disorder. Armies relied more and more on barbarian mercenaries called foederati. Generals in the field grew increasingly independent of Rome.",
           "blocks": [
             {
               "type": "key",
@@ -544,7 +544,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In 476 Ravenna fell to the Germanic Herulians. By then the western emperor held almost no military, political or financial power. Barbarian kingdoms ruled much of the old western empire. The Senate sent the imperial insignia east to the emperor Zeno.\n\nThe western empire never had the strength to rise again. Yet its legitimacy lasted for centuries, and its culture lived on. The causes of the collapse are still a major subject of study. The eastern half, later called the Byzantine Empire, survived for about another thousand years. Its capital, Constantinople, finally fell in 1453.",
+          "body": "In 476 Ravenna fell to the Germanic Herulians. By then the western emperor held almost no military, political or financial power. Barbarian kingdoms ruled much of the old western empire. The Senate sent the imperial insignia east to the emperor Zeno.\n\nThe western empire never had the strength to rise again. Yet its legitimacy lasted for centuries, and its culture lived on. Historians later named many causes, from the army and the economy to struggles for power. The eastern half, later called the Byzantine Empire, survived for about another thousand years. Its capital, Constantinople, finally fell in 1453.",
           "blocks": [
             {
               "type": "key",
@@ -591,132 +591,6 @@
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.5
-    },
-    {
-      "id": "roman-history.i02",
-      "title_id": "roman-history",
-      "url": "http://10.0.2.2:8000/media/roman-history/i02-38beb0333e.jpg",
-      "width": 1600,
-      "height": 4048,
-      "alt": "Shards of terracotta decorative plaques, sixth century BC (Roman Kingdom and Etruscan period), found in the Roman Forum, now in the Diocletian Baths Museum, Rome",
-      "kind": "other",
-      "author": "Ursus",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:135_Regia_tessons_etrusques.JPG",
-      "credit_line": "Ursus · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "roman-history.i03",
-      "title_id": "roman-history",
-      "url": "http://10.0.2.2:8000/media/roman-history/i03-7e2f655a28.png",
-      "width": 1600,
-      "height": 918,
-      "alt": "Territory of the Roman republic in 44 BC. Map based on territory depicted in Hammond's 8 x 11 Map of Roman Dominions 44 BC (1906). Coastlines from the Ancient World Mapping Center shape files.",
-      "kind": "map",
-      "author": "Ifly6",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Roman_republic,_territory_44_BC.svg",
-      "credit_line": "Ifly6 · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "roman-history.i04",
-      "title_id": "roman-history",
-      "url": "http://10.0.2.2:8000/media/roman-history/i04-b7254853ba.png",
-      "width": 1600,
-      "height": 918,
-      "alt": "Territory of the Roman republic in 60 BC. Map is based on the Ancient World Mapping Center shape files for the Roman empire's extent in 60 BC. Map tiles from Consortium of Ancient World Mappers.",
-      "kind": "map",
-      "author": "Ifly6",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Roman_republic,_territory_60_BC.svg",
-      "credit_line": "Ifly6 · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "roman-history.i05",
-      "title_id": "roman-history",
-      "url": "http://10.0.2.2:8000/media/roman-history/i05-1f99f6c2da.png",
-      "width": 1600,
-      "height": 947,
-      "alt": "A map of the western Mediterranean showing the extent of the territories held by the region's three main powers in 150 BC",
-      "kind": "map",
-      "author": "Goran tek-en",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Western_Mediterranean_territory,_150_BC.svg",
-      "credit_line": "Goran tek-en · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "roman-history.i06",
-      "title_id": "roman-history",
-      "url": "http://10.0.2.2:8000/media/roman-history/i06-ddddf31a6a.png",
-      "width": 1600,
-      "height": 1019,
-      "alt": "The Roman Empire (red) and its clients (pink) in 117 AD during the reign of emperor Trajan.",
-      "kind": "other",
-      "author": "Tataryn",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Roman_Empire_Trajan_117AD.png",
-      "credit_line": "Tataryn · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "roman-history.i07",
-      "title_id": "roman-history",
-      "url": "http://10.0.2.2:8000/media/roman-history/i07-331c3a6b21.jpg",
-      "width": 1600,
-      "height": 1109,
-      "alt": "Extent of the Roman Empire under Augustus. Yellow represents the extent of the Republic in 31 BC, while green represents gradually conquered territories under the reign of Augustus, and pink areas…",
-      "kind": "map",
-      "author": "Cristiano64",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Impero_romano_sotto_Ottaviano_Augusto_30aC_-_6dC.jpg",
-      "credit_line": "Cristiano64 · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "roman-history.i08",
-      "title_id": "roman-history",
-      "url": "http://10.0.2.2:8000/media/roman-history/i08-075657352a.png",
-      "width": 1600,
-      "height": 947,
-      "alt": "Map of the Roman Empire around the year of the consulship of Aurelianus and Bassus (271 AD), with the break away Gallic Empire in the West and the Palmyrene Empire in the East.",
-      "kind": "map",
-      "author": "Blank map of South Europe and North Africa.svg: historicair 23:27, 8 August 2007 (UTC)",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Map_of_Ancient_Rome_271_AD.svg",
-      "credit_line": "Blank map of South Europe and North Africa.svg: historicair 23:27, 8 August 2007 (UTC) · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
     }
   ],
   "quiz": [
@@ -738,7 +612,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "The hill stood beside the river Tiber in central Italy"
+      "quote": "beside the river Tiber in central Italy"
     },
     {
       "id": "roman-history.q002",
@@ -758,7 +632,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "A ford let people cross the Tiber at this spot"
+      "quote": "The site had a ford where people could cross the Tiber"
     },
     {
       "id": "roman-history.q003",
