@@ -10,6 +10,7 @@ import 'app_harness.dart';
 import 'helpers.dart';
 
 void main() {
+  textScaleTests();
   testWidgets('tabs switch screens and Settings switches the theme', (
     tester,
   ) async {
@@ -112,4 +113,27 @@ class _Fixed extends ThemeSettingsController {
 
   @override
   ThemeSettings build() => initial;
+}
+
+void textScaleTests() {
+  for (final (scale, expected) in [
+    (1.0, 1.0),
+    (1.5, 1.5),
+    (2.0, 2.0),
+    (3.0, 2.0),
+  ]) {
+    testWidgets('OS text scale $scale reaches the app as $expected', (
+      tester,
+    ) async {
+      usePixel8(tester);
+      tester.platformDispatcher.textScaleFactorTestValue = scale;
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      await AppHarness.pump(tester);
+      final ctx = tester.element(find.text('Home').first);
+      expect(
+        MediaQuery.textScalerOf(ctx).scale(10),
+        closeTo(10 * expected, 0.01),
+      );
+    });
+  }
 }

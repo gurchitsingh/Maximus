@@ -65,6 +65,22 @@ void main() {
     }
   });
 
+  group('accentOnLight (darker gold for text and icons)', () {
+    test('light reaches 3:1 on bg, surface and surfaceRaised', () {
+      const c = MxColors.light;
+      for (final bgc in [c.bg, c.surface, c.surfaceRaised]) {
+        expect(contrast(c.accentOnLight, bgc), greaterThanOrEqualTo(3.0));
+      }
+      expect(c.accentOnLight, isNot(c.accent));
+    });
+
+    test('dark and sepia are unchanged (equal to their accent)', () {
+      expect(MxColors.dark.accentOnLight, MxColors.dark.accent);
+      expect(MxColors.sepia.accentOnLight, MxColors.sepia.accent);
+      expect(MxColors.dark.accent, const Color(0xFFC8933A));
+    });
+  });
+
   group('ThemeData', () {
     for (final v in MxThemeVariant.values) {
       test('${v.name} carries tokens, Figtree and the right brightness', () {

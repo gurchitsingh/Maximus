@@ -28,6 +28,7 @@ class MxColors extends ThemeExtension<MxColors> {
     required this.textMuted,
     required this.accent,
     required this.accentText,
+    required this.accentOnLight,
     required this.accentContainer,
     required this.onAccent,
     required this.success,
@@ -49,6 +50,11 @@ class MxColors extends ThemeExtension<MxColors> {
   /// Accent as text or stroke (links, active nav, kickers, outline buttons).
   final Color accentText;
 
+  /// Darker gold for text and icons on light surfaces (3:1 or better on bg,
+  /// surface and surfaceRaised). Light only: dark and sepia keep their
+  /// existing accent, so they render exactly as before.
+  final Color accentOnLight;
+
   /// Active nav pill background.
   final Color accentContainer;
   final Color onAccent;
@@ -66,6 +72,7 @@ class MxColors extends ThemeExtension<MxColors> {
     textMuted: Color(0xFFB5A998),
     accent: Color(0xFFC8933A),
     accentText: Color(0xFFC8933A),
+    accentOnLight: Color(0xFFC8933A),
     accentContainer: Color(0x38C8933A), // rgba(200,147,58,0.22)
     onAccent: Color(0xFF1A1208),
     success: Color(0xFF6FCF8E),
@@ -83,6 +90,9 @@ class MxColors extends ThemeExtension<MxColors> {
     textMuted: Color(0xFF5E5445),
     accent: Color(0xFFC8933A),
     accentText: Color(0xFF8A5A0C),
+    accentOnLight: Color(
+      0xFF946410,
+    ), // 4.57 on bg, 5.14 on white, 4.15 on raised
     accentContainer: Color(0x40C8933A), // 0.25
     onAccent: Color(0xFF1A1208),
     success: Color(0xFF1F7A45),
@@ -102,6 +112,7 @@ class MxColors extends ThemeExtension<MxColors> {
     textMuted: Color(0xFF63523D),
     accent: Color(0xFFC8933A),
     accentText: Color(0xFF7E520B),
+    accentOnLight: Color(0xFFC8933A), // unchanged: sepia is out of scope
     accentContainer: Color(0x40C8933A),
     onAccent: Color(0xFF1A1208),
     success: Color(0xFF1D6B3E),
@@ -126,6 +137,7 @@ class MxColors extends ThemeExtension<MxColors> {
     Color? textMuted,
     Color? accent,
     Color? accentText,
+    Color? accentOnLight,
     Color? accentContainer,
     Color? onAccent,
     Color? success,
@@ -142,6 +154,7 @@ class MxColors extends ThemeExtension<MxColors> {
       textMuted: textMuted ?? this.textMuted,
       accent: accent ?? this.accent,
       accentText: accentText ?? this.accentText,
+      accentOnLight: accentOnLight ?? this.accentOnLight,
       accentContainer: accentContainer ?? this.accentContainer,
       onAccent: onAccent ?? this.onAccent,
       success: success ?? this.success,
@@ -164,6 +177,7 @@ class MxColors extends ThemeExtension<MxColors> {
       textMuted: l(textMuted, other.textMuted),
       accent: l(accent, other.accent),
       accentText: l(accentText, other.accentText),
+      accentOnLight: l(accentOnLight, other.accentOnLight),
       accentContainer: l(accentContainer, other.accentContainer),
       onAccent: l(onAccent, other.onAccent),
       success: l(success, other.success),
