@@ -1,6 +1,6 @@
 // Onboarding choices (FLOW 2, CONTRACTS 6.1). Pure Dart: no Flutter, no I/O.
 //
-// The 10 leaders are tags only: there are no person pages in V1 and the
+// The 12 leaders are tags only: there are no person pages in V1 and the
 // person titles are not served yet. Each tag maps to the id of the served
 // topic that tells that leader's story, so a pick seeds match % on a title
 // that exists in the catalogue (topic ids and their `linked_title_ids` were
@@ -39,6 +39,8 @@ abstract final class OnboardingLeaders {
     ),
     LeaderTag('ranjit-singh', 'Maharaja Ranjit Singh', 'sikh-history'),
     LeaderTag('elizabeth-i', 'Elizabeth I', 'british-empire'),
+    LeaderTag('guru-gobind-singh-ji', 'Guru Gobind Singh Ji', 'sikh-history'),
+    LeaderTag('maharana-pratap', 'Maharana Pratap', 'rajput-history'),
   ];
 
   static const min = 1;
