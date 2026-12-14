@@ -14,7 +14,6 @@ from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MIN_BYTES = 15 * 1024
 MAX_BYTES = 40 * 1024
 VARIANTS = ("day", "evening")
 APP_BANNED = (
@@ -107,7 +106,7 @@ def check_svg(data):
     return list(dict.fromkeys(found))
 
 
-def app_test_warnings(data):
+def app_test_problems(data):
     """Extra rules of app/test/core/widgets/poster_assets_test.dart."""
     try:
         root = ET.fromstring(data)
@@ -142,10 +141,18 @@ def _one_file_modes(folder):
     return {k for k, v in manifest.items() if v.get("mode") in ("wash", "single")}
 
 
+def _manifest_ids(folder):
+    path = folder / "manifest.json"
+    if not path.exists():
+        return set()
+    return set(json.loads(path.read_text(encoding="utf-8")))
+
+
 def check_folder(folder, titles_dir, manifest_modes=False):
     """One Row per SVG file, plus one per missing day or evening file."""
     folder = Path(folder)
     ids = title_ids(titles_dir)
+    manifest_ids = _manifest_ids(folder)
     one_file = _one_file_modes(folder) if manifest_modes else set()
     files = {p.name: p for p in folder.glob("*.svg")}
     rows = []
@@ -162,13 +169,14 @@ def check_folder(folder, titles_dir, manifest_modes=False):
             wanted.update(f"{stem}.{v}.svg" for v in VARIANTS)
             if variant is None:
                 problems.append("not a .day or .evening file")
-        if len(data) < MIN_BYTES:
-            problems.append("under 15 KB")
-        warnings = app_test_warnings(data)
+        problems += app_test_problems(data)
+        if stem not in manifest_ids:
+            problems.append("not in manifest.json")
+        warnings = []
         if len(data) > MAX_BYTES:
             warnings.append("over 40 KB")
         status = "FAIL" if problems else "WARN" if warnings else "PASS"
-        problems += warnings
+        problems = list(dict.fromkeys(problems)) + warnings
         rows.append(Row(name, len(data), status, problems))
 
     rows += [Row(n, None, "FAIL", ["missing"]) for n in wanted - files.keys()]

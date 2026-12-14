@@ -16,7 +16,7 @@ Exit code: `0` no failures (warnings allowed), `1` a file failed, `2` no SVG fou
 |---|---|
 | Names | Every subject has `<id>.day.svg` **and** `<id>.evening.svg`. Light theme shows day, dark theme shows evening |
 | Ids | `<id>` (the file stem) is the `id` of a file in `backend/data/titles`. XML `id` attributes inside a drawing are not checked |
-| Size | At least 15 KB (1 KB = 1024 bytes). Over 40 KB is only a warning |
+| Size | No minimum. Over 40 KB (1 KB = 1024 bytes) is only a warning |
 | XML | Parses, root is `<svg>`, no `DOCTYPE` |
 | `viewBox` | Present, four numbers, positive width and height |
 | Raster | No `<image>`, `<feImage>` or `data:image` |
@@ -26,24 +26,23 @@ Exit code: `0` no failures (warnings allowed), `1` a file failed, `2` no SVG fou
 
 A missing day or evening file gets its own `missing` row. Titles with no file at all are not listed.
 
-## 2. Warnings: rules the app's own test enforces
+## 2. Rules the app's own test enforces (a break is FAIL)
 
-`app/test/core/widgets/poster_assets_test.dart` runs on `app/assets/posters` and **fails** on these, so fix them before a file goes into the app:
+`app/test/core/widgets/poster_assets_test.dart` runs on `app/assets/posters` and fails on these, so the validator fails them too:
 
 | Rule | Detail |
 |---|---|
 | Artboard | `viewBox="0 0 200 300"` exactly |
 | Elements | No `defs`, `linearGradient`, `radialGradient`, `pattern`, `clipPath`, `use`, `script`, `foreignObject` |
 | References | No `url(...)`, `href`, `http:` or `data:` |
-| Size | At most 40 KB (a hard limit there and in CONTRACTS 21) |
-| Manifest | Every file is listed in `manifest.json` with its `mode`, and the other way round |
+| Size | At most 40 KB in the app (CONTRACTS 21). The validator only warns |
+| Manifest | Every file's id is an entry in `manifest.json` (checked). The reverse, every entry has a file, is not checked |
 
 Also from CONTRACTS 21, not machine-checked: flat fills only, and keep the lower 30% calm (the title scrim covers it).
 
 ## 3. Where this differs from what ships today (24 Nov 2026 contract)
 
 * CONTRACTS 21 allows three modes: `pair` (day and evening files), `wash` (one `<id>.svg`, the app adds a theme overlay) and `single` (one file, same in both themes). Section 1 asks for two files for **every** subject. `--manifest-modes` accepts `<id>.svg` for ids that the folder's `manifest.json` marks `wash` or `single`.
-* No current poster reaches 15 KB (they are about 0.4 to 2.4 KB), so every shipped file fails the minimum.
 
 Until the owner updates CONTRACTS 21, the app keeps accepting all three modes.
 

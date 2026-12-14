@@ -74,3 +74,14 @@ Tooling built: python -m ingest.cli (wiki, check, import, seed-samples, merge, r
 - System prompt: answer only from supplied text; if not answered there, say so; refuse off-topic; short answers; name the lesson used.
 - Guardrails: caps per account and global per UTC day (the optional per-install cap uses salted hashes), burst limits, request size limit, injection guard and output check, canary. Chat is saved to the account; messages are deleted 5 days after their own created_at (daily purge workflow plus a lazy purge on the first chat of each UTC day).
 - Free tiers can change or throttle: retry on the other provider, then return "chat is resting".
+
+## Quiz grounding check
+
+`backend/tools/check_quiz_grounding.py` checks that each quiz answer and feed fact appears in the lesson it cites.
+
+```
+cd backend
+python tools/check_quiz_grounding.py <id> [<id> ...]   # or --all
+```
+
+It reads `data/titles/<id>.json` and `data/drafts/<id>.quiz.json` / `.feed.json`. `FAIL` (exit 1): the cited lesson is missing, or the answer's numbers or names are not in it. `WARN`: weak explanation overlap, an overlapping distractor, or a prompt that points outside the story. Test: `python -m pytest tests/test_check_quiz_grounding.py`.
