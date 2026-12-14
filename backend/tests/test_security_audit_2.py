@@ -308,3 +308,16 @@ def test_l16_a_failed_fetch_is_remembered_for_a_few_minutes(client, monkeypatch)
     monkeypatch.setattr(otd.time, "monotonic", lambda: clock)
     err(client.get("/v1/on-this-day", params={"date": "03-05"}), 503, "upstream_unavailable")
     assert calls == ["03-05", "03-05"]  # tried again once the window is over
+
+
+# ---------- L18: sign-out ends the whole chain, even when a refresh rotated the token first ----------
+
+def test_l18_signout_with_a_rotated_token_revokes_its_successor(client, at, no_ip_limit):
+    phone = signup(client)
+    tablet = client.post("/v1/auth/signin", json={"email": "ada@example.com", "password": PASSWORD}).json()
+    at(10)
+    successor = refresh(client, phone).json()  # the refresh won the race: phone's token is rotated
+    at(20)
+    assert client.post("/v1/auth/signout", json={"refresh_token": phone["refresh_token"]}).status_code == 204
+    err(refresh(client, successor), 401, "token_reused")  # the successor died with its chain
+    assert refresh(client, tablet).status_code == 200      # another session is untouched

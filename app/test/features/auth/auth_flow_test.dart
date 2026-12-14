@@ -2,12 +2,16 @@
 // password, Settings > Account (sign out, delete) and the session ending
 // on a rejected refresh. No email verification (D48). FakeAuthBackend, no
 // network.
+import 'dart:async';
+
 import 'package:drift/native.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart' show ProviderScope;
 import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:maximus/app/router.dart';
 import 'package:maximus/data/api/auth_tokens.dart';
+import 'package:maximus/features/auth/auth_controller.dart';
 import 'package:maximus/features/auth/auth_redirect.dart';
 import 'package:maximus/core/widgets/widgets.dart';
 import 'package:maximus/data/db/app_database.dart';
@@ -383,6 +387,31 @@ void main() {
       () => h.db.select(h.db.studyList).get(),
     );
     expect(study, hasLength(1), reason: 'CONTRACTS 14.5: keep the drift data');
+  });
+
+  testWidgets('a /v1/me answer that lands after sign-out writes nothing back', (
+    tester,
+  ) async {
+    usePixel8(tester);
+    final h = await AppHarness.pump(tester, overrides: _voices);
+    final auth = ProviderScope.containerOf(
+      tester.element(find.byType(MaterialApp)),
+    ).read(authControllerProvider.notifier);
+    final gate = Completer<void>();
+    h.backend.meGate = gate.future;
+    h.backend.calls.clear();
+    final pending = auth.refreshUser();
+    // Let the request reach the server, which then holds its answer.
+    await AppHarness.run(tester, () async {
+      while (!h.backend.calls.contains('GET /v1/me')) {
+        await Future<void>.delayed(Duration.zero);
+      }
+    });
+    await AppHarness.run(tester, auth.signOut);
+    expect(h.store.values, isEmpty);
+    gate.complete();
+    expect(await AppHarness.run(tester, () => pending), isNull);
+    expect(h.store.values, isEmpty, reason: 'saveUser must not run');
   });
 
   testWidgets('opening Settings (a /v1/me refresh) stays on Settings', (

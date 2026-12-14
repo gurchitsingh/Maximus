@@ -19,7 +19,7 @@ No secret was found in tracked files.
 | L15 | Low | Chat / limits | Deleting an account erases that day's `chat_usage` rows, so the global daily chat cap stops limiting provider calls | Fixed |
 | L16 | Low | Availability | `GET /v1/on-this-day` holds a DB connection during the Wikipedia call and never caches failures; impossible dates such as `02-30` are accepted (L4 variant) | Fixed |
 | L17 | Low | Account transfer | Sync records and chat planted by a pre-registrant (D48) stay in the account after the real owner takes it over | Accepted (D48): the owner chose not to wipe data on a Google link |
-| L18 | Low | Android | A refresh that finishes after sign-out writes a live refresh token back, so the app opens signed in again | Open. Plan: server signout revokes the presented token's whole `family_id`; the app adds a session generation that `clear()` bumps and `_refresh`/`refreshUser` check before saving (D61) |
+| L18 | Low | Android | A refresh that finishes after sign-out writes a live refresh token back, so the app opens signed in again | Fixed (D62). Server signout revokes the presented token's whole `family_id`; the app's session generation, bumped by `clear()`, is checked by `_refresh` and `refreshUser` before they save |
 
 Counts: Critical 0, High 0, Medium 2, Low 6. IDs continue from the first audit.
 

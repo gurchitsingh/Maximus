@@ -1,5 +1,7 @@
 // S18: bearer, refresh with rotation, one retry on 401, clean sign-out on a
 // rejected refresh (CONTRACTS 14.2, 14.5). FakeAuthBackend, no network.
+import 'dart:async';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:maximus/data/api/api_error.dart';
 import 'package:maximus/data/api/auth_tokens.dart';
@@ -117,6 +119,44 @@ void main() {
     expect(tokens.accessToken, isNull);
     expect(backend.count('GET /v1/me'), 1, reason: 'the other device only');
   });
+
+  test('a refresh that lands after clear() writes nothing and is revoked', () async {
+    final gate = Completer<void>();
+    backend.refreshGate = gate.future;
+    final client = fakeApiClient(backend, tokens);
+    final pending = tokens.refresh(client);
+    await Future<void>.delayed(Duration.zero);
+    await Future<void>.delayed(Duration.zero);
+    // The server has rotated the seed; sign-out clears before the answer lands.
+    await tokens.clear();
+    gate.complete();
+    expect(await pending, isNull);
+    expect(store.values, isEmpty, reason: 'no token or user written back');
+    expect(tokens.accessToken, isNull);
+    expect(await tokens.hasSession, isFalse);
+    expect(backend.count('POST /v1/auth/signout'), 1, reason: 'orphan revoked');
+    expect(backend.liveRefreshTokens, isEmpty);
+  });
+
+  test(
+    'a rejected refresh from an ended session does not end a new one',
+    () async {
+      final gate = Completer<void>();
+      backend.refreshFailure = (401, 'token_invalid');
+      backend.refreshGate = gate.future;
+      var ended = 0;
+      tokens.sessionEnded.listen((_) => ended++);
+      final pending = tokens.refresh(fakeApiClient(backend, tokens));
+      await Future<void>.delayed(Duration.zero);
+      await tokens.clear();
+      await store.write(TokenKeys.refreshToken, 'rt-new'); // signed in again
+      gate.complete();
+      expect(await pending, isNull);
+      await Future<void>.delayed(Duration.zero);
+      expect(ended, 0);
+      expect(store.values[TokenKeys.refreshToken], 'rt-new');
+    },
+  );
 
   test('offline refresh keeps the session', () async {
     backend.offline = true;
