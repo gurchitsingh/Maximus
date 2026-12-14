@@ -214,10 +214,15 @@ def _reused(db: Session, row: RefreshToken, now: datetime) -> None:
 
 
 def signout(db: Session, raw, now: datetime) -> None:
+    """Revokes the presented token's whole chain (SECURITY_AUDIT_2 L18, D62), so a refresh that rotated the token
+    just before this call cannot leave a live successor behind. An unknown token changes nothing."""
     if isinstance(raw, str) and raw:
-        db.execute(update(RefreshToken).where(RefreshToken.token_hash == tokens.hash_opaque(raw),
-                                              RefreshToken.revoked_at.is_(None)).values(revoked_at=now))
-        db.commit()
+        row = db.scalar(select(RefreshToken).where(RefreshToken.token_hash == tokens.hash_opaque(raw)))
+        if row is not None:
+            db.execute(update(RefreshToken).where(RefreshToken.user_id == row.user_id,
+                                                  RefreshToken.family_id == row.family_id,
+                                                  RefreshToken.revoked_at.is_(None)).values(revoked_at=now))
+            db.commit()
 
 
 def _token_invalid() -> ApiError:

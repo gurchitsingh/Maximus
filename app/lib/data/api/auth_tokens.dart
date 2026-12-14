@@ -89,10 +89,16 @@ class AuthTokens {
 
   String? _access;
   Future<String?>? _inflight;
+  int _generation = 0;
   final _ended = StreamController<void>.broadcast();
 
   /// The current access token, null until sign-in or the first refresh.
   String? get accessToken => _access;
+
+  /// Counts sessions: [clear] bumps it. A call that started under one value
+  /// and finds another when its await returns belongs to a session that has
+  /// ended, and must not write tokens or user data (SECURITY_AUDIT_2 L18).
+  int get generation => _generation;
 
   /// Fires when the server rejects the refresh token (expired, revoked or
   /// reused): the stored session is already cleared.
@@ -117,6 +123,8 @@ class AuthTokens {
 
   /// Forgets the session locally (memory and secure storage).
   Future<void> clear() async {
+    _generation++;
+    _inflight = null;
     _access = null;
     await store.clear();
   }
@@ -130,25 +138,54 @@ class AuthTokens {
   /// [sessionEnded] fires). Offline and server errors are rethrown and keep
   /// the session: a device with a refresh token stays signed in (14.5).
   Future<String?> refresh(ApiClient client) {
-    return _inflight ??= _refresh(client).whenComplete(() => _inflight = null);
+    final running = _inflight;
+    if (running != null) return running;
+    late final Future<String?> run;
+    run = _refresh(client).whenComplete(() {
+      // A refresh left behind by clear() must not drop a newer one's slot.
+      if (identical(_inflight, run)) _inflight = null;
+    });
+    return _inflight = run;
   }
 
   Future<String?> _refresh(ApiClient client) async {
     final token = await store.read(TokenKeys.refreshToken);
     if (token == null) return null;
+    final gen = _generation;
     try {
       final json = await client.send(
         'POST',
         '/v1/auth/refresh',
         body: {'refresh_token': token},
       );
-      await save(TokenGrant.fromJson(json ?? const {}));
+      final grant = TokenGrant.fromJson(json ?? const {});
+      if (gen != _generation) {
+        // Signed out while the refresh was in flight: the server rotated the
+        // token, so the new one is live. Drop it and revoke it (best effort).
+        await _revokeOrphan(client, grant.refreshToken);
+        return null;
+      }
+      await save(grant);
       return _access;
     } on ApiException catch (e) {
       if (e.status != 401) rethrow;
+      if (gen != _generation) return null; // that session is already gone
       await clear();
       _ended.add(null);
       return null;
+    }
+  }
+
+  Future<void> _revokeOrphan(ApiClient client, String refreshToken) async {
+    try {
+      await client.send(
+        'POST',
+        '/v1/auth/signout',
+        body: {'refresh_token': refreshToken},
+      );
+    } on ApiException {
+      // Offline: the server still ends the chain when its other token is
+      // signed out, and the token expires in 60 days.
     }
   }
 

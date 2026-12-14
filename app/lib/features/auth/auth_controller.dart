@@ -104,7 +104,10 @@ class AuthController extends Notifier<AuthState> {
   /// keeps what is stored.
   Future<AuthUser?> refreshUser() async {
     if (state is! SignedIn) return null;
+    final generation = _tokens.generation;
     final user = await _api.me();
+    // Signed out while /v1/me was in flight: write nothing (L18).
+    if (generation != _tokens.generation) return null;
     await _tokens.saveUser({
       'id': user.id,
       'email': user.email,

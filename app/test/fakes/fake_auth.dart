@@ -59,6 +59,12 @@ class FakeAuthBackend implements HttpClientAdapter {
   /// trouble), when set.
   (int, String)? refreshFailure;
 
+  /// Holds the answer to `POST /v1/auth/refresh` and `GET /v1/me` after the
+  /// server has acted, so a test can sign out while the response is on the
+  /// wire (SECURITY_AUDIT_2 L18).
+  Future<void>? refreshGate;
+  Future<void>? meGate;
+
   /// The email Google's fake ID token stands for.
   String googleEmail = 'grace@example.com';
 
@@ -90,6 +96,8 @@ class FakeAuthBackend implements HttpClientAdapter {
 
   bool isLiveRefresh(String token) => _refresh.containsKey(token);
   bool isRevoked(String token) => _revoked.contains(token);
+  Iterable<String> get liveRefreshTokens => _refresh.keys;
+
   int count(String call) => calls.where((c) => c == call).length;
 
   Map<String, Object?> _grant(FakeUser u) {
@@ -169,7 +177,11 @@ class FakeAuthBackend implements HttpClientAdapter {
     return user;
   }
 
-  ResponseBody _route(String call, RequestOptions o, Map<String, dynamic> b) {
+  Future<ResponseBody> _route(
+    String call,
+    RequestOptions o,
+    Map<String, dynamic> b,
+  ) async {
     ResponseBody? failed;
     void fail(ResponseBody r) => failed = r;
     switch (call) {
@@ -209,6 +221,7 @@ class FakeAuthBackend implements HttpClientAdapter {
       case 'POST /v1/auth/refresh':
         final t = b['refresh_token'] as String;
         if (refreshFailure case (final status, final code)) {
+          if (refreshGate case final gate?) await gate;
           return _error(status, code);
         }
         if (_revoked.contains(t)) {
@@ -223,7 +236,9 @@ class FakeAuthBackend implements HttpClientAdapter {
         }
         _revoked.add(t);
         _revokedOwner[t] = email;
-        return _json(200, _grant(users[email]!));
+        final grant = _grant(users[email]!);
+        if (refreshGate case final gate?) await gate;
+        return _json(200, grant);
       case 'POST /v1/auth/signout':
         final t = b['refresh_token'] as String;
         final email = _refresh.remove(t);
@@ -236,7 +251,10 @@ class FakeAuthBackend implements HttpClientAdapter {
         return _json(202, null);
       case 'GET /v1/me':
         final u = _bearer(o, fail);
-        return u == null ? failed! : _json(200, u.toJson());
+        if (u == null) return failed!;
+        final json = u.toJson();
+        if (meGate case final gate?) await gate;
+        return _json(200, json);
       case 'DELETE /v1/me':
         final u = _bearer(o, fail);
         if (u == null) return failed!;

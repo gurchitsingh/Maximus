@@ -765,7 +765,7 @@ All under `/v1`, JSON, same error shape as 3.5. Auth is `Authorization: Bearer <
 | POST | `/v1/auth/signin` | `{email, password}` | 200 `AuthResult` | none | Same `invalid_credentials` error for unknown email and wrong password |
 | POST | `/v1/auth/google` | `{id_token}` | 200 `AuthResult` | none | Google ID token from `google_sign_in`; creates the account on first use (14.3) |
 | POST | `/v1/auth/refresh` | `{refresh_token}` | 200 `AuthResult` (no `user` change) | none | Rotation: the old refresh token is revoked, a new pair is returned |
-| POST | `/v1/auth/signout` | `{refresh_token}` | 204 | none | Revokes that token. Idempotent: an unknown or revoked token is still 204 |
+| POST | `/v1/auth/signout` | `{refresh_token}` | 204 | none | Revokes every live token in that token's chain (`family_id`), so a refresh that rotated it a moment earlier is revoked too (D62). Idempotent: an unknown or revoked token is still 204 |
 | POST | `/v1/auth/forgot-password` | `{email}` | 202 always | none | Never reveals whether the email exists. Google-only accounts get an email saying so |
 | POST | `/v1/auth/reset-password` | `{token, new_password}` | 204 | none | One use. Revokes every refresh token of the user |
 | GET | `/v1/me` | none | 200 `User` | bearer | |
@@ -788,6 +788,7 @@ Email-account sign-up requires `password` 10 to 128 characters; no other composi
 | Account-deletion link | Opaque, 256 bits | **1 hour**, one use | Server: hash in `email_tokens` |
 
 - **Refresh reuse detection:** presenting a refresh token that is already revoked returns `token_reused`. If its chain (`family_id`: one sign-in and its rotations) still has a live token, that chain is revoked and every access token issued before now is refused (the user's other sign-ins refresh and carry on). A chain with nothing live left (signed out, or ended by a password reset, a Google link or an earlier reuse) changes nothing, so a replayed old token cannot sign the owner out (SECURITY_AUDIT_2 L13). The app then signs out locally.
+- **Session generation (app, D62):** `AuthTokens.generation` goes up on every `clear()`. A refresh or `/v1/me` that started before a sign-out and answers after it writes nothing to secure storage; a refresh answer is revoked with `POST /v1/auth/signout` (best effort).
 - Passwords: Argon2id via `argon2-cffi` (memory 19 MiB, 2 iterations, 1 lane; the OWASP minimum), re-hashed on sign-in when parameters change.
 - `JWT_SECRET` and `INSTALL_ID_SALT` must be non-empty in production or the server refuses to start (D31 f).
 - Clock: the server alone judges expiry. Allowed skew for `iat` checks: 60 s.
