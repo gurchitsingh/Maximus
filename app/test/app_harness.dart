@@ -2,7 +2,7 @@
 // engine. Content comes from the bundled assets/dev samples. Auth runs
 // against FakeAuthBackend (no network); by default the app starts signed
 // in as ada@example.com.
-import 'package:drift/drift.dart' show driftRuntimeOptions;
+import 'package:drift/drift.dart' show Value, driftRuntimeOptions;
 
 import 'dart:async';
 import 'dart:io';
@@ -83,6 +83,9 @@ class AppHarness {
     // Automatic sync (start on sign-in, triggers). Off by default so the
     // pre-S15 tests see exactly their own calls; sign-out still pushes.
     bool sync = false,
+    // Onboarding already finished (the usual state under test). Pass false
+    // to start a first run.
+    bool onboarded = true,
   }) async {
     driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
     final h = AppHarness._(
@@ -93,6 +96,21 @@ class AppHarness {
       google ?? FakeGoogleAuth(),
     );
     if (signedIn) h.signInStored();
+    if (onboarded) {
+      // Clean, like a seeded default, so it is not an unsynced change.
+      await run(
+        tester,
+        () => h.db
+            .into(h.db.settings)
+            .insertOnConflictUpdate(
+              SettingsCompanion.insert(
+                key: 'onboarding_done',
+                value: 'true',
+                dirty: const Value(false),
+              ),
+            ),
+      );
+    }
     final stored = await run(tester, h.db.settingsDao.readAll);
     await tester.pumpWidget(
       ProviderScope(
