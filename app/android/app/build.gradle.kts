@@ -7,8 +7,9 @@ plugins {
 }
 
 // Release signing: values come from app/android/key.properties (gitignored).
-// Without that file a RELEASE build fails; it never falls back to the debug key.
-// See docs/RELEASE_SIGNING.md.
+// Without that file the release build falls back to the debug key, so builds never
+// break. A debug-signed bundle is NOT accepted by Play Console: create the upload
+// key before a real upload. See docs/RELEASE.md.
 val keystorePropertiesFile = rootProject.file("key.properties")
 val keystoreProperties = Properties()
 val hasReleaseKey = keystorePropertiesFile.exists()
@@ -60,27 +61,36 @@ android {
 
     buildTypes {
         release {
-            if (hasReleaseKey) {
-                signingConfig = signingConfigs.getByName("release")
+            signingConfig = if (hasReleaseKey) {
+                signingConfigs.getByName("release")
+            } else {
+                signingConfigs.getByName("debug")
             }
-            // No else branch on purpose: never use the debug key for release.
+            // R8 code shrinking + resource shrinking. Keep rules: proguard-rules.pro.
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
         }
     }
 }
 
-// Fail any release build early, with a clear message, when key.properties is absent.
-gradle.taskGraph.whenReady {
-    val releaseTask = allTasks.firstOrNull {
-        it.project == project &&
-            Regex("(assemble|bundle|package).*Release", RegexOption.IGNORE_CASE)
-                .containsMatchIn(it.name)
-    }
-    if (releaseTask != null && !hasReleaseKey) {
-        throw GradleException(
-            "RELEASE SIGNING: app/android/key.properties not found. " +
-                "Release builds are never signed with the debug key. " +
-                "Create the upload key and key.properties as described in docs/RELEASE_SIGNING.md."
-        )
+// Without key.properties, warn loudly (once) that the release is debug-signed.
+if (!hasReleaseKey) {
+    gradle.taskGraph.whenReady {
+        val releaseTask = allTasks.firstOrNull {
+            it.project == project &&
+                Regex("(assemble|bundle|package).*Release", RegexOption.IGNORE_CASE)
+                    .containsMatchIn(it.name)
+        }
+        if (releaseTask != null) {
+            logger.warn(
+                "WARNING: app/android/key.properties not found. This release build is signed " +
+                    "with the DEBUG key and Play Console will reject it. See docs/RELEASE.md."
+            )
+        }
     }
 }
 

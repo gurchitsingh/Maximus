@@ -7,8 +7,9 @@ Play changes these pages often, so recheck in the Console on the day you use the
 
 ## 0. Blockers found in this repo (fix before any upload)
 
-- [ ] **Release build is signed with the debug key** (`app/android/app/build.gradle.kts`, "TODO: Add your own
-      signing config"). Play will not accept a debug-signed bundle. Create an upload key (section 4).
+- [ ] **No upload key yet.** `build.gradle.kts` now reads `app/android/key.properties` and falls back to the debug
+      key when the file is missing, so a build without the key succeeds but Play rejects it. Create the upload key
+      (section 4, steps in `docs/RELEASE.md`).
 - [ ] The backend is **not deployed yet** (`backend/DEPLOY.md` says nothing has been run). The privacy and deletion
       URLs must work before you fill the forms.
 - [ ] **Image storage is undecided** (DECISIONS D44, DEPLOY.md 10): `/media` images 404 on Render's free disk.
@@ -87,7 +88,7 @@ Source: https://support.google.com/googleplay/android-developer/answer/9842756
 - Once an app is published to an open track the signing key is fixed (https://support.google.com/googleplay/android-developer/answer/9859348).
 - [ ] Generate the upload keystore **outside the repo** (for example under `%USERPROFILE%\keys\`), back it up to
       a private place, and record its password in a password manager. Create `app/android/key.properties`
-      (gitignored) and wire it into `build.gradle.kts` in a **separate** change; this docs branch does not touch `app/`.
+      (gitignored); `build.gradle.kts` already reads it. Exact commands: `docs/RELEASE.md`.
 - [ ] After the first upload, copy the **app signing certificate SHA-1** from Play Console (Test and release,
       App integrity) into the Google Cloud **Android** OAuth client (DEPLOY.md section 4). Without it Google
       sign-in fails in Play builds. Also keep the upload key's SHA-1 there if you test with it.
