@@ -263,8 +263,10 @@ void main() {
       ),
       isNotNull,
     );
-    // Back at the start route (Home until S5 adds the splash).
-    expect(find.text('THEME'), findsNothing);
+    // The reset includes onboarding_done, so the app starts over with
+    // onboarding (and has left Settings).
+    expect(find.text('Step 1 of 4'), findsOneWidget);
+    expect(find.text('Settings'), findsNothing);
     await h.dispose(tester);
   });
 

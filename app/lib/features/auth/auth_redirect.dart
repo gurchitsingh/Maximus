@@ -9,6 +9,7 @@ abstract final class AuthPaths {
   static const signUp = '/sign-up';
   static const forgotPassword = '/forgot-password';
   static const home = '/home';
+  static const onboardingPrefix = '/onboarding';
 
   /// Screens a signed-out user may see.
   static const signedOut = {welcome, signIn, signUp, forgotPassword};
@@ -16,8 +17,8 @@ abstract final class AuthPaths {
 
 /// Returns the path to go to instead of [path], or null to stay.
 ///
-/// [onboardingPath] is the first onboarding step; null while onboarding is
-/// not built (S5), so signed-in users go straight to Home.
+/// [onboardingPath] is the first onboarding step; null means no onboarding
+/// (signed-in users go straight to Home).
 String? authRedirect(
   String path,
   AuthState auth, {
@@ -36,9 +37,11 @@ String? authRedirect(
       if (onAuthScreen) {
         return needsOnboarding ? onboardingPath : AuthPaths.home;
       }
-      if (needsOnboarding && !path.startsWith('/onboarding')) {
-        return onboardingPath;
-      }
+      final inOnboarding = path.startsWith(AuthPaths.onboardingPrefix);
+      if (needsOnboarding && !inOnboarding) return onboardingPath;
+      // Finished (or skipped, or synced from another phone): leave the
+      // onboarding screens, so onboarding is shown once.
+      if (onboardingDone && inOnboarding) return AuthPaths.home;
       return null;
   }
 }

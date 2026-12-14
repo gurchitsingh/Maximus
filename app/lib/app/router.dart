@@ -24,6 +24,8 @@ import '../features/credits/credits_screen.dart';
 import '../features/feed/feed_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/library/library_screen.dart';
+import '../features/onboarding/onboarding_data.dart';
+import '../features/onboarding/onboarding_screens.dart';
 import '../features/quiz/quiz_result_screen.dart';
 import '../features/quiz/quiz_screen.dart';
 import '../features/reader/reader_screen.dart';
@@ -37,6 +39,10 @@ enum AppRoute {
   signIn('/sign-in'),
   signUp('/sign-up'),
   forgotPassword('/forgot-password'),
+  onboardingTheme('/onboarding/theme'),
+  onboardingInterests('/onboarding/interests'),
+  onboardingLeaders('/onboarding/leaders'),
+  onboardingMatches('/onboarding/matches'),
   home('/home'),
   library('/library'),
   feed('/feed'),
@@ -87,9 +93,10 @@ Page<void> _fadePage(GoRouterState state, Widget child) => CustomTransitionPage(
   transitionsBuilder: (_, a, _, c) => FadeTransition(opacity: a, child: c),
 );
 
-/// First onboarding step, null until S5 builds onboarding (then
-/// `AppRoute.onboardingTheme.path`). While null, sign-in goes to Home.
-const String? _onboardingPath = null;
+/// First onboarding step: signed in and not done sends the person here
+/// (CONTRACTS 19). The step paths are [OnboardingStep], matched by the
+/// `onboarding*` entries of [AppRoute].
+final String _onboardingPath = OnboardingStep.theme.path;
 
 /// [auth] reads the session for the redirect (CONTRACTS 19) and
 /// [refreshListenable] re-runs it on changes. Without [auth] the router
@@ -143,6 +150,17 @@ GoRouter buildRouter({
         name: AppRoute.forgotPassword.name,
         builder: (_, _) => const ForgotPasswordScreen(),
       ),
+      for (final (route, screen) in [
+        (AppRoute.onboardingTheme, const OnboardingThemeScreen()),
+        (AppRoute.onboardingInterests, const OnboardingInterestsScreen()),
+        (AppRoute.onboardingLeaders, const OnboardingLeadersScreen()),
+        (AppRoute.onboardingMatches, const OnboardingMatchesScreen()),
+      ])
+        GoRoute(
+          path: route.path,
+          name: route.name,
+          pageBuilder: (_, state) => _fadePage(state, screen),
+        ),
       StatefulShellRoute.indexedStack(
         builder: (context, state, shell) => MainShell(shell: shell),
         branches: [
