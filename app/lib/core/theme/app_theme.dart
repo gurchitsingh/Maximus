@@ -74,10 +74,10 @@ abstract final class MxTheme {
       textSelectionTheme: TextSelectionThemeData(
         cursorColor: c.accentText,
         selectionColor: c.accentContainer,
-        selectionHandleColor: c.accent,
+        selectionHandleColor: c.accentOnLight,
       ),
       progressIndicatorTheme: ProgressIndicatorThemeData(
-        color: c.accent,
+        color: c.accentOnLight,
         linearTrackColor: c.surfaceRaised,
       ),
       bottomSheetTheme: BottomSheetThemeData(
