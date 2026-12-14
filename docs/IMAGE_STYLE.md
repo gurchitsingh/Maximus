@@ -8,39 +8,46 @@ Three image families exist. Only the first is covered by the style spec in secti
 
 | Family | What it is | Covered here |
 |---|---|---|
-| Lesson image | Paper-puppet scene inside a lesson page | Yes |
+| Lesson image | Bean-figure scene inside a lesson page | Yes |
 | Topic poster | Flat landmark SVG, no people | No (see `docs/POSTER_SPEC.md`) |
 | Onboarding leader | Realistic portrait | No (separate prompt, separate set) |
 
 ## 1. Style spec (lesson images)
+
+Locked style: minimal "bean figure" history-documentary illustration. Do not mix in other looks.
 
 ### Where images go
 - An image is optional on any page.
 - Maximum one image per page.
 - Aim for about one image per lesson, not one per page.
 - Portrait, 3:4 (for example 1536 x 2048).
-- Exported as `.webp`.
+- Generated as `.png` (see section 5), shipped as `.webp`.
+- Nothing cut off: every figure and prop sits fully inside the frame.
 
-### Characters
-- Flat 2D paper puppets, like cut-out card figures.
-- Round heads. Simple dot eyes. Thin eyebrows. No nose detail, no mouth detail beyond one small line.
-- Tiny bodies, about two to three heads tall.
-- Accurate period costume for the place and date (take it from `characters.json`; if a field says `unknown`, ask before generating).
-- A soft drop shadow under each figure, as if the card is lifted a little off the page.
-- The same character design in every image in the whole app. A king in the Vikings title and a king in the Ottoman title have the same head, eyes and proportions. Only costume, colours and props change.
+### Figures (bean figures)
+- Egg-shaped flat cream head, about 45% of the figure's height.
+- Dot eyes set wide apart. Angled brow strokes. A tiny mouth line. No nose, no ears.
+- Tube arms with mitt hands (no fingers). Legs visible.
+- Accurate period costume for the place and date, with signature details: headwear, clasps, belts, trim. Take it from `characters.json`; if a field says `unknown`, ask before generating.
+- A soft shadow under each figure.
+- The same figure design in every image in the whole app. A king in the Vikings title and a king in the Ottoman title have the same head, eyes and proportions. Only costume, colours and props change.
+
+### Line, colour and finish
+- Clean, medium-dark vector outline, same weight on every figure and prop.
+- Flat colour fills. Faint paper grain is the only texture.
+- True real-world colours. No yellow or sepia wash over the image.
+- Warm light only where the time of day calls for it (sunrise, sunset, firelight at night). Otherwise neutral daylight.
+- No gradients, glow, lens flare, photo look or 3D look.
 
 ### Scene
-- A simple flat scene: a ground band, a sky or wall band, and at most three to five props or landmarks.
-- Flat colour fills only.
-- No gradients. No glow. No lens flare. No texture overlays. No photo or 3D look.
-- Muted, warm palette. One accent colour per image.
+- Layered depth: a foreground, a middle ground and a background band, with at most three to five props or landmarks.
 - Leave the top and bottom edges calm. The app crops and overlays UI there.
 
 ### Hard bans
 - No text, letters, numbers, dates, signs, banners with writing, or fake script anywhere in the image. Flags and banners are plain colour shapes only.
 - No Sikh Guru is ever depicted. Not as a figure, silhouette, shadow, hand or face. Scenes about the Gurus show places, objects or other people (see section 2).
 - No gore, no violence close-up, no weapons pointed at a figure.
-- No real-person photographic likeness. Figures are puppets in costume, not portraits.
+- No real-person photographic likeness. Figures are stylised bean figures in costume, not portraits.
 - No logos or brand marks.
 
 ## 2. Writing a scene_brief
@@ -87,19 +94,23 @@ Check each brief against `characters.json` before generating. A brief can be val
 
 ## 3. Master prompt template (ChatGPT image creation)
 
-Use one template for every lesson image. Fill the three placeholders and paste the whole block. Do not edit the fixed lines. Generate in a fresh chat each time or paste the "style lock" block again, so the style does not drift.
+Use one template for every lesson image. Fill the three placeholders and paste the whole block. Do not edit the fixed lines. Generate in a fresh chat each time, or paste the STYLE block again, so the style does not drift. `tools/make_image_prompts.py` reads the first fenced block in this section, so keep the three placeholders exactly as written.
 
 ```
 Create one image, portrait 3:4.
 
 STYLE (fixed, do not change):
-Flat 2D paper-puppet illustration. Cut-out card figures with round heads,
-simple solid dot eyes, thin eyebrows, one tiny line for a mouth, no nose
-detail, and tiny bodies about two to three heads tall. Each figure has a
-soft, small drop shadow as if lifted slightly off the page. Flat colour
-fills only. No gradients, no glow, no texture, no 3D, no photo look.
-Muted warm palette with one accent colour. Simple flat scene: a ground band,
-a sky or wall band, and at most four props. Calm top and bottom edges.
+Minimal "bean figure" history-documentary illustration. Each figure has an
+egg-shaped flat cream head, about 45% of the figure's height, with small dot
+eyes set wide apart, angled brow strokes, one tiny mouth line, no nose and no
+ears. Tube arms with simple mitt hands. Legs visible. Accurate period costume
+with signature details (headwear, clasps, belts, trim). Clean medium-dark
+vector outline, flat colour fills, faint paper grain. True real-world colours,
+no yellow or sepia wash; warm light only where the time of day calls for it.
+Layered depth: foreground, middle ground, background. At most four props. A
+soft shadow under each figure. Nothing cut off: every figure and prop fully
+inside the frame. Calm top and bottom edges. No gradients, no glow, no 3D, no
+photo look.
 There must be NO text, letters, numbers, signs, or writing of any kind
 anywhere in the image. Flags and banners are plain colour shapes.
 
@@ -119,7 +130,7 @@ founder or Sikh Guru.
 ### How to fill the placeholders
 - `{{SCENE}}`: the `scene_brief`, copied word for word.
 - `{{CHARACTERS}}`: one line per figure, in this form: `<display name>, <role>. Wears <costume_notes>. Head: <head_covering>. Holds: <distinguishing_prop>.` All four values come from `characters.json`. Never invent them. If any value is `unknown`, stop and fix the file first.
-- `{{SETTING}}`: place, period and time of day in one or two lines, for example `Northumbria coast, 793, early morning, grey sea, pale sand.` No dates as visible text; the date is only a hint for costume and architecture.
+- `{{SETTING}}`: the lesson page's `setting` text, for example `Northumbria coast, 793, early morning, grey sea, pale sand.` No dates as visible text; the date is only a hint for costume and architecture.
 
 ### Filled example
 ```
@@ -147,9 +158,9 @@ No text
 - [ ] No logos or watermarks.
 
 Characters
-- [ ] Round heads, dot eyes, thin eyebrows, tiny mouth line. No realistic faces, no shaded noses.
-- [ ] Tiny bodies, about two to three heads tall.
-- [ ] Flat paper-puppet look with a soft drop shadow under each figure.
+- [ ] Egg-shaped cream head (about 45% of figure height), wide-set dot eyes, angled brows, tiny mouth line. No nose, no ears, no realistic faces.
+- [ ] Tube arms with mitt hands, legs visible, nothing cut off at the frame edge.
+- [ ] Clean medium-dark outline, flat fills, faint paper grain, soft shadow under each figure.
 - [ ] Same character design as the other approved images (compare with one approved image side by side).
 - [ ] Costume and head covering match the `characters.json` entry.
 - [ ] Prop matches the entry and is held plainly.
@@ -157,7 +168,7 @@ Characters
 
 Scene
 - [ ] Flat fills only. No gradient, glow, lens flare or texture overlay.
-- [ ] Muted warm palette with one accent.
+- [ ] True real-world colours. No yellow or sepia wash; warm light only where the time of day calls for it.
 - [ ] No more than four or five props. Top and bottom edges calm.
 - [ ] The scene shows the single moment in the brief, nothing else.
 

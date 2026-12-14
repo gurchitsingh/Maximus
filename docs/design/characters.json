@@ -13,8 +13,97 @@
     {
       "title_id": "roman-history",
       "title": "Roman history: 753 BCE to 476 CE",
-      "figures": [],
-      "note": "No docs/research file exists for this title yet, so no figures are listed. Title id is assumed (not confirmed in backend data)."
+      "figures": [
+        {
+          "id": "julius-caesar",
+          "display_name": "Julius Caesar",
+          "role": "Roman general and dictator, killed 44 BCE",
+          "costume_notes": "white wool toga with a purple border over a plain tunic, simple leather sandals",
+          "head_covering": "bare head; a plain laurel wreath only in scenes from 46 BCE onward",
+          "distinguishing_prop": "a rolled scroll held in one hand",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "augustus",
+          "display_name": "Octavian",
+          "role": "Caesar's heir, later the emperor Augustus (Octavian until 27 BCE)",
+          "costume_notes": "white toga over a plain white tunic, simple leather sandals",
+          "head_covering": "a thin gold wreath",
+          "distinguishing_prop": "a small rolled scroll held in one hand",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "roman-senator",
+          "display_name": "Roman senator",
+          "role": "Member of the Roman Senate",
+          "costume_notes": "white toga over a tunic with a broad purple stripe, red leather shoes",
+          "head_covering": "bare head",
+          "distinguishing_prop": "none, hands empty",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "roman-legionary",
+          "display_name": "Republic legionary",
+          "role": "Roman citizen-soldier of the Republic",
+          "costume_notes": "mail shirt over a red wool tunic, leather belt with a short sword on the right hip",
+          "head_covering": "bronze helmet with a short crest",
+          "distinguishing_prop": "a plain red curved rectangular shield, no emblem",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "hannibal",
+          "display_name": "Hannibal",
+          "role": "Carthaginian general who crossed the Alps, 218 BCE",
+          "costume_notes": "bronze breastplate over a linen tunic, dark red cloak pinned at the shoulder",
+          "head_covering": "plain bronze helmet, no crest",
+          "distinguishing_prop": "a plain wooden staff of command",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "aurelian",
+          "display_name": "Aurelian",
+          "role": "Roman emperor, 270 to 275 CE",
+          "costume_notes": "bronze cuirass over a tunic, purple military cloak pinned with a round brooch at the right shoulder",
+          "head_covering": "radiate crown with short spikes",
+          "distinguishing_prop": "a short sword kept in its scabbard",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "odoacer",
+          "display_name": "Odoacer",
+          "role": "Germanic king who deposed the last western emperor, 476 CE",
+          "costume_notes": "fur-trimmed cloak with a round bronze clasp over a long-sleeved wool tunic, broad leather belt, trousers",
+          "head_covering": "bare head, long hair",
+          "distinguishing_prop": "a plain spear held upright",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "romulus-augustulus",
+          "display_name": "Romulus Augustulus",
+          "role": "Last western Roman emperor, a boy, deposed 476 CE",
+          "costume_notes": "long purple tunic with gold trim and a purple cloak pinned with a gold brooch",
+          "head_covering": "thin gold circlet",
+          "distinguishing_prop": "none, hands empty",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ],
+      "note": "Costume fields come from the owner brief of 15 Dec 2026 (Caesar, Octavian, senator, Republic legionary) and general period knowledge (the rest). No docs/research file exists for this title yet, so check them against a source before the first image batch. This title lists 8 figures, above the usual limit of 6. Title id roman-history is confirmed by backend/data/titles."
     },
     {
       "title_id": "ancient-greece",
