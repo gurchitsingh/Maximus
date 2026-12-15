@@ -37,7 +37,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Black Death was caused by a bacterium called Yersinia pestis. It most likely spread through fleas living on black rats. In 2022, researchers pointed to its earliest known victims. They lay in two cemeteries near Lake Issyk-Kul, in what is now Kyrgyzstan. The burials date from 1338 and 1339.\n\nFrom Central Asia, the disease moved west along trade routes. Caffa was a Genoese trading port in Crimea, on the Black Sea. It sat at the end of these routes. Tension had grown between the Italians there and the Mongols of the Golden Horde.",
+          "body": "The Black Death was caused by a bacterium called Yersinia pestis. In 2022, researchers pointed to its earliest known victims. They lay in two cemeteries near Lake Issyk-Kul, in what is now Kyrgyzstan. The burials date from 1338 and 1339.\n\nFrom Central Asia, the disease moved west along trade routes. Caffa was a Genoese trading port in Crimea, on the Black Sea. It sat at the end of these routes. Tension had grown between the Italians there and the Mongols of the Golden Horde.",
           "blocks": [
             {
               "type": "context",
@@ -57,11 +57,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In 1347, the Golden Horde army of Jani Beg besieged Caffa. Plague broke out among the besieging troops. According to one account by an Italian notary, Gabriele de' Mussi, the Mongols threw infected corpses over the city walls. The siege is believed to be one of the earliest cases of biological warfare.\n\nHistorians question whether this really started the pandemic. But from Crimea, the plague spread on Genoese ships. It reached Constantinople, Sicily and the whole Mediterranean. It went on to North Africa, West Asia and the rest of Europe.",
+          "body": "In the mid-1340s, the Golden Horde army of Jani Beg besieged Caffa. Plague broke out among the besieging troops. According to one account by an Italian notary, Gabriele de' Mussi, the Mongols threw infected corpses over the city walls. He was not at the siege himself.\n\nHistorians question whether this attack really started the pandemic in Europe. But from Crimea, the plague spread on Genoese ships. It reached Constantinople, Sicily and the whole Mediterranean. It went on to North Africa, West Asia and the rest of Europe.",
           "blocks": [
             {
               "type": "key",
-              "text": "One account says Mongol besiegers threw plague corpses into Caffa, one of the earliest cases of biological warfare.",
+              "text": "The siege of Caffa is believed to be one of the earliest cases of biological warfare.",
               "source_ids": [
                 "black-death.s10"
               ]
@@ -103,11 +103,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The plague moved from Pisa across central Italy. It reached Lucca in February 1348, Florence in March, and Siena in April and May. The writer Giovanni Boccaccio famously described the Black Death in Florence. Italy's outbreak is among the best documented in Europe.\n\nFrom Italy, the plague swept across the whole continent. It killed up to 50 million people. That was 30 to 60 percent of Europe's population. About a third of the Middle East's people also died. The name Black Death was not used at the time in any European language.",
+          "body": "The plague moved from Pisa across central Italy. It reached Lucca in February 1348, Florence in March, and Siena in April and May. The Florentine writer Giovanni Boccaccio famously described the Black Death in his Decameron. Italy's outbreak is among the best documented in Europe.\n\nFrom Italy, the plague swept across the whole continent. About a third of the Middle East's people also died. The name Black Death was not used at the time in any European language.",
           "blocks": [
             {
               "type": "key",
-              "text": "The Black Death killed up to 50 million people, 30 to 60 percent of Europe's population.",
+              "text": "Estimates say the Black Death killed up to 50 million people, and 30 to 60 percent of Europeans.",
               "source_ids": [
                 "black-death.s01"
               ]
@@ -137,7 +137,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1348, plague crossed the Channel from France. According to the chronicle of the grey friars at King's Lynn, it arrived by ship from Gascony. In June 1348, the first known case in England was a seaman. He arrived at Weymouth, in Dorset, on a ship from Gascony.\n\nThe plague spread quickly. Bristol and then London were hit by the autumn of 1348. London was ideal for the disease. Its streets were narrow and full of sewage. Houses were overcrowded and poorly aired. By the summer of 1349, the plague had covered the whole country.",
+          "body": "In 1348, plague crossed the Channel from France. According to the chronicle of the grey friars at King's Lynn, it arrived by ship from Gascony. In June 1348, the first known case in England was a seaman who landed at Weymouth, in Dorset. Gascony was then ruled by the English king.\n\nThe plague spread quickly. Bristol and then London were hit by the autumn of 1348. London was ideal for the disease. Its streets were narrow and full of sewage. Houses were overcrowded and poorly aired. By the summer of 1349, the plague had covered the whole country.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -148,11 +148,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The death toll in England was enormous. Early 20th-century historians gave low estimates. These have since been revised upwards. Today a figure of 40 to 60 percent of the population is widely accepted.\n\nThe plague returned again and again. In 1361 and 1362, a second outbreak killed about a fifth of England's people. Whole villages were emptied. With so many dead, there were far fewer workers to farm the land. This shortage would soon change English society.",
+          "body": "The death toll in England was enormous. Early 20th-century historians gave low estimates. These have since been revised upwards.\n\nThe plague returned again and again. In 1361 and 1362, a second outbreak killed about a fifth of England's people. Children were hit especially hard in that outbreak. Whole villages were emptied. With so many dead, there were far fewer workers to farm the land. This shortage would soon change English society.",
           "blocks": [
             {
               "type": "key",
-              "text": "Between 40 and 60 percent of England's population died in the first wave of the Black Death.",
+              "text": "Today historians widely accept that 40 to 60 percent of England's population died in the first wave.",
               "source_ids": [
                 "black-death.s03"
               ]
@@ -181,16 +181,8 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "No one in the 14th century knew that a bacterium caused plague. Frightened people looked for someone to blame. Jews were often made scapegoats.\n\nFalse accusations spread that Jews had caused the disease by poisoning wells. Some Jews were forced to confess under torture. Pope Clement VI tried to protect Jewish communities. In 1348 he issued two papal bulls, on 6 July and 26 September. But the Church's influence was limited. Many of these efforts to protect Jews failed.",
-          "blocks": [
-            {
-              "type": "key",
-              "text": "Jews were falsely accused of causing the plague by poisoning wells, and many communities were attacked.",
-              "source_ids": [
-                "black-death.s11"
-              ]
-            }
-          ],
+          "body": "No one in the 14th century knew that a bacterium caused plague. Frightened people looked for someone to blame. Jews were often made scapegoats.\n\nFalse accusations spread that Jews had caused the disease by poisoning wells. Many communities were attacked. Some Jews were forced to confess under torture. Pope Clement VI tried to protect Jewish communities. He pointed out that Jews were dying of the plague too. In 1348 he issued two papal bulls, on 6 July and 26 September. But the Church's influence was limited. Many of these efforts to protect Jews failed.",
+          "blocks": [],
           "names": [],
           "image": null,
           "source_ids": [
@@ -200,8 +192,16 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "From 1348 to 1351, mobs attacked Jews in many towns. Violence struck Toulon, Barcelona, Erfurt, Basel, Frankfurt and Strasbourg. In April 1348 in Toulon, the Jewish quarter was sacked and forty Jews were murdered.\n\nOn 14 February 1349, around 2,000 Jews were burnt alive in Strasbourg. The plague had not even reached the city yet. In 1349, massacres spread across Europe. Jews were killed in Erfurt, Zürich, Basel, Aragon, Fulda and Flanders. Many hundreds of Jewish communities were destroyed in this period. Very few Jewish sources survive from the time. So many figures come from later accounts.",
-          "blocks": [],
+          "body": "From 1348 to 1351, mobs attacked Jews in many towns. Violence struck Toulon, Barcelona, Erfurt, Basel, Frankfurt and Strasbourg. In April 1348 in Toulon, the Jewish quarter was sacked and forty Jews were murdered.\n\nIn 1349, massacres spread across Europe. Jews were killed in Erfurt, Zürich, Basel, Aragon, Fulda and Flanders. Sources give different counts, but hundreds of Jewish communities were destroyed. Very few Jewish sources survive from the time. So many figures come from later accounts.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "On 14 February 1349, around 2,000 Jews were reportedly burnt alive in Strasbourg. The plague had not yet reached the city.",
+              "source_ids": [
+                "black-death.s11"
+              ]
+            }
+          ],
           "names": [],
           "image": {
             "scene_brief": "A pope in white robes seated on a throne, handing a sealed scroll to a kneeling messenger",
@@ -225,7 +225,7 @@
         {
           "n": 1,
           "role": "situation_and_drive",
-          "body": "In the 14th century, a movement called Flagellantism became popular in Western Christianity. Other outbreaks of it had come before, in 1296 and in 1333 and 1334. Flagellants beat themselves in public processions to repent of sins. Its followers whipped their own bodies in public. They did this as penance for sins, in response to war, famine and plague.\n\nThe practice peaked during the Black Death. In 1349, flagellant groups arose on their own across Northern and Central Europe, including England. They marched from town to town in processions. Crowds gathered to watch them beat themselves.",
+          "body": "In the 14th century, a movement called Flagellantism became popular in Western Christianity. Other outbreaks of it had come before, in 1296 and in 1333 and 1334. Its followers whipped their own bodies in public processions. They did this as penance for sins, in response to war, famine and plague.\n\nThe practice peaked during the Black Death. In 1349, flagellant groups arose on their own across Northern and Central Europe, including England. They marched from town to town in processions. Crowds gathered to watch them beat themselves. Many believed the plague was a punishment for sin.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -237,7 +237,7 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "On 20 October 1349, Pope Clement VI condemned the flagellants in a bull. He told Church leaders to suppress them.\n\nFear of death also shaped art. The Danse Macabre, or Dance of Death, was an art form of the late Middle Ages. It showed death leading people of every rank in a dance. Painted versions later appeared across Europe, such as canvases by Bernt Notke in Lübeck. It reminded viewers that everyone dies, rich or poor. The earliest recorded scheme was a lost mural in Paris. It was painted at Holy Innocents' Cemetery in 1424 and 1425.",
+          "body": "On 20 October 1349, Pope Clement VI condemned the flagellants in a bull. He told Church leaders to suppress them.\n\nFear of death also shaped art. The Danse Macabre, or Dance of Death, was an art form of the late Middle Ages. It showed death leading people of every rank in a dance. Painted versions later appeared across Europe, such as canvases by Bernt Notke in Lübeck. The earliest recorded scheme was a lost mural in Paris. It was painted at Holy Innocents' Cemetery in 1424 and 1425.",
           "blocks": [
             {
               "type": "key",
@@ -271,8 +271,16 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "One of the most immediate effects of the Black Death in England was a shortage of farm labour. With so many dead, there were fewer hands to plough, sow and harvest. Wages rose in response. Hired labourers who survived could earn more than before.\n\nThe landowning classes saw rising wages as a sign of social upheaval and insubordination. They reacted with force. In 1349, King Edward III passed the Ordinance of Labourers. It fixed wages at the levels they had been before the plague. Workers were not allowed to demand more.",
-          "blocks": [],
+          "body": "One of the most immediate effects of the Black Death in England was a shortage of farm labour. With so many dead, there were fewer hands to plough, sow and harvest. Wages rose in response. Hired labourers who survived could earn more than before.\n\nThe landowning classes saw rising wages as a sign of social upheaval and insubordination. They reacted with force. In 1349, King Edward III passed the Ordinance of Labourers. Workers were not allowed to demand more.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1349, Edward III's Ordinance of Labourers fixed wages at pre-plague levels.",
+              "source_ids": [
+                "black-death.s03"
+              ]
+            }
+          ],
           "names": [],
           "image": null,
           "source_ids": [
@@ -282,13 +290,13 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In 1351, Parliament followed with the Statute of Labourers. It made the wage limits law. The statute reinforced the ordinance of 1349. Yet the wage limits did not end the shortage of workers.\n\nWages kept rising, and landowners kept resisting. This caused deep resentment among the lower classes. Some people were still serfs. They had to work on their lords' lands for part of each year. In the south-east of England, serfdom was rare.",
+          "body": "In 1351, Parliament followed with the Statute of Labourers. It made the wage limits law and reinforced the ordinance of 1349. Workers who refused to serve at the old rates could be jailed or put in the stocks. Labourers were also stopped from leaving their towns to look for better pay.\n\nYet the wage limits did not end the shortage of workers. Wages kept rising, and landowners kept resisting. This caused deep resentment among the lower classes. Some people were still serfs. They had to work on their lords' lands for part of each year.",
           "blocks": [
             {
               "type": "key",
-              "text": "In 1349, Edward III's Ordinance of Labourers fixed wages at pre-plague levels.",
+              "text": "The Statute of Labourers of 1351 made the wage limits law. Breaking it could mean jail or the stocks.",
               "source_ids": [
-                "black-death.s03"
+                "black-death.s04"
               ]
             }
           ],
@@ -327,11 +335,11 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "This thirty-day isolation was called a trentino. Later the period grew to forty days. The word quarantine comes from quaranta, meaning forty. It was used in the Venetian language in the 14th and 15th centuries.\n\nIsolation of the sick became a key tool against plague. Other cities built on the idea. In 1403, Venice founded the first lazaret, a plague hospital, on a small island next to the city. Genoa followed in 1467. In 1476, Marseille turned its old leper hospital into a plague hospital.",
+          "body": "This thirty-day isolation was called a trentino. Later the period grew to forty days. In 1448, the Venetian Senate made the waiting period forty days.\n\nIsolation of the sick became a key tool against plague. Other cities built on the idea. In 1403, Venice founded the first lazaret, a plague hospital, on a small island next to the city. Genoa followed in 1467. In 1476, Marseille turned its old leper hospital into a plague hospital.",
           "blocks": [
             {
               "type": "key",
-              "text": "The word quarantine comes from quaranta, meaning forty, after Ragusa's 1377 rule of isolating newcomers.",
+              "text": "The word quarantine comes from the Venetian quarantena, meaning forty days, after Ragusa's 1377 rule of isolating newcomers.",
               "source_ids": [
                 "black-death.s05"
               ]
@@ -372,7 +380,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 13 June 1381, the rebels entered London. Many townsfolk joined them. They attacked the prisons and destroyed the Savoy Palace. They seized the Tower of London and killed the Lord Chancellor, Simon Sudbury, and the Treasurer, Robert Hales. The next day, the young king met them at Mile End. He agreed to most of their demands, including the end of serfdom.\n\nOn 15 June, Richard met the rebel leader Wat Tyler at Smithfield. In a scuffle, the royal party attacked Tyler, and he was killed. The revolt was crushed. Modern academics are less certain of its long-term effect on English society.",
+          "body": "On 13 June 1381, the rebels entered London. Many townsfolk joined them. They attacked the prisons and destroyed the Savoy Palace. They seized the Tower of London and killed the Lord Chancellor, Simon Sudbury, and the Treasurer, Robert Hales. The next day, the young king met them at Mile End. He agreed to most of their demands, including the end of serfdom.\n\nOn 15 June, Richard met the rebel leader Wat Tyler at Smithfield. In a scuffle, the royal party attacked Tyler, and he was killed. Modern academics are less certain of its long-term effect on English society.",
           "blocks": [
             {
               "type": "key",
@@ -418,11 +426,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The Great Plague of London killed an estimated 100,000 people in 18 months. That was almost a quarter of the city. It was the last major outbreak of bubonic plague in England.\n\nThe disease also struck elsewhere. In the village of Eyam in Derbyshire, plague reportedly arrived in a parcel of cloth from London. The villagers chose to quarantine themselves. This stopped the disease spreading to nearby areas. But about a third of the villagers died over fourteen months. Many London records were lost in the Great Fire of 1666.",
+          "body": "Each week, London published Bills of Mortality listing the dead. The bodies were buried in large plague pits. It was the last major outbreak of bubonic plague in England.\n\nThe disease also struck elsewhere. In the village of Eyam in Derbyshire, plague reportedly arrived in a parcel of cloth from London. The villagers chose to quarantine themselves. This stopped the disease spreading to nearby areas. But about a third of the villagers died over fourteen months. Many London records were lost in the Great Fire of 1666.",
           "blocks": [
             {
               "type": "key",
-              "text": "The Great Plague of London killed about 100,000 people, almost a quarter of the city, in 18 months.",
+              "text": "The Great Plague of London killed an estimated 100,000 people, almost a quarter of the city, in 18 months.",
               "source_ids": [
                 "black-death.s07"
               ]
@@ -462,11 +470,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The plague killed about 50,000 of Marseille's 90,000 people within two years. That was more than half the city. Another 50,000 died in the towns and provinces to the north. Marseille had first met plague with the Black Death, in the autumn of 1347.\n\nTo contain the disease, a plague wall was built across the countryside. It was called the mur de la peste. It was the last major outbreak of bubonic plague in Western Europe. Marseille's population did not recover to its 1720 level until 1765.",
+          "body": "Volunteers and prisoners were sent to remove the corpses from the streets. Another 50,000 died in the towns and provinces to the north. Marseille had first met plague with the Black Death, in the autumn of 1347.\n\nTo contain the disease, a plague wall was built across the countryside. It was called the mur de la peste. It was the last major outbreak of bubonic plague in Western Europe. Marseille's population did not recover to its 1720 level until 1765.",
           "blocks": [
             {
               "type": "key",
-              "text": "The 1720 plague killed about 50,000 of Marseille's 90,000 people, more than half the city.",
+              "text": "Sources differ on the toll. Estimates for Marseille range from 30,000 to 50,000 dead out of 90,000 people.",
               "source_ids": [
                 "black-death.s08"
               ]
@@ -506,7 +514,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The third pandemic spread to every inhabited continent. It caused at least 15 million deaths. About ten to twelve million of them were in British India. The British colonial government there pressed the researcher Waldemar Haffkine to develop a plague vaccine.\n\nThe pandemic lasted for decades. According to the World Health Organization, it was considered active until 1960. In that year, deaths worldwide fell below 200 a year. During this pandemic, scientists at last found the germ behind plague.",
+          "body": "The third pandemic spread to every inhabited continent. About ten to twelve million of the deaths were in British India. The Bombay Presidency was struck from 1896. The British colonial government there pressed the researcher Waldemar Haffkine to develop a plague vaccine.\n\nThe pandemic lasted for decades. According to the World Health Organization, it was considered active until 1960. In that year, deaths worldwide fell below 200 a year. During this pandemic, scientists at last found the germ behind plague.",
           "blocks": [
             {
               "type": "key",
@@ -550,11 +558,11 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "The germ was first named Pasteurella pestis. In 1944, it was renamed Yersinia pestis, after Yersin. It caused both the Plague of Justinian and the Black Death. These were two of the deadliest pandemics in recorded history.\n\nModern science later confirmed the link. Ancient DNA from medieval graves shows Yersinia pestis was present in Black Death victims. No other epidemic germ has been found in the remains tested. The great medieval pandemic finally had a name and a cause.",
+          "body": "The germ was first named Pasteurella pestis. In 1944, it was renamed Yersinia pestis, after Yersin. It caused both the Plague of Justinian and the Black Death. These were two of the deadliest pandemics in recorded history.\n\nModern science later confirmed the link. No other epidemic germ has been found in the remains tested. The great medieval pandemic finally had a name and a cause. Today plague can be treated with antibiotics, but it still survives in wild animals.",
           "blocks": [
             {
               "type": "key",
-              "text": "In 1894, in Hong Kong, Alexandre Yersin linked plague to a bacillus later named Yersinia pestis.",
+              "text": "Ancient DNA from medieval graves shows Yersinia pestis was present in Black Death victims.",
               "source_ids": [
                 "black-death.s02"
               ]
@@ -620,27 +628,27 @@
       "id": "black-death.q002",
       "title_id": "black-death",
       "lesson_id": "black-death.l01",
-      "prompt": "In what year did the Golden Horde army besiege the Genoese trading port of Caffa?",
+      "prompt": "Who wrote the account that the Mongols threw infected corpses into Caffa?",
       "options": [
-        "1347",
-        "1338",
-        "1362",
-        "1351"
+        "Gabriele de' Mussi",
+        "Giovanni Boccaccio",
+        "Marco Polo",
+        "Jani Beg"
       ],
       "correct_index": 0,
-      "explanation": "The Golden Horde army besieged Caffa in 1347.",
+      "explanation": "The story comes from one account by the Italian notary Gabriele de' Mussi, who was not at the siege.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "In 1347, the Golden Horde army of Jani Beg besieged Caffa."
+      "quote": "According to one account by an Italian notary, Gabriele de' Mussi, the Mongols threw infected corpses over the city walls."
     },
     {
       "id": "black-death.q003",
       "title_id": "black-death",
       "lesson_id": "black-death.l01",
-      "prompt": "Who led the Golden Horde army that besieged Caffa in 1347?",
+      "prompt": "Who led the Golden Horde army that besieged Caffa?",
       "options": [
         "Simon Sudbury",
         "Jani Beg",
@@ -654,7 +662,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "In 1347, the Golden Horde army of Jani Beg besieged Caffa."
+      "quote": "the Golden Horde army of Jani Beg besieged Caffa."
     },
     {
       "id": "black-death.q004",
@@ -674,7 +682,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "That was 30 to 60 percent of Europe's population."
+      "quote": "30 to 60 percent of Europeans."
     },
     {
       "id": "black-death.q005",
@@ -714,7 +722,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "In June 1348, the first known case in England was a seaman. He arrived at Weymouth, in Dorset, on a ship from Gascony."
+      "quote": "In June 1348, the first known case in England was a seaman who landed at Weymouth, in Dorset."
     },
     {
       "id": "black-death.q007",
@@ -734,7 +742,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "Today a figure of 40 to 60 percent of the population is widely accepted."
+      "quote": "40 to 60 percent of England's population died in the first wave."
     },
     {
       "id": "black-death.q008",
@@ -794,7 +802,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "Pope Clement VI tried to protect Jewish communities. In 1348 he issued two papal bulls, on 6 July and 26 September."
+      "quote": "Pope Clement VI tried to protect Jewish communities."
     },
     {
       "id": "black-death.q011",
@@ -814,7 +822,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "Flagellants beat themselves in public processions to repent of sins."
+      "quote": "Its followers whipped their own bodies in public processions. They did this as penance for sins"
     },
     {
       "id": "black-death.q012",
@@ -894,27 +902,27 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "It fixed wages at the levels they had been before the plague."
+      "quote": "Edward III's Ordinance of Labourers fixed wages at pre-plague levels."
     },
     {
       "id": "black-death.q016",
       "title_id": "black-death",
       "lesson_id": "black-death.l07",
-      "prompt": "What does the Venetian word 'quaranta', from which 'quarantine' originates, mean?",
+      "prompt": "What does the Venetian word quarantena, from which quarantine comes, mean?",
       "options": [
-        "Hospital",
-        "Isolation",
-        "Thirty",
-        "Forty"
+        "Forty days",
+        "Thirty days",
+        "Closed port",
+        "Sick house"
       ],
-      "correct_index": 3,
-      "explanation": "The term quarantine comes from quaranta, meaning forty.",
+      "correct_index": 0,
+      "explanation": "Quarantine comes from the Venetian quarantena, meaning forty days.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "The word quarantine comes from quaranta, meaning forty."
+      "quote": "The word quarantine comes from the Venetian quarantena, meaning forty days"
     },
     {
       "id": "black-death.q017",
@@ -1034,7 +1042,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "The Great Plague of London killed an estimated 100,000 people in 18 months."
+      "quote": "The Great Plague of London killed an estimated 100,000 people, almost a quarter of the city, in 18 months."
     },
     {
       "id": "black-death.q023",
@@ -1080,21 +1088,21 @@
       "id": "black-death.q025",
       "title_id": "black-death",
       "lesson_id": "black-death.l10",
-      "prompt": "How many of Marseille's 90,000 people died within two years during the 1720 outbreak?",
+      "prompt": "What do estimates give as the death toll in Marseille in 1720, out of 90,000 people?",
       "options": [
-        "About 10,000",
-        "About 25,000",
-        "About 50,000",
-        "About 80,000"
+        "30,000 to 50,000",
+        "5,000 to 10,000",
+        "About 1,000",
+        "All 90,000"
       ],
-      "correct_index": 2,
-      "explanation": "About 50,000 of Marseille's 90,000 residents died within two years.",
+      "correct_index": 0,
+      "explanation": "Sources differ, but estimates range from 30,000 to 50,000 dead out of 90,000 people.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "The plague killed about 50,000 of Marseille's 90,000 people within two years."
+      "quote": "Estimates for Marseille range from 30,000 to 50,000 dead out of 90,000 people."
     },
     {
       "id": "black-death.q026",
@@ -1134,13 +1142,13 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "It caused at least 15 million deaths."
+      "quote": "caused at least 15 million deaths."
     },
     {
       "id": "black-death.q028",
       "title_id": "black-death",
       "lesson_id": "black-death.l11",
-      "prompt": "How many of the third pandemic's 15 million deaths occurred in British India?",
+      "prompt": "About how many of the third pandemic's deaths were in British India?",
       "options": [
         "About two to three million",
         "About five to six million",
@@ -1154,7 +1162,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "About ten to twelve million of them were in British India."
+      "quote": "About ten to twelve million of the deaths were in British India."
     },
     {
       "id": "black-death.q029",
@@ -1294,7 +1302,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 1,
-      "quote": "He arrived at Weymouth, in Dorset, on a ship from Gascony."
+      "quote": "it arrived by ship from Gascony."
     },
     {
       "id": "black-death.q036",
@@ -1435,6 +1443,126 @@
       "quiz_set": "final",
       "page": 2,
       "quote": "The British colonial government there pressed the researcher Waldemar Haffkine to develop a plague vaccine."
+    },
+    {
+      "id": "black-death.q043",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l01",
+      "prompt": "What is the siege of Caffa believed to be one of the earliest cases of?",
+      "options": [
+        "Biological warfare",
+        "Naval blockade",
+        "Gunpowder use in Europe",
+        "Quarantine"
+      ],
+      "correct_index": 0,
+      "explanation": "The siege of Caffa is believed to be one of the earliest cases of biological warfare.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The siege of Caffa is believed to be one of the earliest cases of biological warfare."
+    },
+    {
+      "id": "black-death.q044",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l04",
+      "prompt": "What was unusual about the Strasbourg massacre of February 1349?",
+      "options": [
+        "The plague had not yet reached the city",
+        "It was ordered by the Pope",
+        "No one was killed",
+        "It happened in England"
+      ],
+      "correct_index": 0,
+      "explanation": "Around 2,000 Jews were reportedly burnt alive before the plague had even reached Strasbourg.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The plague had not yet reached the city."
+    },
+    {
+      "id": "black-death.q045",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l05",
+      "prompt": "What message did the Danse Macabre give viewers?",
+      "options": [
+        "Death comes to everyone, rich or poor",
+        "Only sinners die of plague",
+        "The plague was ending",
+        "Doctors could cure the plague"
+      ],
+      "correct_index": 0,
+      "explanation": "The Danse Macabre reminded people that death comes to everyone, rich or poor.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Danse Macabre reminded people that death comes to everyone, rich or poor."
+    },
+    {
+      "id": "black-death.q046",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l06",
+      "prompt": "What could happen to workers who broke the Statute of Labourers of 1351?",
+      "options": [
+        "Jail or the stocks",
+        "A pay rise",
+        "Freedom from serfdom",
+        "Exile to France"
+      ],
+      "correct_index": 0,
+      "explanation": "Breaking the statute could mean jail or the stocks.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Breaking it could mean jail or the stocks."
+    },
+    {
+      "id": "black-death.q047",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l08",
+      "prompt": "What did Richard II promise the rebels of 1381, and what happened to the revolt?",
+      "options": [
+        "An end to serfdom, but the revolt was crushed",
+        "Lower wages, and the rebels won",
+        "A new parliament, and the revolt spread to France",
+        "Nothing, and the rebels went home"
+      ],
+      "correct_index": 0,
+      "explanation": "The young king promised an end to serfdom, but the revolt was crushed.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the young Richard II promised the rebels an end to serfdom, but the revolt was crushed."
+    },
+    {
+      "id": "black-death.q048",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l12",
+      "prompt": "What does ancient DNA from medieval graves show?",
+      "options": [
+        "Yersinia pestis was present in Black Death victims",
+        "The Black Death was caused by a virus",
+        "Rats did not exist in medieval Europe",
+        "The plague came from America"
+      ],
+      "correct_index": 0,
+      "explanation": "Ancient DNA shows Yersinia pestis was present in Black Death victims.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Ancient DNA from medieval graves shows Yersinia pestis was present in Black Death victims."
     }
   ],
   "feed_facts": [],
