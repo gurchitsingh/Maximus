@@ -47,3 +47,4 @@ Resume from the first title below that is not `done`.
 | 20 | american-civil-war | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. 11 lessons. Death toll given as 700,000 with higher newer estimates noted. |
 | 21 | ww1 | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Causes left plural; Versailles link to WWII hedged. |
 | 22 | ww2 | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Holocaust lesson needs owner read. Death toll and bomb toll given as ranges. |
+| 23 | cold-war | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Start and end dates hedged; USSR collapse causes left plural. |
