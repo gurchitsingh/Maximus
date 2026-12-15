@@ -31,3 +31,4 @@ Resume from the first title below that is not `done`.
 | 6 | renaissance | done | Review docs/review/renaissance.md risky claims (Pazzi plot, Black Death theories, 1516 image date). |
 | 7 | ottoman-empire | done | Review docs/review/ottoman-empire.md risky claims, esp. the Armenian genocide wording (L11) and Ankara date (s11 28 July vs owner research 20 July). |
 | 8 | black-death | done | Feed facts NOT drafted: Gemini daily quota hit (HTTP 429). Rerun quiz step for feed. Review risky claims, esp. Jewish persecution figures (L4). |
+| 9 | sikh-history | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Title quiz is empty, so validator and gate FAIL on quiz only. Rerun finish.sh. Text needs owner review with Sikh sources: Guru execution accounts, Ghallughara dates, image briefs (no Gurus shown). |

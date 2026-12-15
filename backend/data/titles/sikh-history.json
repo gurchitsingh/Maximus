@@ -35,148 +35,574 @@
       "id": "sikh-history.l01",
       "title_id": "sikh-history",
       "index": 1,
-      "heading": "The Sikh faith",
-      "body": "Sikhism, also known as Sikhi, is an Indian religion and philosophy that originated in the Punjab region of the Indian subcontinent around the end of the 15th century CE. It is one of the most recently founded major religions and is followed by 25–30 million adherents, known as Sikhs.\n\n![](sikh-history.i03)\n\nSikhism developed from the spiritual teachings of Guru Nanak (1469–1539), the faith's first guru, and the nine Sikh gurus who succeeded him. The tenth guru, Guru Gobind Singh (1666–1708), named the Guru Granth Sahib, which is the central religious scripture in Sikhism, as his successor. This brought the line of human gurus to a close. Sikhs regard the Guru Granth Sahib as the 11th and eternally living Guru.\n\n![](sikh-history.i04)\n\nThe core beliefs and practices of Sikhism, articulated in the Guru Granth Sahib and other Sikh scriptures, include faith and meditation in the name of the one creator (Ik Onkar), the divine unity and equality of all humankind, engaging in selfless service to others (sevā), striving for justice for the benefit and prosperity of all (sarbat da bhala), and honest conduct and livelihood. Following this standard, Sikhism rejects claims that any particular religious tradition has a monopoly on absolute truth. As a consequence, Sikhs do not actively proselytise, although voluntary converts are generally accepted. Sikhism emphasises meditation and remembrance as a means to feel God's presence (simran), which can be expressed musically through kirtan or internally through naam japna (lit. 'meditation on God's name'). Baptised Sikhs are obliged to wear the five Ks, which are five articles of faith that physically distinguish Sikhs from non-Sikhs. Among these include the kesh (uncut hair). Most religious Sikh men thus do not cut their hair but rather wear a turban.\n\nThe religion developed and evolved in times of religious persecution, gaining converts from both Hinduism and Islam. The Mughal emperors of India tortured and executed two of the Sikh gurus—Guru Arjan (1563–1606) and Guru Tegh Bahadur (1621–1675)—after they refused to convert to Islam. The persecution of the Sikhs triggered the founding of the Khalsa by Guru Gobind Singh in 1699 as an order to protect the freedom of conscience and religion, with members expressing the qualities of a sant-sipāhī (\"saint-soldier\").",
-      "reading_minutes": 2,
-      "image_ids": [
-        "sikh-history.i02",
-        "sikh-history.i03",
-        "sikh-history.i04"
-      ],
+      "heading": "Guru Nanak founds the Sikh faith",
       "read_aloud_text": null,
-      "source_ids": [
-        "sikh-history.s01"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Guru Nanak was born on 15 April 1469. His birthplace was the village of Rai Bhoi di Talwandi, today Nankana Sahib in Pakistan. It lay in the Lahore province of the Delhi Sultanate. One tradition places his birth in the month of Kattak, or November, instead.\n\nAs a young man, Nanak withdrew into spiritual life. His family saw this as a lack of ambition. They pressed him to take a government job in the town of Sultanpur, where his elder sister lived. Nanak is said to have travelled far and wide to teach. He became the first of the ten Sikh Gurus.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "A quiet village of mud houses beside green fields and a well under a wide sky",
+            "characters": [],
+            "setting": "Talwandi village in Punjab, late 15th century",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Around the age of 55, Guru Nanak settled by the river Ravi. There he founded a town called Kartarpur, meaning Creator's town. Families who lived there practised truthful living, selfless service and sharing. They ate together in a communal kitchen called langar.\n\nGuru Nanak taught faith in one creator, Ik Onkar. He also taught the equality of all people and honest work. His words survive as 974 hymns in the Guru Granth Sahib. Among them is the Japji Sahib. He lived in Kartarpur until his death in September 1539.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Guru Nanak's teachings survive as 974 hymns in the Guru Granth Sahib, the Sikh scripture.",
+              "source_ids": [
+                "sikh-history.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s02",
+            "sikh-history.s01",
+            "sikh-history.s16"
+          ]
+        }
       ]
     },
     {
       "id": "sikh-history.l02",
       "title_id": "sikh-history",
       "index": 2,
-      "heading": "Guru Nanak",
-      "body": "Gurū Nānak (15 April 1469 – 22 September 1539; Gurmukhi: ਗੁਰੂ ਨਾਨਕ), also known as Bābā Nānak (Father Nanak), was an Indian spiritual teacher, mystic and poet, who is regarded as the founder of Sikhism and is the first of the ten Sikh gurus.\n\nNanak is said to have travelled far and wide across Asia teaching people the message of Ik Onkar (ੴ, 'One God'), who dwells in every one of his creations and constitutes the eternal Truth. With this concept, he would set up a unique spiritual, social, and political platform based on equality, fraternal love, goodness, and virtue.\n\n![](sikh-history.i06)\n\nNanak's words are registered in the form of 974 poetic hymns, or shabda, in the holy religious scripture of Sikhism, the Guru Granth Sahib, with some of the major prayers being the Japji Sahib (jap, 'to recite'; ji and sahib are suffixes signifying respect); the Asa di Var ('Ballad of Hope'); and the Sidh Gosht ('Discussion with the Siddhas'). It is part of Sikh religious belief that the spirit of Nanak's sanctity, divinity, and religious authority had descended upon each of the nine subsequent Gurus when the Guruship was devolved onto them. His birthday is celebrated as Guru Nanak Gurpurab, annually across India.\n\n## The ten Gurus\n\nThe Sikh gurus are the spiritual masters or sources of learning of Sikhism, who established the religion over the course of about two and a half centuries, beginning in 1469. The year 1469 marks the birth of Guru Nanak, the founder of Sikhism. Nine other human gurus succeeded him. Then, in 1708, the tenth guru passed the guruship on to the holy Sikh scripture, Guru Granth Sahib, which is now considered the living guru by the followers of the Sikh faith. The guruship was also passed on to the Guru Panth, consisting of the Khalsa; however, this form of guruship went into decline following the rise of Ranjit Singh.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "sikh-history.i05",
-        "sikh-history.i06"
-      ],
+      "heading": "The early Gurus build a community",
       "read_aloud_text": null,
-      "source_ids": [
-        "sikh-history.s02",
-        "sikh-history.s03"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Before he died in 1539, Guru Nanak passed on the leadership to Guru Angad. The community of Sikhs was growing. It needed a way to record and share the Gurus' teachings.\n\nGuru Angad created the Gurmukhi script. With it, the writings of the Gurus could be easily understood by their followers. He also built up the langar, the free community kitchen. People of every caste sat and ate together there. Gurmukhi later became the script of Sikh scripture. He made his home town of Khadur his headquarters. Gurmukhi gave Sikh scripture its own written form.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Guru Angad created the Gurmukhi script so that followers could readily understand the Gurus' writings.",
+              "source_ids": [
+                "sikh-history.s17"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s17",
+            "sikh-history.s16"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "The third Guru, Guru Amar Das, led from 1552 to 1574. He was based at Goindwal, on the river Beas. He organised 22 centres across Punjab to spread the teachings. He spoke out against sati, the practice of widows burning themselves on their husbands' funeral pyres.\n\nThe fourth Guru, Guru Ram Das, led from 1574 to 1581. He founded a new town, Ramdaspur. He dug a sacred pool at its centre and completed it in 1577. The town grew around the pool. It later became the city of Amritsar. Amritsar became the heart of the Sikh faith.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "Workers digging a large square pool as a small brick town rises around it",
+            "characters": [],
+            "setting": "Ramdaspur in Punjab, around 1577",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s17",
+            "sikh-history.s16",
+            "sikh-history.s05"
+          ]
+        }
       ]
     },
     {
       "id": "sikh-history.l03",
       "title_id": "sikh-history",
       "index": 3,
-      "heading": "Guru Arjan",
-      "body": "Guru Arjan was the fifth of the ten Sikh Gurus. He compiled the first official edition of the Sikh scripture called the Adi Granth, which later expanded into the Guru Granth Sahib. He is regarded as the first of the two Gurus martyred in the Sikh faith. He is credited for founding the settlements of Kartarpur (Jalandhar district), Hargobindpur, and Tarn Taran.\n\nGuru Arjan was born in Goindval, in the Punjab, the youngest son of Bhai Jetha, who later became Guru Ram Das, and Mata Bhani, the daughter of Guru Amar Das. He completed the construction of the Darbar Sahib at Amritsar, after the fourth Sikh Guru, his father, had founded the town and built a sarovar. Arjan compiled the hymns of previous Gurus and of other saints into the Adi Granth, the first edition of the Sikh scripture, and installed it in the Harimandir Sahib.\n\nGuru Arjan reorganized the Masand system initiated by Guru Ram Das by suggesting that Sikhs donate, if possible, one-tenth of their income, goods or service to the Sikh organization (a practice known as dasvandh). The Masand was an individual who not only collected these funds but also taught tenets of Sikhism and settled civil disputes in their region, similar to a vicar or parish priest in Christianity. The dasvandh financed the building of gurdwaras and langars (shared communal kitchens).\n\nGuru Arjan was arrested under the orders of the Mughal Emperor Jahangir, who accused him of supporting a rebellion under Khusrau Mirza. After refusing to convert to Islam, Arjan was tortured and executed in 1606. Historical records and the Sikh tradition are unclear as to whether Arjan was executed by drowning or died during torture. The Sikh tradition states the Guru's execution was a part of the ongoing persecution of the Sikhs under the Mughal Empire. His martyrdom is considered a watershed event in the history of Sikhism. It is remembered as Shaheedi Divas of Guru Arjan in May or June according to the Nanakshahi calendar released by the Shiromani Gurdwara Parbandhak Committee in 2003.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "sikh-history.i07"
-      ],
+      "heading": "Guru Arjan compiles the Adi Granth",
       "read_aloud_text": null,
-      "source_ids": [
-        "sikh-history.s04"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "The fifth Guru, Guru Arjan, led the Sikhs from 1581. He set out to build a central shrine at the sacred pool in Amritsar. It became the Harmandir Sahib, known today as the Golden Temple.\n\nThe shrine was built with a square plan and four entrances, one facing each direction. Sikh tradition sees the open doors as a welcome to people of every caste and faith. Some later sources say Guru Arjan invited the Muslim Sufi saint Mian Mir of Lahore to lay the foundation stone. It signalled that the Sikh tradition welcomed all.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The four entrances of the Harmandir Sahib face all four directions. In Sikh tradition, they show that the shrine is open to people of every caste and faith.",
+              "source_ids": [
+                "sikh-history.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s04",
+            "sikh-history.s16",
+            "sikh-history.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Guru Arjan also gathered the hymns of the earlier Gurus. He added verses by other holy men, both Hindu and Muslim saints. Together they formed the first Sikh scripture, the Adi Granth.\n\nIn 1604, Guru Arjan placed a copy of the Adi Granth in the Harmandir Sahib. The Sikhs now had both a central shrine and a written scripture. The Adi Granth was later expanded. It became the Guru Granth Sahib, the central scripture of Sikhism. Today, it is read and sung in gurdwaras around the world.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1604, Guru Arjan placed the Adi Granth, the first Sikh scripture, in the Harmandir Sahib at Amritsar.",
+              "source_ids": [
+                "sikh-history.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A white shrine standing in the middle of a still square pool, reached by a long causeway",
+            "characters": [],
+            "setting": "the Harmandir Sahib at Amritsar, early 17th century",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s04",
+            "sikh-history.s05",
+            "sikh-history.s01"
+          ]
+        }
       ]
     },
     {
       "id": "sikh-history.l04",
       "title_id": "sikh-history",
       "index": 4,
-      "heading": "The Golden Temple",
-      "body": "The Golden Temple is a gurdwara located in Amritsar, Punjab, India. It is the pre-eminent spiritual site of Sikhism and its holiest site. The gurdwara complex is a collection of buildings around the sanctum sanctorum and the sarovar (holy pool), known as the Amrit Sarovar. One of these is Akal Takht, part of the Panj Takht (five seats of authority in Sikhism) and the chief centre of religious authority of Sikhism. Additional buildings include a clock tower, the offices of the Shiromani Gurdwara Parbandhak Committee, a museum and a langar—a free Sikh community-run kitchen that offers a vegetarian meal to all visitors without discrimination. Over 150,000 people visit the shrine every day for worship, being one of the most visited religious sites in the world. The gurdwara complex has been nominated as a UNESCO World Heritage Site, and its application is pending on the tentative list of UNESCO.\n\n![](sikh-history.i09)\n\nThe pool on the site of the gurdwara was completed by the fourth Sikh Guru, Guru Ram Das, in 1577. Guru Arjan finalised the constructions at the site. In 1604, Guru Arjan, the fifth Sikh Guru, placed a copy of the Adi Granth in the Golden Temple and played a prominent role in its development. The gurdwara was repeatedly rebuilt by the Sikhs after they became a target of persecution and was destroyed several times by the Mughal and invading Afghan armies. Maharaja Ranjit Singh, after founding the Sikh Empire, rebuilt it in marble and copper in 1809, and overlaid the sanctum with gold leaf in 1830. This has led to the name the Golden Temple.\n\n![](sikh-history.i10)\n\nThe Golden Temple is spiritually the most significant shrine in Sikhism. It became a centre of the Singh Sabha Movement between 1883 and the 1920s, and the Punjabi Suba Movement between 1947 and 1966. In the early 1980s, the gurdwara became a centre of conflict between the Indian government and a radical movement led by Jarnail Singh Bhindranwale. In 1984, Prime Minister Indira Gandhi sent in the Indian Army as part of Operation Blue Star, leading to the deaths of thousands of soldiers, militants and civilians, as well as causing significant damage to the gurdwara and the destruction of the nearby Akal Takht—the prime seat of authority for the Sikhs. The gurdwara complex was again rebuilt after the 1984 attack.\n\nThe Golden Temple is an open house of worship for all people, from all walks of life and faiths. It has a square plan with four entrances, and a circumambulation path around the pool. The four entrances of the gurdwara symbolise the Sikh belief in equality and the Sikh view that people from all groups, castes and ethnicities are welcome at their holy place.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "sikh-history.i08",
-        "sikh-history.i09",
-        "sikh-history.i10"
-      ],
+      "heading": "Jahangir orders Guru Arjan's death",
       "read_aloud_text": null,
-      "source_ids": [
-        "sikh-history.s05"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Sikh community had grown large and well organised. In 1605, a new Mughal emperor, Jahangir, came to the throne. His son, Khusrau Mirza, rose in rebellion against him.\n\nIn 1606, Jahangir had Guru Arjan arrested. He accused the Guru of supporting Khusrau's rebellion. One account says the Guru had blessed Khusrau, who was on the losing side. The Sikh history site Punjab Saga gives a second charge. It says he was accused of allowing additions to the Adi Granth that offended Muslim orthodoxy. Sikh tradition places his death within a wider Mughal persecution.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s04",
+            "sikh-history.s16"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Guru Arjan was tortured and executed in Lahore in 1606. Records and Sikh tradition are unclear on exactly how he died. His martyrdom is considered a watershed event in Sikh history. Sikhs remember him as the first Sikh martyr.\n\nHis son, Guru Hargobind, became the sixth Guru. He wore two swords. One stood for his spiritual authority, called piri. The other stood for his worldly authority, called miri. In front of the Harmandir Sahib, he built the Akal Takht, the throne of the timeless one. The Sikhs began to arm themselves for defence.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "After Guru Arjan's execution, Guru Hargobind wore two swords for spiritual and worldly authority, piri and miri.",
+              "source_ids": [
+                "sikh-history.s14"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A raised white platform with a canopy facing a shrine across a sacred pool",
+            "characters": [],
+            "setting": "the Akal Takht at Amritsar, early 17th century",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s04",
+            "sikh-history.s14",
+            "sikh-history.s16"
+          ]
+        }
       ]
     },
     {
       "id": "sikh-history.l05",
       "title_id": "sikh-history",
       "index": 5,
-      "heading": "Guru Gobind Singh",
-      "body": "Guru Gobind Singh was the tenth and last human Sikh Guru. He was a warrior, poet, and philosopher. In 1675, at the age of nine, he was formally made the leader of the Sikhs after his father Guru Tegh Bahadur—the ninth Sikh Guru—was executed by the emperor Aurangzeb. His four biological sons died during his lifetime—two in battle and two executed by the Mughal administrator Wazir Khan.\n\nAmong his notable contributions to Sikhism are founding the Sikh warrior community called Khalsa in 1699 and introducing the Five Ks, the five articles of faith that Khalsa Sikhs wear at all times. Guru Gobind Singh is credited with the Dasam Granth whose hymns are a sacred part of Sikh prayers and Khalsa rituals. He is also credited as the one who finalized and enshrined the Guru Granth Sahib as Sikhism's primary holy religious scripture and the eternal Guru. He also established the concept of Guru Panth as his spiritual successor, however this manner of guruship is seldom evoked today. Guru Gobind Singh is remembered as being the founder of Paonta Sahib (in 1685) and Damdama Sahib (in 1705).\n\n![](sikh-history.i12)\n\n## The Khalsa\n\nThe term Khālsā refers to both a community that follows Sikhism as its religion, as well as a special group of initiated Sikhs. The Khalsa tradition was initiated in 1699 by the Tenth Guru of Sikhism, Guru Gobind Singh. Its formation was a key event in the history of Sikhism. The founding of Khalsa is celebrated by Sikhs during the festival of Vaisakhi.\n\nGuru Gobind Singh started the Khalsa tradition after his father, Guru Tegh Bahadur, was beheaded during the rule of the Mughal emperor Aurangzeb after the Hindu Brahmins had sought his aid to save their religion. Guru Gobind Singh created and initiated the Khalsa as a warrior with a duty to protect the innocent from religious persecution. The founding of the Khalsa started a new phase in the Sikh tradition. It formulated an initiation ceremony (amrit sanskar, nectar ceremony) and rules of conduct for the Khalsa warriors. It created a new institution for the temporal leadership of the Sikhs, replacing the earlier Masand system. Additionally, the Khalsa provided a political and religious vision for the Sikh community.\n\nUpon initiation, a male Sikh was given the title of Singh meaning \"lion\". Kaur was made the sole, compulsory identifier for female Sikhs in the twentieth century. The rules of life include a behavioural code called Rahit. Some rules are no tobacco, no intoxicants, no adultery, no Kutha meat, no modification of hair on the body, and a dress code (Five Ks).\n\nWhile originally a distinct subset of Sikhs, today the dilineation between Khalsa Sikhs and the wider, mainstream Sikh community has become blurred and muddled, despite most Sikhs not being formally ordained into the Khalsa order as Amritdharis. Most Sikhs hold the Khalsa institution in high-regard as the ultimate stage of a Sikh that serious Sikhs should aspire to become.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "sikh-history.i11",
-        "sikh-history.i12"
-      ],
+      "heading": "Aurangzeb executes Guru Tegh Bahadur",
       "read_aloud_text": null,
-      "source_ids": [
-        "sikh-history.s06",
-        "sikh-history.s07"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Guru Tegh Bahadur was the ninth Sikh Guru. He led the Sikhs from 1664. In his time, the Mughal emperor was Aurangzeb.\n\nSources differ on why the Guru and Aurangzeb came into conflict. Sikh accounts say the Guru defended the freedom of non-Muslims against Aurangzeb's harsh policies. In the traditional account, a group of Kashmiri Pandits came to him at Anandpur. They asked for his help against forced conversions. Mughal accounts say instead that the Guru was collecting taxes from non-Muslims in Punjab. In 1675, the Guru was arrested.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Historical sources differ on the reasons for the Guru's execution. Sikh accounts say he defended the rights of non-Muslims, while Mughal accounts say he was collecting taxes by force.",
+              "source_ids": [
+                "sikh-history.s13"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s13",
+            "sikh-history.s16"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In November 1675, the Guru was taken to Delhi. He was asked to perform a miracle or convert to Islam. He refused. On 11 November 1675, he was publicly beheaded in Chandni Chowk in Delhi.\n\nSikhs remember him with the titles Dharam di Chadar, protector of dharma, and Hind di Chadar, the shield of India. His son, Gobind, was only nine years old. He became the tenth Guru, Guru Gobind Singh. He would lead the Sikhs through years of conflict with Mughal power.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Guru Tegh Bahadur was beheaded in Delhi on 11 November 1675 on the orders of Aurangzeb.",
+              "source_ids": [
+                "sikh-history.s13"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s13",
+            "sikh-history.s16",
+            "sikh-history.s06"
+          ]
+        }
       ]
     },
     {
       "id": "sikh-history.l06",
       "title_id": "sikh-history",
       "index": 6,
-      "heading": "Banda Singh Bahadur",
-      "body": "Banda Singh Bahadur (born Lachman Dev; 27 October 1670 – 9 June 1716) was a Sikh military commander of the Khalsa Army. At age 15, he left home to become an ascetic, and was given the name Madho Das Bairagi. He established a monastery at Nānded, on the bank of the river Godāvarī. In 1707, Guru Gobind Singh accepted an invitation to meet Mughal Emperor Bahadur Shah I in southern India, he visited Banda Singh Bahadur in 1708. Banda became disciple of Guru Gobind Singh and was given a new name, Gurbaksh Singh (as written in Mahan Kosh), after the baptism ceremony. He is popularly known as Banda Singh Bahadur. He was given five arrows by the Guru as a blessing for the battles ahead. He came to Khanda, Sonipat and assembled a fighting force and led the struggle against the Mughal Empire.\n\n![](sikh-history.i14)\n\nHis first major action was the sacking of the Mughal provincial capital, Samana, in November 1709. After establishing his authority and the Sikh Republic in Punjab, Banda Singh Bahadur abolished the zamindari (feudal) system, and granted property rights to the tillers of the land. Banda Singh was captured by the Mughals and tortured to death in 1715–1716.\n\n![](sikh-history.i15)\n\n## The Misls\n\nThe Sikh Confederacy was a confederation of twelve sovereign Sikh states (each known as a Misl, derived from the Arabic word مِثْل meaning 'equal'; sometimes spelt as Misal) which rose during the 18th century in the Punjab region in the northwestern part of the Indian subcontinent. The misls were sovereign Sikh principalities originally formulated to defend the Darbar Sahib complex of Amritsar. It was governed decentrally, being described as decentralized unity that was flexible, with no single ruler being paramount or permanent and instead collective action being used that was based upon organisational discipline and shared legitimacy.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "sikh-history.i13",
-        "sikh-history.i14",
-        "sikh-history.i15"
-      ],
+      "heading": "Guru Gobind Singh creates the Khalsa",
       "read_aloud_text": null,
-      "source_ids": [
-        "sikh-history.s08",
-        "sikh-history.s09"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "The Sikhs faced religious persecution under Mughal rule. Guru Gobind Singh had lost his father to it. He prepared his followers to defend themselves.\n\nAccording to the popular account, he asked Sikhs to gather at Anandpur Sahib on 13 April 1699. It was the day of Vaisakhi, the harvest festival. He drew his sword. He asked for a volunteer willing to give his head. He took the man into a tent and came back alone with a bloody sword. He did this five times. Then he came out with all five men, alive and safe.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s07",
+            "sikh-history.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "These five became the first members of the Khalsa, meaning the pure. Guru Gobind Singh created the Khalsa as warriors with a duty to protect the innocent from religious persecution.\n\nMembers took an initiation ceremony. They followed a code of conduct with a dress code, the Five Ks. These include uncut hair, a comb, a steel bracelet, an undergarment and a small sword. Initiated men took the name Singh. The Khalsa replaced the older Masand system as the Sikhs' worldly leadership. Today, most Sikhs are not formally initiated into the Khalsa.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Guru Gobind Singh created the Khalsa in 1699 as warriors with a duty to protect the innocent from religious persecution.",
+              "source_ids": [
+                "sikh-history.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A great crowd gathered on a hillside around a large tent on a bright festival day",
+            "characters": [],
+            "setting": "Anandpur Sahib at Vaisakhi, 13 April 1699",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s07",
+            "sikh-history.s16"
+          ]
+        }
       ]
     },
     {
       "id": "sikh-history.l07",
       "title_id": "sikh-history",
       "index": 7,
-      "heading": "The Sikh Empire",
-      "body": "The Sikh Empire was a regional power based in the Punjab region of South Asia. It existed from 1799, when Maharaja Ranjit Singh captured Lahore, to 1849, when it was defeated and annexed by the British East India Company following the Second Anglo-Sikh War. At its peak in the mid-19th century, the empire extended from Gilgit and Tibet in the north to the deserts of Sindh in the south and from the Khyber Pass in the west to the Sutlej in the east, and was divided into 8 provinces. Religiously diverse, with an estimated population of 12 million in 1800 (making it the 12th most populous state at the time), it was the last major region of the Indian subcontinent to be conquered by the British Empire.\n\nIn 1799, Ranjit Singh of the Sukerchakia Misl captured Lahore from the Sikh triumvirate which had been ruling it since 1765, and was confirmed on the possession of Lahore by the Durrani ruler, Zaman Shah. He was formally crowned on 12 April 1801 by Sahib Singh Bedi, a descendant of Guru Nanak. Ranjit Singh rose to power in a very short period, from a leader of a single misl to finally becoming the Maharaja of Punjab. By 1813 all the remaining Sikh misls had been annexed by Ranjit Singh, and the following years saw progressive expulsion of the Afghans from Punjab; the Afghan influence east of Indus ended after the fall of Multan in 1818. In the subsequent decades Durrani Afghans lost Kashmir and Peshawar to the Sikhs as well. By 1840 Ladakh and Baltistan had been brought under Sikh suzerainty by Gulab Singh. Ranjit Singh modernised his army using the latest training as well as weapons and artillery.\n\nAfter the death of Maharaja Ranjit Singh in 1839, the empire was weakened by the British East India Company stoking internal divisions and political mismanagement. Finally, in 1849, the state was dissolved after its defeat in the Second Anglo-Sikh War.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "sikh-history.i16"
-      ],
+      "heading": "The Guru Granth Sahib becomes Guru",
       "read_aloud_text": null,
-      "source_ids": [
-        "sikh-history.s10"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Guru Gobind Singh's last years were full of war with Mughal forces and hill rulers. He is also credited with the Dasam Granth. Its hymns are a sacred part of Sikh prayers. All four of his sons died in his lifetime. The two elder sons died in battle.\n\nThe two younger sons, Zorawar Singh and Fateh Singh, were aged nine and seven. They were executed at Sirhind on the orders of Wazir Khan, the Mughal governor. Sikh sources say they refused to convert to Islam. In 1707, the Guru accepted an invitation to meet the new Mughal emperor, Bahadur Shah I, in southern India.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s06",
+            "sikh-history.s16"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 1708, Guru Gobind Singh was at Nanded, in the Deccan. Two men gained access to him, and one stabbed him. He died of the wound in 1708.\n\nBefore his death, he named the Guru Granth Sahib as his successor. He was the tenth and last human Sikh Guru. Since then, Sikhs regard the Guru Granth Sahib as their eleventh and eternal Guru. The line of human Gurus had lasted from 1469 to 1708. Spiritual authority would now rest in the scripture.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Sikhs regard the Guru Granth Sahib as their eleventh and eternal Guru, named by Guru Gobind Singh in 1708.",
+              "source_ids": [
+                "sikh-history.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "An open scripture under a draped canopy in a quiet hall, with a fan of white plumes beside it",
+            "characters": [],
+            "setting": "a gurdwara hall, 18th century",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s06",
+            "sikh-history.s01"
+          ]
+        }
       ]
     },
     {
       "id": "sikh-history.l08",
       "title_id": "sikh-history",
       "index": 8,
-      "heading": "Maharaja Ranjit Singh",
-      "body": "Ranjit Singh (Punjabi pronunciation:; c. 13 November 1780 – 27 June 1839) was the founder and the first maharaja of the Sikh Empire, ruling from 1801 until his death in 1839. Starting as a local chieftain, by the time of his death he had expanded his kingdom from Ladakh in the north to the borders of Sindh, and from Khyber Pass in the west to the river Sutlej in the east.\n\nRanjit Singh was born to Maha Singh, the leader of the Sukerchakia Misl, and fought his first battle alongside his father at the age of ten. After Maha Singh died during his early teenage years, Ranjit Singh became leader of the misl. He was the most prominent of the Sikh leaders who opposed Zaman Shah, the ruler of Durrani Empire, during his third invasion. After the retreat of Zaman Shah in 1799, he captured Lahore from the Sikh triumvirate which had been ruling the city since 1765. At the age of 21, he was formally crowned at Lahore.\n\nBefore his rise, the Punjab had been fragmented into a number of warring Sikh, Muslim, and Hindu states. A large part of Punjab was under direct Durrani control. By 1813, Ranjit Singh had successfully annexed the Sikh misls and taken over the local kingdoms; the following decades saw the conquest of Durrani Afghan-ruled territories of Multan, Kashmir and Peshawar into his expanding Sikh Empire. Ranjit Singh established friendly diplomatic relations with the British after the treaty of Amritsar.\n\nDuring his reign, Ranjit Singh introduced military reforms, structural changes in administration, and modernisation. His Khalsa army and government included Sikhs, Muslims, Hindus, and Europeans. His legacy includes a period of Sikh cultural and artistic renaissance, including the rebuilding of the Harmandir Sahib in Amritsar as well as other major gurdwaras, such as the Takht Sri Patna Sahib and the Hazur Sahib Nanded under his sponsorship despite being located outside of his realm. Ranjit Singh was succeeded by his son Kharak Singh after his death in 1839.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "sikh-history.i17"
-      ],
+      "heading": "Banda Singh Bahadur rises",
       "read_aloud_text": null,
-      "source_ids": [
-        "sikh-history.s11"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Banda Singh Bahadur was born Lachman Dev on 27 October 1670. He became an ascetic. In 1708, Guru Gobind Singh visited him at Nanded, in the Deccan.\n\nBanda Singh then travelled north to Punjab. He sent letters calling Sikhs to join him. In them, he reminded them of the cruel deaths of the Guru's two younger sons. These had been ordered by Wazir Khan, the governor of Sirhind. Many Sikhs gathered to join him, including some who had served Wazir Khan. His first major action came in November 1709, when he sacked Samana, a Mughal provincial capital.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s08"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "On 12 May 1710, Banda Singh's forces met Wazir Khan's army at Chappar Chiri. The Sikhs won and captured Sirhind. Banda Singh set up his own rule in Punjab. He developed the village of Mukhlisgarh as his capital and renamed it Lohgarh. He struck coins in the name of the Gurus.\n\nHe abolished the zamindari system of landlords. He gave property rights to the tillers of the land. The Mughals fought back hard. Banda Singh was captured by the Mughals and tortured to death in 1715 or 1716. He remains a hero to many Sikhs, but also a contested figure.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Banda Singh Bahadur abolished the zamindari system and gave property rights to the tillers of the land.",
+              "source_ids": [
+                "sikh-history.s08"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A fortress of rough stone walls on a forested hill, with banners flying from its towers",
+            "characters": [],
+            "setting": "Lohgarh in the Shivalik foothills, around 1710",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s08"
+          ]
+        }
       ]
     },
     {
       "id": "sikh-history.l09",
       "title_id": "sikh-history",
       "index": 9,
-      "heading": "The Sikh Empire falls",
-      "body": "The Second Anglo-Sikh War was a military conflict fought between the Sikh Empire and the East India Company, which took place from 1848 to 1849. It resulted in the fall of the Sikh Empire, and the annexation of the Punjab and what subsequently became the North-West Frontier Province, by the East India Company.\n\n![](sikh-history.i19)\n\nOn 19 April 1848, Patrick Vans Agnew of the civil service and Lieutenant William Anderson of the Bombay European regiment, having been sent to take charge of Multan from Diwan Mulraj Chopra, were murdered there; within a short time, the Sikh troops joined in open rebellion. Governor-General of India Lord Dalhousie agreed with Sir Hugh Gough, the commander-in-chief, that the British East India Company's military forces were neither adequately equipped with transport and supplies, nor otherwise prepared to take the field immediately. He also foresaw the spread of the rebellion, and the necessity that must arise, not merely for the capture of Multan, but also for the entire subjugation of the Punjab. He therefore resolutely delayed to strike, organized a strong army for operations in November, and himself proceeded to the Punjab. Despite the brilliant successes gained by Herbert Edwardes against Mulraj, and Gough's indecisive victories at the Battle of Ramnagar in November and at the Battle of Chillianwala on 13 January 1849, the stubborn resistance at Multan showed that the task required the utmost resources of the government. At length, on 22 January, Multan was taken by General Whish, who was thus set at liberty to join Gough's army. On 21 February, Gough won a complete victory at the Battle of Gujrat. The Sikh army was pursued to Rawalpindi, where it laid down its arms, and their Afghan allies retreated from the Punjab, leaving the region to the British.\n\n![](sikh-history.i20)\n\nAfter the victory at Gujrat, Lord Dalhousie annexed the Punjab for the East India Company in 1849. For his services the Earl of Dalhousie received the thanks of the British parliament and was advanced in the peerage to marquess, the usual honor for governors general of India.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "sikh-history.i18",
-        "sikh-history.i19",
-        "sikh-history.i20"
-      ],
+      "heading": "Sikh misls defend Punjab",
       "read_aloud_text": null,
-      "source_ids": [
-        "sikh-history.s12"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "After Banda Singh's death, Sikhs faced years of attack. Bands of Sikh fighters, called jathas, gathered in the forests and hills. Between 1733 and 1735, they formed a joint army, the Dal Khalsa. It had a youth brigade and an elders' brigade. Bhai Mani Singh served as custodian of the Darbar Sahib shrine at Amritsar.\n\nIn 1748, the Sarbat Khalsa met at Amritsar. This was the assembly of the whole Sikh community. It passed a resolution, called a gurmata. The jathas were reorganised into new groups called misls. The misls were first formed to defend the Darbar Sahib at Amritsar.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s09",
+            "sikh-history.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Sikhs suffered two great massacres. In 1746, Lakhpat Rai, the diwan of Lahore, had thousands of Sikhs killed. Sikhs call this the Chhota Ghallughara, the smaller massacre. Then came the Afghan ruler Ahmad Shah Durrani. In 1757, he attacked Amritsar and desecrated the Golden Temple. In 1762, his forces carried out the Vadda Ghallughara, the larger massacre.\n\nYet the Sikhs recovered. Six months later, they defeated the Afghans at Amritsar. The misls became sovereign Sikh states. Each ruled its own lands. No single chief ruled over all of them.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The misls were sovereign Sikh states, first formed to defend the Darbar Sahib at Amritsar.",
+              "source_ids": [
+                "sikh-history.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Sikh horsemen with spears and round shields riding across open plains at dawn",
+            "characters": [],
+            "setting": "the plains of Punjab, around 1760",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s09",
+            "sikh-history.s05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sikh-history.l10",
+      "title_id": "sikh-history",
+      "index": 10,
+      "heading": "Ranjit Singh takes Lahore",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Ranjit Singh was born on 13 November 1780. His father led the Sukerchakia misl. As a child, he caught smallpox and lost the sight of one eye. He fought his first battle beside his father at the age of ten.\n\nPunjab was split among rival Sikh, Muslim and Hindu rulers. A large part was under the control of the Afghan Durrani Empire. Ranjit Singh was the most prominent Sikh leader to oppose Zaman Shah, the Durrani ruler, during his third invasion. The young chief grew powerful.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Before Ranjit Singh's rise, Punjab was split among warring Sikh, Muslim and Hindu states. Much of it was under the Afghan Durrani Empire.",
+              "source_ids": [
+                "sikh-history.s11"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s11",
+            "sikh-history.s10"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 1799, Ranjit Singh captured Lahore. A Sikh triumvirate had ruled the city since 1765. On 12 April 1801, he was formally crowned Maharaja at Lahore. The ceremony was carried out by Baba Sahib Singh Bedi, a descendant of Guru Nanak.\n\nHis coronation marked the formal start of the Sikh Empire. In 1809, he rebuilt the Harmandir Sahib in marble and copper. By 1813, he had annexed all the remaining misls. For the first time, much of Punjab was united under one Sikh ruler.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Ranjit Singh was crowned Maharaja at Lahore on 12 April 1801, the formal start of the Sikh Empire.",
+              "source_ids": [
+                "sikh-history.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A young ruler in a jewelled turban seated on a throne as nobles bow in a palace courtyard",
+            "characters": [],
+            "setting": "the fort at Lahore, 12 April 1801",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s11",
+            "sikh-history.s10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sikh-history.l11",
+      "title_id": "sikh-history",
+      "index": 11,
+      "heading": "Ranjit Singh builds the Sikh Empire",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Ranjit Singh now turned to the Afghans. In 1818, his forces under Kharak Singh and Misr Dewan Chand took Multan. This ended Afghan influence in Punjab. Kashmir and Peshawar later came under Sikh rule too. From 1819, the rulers of Ladakh paid a yearly tribute to the Sikh Empire.\n\nHe modernised his army along European lines. His army and government included Sikhs, Muslims, Hindus and Europeans. To the east, the British East India Company was the other great power. The Sutlej river formed the empire's eastern border with the British.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s10",
+            "sikh-history.s11"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "At its height, the Sikh Empire stretched from the Khyber Pass to the Sutlej. It was divided into eight provinces. It had an estimated 12 million people, of many faiths.\n\nIn 1830, Ranjit Singh had the Harmandir Sahib covered in gold leaf. From then on, it became known as the Golden Temple. Ranjit Singh died on 27 June 1839. He had ruled for almost four decades. He had built the strongest state in Punjab's history. After him, no ruler could hold it together for long.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1830, Ranjit Singh had the Harmandir Sahib covered in gold leaf, and it became known as the Golden Temple.",
+              "source_ids": [
+                "sikh-history.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A white marble temple with a shining golden dome reflected in a still pool at sunrise",
+            "characters": [],
+            "setting": "the Golden Temple at Amritsar, 1830s",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s10",
+            "sikh-history.s05",
+            "sikh-history.s11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sikh-history.l12",
+      "title_id": "sikh-history",
+      "index": 12,
+      "heading": "The British annex Punjab",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "After Ranjit Singh's death, the throne passed quickly between rulers. Kharak Singh and then Sher Singh ruled for short periods. Internal divisions weakened the state.\n\nIn December 1845, war broke out with the British East India Company. The First Anglo-Sikh War began with the Battle of Mudki on 18 December 1845. The last battle was fought at Sobraon on 10 February 1846. The Sikhs lost. By the Treaty of Lahore on 9 March 1846, the boy Maharaja Duleep Singh kept his throne. But a British Resident now had full control of the state.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "sikh-history.s10",
+            "sikh-history.s15"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In April 1848, revolt broke out at Multan, under the governor Diwan Mulraj. The British used it to start a new war, the Second Anglo-Sikh War. At Chillianwala on 13 January 1849, the Sikhs put up stubborn resistance.\n\nOn 21 February 1849, the British won a complete victory at the Battle of Gujrat. The Governor-General, Lord Dalhousie, then annexed the Punjab. The Sikh Empire had fallen after 50 years. Punjab became the last major region of the subcontinent to be conquered by the British.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "After the British victory at Gujrat on 21 February 1849, Lord Dalhousie annexed the Punjab and the Sikh Empire fell.",
+              "source_ids": [
+                "sikh-history.s12"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Lines of red-coated soldiers and cannons advancing across flat fields under heavy smoke",
+            "characters": [],
+            "setting": "the battlefield of Gujrat in Punjab, February 1849",
+            "image_id": null
+          },
+          "source_ids": [
+            "sikh-history.s12"
+          ]
+        }
       ]
     }
   ],
@@ -195,348 +621,6 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_page_url": "https://commons.wikimedia.org/wiki/File:Sikh_pilgrim_at_the_Golden_Temple_(Harmandir_Sahib)_in_Amritsar,_India.jpg",
       "credit_line": "Paulrudd · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i02",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i02-5fa98fbb71.jpg",
-      "width": 1600,
-      "height": 1067,
-      "alt": "Golden Temple in Amritsar, Punjab, India. It is the spiritual capital of Sikhism.",
-      "kind": "other",
-      "author": "Oleg Yunakov",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Hamandir_Sahib_(Golden_Temple).jpg",
-      "credit_line": "Oleg Yunakov · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i03",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i03-9ffb3b485f.png",
-      "width": 1600,
-      "height": 1345,
-      "alt": "Prominent Sikh shrines: Golden Temple, Akaal TakhtKesgarh SahibDamdama SahibPatna SahibHazur SahibPanja SahibNankana SahibDera SahibBer SahibKartarpur Sahib, Dera Baba NanakHemkund SahibSis Ganj Sahib",
-      "kind": "other",
-      "author": "BritishSikh",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Jewels_of_the_Sikh_Faith.png",
-      "credit_line": "BritishSikh · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i04",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i04-5abe235cf7.jpg",
-      "width": 1600,
-      "height": 1200,
-      "alt": "Tarn Taran Sahib – The World's Largest Sarovar (sacred pool)",
-      "kind": "other",
-      "author": "BritishSikh",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Tarn_Taran_1.jpg",
-      "credit_line": "BritishSikh · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i05",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i05-600d499fcb.jpg",
-      "width": 1600,
-      "height": 2399,
-      "alt": "19th-century mural painting from Gurdwara Baba Atal depicting Nanak",
-      "kind": "painting",
-      "author": "Amritpal Singh Mann. Painted by Jaimal Singh Naqqash (1860–1916), Mehtab Singh Naqqash (1871–1940), and Hukum Singh.",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mural_painting_of_Guru_Nanak_from_Gurdwara_Baba_Atal_Rai.jpg",
-      "credit_line": "Amritpal Singh Mann. Painted by Jaimal Singh Naqqash (1860–1916), Mehtab Singh Naqqash (1871–1940), and Hukum Singh. · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i06",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i06-2b5869b4b5.jpg",
-      "width": 1600,
-      "height": 1090,
-      "alt": "A miniature painting, dated 1890, depicting an \"imaginary portrait\" of the ten gurus and others.",
-      "kind": "portrait",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Sikh_gurus.jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "sikh-history.i07",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i07-00a50cda3c.jpg",
-      "width": 1600,
-      "height": 2341,
-      "alt": "Painting of Guru Arjan by the family atelier of Purkhu of Kangra, circa 1800",
-      "kind": "painting",
-      "author": "Family workshop of Purkhu of Kangra",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Guru_Arjan.jpg",
-      "credit_line": "Family workshop of Purkhu of Kangra · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i08",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i08-d61c6fd106.jpg",
-      "width": 1600,
-      "height": 1067,
-      "alt": "Golden Temple is also known as Harmandir Sahib",
-      "kind": "other",
-      "author": "Shagil Kannur",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg",
-      "credit_line": "Shagil Kannur · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i09",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i09-72b703344d.png",
-      "width": 1600,
-      "height": 1775,
-      "alt": "Location map of Punjab, India",
-      "kind": "map",
-      "author": "NordNordWest",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:India_Punjab_location_map.svg",
-      "credit_line": "NordNordWest · CC BY-SA 3.0 DE · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i10",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i10-c66dc21a4a.png",
-      "width": 1600,
-      "height": 1723,
-      "alt": "Location map of India. Equirectangular projection. Strechted by 106.0%. Geographic limits of the map: N: 37.5° N S: 5.0° N W: 67.0° E E: 99.0° E Made with Natural Earth.",
-      "kind": "map",
-      "author": "Uwe Dedering at German Wikipedia",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:India_location_map.svg",
-      "credit_line": "Uwe Dedering at German Wikipedia · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i11",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i11-38eafec648.jpg",
-      "width": 1600,
-      "height": 1600,
-      "alt": "Contemporary painting of Guru Gobind Singh (seated) found within a Dasam Granth manuscript of Anandpur Sahib",
-      "kind": "portrait",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Gobind_Singh,_found_within_the_Anandpuri_Hazuri_Bir_codex_of_the_Dasam_Granth,_ca.1690%27s%E2%80%931700%27s_(detail).jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "sikh-history.i12",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i12-a78aea031a.png",
-      "width": 1600,
-      "height": 975,
-      "alt": "Blue Nishan Sahib and it is also the flag of Sikh Misls",
-      "kind": "other",
-      "author": "Xophe84",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Blue_Nishan_Sahib.svg",
-      "credit_line": "Xophe84 · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i13",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i13-f98d490760.jpg",
-      "width": 1600,
-      "height": 1600,
-      "alt": "Depiction of Banda Singh Bahadur, during the Battle of Sirhind (1710), from an illustrated folio of ‘Tawarikh-i Jahandar Shah’, Awadh or Lucknow, c. 1770",
-      "kind": "map",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Possible_depiction_of_Banda_Singh_Bahadur_from_an_illustrated_folio_of_%E2%80%98Tawarikh-i_Jahandar_Shah%E2%80%99,_Awadh_or_Lucknow,_ca.1770.jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i14",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i14-716b745241.jpg",
-      "width": 1600,
-      "height": 1754,
-      "alt": "Detail of the Perso-Arabic seal on an issued edict or hukamnama (the word 'Hukamnama' in Sikhism, used in the historical sense, refers to the issued edict, order, or injunction by the Sikh gurus or…",
-      "kind": "other",
-      "author": "Banda Singh Bahadur and his scribe",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Detail_of_the_seal_on_an_issued_edict_or_hukamnama_of_Banda_Singh_Bahadur.jpg",
-      "credit_line": "Banda Singh Bahadur and his scribe · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i15",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i15-c453cfb3e0.jpg",
-      "width": 1600,
-      "height": 794,
-      "alt": "Sikh warrior Flag pre-1850s, its creations is attributed to Guru Gobind Singh",
-      "kind": "other",
-      "author": "Charles Singh",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Kattar_Dhal_Talwar.jpg",
-      "credit_line": "Charles Singh · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i16",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i16-11aaa379ea.png",
-      "width": 1600,
-      "height": 1279,
-      "alt": "Map of the Sikh Empire Project Overview Title: A Reconstruction of the Sikh Empire at its Territorial Zenith (c.",
-      "kind": "map",
-      "author": "Proper2oo",
-      "license": "CC0",
-      "license_version": null,
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Sikh_Empire_according_to_contemporary_maps_and_sources_1842~.png",
-      "credit_line": "Proper2oo · CC0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i17",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i17-01e5c1c5f3.jpg",
-      "width": 1600,
-      "height": 2414,
-      "alt": "An illustration of Maharaja Ranjit Singh.",
-      "kind": "painting",
-      "author": "Colonel James Skinner (1778-1841)",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Maharaj_Ranjit_Singh.jpg",
-      "credit_line": "Colonel James Skinner (1778-1841) · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i18",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i18-e45133cd1f.jpg",
-      "width": 1600,
-      "height": 1227,
-      "alt": "The Battle of Goojerat on 21 February 1849. Coloured aquatint by J. Harris after H. Martens, published by Rudolph Ackermann, 29 July 1850.",
-      "kind": "other",
-      "author": "J. Harris after H. Martens",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Gujrat.jpg",
-      "credit_line": "J. Harris after H. Martens · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i19",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i19-032e4f8c49.jpg",
-      "width": 1600,
-      "height": 948,
-      "alt": "Shere Singh's body-guard and Sikhs. Illustration for The People's History of Great Britain (Liverpool Courier, 1895).",
-      "kind": "painting",
-      "author": "Liverpool Courier",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Sher_Singh_Attariwala_leading_a_cavalry_charge_in_the_Second_Anglo-Sikh_War,_ca.1850.jpg",
-      "credit_line": "Liverpool Courier · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "sikh-history.i20",
-      "title_id": "sikh-history",
-      "url": "http://10.0.2.2:8000/media/sikh-history/i20-d52867f009.jpg",
-      "width": 1600,
-      "height": 1108,
-      "alt": "'The Surrender of Moolraj' [Diwan Mulraj] during the Second Anglo-Sikh War (1848–9), ca.1891. From \"Cassell's Illustrated History of India Vol. II\", by James Grant. [Cassell Petter;",
-      "kind": "other",
-      "author": "Charles Oliver Murray",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:%27The_Surrender_of_Moolraj%27_(Diwan_Mulraj)_during_the_Second_Anglo-Sikh_War_(1848%E2%80%939),_ca.1891.jpg",
-      "credit_line": "Charles Oliver Murray · Public domain · Wikimedia Commons · resized",
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.5
@@ -653,6 +737,52 @@
       "role": "text",
       "license": "CC BY-SA 4.0",
       "confidence": null
+    },
+    {
+      "id": "sikh-history.s13",
+      "title": "Guru Tegh Bahadur (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "sikh-history.s14",
+      "title": "Guru Hargobind (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guru_Hargobind",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "sikh-history.s15",
+      "title": "First Anglo-Sikh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Anglo-Sikh_War",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "sikh-history.s16",
+      "title": "The Ten Gurus and the Khalsa, 1469 to 1708",
+      "url": "https://www.punjabsaga.in/punjab-ten-gurus-khalsa.html",
+      "publisher": "PunjabSaga",
+      "role": "citation",
+      "license": null,
+      "confidence": "high"
+    },
+    {
+      "id": "sikh-history.s17",
+      "title": "The Sikh Gurus",
+      "url": "https://www.searchgurbani.com/gurus",
+      "publisher": "SearchGurbani",
+      "role": "citation",
+      "license": null,
+      "confidence": "high"
     }
-  ]
+  ],
+  "lesson_format": 2
 }
