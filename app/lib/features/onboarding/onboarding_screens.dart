@@ -94,7 +94,10 @@ class _StepFrame extends StatelessWidget {
                   ),
                   if (hint != null) ...[
                     const SizedBox(height: 8),
-                    Text(hint!, style: MxText.body.copyWith(color: c.textMuted)),
+                    Text(
+                      hint!,
+                      style: MxText.body.copyWith(color: c.textMuted),
+                    ),
                   ],
                   const SizedBox(height: 20),
                   body,
@@ -187,8 +190,7 @@ class OnboardingInterestsScreen extends ConsumerStatefulWidget {
   const OnboardingInterestsScreen({super.key});
 
   @override
-  ConsumerState<OnboardingInterestsScreen> createState() =>
-      _InterestsState();
+  ConsumerState<OnboardingInterestsScreen> createState() => _InterestsState();
 }
 
 class _InterestsState extends ConsumerState<OnboardingInterestsScreen> {
@@ -265,7 +267,9 @@ class _InterestsState extends ConsumerState<OnboardingInterestsScreen> {
           ? 'That is $count. Tap one to swap it out.'
           : 'Pick ${OnboardingInterests.min} to ${OnboardingInterests.max}. '
                 '$count picked.',
-      primaryLabel: ready ? 'Continue' : 'Pick ${OnboardingInterests.min - count} more',
+      primaryLabel: ready
+          ? 'Continue'
+          : 'Pick ${OnboardingInterests.min - count} more',
       onPrimary: ready
           ? () async {
               await ref.read(onboardingProvider.notifier).saveTopics();
@@ -461,9 +465,7 @@ class OnboardingMatchesScreen extends ConsumerWidget {
                         AddButton(
                           added: study.contains(t.id),
                           onPressed: () {
-                            final dao = ref
-                                .read(databaseProvider)
-                                .userStateDao;
+                            final dao = ref.read(databaseProvider).userStateDao;
                             study.contains(t.id)
                                 ? dao.removeFromStudyList(t.id)
                                 : dao.addToStudyList(t.id);

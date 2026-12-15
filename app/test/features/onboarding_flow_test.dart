@@ -33,9 +33,9 @@ const _topics = <(String, String, String, String)>[
 class _TopicsSource extends SyncDevSource {
   @override
   Future<String> catalogueJson() {
-    final j =
-        jsonDecode(File('assets/dev/catalogue.json').readAsStringSync())
-            as Map<String, dynamic>;
+    final j = jsonDecode(
+      File('assets/dev/catalogue.json').readAsStringSync(),
+    ) as Map<String, dynamic>;
     final base = Map<String, dynamic>.from((j['titles'] as List).first as Map);
     j['titles'] = [
       for (final (i, t) in _topics.indexed)
@@ -73,22 +73,27 @@ Future<void> _tap(WidgetTester tester, Finder f) async {
 
 void main() {
   group('leader tags', () {
-    test('exactly the 10 leaders, in order, each with a served topic', () {
-      expect([for (final l in OnboardingLeaders.all) l.name], [
-        'Alexander the Great',
-        'Julius Caesar',
-        'Cleopatra VII',
-        'Marcus Aurelius',
-        'Genghis Khan',
-        'Napoleon',
-        'Ashoka',
-        'Chhatrapati Shivaji Maharaj',
-        'Maharaja Ranjit Singh',
-        'Elizabeth I',
-      ]);
+    test('exactly the 12 leaders, in order, each with a served topic', () {
+      expect(
+        [for (final l in OnboardingLeaders.all) l.name],
+        [
+          'Alexander the Great',
+          'Julius Caesar',
+          'Cleopatra VII',
+          'Marcus Aurelius',
+          'Genghis Khan',
+          'Napoleon',
+          'Ashoka',
+          'Chhatrapati Shivaji Maharaj',
+          'Maharaja Ranjit Singh',
+          'Elizabeth I',
+          'Guru Gobind Singh Ji',
+          'Maharana Pratap',
+        ],
+      );
       expect(
         {for (final l in OnboardingLeaders.all) l.key}.length,
-        10,
+        12,
         reason: 'keys are unique',
       );
       // The mapped ids are real: each has a title file in the backend data.
@@ -101,11 +106,28 @@ void main() {
       }
     });
 
+    test(
+      'Marcus Aurelius maps to roman-history; new tags map to their titles',
+      () {
+        expect(
+          OnboardingLeaders.byKey('marcus-aurelius')!.topicId,
+          'roman-history',
+        );
+        expect(
+          OnboardingLeaders.byKey('guru-gobind-singh-ji')!.topicId,
+          'sikh-history',
+        );
+        expect(
+          OnboardingLeaders.byKey('maharana-pratap')!.topicId,
+          'rajput-history',
+        );
+      },
+    );
+
     test('a topic shared by two leaders is stored once', () {
-      expect(
-        OnboardingLeaders.topicIds(['julius-caesar', 'marcus-aurelius']),
-        ['roman-history'],
-      );
+      expect(OnboardingLeaders.topicIds(['julius-caesar', 'marcus-aurelius']), [
+        'roman-history',
+      ]);
       expect(OnboardingLeaders.topicIds(['genghis-khan', 'napoleon']), [
         'mongol-empire',
         'napoleon',
