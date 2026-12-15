@@ -23,6 +23,7 @@ import '../features/chat/chat_screen.dart';
 import '../features/credits/credits_screen.dart';
 import '../features/feed/feed_screen.dart';
 import '../features/home/home_screen.dart';
+import '../features/journey/journey_screen.dart';
 import '../features/library/library_screen.dart';
 import '../features/onboarding/onboarding_data.dart';
 import '../features/onboarding/onboarding_screens.dart';
@@ -49,6 +50,8 @@ enum AppRoute {
   settings('/settings'),
   titleSheet('/sheet/:titleId'),
   reader('/title/:titleId/lesson/:lessonId'),
+  journey('/title/:titleId/journey'),
+  journeyQuiz('/title/:titleId/journey/quiz/:quiz'),
   chat('/title/:titleId/chat'),
   quiz('/title/:titleId/quiz'),
   quizResult('/title/:titleId/quiz/result'),
@@ -207,6 +210,25 @@ GoRouter buildRouter({
                 key: ValueKey(state.pathParameters['lessonId']),
                 titleId: state.pathParameters['titleId']!,
                 lessonId: state.pathParameters['lessonId']!,
+              ),
+            ),
+          ),
+          GoRoute(
+            path: AppRoute.journey.path,
+            name: AppRoute.journey.name,
+            pageBuilder: (_, state) => _fadePage(
+              state,
+              JourneyScreen(titleId: state.pathParameters['titleId']!),
+            ),
+          ),
+          GoRoute(
+            path: AppRoute.journeyQuiz.path,
+            name: AppRoute.journeyQuiz.name,
+            pageBuilder: (_, state) => _fadePage(
+              state,
+              JourneyQuizScreen(
+                titleId: state.pathParameters['titleId']!,
+                quiz: state.pathParameters['quiz']!,
               ),
             ),
           ),

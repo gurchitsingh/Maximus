@@ -110,7 +110,10 @@ void main() {
     await db.userStateDao.setRating('chanakya', 1);
     sync.start();
     await sync.syncNow();
-    expect(server.record(ada.id, SyncKind.rating, 'chanakya')!.data!['value'], 1);
+    expect(
+      server.record(ada.id, SyncKind.rating, 'chanakya')!.data!['value'],
+      1,
+    );
     expect((await rating('chanakya'))!.value, 1);
   });
 
@@ -127,38 +130,51 @@ void main() {
     );
     sync.start();
     await sync.syncNow();
-    expect(server.record(ada.id, SyncKind.rating, 'chanakya')!.data!['value'], -1);
+    expect(
+      server.record(ada.id, SyncKind.rating, 'chanakya')!.data!['value'],
+      -1,
+    );
     final r = (await rating('chanakya'))!;
     expect((r.value, r.dirty), (-1, false));
   });
 
-  test('tombstone push: the server gets the delete, then the row is gone', () async {
-    await db.userStateDao.addToStudyList('roman-history');
-    sync.start();
-    await sync.syncNow();
-    now = now.add(const Duration(minutes: 1));
-    await db.userStateDao.removeFromStudyList('roman-history');
-    await sync.syncNow();
-    final stored = server.record(ada.id, SyncKind.studyItem, 'roman-history')!;
-    expect((stored.deleted, stored.data), (true, null));
-    expect(await db.select(db.studyList).get(), isEmpty);
-  });
+  test(
+    'tombstone push: the server gets the delete, then the row is gone',
+    () async {
+      await db.userStateDao.addToStudyList('roman-history');
+      sync.start();
+      await sync.syncNow();
+      now = now.add(const Duration(minutes: 1));
+      await db.userStateDao.removeFromStudyList('roman-history');
+      await sync.syncNow();
+      final stored = server.record(
+        ada.id,
+        SyncKind.studyItem,
+        'roman-history',
+      )!;
+      expect((stored.deleted, stored.data), (true, null));
+      expect(await db.select(db.studyList).get(), isEmpty);
+    },
+  );
 
-  test('tombstone pull: a delete from another device removes the row', () async {
-    await db.userStateDao.addToStudyList('roman-history');
-    sync.start();
-    await sync.syncNow();
-    server.put(
-      ada.id,
-      SyncKind.studyItem,
-      'roman-history',
-      null,
-      now.add(const Duration(minutes: 1)),
-      deleted: true,
-    );
-    await sync.syncNow();
-    expect(await db.select(db.studyList).get(), isEmpty);
-  });
+  test(
+    'tombstone pull: a delete from another device removes the row',
+    () async {
+      await db.userStateDao.addToStudyList('roman-history');
+      sync.start();
+      await sync.syncNow();
+      server.put(
+        ada.id,
+        SyncKind.studyItem,
+        'roman-history',
+        null,
+        now.add(const Duration(minutes: 1)),
+        deleted: true,
+      );
+      await sync.syncNow();
+      expect(await db.select(db.studyList).get(), isEmpty);
+    },
+  );
 
   test('dirty is cleared only after the server acknowledges', () async {
     await db.userStateDao.setRating('chanakya', 1);
@@ -189,33 +205,35 @@ void main() {
     expect(await db.syncDao.dirtyCount(), 0);
   });
 
-  test('single-flight: overlapping triggers never run two syncs at once',
-      () async {
-    await db.userStateDao.setRating('chanakya', 1);
-    sync.start(trigger: SyncTrigger.manual);
-    final gate = Completer<void>();
-    server.gate = gate.future;
-    await pumpEventQueue();
+  test(
+    'single-flight: overlapping triggers never run two syncs at once',
+    () async {
+      await db.userStateDao.setRating('chanakya', 1);
+      sync.start(trigger: SyncTrigger.manual);
+      final gate = Completer<void>();
+      server.gate = gate.future;
+      await pumpEventQueue();
 
-    var inFlight = 0, maxInFlight = 0;
-    sync.status.addListener(() {
-      inFlight = sync.status.value.running ? 1 : 0;
-      if (inFlight > maxInFlight) maxInFlight = inFlight;
-    });
-    final a = sync.syncNow();
-    final b = sync.sync(SyncTrigger.resume);
-    final c = sync.sync(SyncTrigger.online);
-    await pumpEventQueue();
-    // Only the first run's push is waiting at the gate.
-    expect(syncCalls(), ['POST /v1/me/sync']);
-    server.gate = null;
-    gate.complete();
-    final results = await Future.wait([a, b, c]);
-    expect(results, everyElement(SyncResult.ok));
-    // The joined requests make exactly one follow-up run, after the first.
-    expect(syncCalls().where((c) => c.startsWith('GET')), hasLength(2));
-    expect(maxInFlight, 1);
-  });
+      var inFlight = 0, maxInFlight = 0;
+      sync.status.addListener(() {
+        inFlight = sync.status.value.running ? 1 : 0;
+        if (inFlight > maxInFlight) maxInFlight = inFlight;
+      });
+      final a = sync.syncNow();
+      final b = sync.sync(SyncTrigger.resume);
+      final c = sync.sync(SyncTrigger.online);
+      await pumpEventQueue();
+      // Only the first run's push is waiting at the gate.
+      expect(syncCalls(), ['POST /v1/me/sync']);
+      server.gate = null;
+      gate.complete();
+      final results = await Future.wait([a, b, c]);
+      expect(results, everyElement(SyncResult.ok));
+      // The joined requests make exactly one follow-up run, after the first.
+      expect(syncCalls().where((c) => c.startsWith('GET')), hasLength(2));
+      expect(maxInFlight, 1);
+    },
+  );
 
   test('backoff: 30 s, 2 min, then capped at 10 min; local writes wait it '
       'out, the network coming back does not', () async {
@@ -273,7 +291,10 @@ void main() {
       'POST /v1/auth/refresh',
       'POST /v1/me/sync', // retried with the new token
     ]);
-    expect(server.record(ada.id, SyncKind.rating, 'chanakya')!.data!['value'], -1);
+    expect(
+      server.record(ada.id, SyncKind.rating, 'chanakya')!.data!['value'],
+      -1,
+    );
   });
 
   test('401 with a refused refresh: session ends, local data stays, no '
@@ -328,8 +349,10 @@ void main() {
     expect(server.pushes.expand((p) => p).map((r) => r['id']), [
       'onboarding_done',
     ], reason: 'a fresh phone pushes nothing but the onboarding skip');
-    expect((await db.userStateDao.watchInterests().first).single.titleId,
-        'roman-history');
+    expect(
+      (await db.userStateDao.watchInterests().first).single.titleId,
+      'roman-history',
+    );
     expect(await db.settingsDao.read(SettingKeys.theme), 'light');
     expect(await db.settingsDao.read(SettingKeys.onboardingDone), 'true');
     expect(pulledSettings?[SettingKeys.theme], 'light');
@@ -337,18 +360,25 @@ void main() {
     expect(await db.userStateDao.watchProgress().first, hasLength(1));
   });
 
-  test('reset: a cursor older than the tombstone horizon pulls from 0',
-      () async {
-    sync.start();
-    server.put(ada.id, SyncKind.rating, 'chanakya',
-        ratingData('chanakya', 1, now), now);
-    await sync.syncNow();
-    await db.syncDao.setCursor(1);
-    server.purgedSeq[ada.id] = 5;
-    server.pulls.clear();
-    expect(await sync.syncNow(), SyncResult.ok);
-    expect(server.pulls, [1, 0]);
-  });
+  test(
+    'reset: a cursor older than the tombstone horizon pulls from 0',
+    () async {
+      sync.start();
+      server.put(
+        ada.id,
+        SyncKind.rating,
+        'chanakya',
+        ratingData('chanakya', 1, now),
+        now,
+      );
+      await sync.syncNow();
+      await db.syncDao.setCursor(1);
+      server.purgedSeq[ada.id] = 5;
+      server.pulls.clear();
+      expect(await sync.syncNow(), SyncResult.ok);
+      expect(server.pulls, [1, 0]);
+    },
+  );
 
   test('another account signing in on this phone never gets the last '
       "account's rows", () async {
@@ -365,7 +395,8 @@ void main() {
     sync.dispose();
     sync = make(debounce: const Duration(milliseconds: 80));
     sync.start();
-    while (sync.status.value.running || sync.status.value.last == SyncResult.skipped) {
+    while (sync.status.value.running ||
+        sync.status.value.last == SyncResult.skipped) {
       await Future<void>.delayed(const Duration(milliseconds: 10));
     }
     server.pushes.clear();
@@ -380,8 +411,13 @@ void main() {
   });
 
   test('stop: a run in flight writes nothing after it', () async {
-    server.put(ada.id, SyncKind.rating, 'chanakya',
-        ratingData('chanakya', 1, now), now);
+    server.put(
+      ada.id,
+      SyncKind.rating,
+      'chanakya',
+      ratingData('chanakya', 1, now),
+      now,
+    );
     final gate = Completer<void>();
     server.gate = gate.future;
     sync.start();

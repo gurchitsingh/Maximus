@@ -192,43 +192,43 @@ class UserStateDao extends DatabaseAccessor<AppDatabase>
   /// Replaces the picks of one [kind] (`topic_pick` | `leader_pick`) with
   /// [titleIds] in order: kept and new picks are written, dropped ones
   /// become tombstones, so every device ends with the same picks.
-  Future<void> setInterests(String kind, List<String> titleIds) =>
-      transaction(() async {
-        final old = {
-          for (final r in await (select(
-            interests,
-          )..where((t) => t.kind.equals(kind))).get())
-            r.titleId: r,
-        };
-        for (final (i, id) in titleIds.indexed) {
-          final o = old[id];
-          if (o != null && !o.deleted && o.position == i) continue;
-          await into(interests).insertOnConflictUpdate(
-            InterestsCompanion.insert(
-              titleId: id,
-              kind: kind,
-              position: i,
-              pickedAt: o == null || o.deleted ? _now : o.pickedAt,
-              updatedAt: Value(_stamp(o?.updatedAt)),
-              deleted: const Value(false),
-              dirty: const Value(true),
-            ),
-          );
-        }
-        for (final o in old.values) {
-          if (o.deleted || titleIds.contains(o.titleId)) continue;
-          await (update(interests)..where(
-                (t) => t.kind.equals(kind) & t.titleId.equals(o.titleId),
-              ))
-              .write(
-                InterestsCompanion(
-                  updatedAt: Value(_stamp(o.updatedAt)),
-                  deleted: const Value(true),
-                  dirty: const Value(true),
-                ),
-              );
-        }
-      });
+  Future<void> setInterests(String kind, List<String> titleIds) => transaction(
+    () async {
+      final old = {
+        for (final r in await (select(
+          interests,
+        )..where((t) => t.kind.equals(kind))).get())
+          r.titleId: r,
+      };
+      for (final (i, id) in titleIds.indexed) {
+        final o = old[id];
+        if (o != null && !o.deleted && o.position == i) continue;
+        await into(interests).insertOnConflictUpdate(
+          InterestsCompanion.insert(
+            titleId: id,
+            kind: kind,
+            position: i,
+            pickedAt: o == null || o.deleted ? _now : o.pickedAt,
+            updatedAt: Value(_stamp(o?.updatedAt)),
+            deleted: const Value(false),
+            dirty: const Value(true),
+          ),
+        );
+      }
+      for (final o in old.values) {
+        if (o.deleted || titleIds.contains(o.titleId)) continue;
+        await (update(interests)
+              ..where((t) => t.kind.equals(kind) & t.titleId.equals(o.titleId)))
+            .write(
+              InterestsCompanion(
+                updatedAt: Value(_stamp(o.updatedAt)),
+                deleted: const Value(true),
+                dirty: const Value(true),
+              ),
+            );
+      }
+    },
+  );
 
   Stream<List<FeedStateRow>> watchFeedState() =>
       (select(feedState)..where((t) => t.deleted.not())).watch();

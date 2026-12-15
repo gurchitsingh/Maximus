@@ -101,14 +101,17 @@ void main() {
     expect((interest.deleted, interest.dirty), (false, true));
 
     final study = await db.select(db.studyList).get();
-    expect({for (final r in study) r.titleId: r.updatedAt}, {
-      'roman-history': ms(opened),
-      'chanakya': ms(done),
-    });
+    expect(
+      {for (final r in study) r.titleId: r.updatedAt},
+      {'roman-history': ms(opened), 'chanakya': ms(done)},
+    );
     expect(study.every((r) => r.dirty && !r.deleted), isTrue);
 
     final rating = (await db.select(db.ratings).get()).single;
-    expect((rating.value, rating.updatedAt, rating.dirty), (-1, ms(done), true));
+    expect(
+      (rating.value, rating.updatedAt, rating.dirty),
+      (-1, ms(done), true),
+    );
 
     final progress = {
       for (final r in await db.select(db.lessonProgress).get()) r.lessonId: r,

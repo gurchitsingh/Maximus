@@ -81,7 +81,9 @@ class SyncApi {
     final j = await client.send(
       'POST',
       path,
-      body: {'records': [for (final r in records) r.toJson()]},
+      body: {
+        'records': [for (final r in records) r.toJson()],
+      },
     );
     String key(Object? kind, Object? id) => '$kind\u0000$id';
     final applied = <String>{

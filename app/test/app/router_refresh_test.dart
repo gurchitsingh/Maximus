@@ -42,7 +42,9 @@ void main() {
       sync: true,
       overrides: [syncApiProvider.overrideWithValue(api)],
     );
-    final c = ProviderScope.containerOf(tester.element(find.byType(MaximusApp)));
+    final c = ProviderScope.containerOf(
+      tester.element(find.byType(MaximusApp)),
+    );
     final router = c.read(routerProvider);
     router.push('/sheet/chanakya');
     await AppHarness.settle(tester);

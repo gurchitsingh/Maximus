@@ -68,23 +68,23 @@ class SettingsDao extends DatabaseAccessor<AppDatabase>
 
   Future<void> _put(String key, String value, {bool force = false}) =>
       transaction(() async {
-    final old = await (select(
-      settings,
-    )..where((t) => t.key.equals(key))).getSingleOrNull();
-    if (!force && old != null && old.value == value && !old.deleted) {
-      return;
-    }
-    final synced = SettingKeys.synced.contains(key);
-    await into(settings).insertOnConflictUpdate(
-      SettingsCompanion.insert(
-        key: key,
-        value: value,
-        updatedAt: Value(stampAfter(db.clock(), old?.updatedAt)),
-        deleted: const Value(false),
-        dirty: Value(synced),
-      ),
-    );
-  });
+        final old = await (select(
+          settings,
+        )..where((t) => t.key.equals(key))).getSingleOrNull();
+        if (!force && old != null && old.value == value && !old.deleted) {
+          return;
+        }
+        final synced = SettingKeys.synced.contains(key);
+        await into(settings).insertOnConflictUpdate(
+          SettingsCompanion.insert(
+            key: key,
+            value: value,
+            updatedAt: Value(stampAfter(db.clock(), old?.updatedAt)),
+            deleted: const Value(false),
+            dirty: Value(synced),
+          ),
+        );
+      });
 }
 
 /// `now` in UTC milliseconds, but at least 1 ms after [previous].

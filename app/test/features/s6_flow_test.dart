@@ -103,6 +103,9 @@ void main() {
     await tapAndSettle(tester, find.text('Library'));
     await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
     await tapAndSettle(tester, find.text('Start').last);
+    // Start opens the journey map; Continue opens lesson 1.
+    expect(find.text('Your journey'), findsOneWidget);
+    await tapAndSettle(tester, find.text('Continue'));
     expect(find.text('Lesson 1 of 6'), findsOneWidget);
     expect(find.text('A village on seven hills'), findsOneWidget);
     // Topic bar replaces the main nav; Quiz shows (10 >= 6 questions).
@@ -125,7 +128,8 @@ void main() {
 
     await tapAndSettle(tester, find.bySemanticsLabel('Finish lesson'));
     expect(find.text('Topic finished'), findsOneWidget);
-    expect(find.text('Take the quiz'), findsOneWidget);
+    expect(find.text('Take the final test'), findsOneWidget);
+    expect(find.text('Your journey'), findsOneWidget);
     progress = await AppHarness.run(
       tester,
       h.db.select(h.db.lessonProgress).get,
@@ -135,7 +139,10 @@ void main() {
     await tapAndSettle(tester, find.text('Not now'));
     expect(find.text('Topic finished'), findsNothing);
 
-    // Back leaves the topic; Home now shows the resume card.
+    // Back returns to the journey map, which shows every lesson read; Back
+    // again leaves the topic; Home now shows the resume card.
+    await tapAndSettle(tester, find.bySemanticsLabel('Back'));
+    expect(find.text('6 of 6 lessons read'), findsOneWidget);
     await tapAndSettle(tester, find.bySemanticsLabel('Back'));
     await tapAndSettle(tester, find.text('Home'));
     expect(find.textContaining('CONTINUE · ROMAN HISTORY'), findsOneWidget);
@@ -151,6 +158,9 @@ void main() {
     await tapAndSettle(tester, find.text('Library'));
     await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
     await tapAndSettle(tester, find.text('Start').last);
+    // Start opens the journey map; Continue opens lesson 1.
+    expect(find.text('Your journey'), findsOneWidget);
+    await tapAndSettle(tester, find.text('Continue'));
 
     await tapAndSettle(tester, find.bySemanticsLabel('All lessons'));
     expect(find.text('0 of 6 read'), findsOneWidget);

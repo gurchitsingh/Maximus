@@ -345,8 +345,7 @@ class SyncService {
     final cursor0 = await _dao.cursor();
     // Never synced on this device for this account: the first pull fills
     // it (fresh device, 14.5). Stays true until a run succeeds.
-    final hydrating =
-        await _dao.stateValue(SyncStateKeys.lastSyncAt) == null;
+    final hydrating = await _dao.stateValue(SyncStateKeys.lastSyncAt) == null;
     if (hydrating) _setStatus(status.value.copyWith(hydrating: true));
 
     // 1. Push every dirty row, 200 at a time.
@@ -365,7 +364,9 @@ class SyncService {
         } else if (stored != null) {
           await _dao.applySuperseded(r, stored);
         } else if (res.rejected.containsKey(r.key)) {
-          debugPrint('sync: ${r.kind}/${r.id} rejected: ${res.rejected[r.key]}');
+          debugPrint(
+            'sync: ${r.kind}/${r.id} rejected: ${res.rejected[r.key]}',
+          );
           await _dao.dropRejected(r);
         }
         // Not mentioned at all: stays dirty, retried next run.
@@ -415,10 +416,7 @@ class SyncService {
       }
     }
 
-    await _dao.setStateValue(
-      SyncStateKeys.lastSyncAt,
-      zTime(db.clock()),
-    );
+    await _dao.setStateValue(SyncStateKeys.lastSyncAt, zTime(db.clock()));
     if (settingsChanged) {
       onSettingsPulled?.call(await db.settingsDao.readAll());
     }

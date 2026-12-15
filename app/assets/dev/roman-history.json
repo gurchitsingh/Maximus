@@ -34,7 +34,8 @@
       "reading_minutes": 3,
       "image_ids": ["roman-history.i01"],
       "read_aloud_text": null,
-      "source_ids": ["roman-history.s01"]
+      "source_ids": ["roman-history.s01"],
+      "pages": []
     },
     {
       "id": "roman-history.l02",
@@ -45,7 +46,8 @@
       "reading_minutes": 2,
       "image_ids": [],
       "read_aloud_text": null,
-      "source_ids": ["roman-history.s02"]
+      "source_ids": ["roman-history.s02"],
+      "pages": []
     },
     {
       "id": "roman-history.l03",
@@ -56,7 +58,8 @@
       "reading_minutes": 2,
       "image_ids": ["roman-history.i02"],
       "read_aloud_text": null,
-      "source_ids": ["roman-history.s03"]
+      "source_ids": ["roman-history.s03"],
+      "pages": []
     },
     {
       "id": "roman-history.l04",
@@ -67,7 +70,8 @@
       "reading_minutes": 2,
       "image_ids": [],
       "read_aloud_text": null,
-      "source_ids": ["roman-history.s02"]
+      "source_ids": ["roman-history.s02"],
+      "pages": []
     },
     {
       "id": "roman-history.l05",
@@ -78,7 +82,8 @@
       "reading_minutes": 2,
       "image_ids": ["roman-history.i03", "roman-history.i04"],
       "read_aloud_text": null,
-      "source_ids": ["roman-history.s01"]
+      "source_ids": ["roman-history.s01"],
+      "pages": []
     },
     {
       "id": "roman-history.l06",
@@ -89,7 +94,8 @@
       "reading_minutes": 3,
       "image_ids": [],
       "read_aloud_text": null,
-      "source_ids": ["roman-history.s04"]
+      "source_ids": ["roman-history.s04"],
+      "pages": []
     }
   ],
   "images": [
@@ -177,7 +183,10 @@
       "explanation": "Octavian took the name Augustus in 27 BCE.",
       "difficulty": "easy",
       "status": "needs_check",
-      "review_note": null
+      "review_note": null,
+      "quiz_set": null,
+      "page": null,
+      "quote": null
     },
     {
       "id": "roman-history.q002",
@@ -189,7 +198,10 @@
       "explanation": "Carthage, in North Africa, was destroyed in 146 BCE.",
       "difficulty": "easy",
       "status": "needs_check",
-      "review_note": null
+      "review_note": null,
+      "quiz_set": null,
+      "page": null,
+      "quote": null
     },
     {
       "id": "roman-history.q003",
@@ -201,7 +213,10 @@
       "explanation": "It held about 50,000 people for games and shows.",
       "difficulty": "easy",
       "status": "needs_check",
-      "review_note": null
+      "review_note": null,
+      "quiz_set": null,
+      "page": null,
+      "quote": null
     },
     {
       "id": "roman-history.q004",
@@ -213,7 +228,10 @@
       "explanation": "He was stabbed on the Ides of March, 15 March 44 BCE.",
       "difficulty": "medium",
       "status": "needs_check",
-      "review_note": null
+      "review_note": null,
+      "quiz_set": null,
+      "page": null,
+      "quote": null
     },
     {
       "id": "roman-history.q005",
@@ -225,7 +243,10 @@
       "explanation": "Latin. Italian grew out of it much later.",
       "difficulty": "easy",
       "status": "needs_check",
-      "review_note": null
+      "review_note": null,
+      "quiz_set": null,
+      "page": null,
+      "quote": null
     },
     {
       "id": "roman-history.q006",
@@ -237,7 +258,10 @@
       "explanation": "Hadrian's Wall ran about 73 miles across northern England.",
       "difficulty": "medium",
       "status": "needs_check",
-      "review_note": null
+      "review_note": null,
+      "quiz_set": null,
+      "page": null,
+      "quote": null
     },
     {
       "id": "roman-history.q007",
@@ -254,7 +278,10 @@
       "explanation": "Tribunes could block actions that harmed ordinary citizens.",
       "difficulty": "medium",
       "status": "needs_check",
-      "review_note": null
+      "review_note": null,
+      "quiz_set": null,
+      "page": null,
+      "quote": null
     },
     {
       "id": "roman-history.q008",
@@ -266,7 +293,10 @@
       "explanation": "Cannae was one of the worst defeats in Roman history.",
       "difficulty": "medium",
       "status": "needs_check",
-      "review_note": null
+      "review_note": null,
+      "quiz_set": null,
+      "page": null,
+      "quote": null
     },
     {
       "id": "roman-history.q009",
@@ -278,7 +308,10 @@
       "explanation": "Around 107 BCE Marius recruited men who looked to their general for pay and land.",
       "difficulty": "hard",
       "status": "needs_check",
-      "review_note": null
+      "review_note": null,
+      "quiz_set": null,
+      "page": null,
+      "quote": null
     },
     {
       "id": "roman-history.q010",
@@ -290,7 +323,10 @@
       "explanation": "Odoacer removed Romulus Augustulus and named no one in his place.",
       "difficulty": "hard",
       "status": "needs_check",
-      "review_note": "SAMPLE: example of a reviewer note."
+      "review_note": "SAMPLE: example of a reviewer note.",
+      "quiz_set": null,
+      "page": null,
+      "quote": null
     }
   ],
   "feed_facts": [
@@ -405,5 +441,6 @@
       "license": "CC BY-SA 4.0",
       "confidence": null
     }
-  ]
+  ],
+  "lesson_format": 1
 }

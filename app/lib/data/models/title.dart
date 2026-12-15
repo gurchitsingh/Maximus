@@ -87,6 +87,7 @@ class TitleDetail {
     required this.feedFacts,
     required this.person,
     required this.sources,
+    this.lessonFormat = 1,
   });
 
   factory TitleDetail.fromJson(Map<String, dynamic> json) {
@@ -106,10 +107,14 @@ class TitleDetail {
           ? null
           : Person.fromJson(json['person'] as Map<String, dynamic>),
       sources: list('sources', Source.fromJson),
+      lessonFormat: (json['lesson_format'] as num?)?.toInt() ?? 1,
     );
   }
 
   final TitleSummary summary;
+
+  /// `1` (one markdown body per lesson) or `2` (2 pages per lesson).
+  final int lessonFormat;
 
   /// Ordered by `index` 1..n.
   final List<Lesson> lessons;
@@ -157,6 +162,7 @@ class Lesson {
     this.imageIds = const [],
     this.readAloudText,
     this.sourceIds = const [],
+    this.pages = const [],
   });
 
   factory Lesson.fromJson(Map<String, dynamic> json) => _$LessonFromJson(json);
@@ -166,7 +172,8 @@ class Lesson {
   final int index;
   final String heading;
 
-  /// Markdown subset (2.2), parsed by domain/markdown_lite.
+  /// Markdown subset (2.2), parsed by domain/markdown_lite. In a v2 lesson
+  /// the server builds it from [pages]; the reader then shows the pages.
   final String body;
   final int readingMinutes;
 
@@ -174,7 +181,154 @@ class Lesson {
   final List<String> imageIds;
   final String? readAloudText;
   final List<String> sourceIds;
+
+  /// v2 (docs/LESSON_FORMAT.md 2.2): exactly 2 pages. `[]` in a v1 lesson,
+  /// which the reader shows as one page from [body].
+  @JsonKey(fromJson: LessonPage.listFromJson)
+  final List<LessonPage> pages;
+
+  bool get paged => pages.isNotEmpty;
 }
+
+/// One page of a v2 lesson: 1 or 2 plain-text paragraphs and at most one
+/// block (LESSON_FORMAT_RULES 2, 4).
+@immutable
+class LessonPage {
+  const LessonPage({
+    required this.n,
+    this.role,
+    required this.body,
+    this.blocks = const [],
+    this.names = const [],
+    this.image,
+    this.sourceIds = const [],
+  });
+
+  factory LessonPage.fromJson(Map<String, dynamic> json) {
+    // The wire sends `image_id` (LESSON_FORMAT 3); the import file and the
+    // rules draft send an `image` object (id or image_id, scene_brief).
+    final img = json['image'];
+    final wireId = json['image_id'];
+    return LessonPage(
+      n: (json['n'] as num?)?.toInt() ?? 1,
+      role: json['role'] as String?,
+      body: json['body'] as String? ?? '',
+      blocks: [
+        for (final b in (json['blocks'] as List? ?? const <Object?>[]))
+          if (b is Map<String, dynamic>) LessonBlock.fromJson(b),
+      ],
+      names: [
+        for (final b in (json['names'] as List? ?? const <Object?>[]))
+          if (b is Map<String, dynamic>) NameChip.fromJson(b),
+      ],
+      image: img is Map<String, dynamic>
+          ? PageImage.fromJson(img)
+          : (wireId is String ? PageImage(id: wireId) : null),
+      sourceIds: _strings(json['source_ids']),
+    );
+  }
+
+  static List<LessonPage> listFromJson(Object? json) {
+    final pages = [
+      for (final p in (json as List? ?? const <Object?>[]))
+        if (p is Map<String, dynamic>) LessonPage.fromJson(p),
+    ]..sort((a, b) => a.n.compareTo(b.n));
+    return pages;
+  }
+
+  /// 1 or 2.
+  final int n;
+
+  /// `before_and_cause`, `event_and_result`, `situation_and_drive`,
+  /// `deeds_and_result`. Not shown.
+  final String? role;
+
+  /// Plain text, paragraphs split by a blank line.
+  final String body;
+  final List<LessonBlock> blocks;
+  final List<NameChip> names;
+
+  /// Null = no image planned. An image whose file is not made yet has no
+  /// [PageImage.id] (or an id the title does not serve): the page shows no
+  /// gap.
+  final PageImage? image;
+  final List<String> sourceIds;
+
+  List<String> get paragraphs => [
+    for (final p in body.split(RegExp(r'\n\s*\n')))
+      if (p.trim().isNotEmpty) p.trim(),
+  ];
+}
+
+/// `key` ("Key point") or `context` ("Behind the story"). Other types are
+/// ignored by the reader, so the server can add one without an app release.
+@immutable
+class LessonBlock {
+  const LessonBlock({
+    required this.type,
+    required this.text,
+    this.sourceIds = const [],
+  });
+
+  factory LessonBlock.fromJson(Map<String, dynamic> json) => LessonBlock(
+    type: json['type'] as String? ?? '',
+    text: json['text'] as String? ?? '',
+    sourceIds: _strings(json['source_ids']),
+  );
+
+  final String type;
+  final String text;
+  final List<String> sourceIds;
+
+  bool get isKey => type == 'key';
+  bool get isContext => type == 'context';
+
+  /// The fixed app label (blocks carry no title, LESSON_FORMAT 2.2).
+  String? get label => switch (type) {
+    'key' => 'Key point',
+    'context' => 'Behind the story',
+    _ => null,
+  };
+}
+
+@immutable
+class NameChip {
+  const NameChip({
+    required this.name,
+    required this.tag,
+    this.sourceIds = const [],
+  });
+
+  factory NameChip.fromJson(Map<String, dynamic> json) => NameChip(
+    name: json['name'] as String? ?? '',
+    tag: json['tag'] as String? ?? '',
+    sourceIds: _strings(json['source_ids']),
+  );
+
+  final String name;
+  final String tag;
+  final List<String> sourceIds;
+}
+
+/// A page image (LESSON_FORMAT_RULES 11): the image id once the puppet file
+/// exists, and the scene brief it was drawn from.
+@immutable
+class PageImage {
+  const PageImage({this.id, this.sceneBrief});
+
+  factory PageImage.fromJson(Map<String, dynamic> json) => PageImage(
+    id: (json['id'] ?? json['image_id']) as String?,
+    sceneBrief: json['scene_brief'] as String?,
+  );
+
+  final String? id;
+  final String? sceneBrief;
+}
+
+List<String> _strings(Object? json) => [
+  for (final s in (json as List? ?? const <Object?>[]))
+    if (s is String) s,
+];
 
 /// An image and its licence fields (2.3).
 @immutable
@@ -238,10 +392,22 @@ class QuizQuestion {
     required this.difficulty,
     required this.status,
     this.reviewNote,
+    this.quizSet,
+    this.page,
+    this.quote,
   });
 
   factory QuizQuestion.fromJson(Map<String, dynamic> json) =>
       _$QuizQuestionFromJson(json);
+
+  /// v2 (LESSON_FORMAT 2.3): `mini` | `final`; null in a v1 title.
+  final String? quizSet;
+
+  /// The page of [lessonId] that proves the answer (v2).
+  final int? page;
+
+  /// Words from that page that prove the answer (v2).
+  final String? quote;
 
   final String id;
   final String titleId;

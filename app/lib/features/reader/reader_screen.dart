@@ -1,6 +1,9 @@
-// Lesson reader (DESIGN_SPEC 9.3.1, 9.3.2, 7.22, 7.21; FLOW 6). The topic
+// Lesson reader (DESIGN_SPEC 9.3.1, 9.3.2, 7.22, 7.21; FLOW 5). The topic
 // bar comes from TopicShell. Previous/next swap the page in place so Back
-// returns to where the topic was opened from.
+// returns to where the topic was opened from (usually the journey map).
+// A v2 lesson is 2 pages side by side (swipe or the page buttons) and counts
+// as read when page 2 is reached; a v1 lesson is one page from its body and
+// counts as read on Next, as before.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -14,8 +17,11 @@ import '../../data/db/app_database.dart';
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
 import '../../domain/markdown_lite.dart';
+import '../journey/journey.dart' show finalQuizKey;
 import '../shared/title_visuals.dart';
+import 'finish_overlay.dart';
 import 'lesson_body.dart';
+import 'lesson_page.dart';
 import 'read_aloud.dart';
 
 class ReaderScreen extends ConsumerStatefulWidget {
@@ -67,8 +73,10 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
 
   Future<void> _next(TitleDetail d, Lesson lesson) async {
     await _tts.stop();
-    final repo = ref.read(userStateRepositoryProvider);
-    await repo.completeLesson(lesson);
+    // A paged lesson is marked read when page 2 is reached, not here.
+    if (!lesson.paged) {
+      await ref.read(userStateRepositoryProvider).completeLesson(lesson);
+    }
     if (!mounted) return;
     final i = d.lessons.indexWhere((l) => l.id == lesson.id);
     if (i >= 0 && i < d.lessons.length - 1) {
@@ -99,19 +107,29 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
       );
       return;
     }
-    final offerQuiz = d.summary.quizCount >= 6; // CONTRACTS 7.1
     final n = d.lessons.length;
-    final quiz = await showCelebration(
+    final choice = await showFinish(
       context: context,
       title: 'Topic finished',
       body:
-          'You read all $n ${n == 1 ? 'lesson' : 'lessons'} of ${d.summary.name}.'
-          '${offerQuiz ? ' Ready for a quick quiz?' : ''}',
+          'You read all $n ${n == 1 ? 'lesson' : 'lessons'} of ${d.summary.name}.',
       tint: hexColor(d.summary.tint),
-      offerQuiz: offerQuiz,
     );
-    if (quiz == true && mounted) {
-      context.pushReplacement(AppRoute.quiz.location({'titleId': d.id}));
+    if (!mounted) return;
+    switch (choice) {
+      case FinishChoice.finalTest:
+        context.pushReplacement(
+          AppRoute.journeyQuiz.location({
+            'titleId': d.id,
+            'quiz': finalQuizKey,
+          }),
+        );
+      case FinishChoice.readAgain:
+        _goTo(d.lessons.first);
+      case FinishChoice.journey:
+        context.pushReplacement(AppRoute.journey.location({'titleId': d.id}));
+      case null:
+        break;
     }
   }
 
@@ -159,7 +177,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
   }
 }
 
-class _ReaderBody extends ConsumerWidget {
+class _ReaderBody extends ConsumerStatefulWidget {
   const _ReaderBody({
     required this.detail,
     required this.lesson,
@@ -170,10 +188,61 @@ class _ReaderBody extends ConsumerWidget {
   final TitleDetail detail;
   final Lesson lesson;
   final VoidCallback? onPrevious;
-  final VoidCallback onNext;
+  final Future<void> Function() onNext;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<_ReaderBody> createState() => _ReaderBodyState();
+}
+
+class _ReaderBodyState extends ConsumerState<_ReaderBody> {
+  final _pages = PageController();
+  int _page = 0;
+  Future<void>? _marked;
+
+  TitleDetail get detail => widget.detail;
+  Lesson get lesson => widget.lesson;
+
+  @override
+  void dispose() {
+    _pages.dispose();
+    super.dispose();
+  }
+
+  void _onPage(int i) {
+    setState(() => _page = i);
+    // Reaching the last page marks the lesson read (LESSON_FORMAT 5.3).
+    if (i == lesson.pages.length - 1) {
+      _marked ??= ref.read(userStateRepositoryProvider).completeLesson(lesson);
+    }
+  }
+
+  Future<void> _showPage(int i) async {
+    if (MxMotion.reduced(context)) {
+      _pages.jumpToPage(i);
+    } else {
+      await _pages.animateToPage(
+        i,
+        duration: const Duration(milliseconds: 250),
+        curve: MxMotion.standard,
+      );
+    }
+    // jumpToPage and a cut-short animation may skip onPageChanged.
+    if (mounted && _page != i) _onPage(i);
+  }
+
+  Future<void> _next() async {
+    final isLast = lesson.index >= detail.lessons.last.index;
+    // Finish on page 1 of the last lesson: show page 2 first, so the lesson
+    // is read before the finish check.
+    if (lesson.paged && isLast && _page < lesson.pages.length - 1) {
+      await _showPage(lesson.pages.length - 1);
+    }
+    await _marked;
+    await widget.onNext();
+  }
+
+  @override
+  Widget build(BuildContext context) {
     final c = context.mx;
     final t = detail.summary;
     final tint = hexColor(t.tint);
@@ -183,8 +252,10 @@ class _ReaderBody extends ConsumerWidget {
     final settings = ref.watch(settingsMapProvider).value ?? const {};
     final speed = double.tryParse(settings['voice_speed'] ?? '') ?? 1.0;
     final playing = ref.watch(readAloudProvider) == lesson.id;
-    final spoken =
-        lesson.readAloudText ?? plainText(parseMarkdownLite(lesson.body));
+    final spoken = lesson.paged
+        ? pagedSpeech(lesson)
+        : '${lesson.heading}.\n'
+              '${lesson.readAloudText ?? plainText(parseMarkdownLite(lesson.body))}';
     // Speaking is slower than reading: about 150 words a minute at 1x.
     final words = spoken.split(RegExp(r'\s+')).where((w) => w.isNotEmpty);
     final minutes = (words.length / (150 * speed)).ceil().clamp(1, 999);
@@ -220,38 +291,70 @@ class _ReaderBody extends ConsumerWidget {
             },
           ),
         ),
-        Expanded(
-          child: SingleChildScrollView(
-            key: PageStorageKey(lesson.id),
-            padding: const EdgeInsets.symmetric(horizontal: 20),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
+        if (lesson.paged) ...[
+          Expanded(
+            child: PageView(
+              controller: _pages,
+              onPageChanged: _onPage,
               children: [
-                if (hero != null)
-                  LessonImage(detail: detail, image: hero, height: 210)
-                else
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(MxRadius.card),
-                    child: SizedBox(
-                      height: 210,
-                      child: TitleArt(data: titleArt(t, detail.image)),
+                for (var i = 0; i < lesson.pages.length; i++)
+                  SingleChildScrollView(
+                    key: PageStorageKey('${lesson.id}.p$i'),
+                    padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
+                    child: LessonPageContent(
+                      detail: detail,
+                      lesson: lesson,
+                      page: lesson.pages[i],
+                      showSources: i == lesson.pages.length - 1,
                     ),
                   ),
-                const SizedBox(height: 14),
-                Semantics(
-                  header: true,
-                  child: Text(
-                    lesson.heading,
-                    style: MxText.lessonTitle.copyWith(color: c.text),
-                  ),
-                ),
-                const SizedBox(height: 14),
-                LessonBody(detail: detail, lesson: lesson),
-                const SizedBox(height: 16),
               ],
             ),
           ),
-        ),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 8),
+            child: PageIndicator(
+              page: _page,
+              count: lesson.pages.length,
+              onPrevious: _page > 0 ? () => _showPage(_page - 1) : null,
+              onNext: _page < lesson.pages.length - 1
+                  ? () => _showPage(_page + 1)
+                  : null,
+            ),
+          ),
+        ] else
+          Expanded(
+            child: SingleChildScrollView(
+              key: PageStorageKey(lesson.id),
+              padding: const EdgeInsets.symmetric(horizontal: 20),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  if (hero != null)
+                    LessonImage(detail: detail, image: hero, height: 210)
+                  else
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(MxRadius.card),
+                      child: SizedBox(
+                        height: 210,
+                        child: TitleArt(data: titleArt(t, detail.image)),
+                      ),
+                    ),
+                  const SizedBox(height: 14),
+                  Semantics(
+                    header: true,
+                    child: Text(
+                      lesson.heading,
+                      style: MxText.lessonTitle.copyWith(color: c.text),
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                  LessonBody(detail: detail, lesson: lesson),
+                  const SizedBox(height: 16),
+                ],
+              ),
+            ),
+          ),
         ReadAloudBar(
           playing: playing,
           meta: 'About $minutes min · $speedLabel speed',
@@ -260,12 +363,12 @@ class _ReaderBody extends ConsumerWidget {
               .read(readAloudProvider.notifier)
               .toggle(
                 lessonId: lesson.id,
-                text: '${lesson.heading}.\n$spoken',
+                text: spoken,
                 speed: speed,
                 voiceName: settings['voice_name'],
               ),
-          onPrevious: onPrevious,
-          onNext: onNext,
+          onPrevious: widget.onPrevious,
+          onNext: _next,
         ),
       ],
     );

@@ -41,10 +41,9 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
     syncState,
   )..where((t) => t.key.equals(key))).getSingleOrNull())?.value;
 
-  Stream<String?> watchStateValue(String key) =>
-      (select(syncState)..where((t) => t.key.equals(key)))
-          .watchSingleOrNull()
-          .map((r) => r?.value);
+  Stream<String?> watchStateValue(String key) => (select(
+    syncState,
+  )..where((t) => t.key.equals(key))).watchSingleOrNull().map((r) => r?.value);
 
   Future<void> setStateValue(String key, String? value) => value == null
       ? (delete(syncState)..where((t) => t.key.equals(key))).go()
@@ -95,14 +94,10 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
     )..where((t) => t.dirty & t.key.isIn(SettingKeys.synced))).get()) {
       out.add(_settingRecord(r));
     }
-    for (final r in await (select(
-      interests,
-    )..where((t) => t.dirty)).get()) {
+    for (final r in await (select(interests)..where((t) => t.dirty)).get()) {
       out.add(interestRecord(r));
     }
-    for (final r in await (select(
-      studyList,
-    )..where((t) => t.dirty)).get()) {
+    for (final r in await (select(studyList)..where((t) => t.dirty)).get()) {
       out.add(studyRecord(r));
     }
     for (final r in await (select(ratings)..where((t) => t.dirty)).get()) {
@@ -113,14 +108,10 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
     )..where((t) => t.dirty)).get()) {
       out.add(progressRecord(r));
     }
-    for (final r in await (select(
-      quizResults,
-    )..where((t) => t.dirty)).get()) {
+    for (final r in await (select(quizResults)..where((t) => t.dirty)).get()) {
       out.add(quizRecord(r));
     }
-    for (final r in await (select(
-      feedState,
-    )..where((t) => t.dirty)).get()) {
+    for (final r in await (select(feedState)..where((t) => t.dirty)).get()) {
       out.add(feedRecord(r));
     }
     return out;
@@ -417,8 +408,9 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
       case SyncKind.rating:
         await (delete(ratings)..where((t) => t.titleId.equals(id))).go();
       case SyncKind.progress:
-        await (delete(lessonProgress)..where((t) => t.lessonId.equals(id)))
-            .go();
+        await (delete(
+          lessonProgress,
+        )..where((t) => t.lessonId.equals(id))).go();
       case SyncKind.quizResult:
         await (delete(quizResults)..where((t) => t.syncId.equals(id))).go();
       case SyncKind.feedItem:

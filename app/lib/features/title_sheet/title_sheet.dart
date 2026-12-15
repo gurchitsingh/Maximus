@@ -8,6 +8,7 @@ import '../../core/theme/typography.dart';
 import '../../core/util/colors.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/providers.dart';
+import '../journey/journey_screen.dart';
 import '../shared/title_visuals.dart';
 
 /// Banner (h200 art) for the sheet page; the drag handle sits on top.
@@ -57,7 +58,9 @@ class TitleSheet extends ConsumerWidget {
     final repo = ref.read(userStateRepositoryProvider);
     final tint = hexColor(t.tint);
     // Owner rule (S6 follow-up): Start until a lesson is marked read, then
-    // Continue; Read again once every lesson is read.
+    // Continue; Read again once every lesson is read. Start and Continue
+    // open the journey map, the home of a title (FLOW 4); Read again opens
+    // lesson 1 and the map sits under it.
     final progress = ref.watch(titleProgressProvider(titleId));
     final finished = progress.finished;
     final startLabel = finished
@@ -113,14 +116,25 @@ class TitleSheet extends ConsumerWidget {
           tint: tint,
           onPressed: t.lessonCount == 0
               ? null
-              : () => openReader(
+              : finished
+              ? () => openReader(
                   context,
                   ref,
                   titleId,
                   closeSheetFirst: true,
-                  fromStart: finished,
-                ),
+                  fromStart: true,
+                )
+              : () => openJourney(context, titleId, closeSheetFirst: true),
         ),
+        if (finished && t.lessonCount > 0) ...[
+          const SizedBox(height: 12),
+          SecondaryButton(
+            label: 'Your journey',
+            icon: MxIcons.arrowRight,
+            onPressed: () =>
+                openJourney(context, titleId, closeSheetFirst: true),
+          ),
+        ],
         const SizedBox(height: 12),
         AccentOutlineButton(
           label: added ? 'Added to study list' : 'Add to study list',

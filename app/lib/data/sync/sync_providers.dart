@@ -29,9 +29,7 @@ final syncApiProvider = Provider<SyncApi>(
 /// its other triggers.
 final connectivityProvider = Provider<Stream<bool>>(
   (_) => Connectivity().onConnectivityChanged
-      .map(
-        (r) => r.isNotEmpty && r.any((c) => c != ConnectivityResult.none),
-      )
+      .map((r) => r.isNotEmpty && r.any((c) => c != ConnectivityResult.none))
       .handleError((Object _) {}),
 );
 

@@ -56,6 +56,9 @@ Lesson _$LessonFromJson(Map<String, dynamic> json) => Lesson(
           ?.map((e) => e as String)
           .toList() ??
       const [],
+  pages: json['pages'] == null
+      ? const []
+      : LessonPage.listFromJson(json['pages']),
 );
 
 ContentImage _$ContentImageFromJson(Map<String, dynamic> json) => ContentImage(
@@ -88,6 +91,9 @@ QuizQuestion _$QuizQuestionFromJson(Map<String, dynamic> json) => QuizQuestion(
   difficulty: json['difficulty'] as String,
   status: json['status'] as String,
   reviewNote: json['review_note'] as String?,
+  quizSet: json['quiz_set'] as String?,
+  page: (json['page'] as num?)?.toInt(),
+  quote: json['quote'] as String?,
 );
 
 FeedFact _$FeedFactFromJson(Map<String, dynamic> json) => FeedFact(

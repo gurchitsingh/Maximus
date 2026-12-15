@@ -76,13 +76,12 @@ class QuizRepository {
   Future<QuizResultRow?> result(String titleId, int? id) async {
     if (id != null) {
       final row =
-          await (db.select(db.quizResults)
-                ..where(
-                  (t) =>
-                      t.id.equals(id) &
-                      t.titleId.equals(titleId) &
-                      t.deleted.not(),
-                ))
+          await (db.select(db.quizResults)..where(
+                (t) =>
+                    t.id.equals(id) &
+                    t.titleId.equals(titleId) &
+                    t.deleted.not(),
+              ))
               .getSingleOrNull();
       if (row != null) return row;
     }

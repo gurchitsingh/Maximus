@@ -128,14 +128,22 @@ Future<void> migrateV1ToV2(Migrator m, Schema2 s) async {
   await m.alterTable(
     TableMigration(
       s.interests,
-      newColumns: [s.interests.updatedAt, s.interests.deleted, s.interests.dirty],
+      newColumns: [
+        s.interests.updatedAt,
+        s.interests.deleted,
+        s.interests.dirty,
+      ],
       columnTransformer: {s.interests.updatedAt: ms('picked_at')},
     ),
   );
   await m.alterTable(
     TableMigration(
       s.studyList,
-      newColumns: [s.studyList.updatedAt, s.studyList.deleted, s.studyList.dirty],
+      newColumns: [
+        s.studyList.updatedAt,
+        s.studyList.deleted,
+        s.studyList.dirty,
+      ],
       columnTransformer: {s.studyList.updatedAt: ms('added_at')},
     ),
   );

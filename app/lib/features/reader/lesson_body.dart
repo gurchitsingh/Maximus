@@ -125,7 +125,7 @@ class LessonBody extends StatelessWidget {
         for (final s in textSources)
           Padding(
             padding: const EdgeInsets.only(top: 10),
-            child: _Attribution(source: s),
+            child: SourceAttribution(source: s),
           ),
       ],
     );
@@ -133,8 +133,8 @@ class LessonBody extends StatelessWidget {
 }
 
 /// "Text adapted from {source}, CC BY-SA 4.0. Shortened." with the link.
-class _Attribution extends StatelessWidget {
-  const _Attribution({required this.source});
+class SourceAttribution extends StatelessWidget {
+  const SourceAttribution({super.key, required this.source});
   final Source source;
 
   @override

@@ -51,14 +51,17 @@ void main() {
       final records = {
         for (final r in await db.syncDao.dirtyRecords()) '${r.kind}/${r.id}': r,
       };
-      expect(records.keys, unorderedEquals([
-        'study_item/roman-history',
-        'rating/roman-history',
-        'progress/roman-history.l01',
-        'interest/topic_pick:roman-history',
-        'feed_item/roman-history.f001',
-        'setting/theme',
-      ]));
+      expect(
+        records.keys,
+        unorderedEquals([
+          'study_item/roman-history',
+          'rating/roman-history',
+          'progress/roman-history.l01',
+          'interest/topic_pick:roman-history',
+          'feed_item/roman-history.f001',
+          'setting/theme',
+        ]),
+      );
       expect(records['setting/theme']!.data, {'value': 'light'});
       expect(records['rating/roman-history']!.data!.keys, {
         'title_id',
@@ -111,9 +114,12 @@ void main() {
       expect(r.data!['question_ids'], ['roman-history.q001']);
     });
 
-    test('seeded defaults are clean, so a fresh phone pushes nothing', () async {
-      expect(await db.syncDao.dirtyCount(), 0);
-    });
+    test(
+      'seeded defaults are clean, so a fresh phone pushes nothing',
+      () async {
+        expect(await db.syncDao.dirtyCount(), 0);
+      },
+    );
   });
 
   group('local writes', () {
@@ -185,20 +191,23 @@ void main() {
       expect((await rating('cold-war'))!.deleted, isTrue);
     });
 
-    test('a pulled tombstone removes the row; unknown rows stay absent', () async {
-      await db.userStateDao.addToStudyList('roman-history');
-      final later = now.add(const Duration(seconds: 1));
-      for (final id in ['roman-history', 'never-here']) {
-        await db.syncDao.applyPulled(
-          SyncRecord.tombstone(
-            kind: SyncKind.studyItem,
-            id: id,
-            updatedAt: later,
-          ),
-        );
-      }
-      expect(await db.select(db.studyList).get(), isEmpty);
-    });
+    test(
+      'a pulled tombstone removes the row; unknown rows stay absent',
+      () async {
+        await db.userStateDao.addToStudyList('roman-history');
+        final later = now.add(const Duration(seconds: 1));
+        for (final id in ['roman-history', 'never-here']) {
+          await db.syncDao.applyPulled(
+            SyncRecord.tombstone(
+              kind: SyncKind.studyItem,
+              id: id,
+              updatedAt: later,
+            ),
+          );
+        }
+        expect(await db.select(db.studyList).get(), isEmpty);
+      },
+    );
 
     test('quiz results are append-only', () async {
       const id = '0b7c6a52-6d0e-4f43-9a51-2a8f0c1d2e3f';
@@ -222,11 +231,7 @@ void main() {
       expect(await db.syncDao.applyPulled(quiz(6, later)), isFalse);
       expect((await db.select(db.quizResults).getSingle()).score, 4);
       await db.syncDao.applyPulled(
-        SyncRecord.tombstone(
-          kind: SyncKind.quizResult,
-          id: id,
-          updatedAt: now,
-        ),
+        SyncRecord.tombstone(kind: SyncKind.quizResult, id: id, updatedAt: now),
       );
       expect(await db.select(db.quizResults).get(), isEmpty);
     });

@@ -50,7 +50,10 @@ void main() {
   ) async {
     usePixel8(tester);
     final h = await AppHarness.pump(tester, overrides: _voices);
-    await AppHarness.run(tester, () => h.db.userStateDao.setRating('chanakya', 1));
+    await AppHarness.run(
+      tester,
+      () => h.db.userStateDao.setRating('chanakya', 1),
+    );
     await _openSettings(tester);
     expect(find.text('Not synced yet'), findsOneWidget);
 

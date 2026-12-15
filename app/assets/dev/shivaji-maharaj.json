@@ -34,7 +34,8 @@
       "reading_minutes": 1,
       "image_ids": ["shivaji-maharaj.i01"],
       "read_aloud_text": null,
-      "source_ids": ["shivaji-maharaj.s01", "shivaji-maharaj.s02"]
+      "source_ids": ["shivaji-maharaj.s01", "shivaji-maharaj.s02"],
+      "pages": []
     }
   ],
   "images": [
@@ -166,5 +167,6 @@
       "license": null,
       "confidence": "low"
     }
-  ]
+  ],
+  "lesson_format": 1
 }

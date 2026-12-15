@@ -136,9 +136,8 @@ class FakeSyncServer {
         'reset': true,
       };
     }
-    final rows =
-        recordsOf(userId).values.where((r) => r.seq > since).toList()
-          ..sort((a, b) => a.seq.compareTo(b.seq));
+    final rows = recordsOf(userId).values.where((r) => r.seq > since).toList()
+      ..sort((a, b) => a.seq.compareTo(b.seq));
     final page = rows.take(limit).toList();
     return {
       'records': [for (final r in page) r.toJson()],
