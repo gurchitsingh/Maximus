@@ -29,3 +29,4 @@ Resume from the first title below that is not `done`.
 | 4 | vikings | done | Review docs/review/vikings.md risky claims (Polotsk and Turov in Belarus is general knowledge). |
 | 5 | mongol-empire | done | Review docs/review/mongol-empire.md risky claims. Draft quiz #72 explanation edited by hand (1300s to early 14th century). |
 | 6 | renaissance | done | Review docs/review/renaissance.md risky claims (Pazzi plot, Black Death theories, 1516 image date). |
+| 7 | ottoman-empire | done | Review docs/review/ottoman-empire.md risky claims, esp. the Armenian genocide wording (L11) and Ankara date (s11 28 July vs owner research 20 July). |
