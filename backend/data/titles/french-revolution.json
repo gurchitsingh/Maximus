@@ -35,110 +35,359 @@
       "id": "french-revolution.l01",
       "title_id": "french-revolution",
       "index": 1,
-      "heading": "The revolution in brief",
-      "body": "The French Revolution was a period resulting in the political and societal changes in France that began with the Estates General of 1789 and ended with the Coup of 18 Brumaire on 9 November 1799. Many of the revolution's ideas are considered fundamental principles of liberal democracy, and its values remain central to modern French political discourse. It was caused by a combination of social, political, and economic factors which the existing regime proved unable to manage.\n\nFinancial crisis and widespread social distress led to the convocation of the Estates General in May 1789, its first meeting since February 1614. The representatives of the Third Estate broke away and re-constituted themselves as a National Assembly in June. The Storming of the Bastille in Paris on 14 July led to a series of radical measures by the Assembly, including the abolition of feudalism, state control over the Catholic Church in France, and issuing the Declaration of the Rights of Man and of the Citizen.\n\nThe next three years were dominated by a struggle for political control. King Louis XVI's attempted flight to Varennes in June 1791 further discredited the French monarchy, and military defeats after the outbreak of the French Revolutionary Wars in April 1792 led to the insurrection of 10 August 1792. As a result, the monarchy was replaced by the French First Republic in September, followed by the execution of Louis XVI himself in January 1793.\n\nAfter another revolt in June 1793, the constitution was suspended, and political power passed from the National Convention to the Committee of Public Safety, dominated by radical Jacobins led by Maximilien Robespierre. About 16,000 people were sentenced by the Revolutionary Tribunal and executed in the Reign of Terror, which ended in July 1794 with the Thermidorian Reaction. Weakened by external threats and internal opposition, the Committee of Public Safety was replaced in November 1795 by the Directory. Its instability ended in 1799 with the coup of 18 Brumaire and the establishment of the Consulate, with Napoleon Bonaparte as First Consul.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "french-revolution.i01"
-      ],
+      "heading": "Why France cracked",
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s01"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "For centuries, French society was divided into three estates, or orders. The first estate was the clergy. The second was the nobility. The third estate was the commoners. It included merchants, lawyers, peasants, landless labourers and servants.\n\nThe first two estates together made up 2 percent of the population. The third estate made up the other 98 percent. The third estate paid all of the many types of taxes. An old French maxim said that the nobles fight, the clergy pray, and the people pay.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Historians disagree about which cause mattered most. Marxist historians such as Lefebvre and Soboul stress social tension. François Furet stresses the Enlightenment, and Simon Schama stresses the financial crisis.",
+              "source_ids": [
+                "french-revolution.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The financial crisis of the crown played a large part. The court was deeply in debt, and a poor financial system made things worse. Louis XVI could find no more willing lenders. He asked the nobility for help through an Assembly of Notables, but the nobles refused.\n\nHarvests also swung more widely from the late 1760s. Farming made up around 75 percent of domestic production. Harvest failures also hurt big cities, where many jobs depended on migrant workers. In the end, the king was forced to rely on the Estates-General. Historians still weigh how much each factor mattered.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The debt of the crown forced Louis XVI to call the Estates-General, which gave the discontented Third Estate a voice.",
+              "source_ids": [
+                "french-revolution.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s02"
+          ]
+        }
       ]
     },
     {
       "id": "french-revolution.l02",
       "title_id": "french-revolution",
       "index": 2,
-      "heading": "Why France exploded",
-      "body": "There is significant disagreement among historians of the French Revolution as to its causes. Usually, they acknowledge the presence of several interlinked factors, but vary in the weight they attribute to each one. These factors include cultural changes, normally associated with the Enlightenment; social change and financial and economic difficulties; and the political actions of the involved parties. For centuries, French society was divided into three estates or orders.\n\nThe first estate, the highest class, consisted of the clergy.\n\nThe second estate consisted of the nobility.\n\nThe third estate consisted of the commoners. It included businessmen, merchants, court officials, lawyers, peasants, landless labourers and servants.\n\n![](french-revolution.i02)\n\nThe first two estates together consisted of 2% of the population, whereas the third estate was the remaining 98%. All of the many types of taxes were paid by the third estate. The society was based on the old French maxim \"The nobles fight; the clergy pray, and the people pay\".\n\nBeyond these relatively established facts about the social conditions surrounding the French Revolution, there is significant dissent among historians. Marxist historians, such as Lefebvre and Soboul, see the social tensions described here as the main cause of the revolution, as the Estates-General allowed them to manifest into tangible political action; the bourgeoisie and the lower classes were grouped into the third estate, allowing them to jointly oppose the establishment. Others see these social issues as important, but less so than the Enlightenment or the financial crisis; François Furet is a prominent proponent of the former, Simon Schama of the latter.\n\n## A bankrupt crown\n\nThe financial crisis of the French crown played a role in creating the social background to the Revolution, generating widespread anger at the court, and (arguably most importantly) forcing Louis XVI to call the Estates-General. The court was deeply in debt, which, in conjunction with a poor financial system, created a crisis.\n\nIn order to service the debt, given that the Crown could find no more willing lenders, Louis attempted to call upon the nobility via an Assembly of Notables. However, the nobility refused to help—their power and influence had been steadily reduced since the reign of Louis XIV—and hence Louis was forced to rely upon the Estates-General. This meant that the discontented Third Estate (damaged by poor policy and low standards of living) were given the opportunity to air their grievances, and when they did not receive the desired response, the Revolution proper began; they denied the authority of the King and set up their own government.\n\n## Harvest failures\n\nA majority of French citizens relied on agriculture to survive and increase wealth. Twenty out of twenty-six million citizens relied on agriculture in some way to support their jobs. In the peasant class there were two groups, those that owned land and those that bought land for cultivation.Agriculture accounted for around 75% of all domestic production, dominating the French economy. With outdated production methods, farming remained labour-intensive and increasingly susceptible to crop diseases. The increasing fluctuation of harvest production in the late 1760s had further plunged villages into uncertainty. The lack of diversification of jobs and distinction between agricultural and industrial workers foreshadowed the catastrophic impact that harvest failures would equally have in big cities, with even jobs like construction being largely dependent on migrant workers who brought their earnings back to small villages.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "french-revolution.i01",
-        "french-revolution.i02"
-      ],
+      "heading": "The Estates General deadlocks",
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s02"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Louis XVI summoned the Estates General in 1789. It opened on 5 May at Versailles. It was the first such meeting since 1614. The king hoped it would resolve a catastrophic fiscal crisis.\n\nEarlier attempts at reform had failed. They included a universal land tax. The Assembly of Notables and the Parlements blocked them. These bodies claimed that only the Estates General had the authority to approve new taxes. When it opened, the deputies were disappointed. They felt the Crown was treating them like their predecessors of 1614, ignoring the mandate their electors had given them. The finance minister Necker tried to stay neutral, but this later backfired.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The assembly became deadlocked over how to vote. The First and Second Estates wanted to vote by estate, which would protect their tax exemptions and their power. The Third Estate wanted to vote by head, which would reflect its larger numbers. The dispute paralysed the body for six weeks.\n\nThe Third Estate began to call itself the Commons. It claimed to represent the French nation as a whole. Then it broke away and declared itself the National Assembly. The new body also confirmed that only it could consent to taxation.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "On 17 June 1789, the deputies of the Third Estate voted 491 to 89 to adopt the title National Assembly.",
+              "source_ids": [
+                "french-revolution.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Crowded rows of deputies in plain black coats stand in a huge hall while richly dressed nobles sit apart",
+            "characters": [],
+            "setting": "Versailles, June 1789",
+            "image_id": null
+          },
+          "source_ids": [
+            "french-revolution.s03"
+          ]
+        }
       ]
     },
     {
       "id": "french-revolution.l03",
       "title_id": "french-revolution",
       "index": 3,
-      "heading": "The Estates General",
-      "body": "The Estates General of 1789 was a general assembly representing the French estates of the realm: the clergy (First Estate), the nobility (Second Estate), and the commoners (Third Estate). Summoned by King Louis XVI, it opened on 5 May 1789 at Versailles, marking the first such meeting since 1614. The assembly was a desperate attempt to resolve a catastrophic fiscal crisis. Previous attempts at structural reform, including a universal land tax, had been blocked by the Assembly of Notables and the Parlements. These bodies claimed that only the Estates General possessed the authority to approve new taxes. The Estates General ultimately failed due to a fundamental deadlock over voting procedures. The First and Second Estates sought to vote by estate to preserve their tax exemptions and political dominance. Conversely, the Third Estate demanded voting by head to reflect their numerical majority. This procedural dispute paralyzed the body for six weeks, preventing any progress on the financial crisis. The failure became definitive when the Third Estate broke away to declare itself the National Assembly on 17 June 1789.\n\n## From Estates General to National Assembly\n\nThe deputies expressed disappointment, feeling that the Crown was treating them just like their predecessors of 1614, ignoring the very nature of the mandate they had received from their electors. Necker found himself in a difficult position; his attempt to maintain a neutral stance ultimately backfired. By failing to take a firm side, he alienated the nobility and clergy while simultaneously frustrating the Third Estate, which had previously viewed him as their primary advocate. Consequently, his motives became a subject of suspicion for all parties involved.\n\nParalysed with no guidelines or a work plan, the First and Second Estates proceeded to the Chambre du Clergé and the Chambre de la Noblesse respectively whilst the Third Estate, due to its size, remained where it was. This physical separation mirrored a political divide; on 6 May, the Second Estate voted 188 to 46 to refuse to join the Third Estate for a common verification of credentials. Influenced by delegates from Dauphiné and Brittany, the Third Estate refused to organize as a separate order. Instead, they began to call themselves the Commons (les communes), asserting that they represented the French nation as a whole. The stalemate continued until 12 June, when the Third Estate formally invited the upper orders to join them. Following a motion by the Abbé Sieyès on 17 June, the deputies voted 491 to 89 to adopt the title National Assembly.\n\nThey also proclaimed that the interpretation and presentation of the general will would be its responsibility. They confirmed that the power to consent to taxation would also belong to it, thereby provisionally approving existing taxes. They then invited the other orders to join them but made it clear that they intended to conduct the nation's affairs with or without them.\n\nLouis had no intention of approving them. The Dauphin had died on June 4, and the king had withdrawn to Marly, where the queen and royal princes instructed him.",
-      "reading_minutes": 3,
-      "image_ids": [],
+      "heading": "The Bastille falls",
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s03"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "On the morning of 13 July 1789, Paris was in a state of alarm. Supporters of the Third Estate, organised in a citizen militia, had stormed the Hôtel des Invalides. They wanted to gather the muskets held there. There were between 29,000 and 32,000 of them, but no powder or shot.\n\nThe commandant had moved 250 barrels of gunpowder to the Bastille the days before. The Bastille was a medieval fortress, armoury and prison in the centre of Paris. It held only seven prisoners.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The Bastille was already scheduled for demolition, because it cost so much to maintain. Revolutionaries still saw it as a symbol of the monarchy's abuse of power.",
+              "source_ids": [
+                "french-revolution.s04"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Bastille",
+              "tag": "Medieval fortress and prison in Paris",
+              "source_ids": [
+                "french-revolution.s04"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s04"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "On 14 July, insurgents attacked the Bastille. After four hours of fighting, they entered it. The governor, Bernard-René de Launay, and several members of the garrison were killed after they surrendered.\n\nThe Bastille had represented royal authority in the centre of Paris. Its fall was the flashpoint of the Revolution. The anniversary became a national holiday in France, called the Fête nationale française. English speakers call it Bastille Day. The fall of the Bastille led the Assembly to adopt radical measures, such as the abolition of feudalism.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "After four hours of fighting and 94 deaths, the insurgents entered the Bastille.",
+              "source_ids": [
+                "french-revolution.s04",
+                "french-revolution.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A crowd with muskets and pikes surges toward a stone fortress with towers while smoke drifts over the walls",
+            "characters": [],
+            "setting": "The Bastille, Paris, 14 July 1789",
+            "image_id": null
+          },
+          "source_ids": [
+            "french-revolution.s04",
+            "french-revolution.s01"
+          ]
+        }
       ]
     },
     {
       "id": "french-revolution.l04",
       "title_id": "french-revolution",
       "index": 4,
-      "heading": "The fall of the Bastille",
-      "body": "The Storming of the Bastille, also known as Fall of the Bastille, which occurred in Paris, France, on 14 July 1789, was an act of political violence by revolutionary insurgents who attempted to storm and seize control of the medieval armoury, fortress, and political prison known as the Bastille. After four hours of fighting and 94 deaths, the insurgents were able to enter the Bastille. The governor of the Bastille, Bernard-René Jourdan de Launay, and several members of the Garrison were killed after surrendering. At the time, the Bastille represented royal authority in the centre of Paris. The prison contained only seven inmates at the time of its storming and was already scheduled for demolition but was seen by the revolutionaries as a symbol of the monarchy's abuse of power. Its fall was the flashpoint of the French Revolution.\n\n![](french-revolution.i03)\n\nIn France, 14 July is a national holiday called Fête nationale française which commemorates both the anniversary of the storming of the Bastille and the Fête de la Fédération which occurred on its first anniversary in 1790. In English this holiday is commonly referred to as Bastille Day.\n\n## The attack on 14 July\n\nOn the morning of 13 July, Paris was in a state of alarm. The partisans of the Third Estate in France, now under the control of the Bourgeois Militia of Paris (soon to become Revolutionary France's National Guard), had earlier stormed the Hôtel des Invalides without meeting significant opposition. Their intention had been to gather the weapons held there (29,000 to 32,000 muskets, but without powder or shot). The commandant at the Invalides had in the previous few days taken the precaution of transferring 250 barrels of gunpowder to the Bastille for safer storage.\n\n![](french-revolution.i04)\n\nAt this point, the Bastille was nearly empty, housing only seven prisoners: four forgers arrested under warrants issued by the Grand Châtelet court; James F.X. Whyte, an Irish born \"lunatic\" suspected of spying and imprisoned at the request of his family; Auguste-Claude Tavernier, who had tried to assassinate Louis XV 30 years before; and one \"deviant\" aristocrat suspected of murder, the Comte de Solages, imprisoned by his father using a lettre de cachet. A previous prisoner the Marquis de Sade had been transferred out ten days earlier, after shouting to passers-by that the prisoners were being massacred. The high cost of maintaining a garrisoned medieval fortress, for what was seen as having a limited purpose, had led to a decision being made shortly before the disturbances began to replace it with an open public space. Amid the tensions of July 1789, the building remained as a symbol of royal tyranny.\n\nAn analysis in 2013 of the Bastille's dimensions showed that it did not tower over the neighbourhood as depicted in some paintings, but was a comparable height to other buildings in the neighbourhood. The regular garrison consisted of 82 invalides (veteran soldiers no longer suitable for service in the field). It had however been reinforced on 7 July by 32 grenadiers of the Swiss Salis-Samade Regiment from the regular troops on the Champ de Mars. The walls mounted 18 eight-pound guns and 12 smaller pieces.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "french-revolution.i01",
-        "french-revolution.i03",
-        "french-revolution.i04"
-      ],
+      "heading": "Declaring the rights of man",
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s04"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The ideas behind the Declaration came from the Enlightenment. They included individualism, the social contract of Jean-Jacques Rousseau and the separation of powers of Montesquieu. The American Declaration of Independence, written on 4 July 1776, had also been influenced by them.\n\nImproved education and literacy in the 18th century created larger audiences for newspapers and journals. Masonic lodges, coffee houses and reading clubs gave people places to debate ideas. Paris replaced Versailles as the cultural and intellectual centre, and the Court lost influence over opinion. Under Louis XIV, Versailles had been the centre of French culture, fashion and political power. These ideas were widely shared across European society, not just by a small elite.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Montesquieu",
+              "tag": "Philosopher of the separation of powers",
+              "source_ids": [
+                "french-revolution.s05"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Marquis de Lafayette drafted a text with help from the American diplomat Thomas Jefferson. It was presented to the legislative committee on 11 July 1789. Pragmatists such as the Assembly's president, Jean Joseph Mounier, rejected it. They feared it would raise expectations that could not be met.\n\nMost of the final draft came from Abbé Sieyès. The National Constituent Assembly set the Declaration of the Rights of Man and of the Citizen in 1789. It opened the 1946 constitution of the Fourth Republic and the 1958 constitution of the Fifth.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Declaration held that human rights are universal, valid at all times and in every place.",
+              "source_ids": [
+                "french-revolution.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A tall stone tablet with rounded top stands in front of a crowd of citizens in plain coats and caps",
+            "characters": [],
+            "setting": "Paris, 1789",
+            "image_id": null
+          },
+          "source_ids": [
+            "french-revolution.s05"
+          ]
+        }
       ]
     },
     {
       "id": "french-revolution.l05",
       "title_id": "french-revolution",
       "index": 5,
-      "heading": "The rights of man",
-      "body": "The Declaration of the Rights of Man and of the Citizen, set by France's National Constituent Assembly in 1789, is a human and civil rights document from the French Revolution; the French title can be translated in the modern era as \"Declaration of Human and Civil Rights\". Inspired by Enlightenment philosophers, the declaration was a core statement of the values of the French Revolution and had a significant impact on the development of popular conceptions of individual liberty and democracy in Europe and worldwide.\n\nThe declaration was initially drafted by Marquis de Lafayette with assistance from Thomas Jefferson, but the majority of the final draft came from Abbé Sieyès. Influenced by the doctrine of natural right, human rights are held to be universal: valid at all times and in every place. It became the basis for a nation of free individuals protected equally by the law. It is included at the beginning of the constitutions of both the French Fourth Republic (1946) and French Fifth Republic (1958) and is considered valid as constitutional law.\n\n![](french-revolution.i06)\n\n## Where the ideas came from\n\nThe concepts in the declaration come from the philosophical and political duties of the Enlightenment, such as individualism, the social contract as theorized by the Genevan philosopher Jean-Jacques Rousseau, and the separation of powers espoused by the Baron de Montesquieu. As can be seen in the texts, the French declaration was heavily influenced by the political philosophy of the Enlightenment and principles of human rights, as was the U.S. Declaration of Independence which preceded it (4 July 1776).\n\nThese principles were widely shared throughout European society, rather than confined to a small elite as in the past. This took different forms, such as 'English coffeehouse culture', and extended to areas colonised by Europeans, particularly British North America. Contacts between diverse groups in Edinburgh, Geneva, Boston, Amsterdam, Paris, London, or Vienna were much greater than often appreciated.\n\nTransnational elites who shared ideas and styles were not new; what changed was their extent and the numbers involved. Under Louis XIV, Versailles was the centre of French culture, fashion and political power. Improvements in education and literacy over the course of the 18th century meant larger audiences for newspapers and journals, with Masonic lodges, coffee houses and reading clubs providing areas where people could debate and discuss ideas. The emergence of this \"public sphere\" led to Paris replacing Versailles as the cultural and intellectual centre, leaving the Court isolated and less able to influence opinion.\n\nAssisted by Jefferson, then American diplomat to France, Lafayette prepared a draft which echoed some of the provisions of the U.S. declaration. However, there was no consensus on the role of the Crown, and until this question was settled it was impossible to create political institutions. When presented to the legislative committee on 11 July 1789, it was rejected by pragmatists such as Jean Joseph Mounier, President of the Assembly, who feared creating expectations that could not be satisfied.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "french-revolution.i05",
-        "french-revolution.i06"
-      ],
+      "heading": "Women march on Versailles",
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s05"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "On the morning of 5 October 1789, women in the marketplaces of Paris rioted over the high price of bread. The unrest soon joined with the activities of revolutionaries who wanted liberal reforms and a constitutional monarchy.\n\nThe crowd grew to thousands. Many spoke of bringing the king back to Paris. Fewer spoke warmly of Queen Marie Antoinette, and many called for her death. Encouraged by revolutionary agitators, they ransacked the city armoury for weapons and took cannons from the Hôtel de Ville. They marched on the Palace of Versailles. The journey took about six hours, in autumn rain. They recruited more and more followers on the way.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Hôtel de Ville",
+              "tag": "Paris city hall",
+              "source_ids": [
+                "french-revolution.s06"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "Market women with kitchen tools and cannon march through rain along a muddy road toward a grand palace",
+            "characters": [],
+            "setting": "Road from Paris to Versailles, October 1789",
+            "image_id": null
+          },
+          "source_ids": [
+            "french-revolution.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The crowd besieged the palace and pressed its demands on King Louis XVI. Hungry and tired, the marchers filled the hall of the Assembly. Some deputies welcomed them, including Maximilien Robespierre, who was then a fairly obscure figure.\n\nThe next day the crowd forced the king and his family to return with them to Paris. Over the following weeks most of the Assembly moved to the capital too. The event ended the king's independence. The famous orator Mirabeau declined a chance to speak.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The march on Versailles was a defining moment of the Revolution.",
+              "source_ids": [
+                "french-revolution.s06"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s06"
+          ]
+        }
       ]
     },
     {
       "id": "french-revolution.l06",
       "title_id": "french-revolution",
       "index": 6,
-      "heading": "The women's march",
-      "body": "The Women's March on Versailles, also known as the Black March, the October Days, or simply the March on Versailles, was one of the earliest and most significant events of the French Revolution. The march began among women in the marketplaces of Paris who, on the morning of 5 October 1789, were rioting over the high price of bread. The unrest quickly became intertwined with the activities of revolutionaries seeking liberal political reforms and a constitutional monarchy for France. The market women and their allies ultimately grew into a crowd of thousands. Encouraged by revolutionary agitators, they ransacked the city armory for weapons and marched on the Palace of Versailles. The crowd besieged the palace and, in a dramatic and violent confrontation, they successfully pressed their demands upon King Louis XVI. The very next day, the crowd forced the king and his family to return with them to Paris. Over the next few weeks, most of the French assembly also relocated to the capital.\n\n![](french-revolution.i08)\n\nThese events ended the king's independence and heralded a new balance of power that would ultimately displace the established, privileged orders of the French nobility in favor of the common people, collectively known as the Third Estate. By bringing together people representing the sources of the Revolution in their largest numbers yet, the march on Versailles proved to be a defining moment of the Revolution.\n\n![](french-revolution.i09)\n\n## Inside the palace\n\nThe crowd traveled the distance from Paris to Versailles in about six hours. Among their makeshift weaponry they dragged along several cannons taken from the Hôtel de Ville. Boisterous and energetic, they recruited (or impressed into service) more and more followers as they surged out of Paris in the autumn rain. In their poissard slang, they chattered about bringing the king back home. They spoke less affectionately of the queen, Marie Antoinette, and many called for her death.\n\n## Occupation of the assembly\n\nWhen the crowd reached Versailles, it was met by another group that had assembled from the surrounding area. Members of the assembly greeted the marchers and invited Maillard into their hall, where he fulminated about the Flanders Regiment and the people's need for bread. As he spoke, the restless Parisians came pouring into the Assembly and sank exhausted on the deputies' benches. Hungry, fatigued, and bedraggled from the rain, they seemed to confirm that the siege was a simple demand for food. The unprotected deputies had no choice but to receive the marchers, who shouted down most of the speakers and demanded to hear from the popular reformist deputy Mirabeau. The great orator declined this chance to speak but nonetheless mingled familiarly with the market women, even sitting for some time with one of them upon his knee. A few other deputies welcomed the marchers warmly, including Maximilien Robespierre who was at that time a relatively obscure political figure. Robespierre spoke strong words of support for the women and their plight; his intervention helped to soften the crowd's hostility towards the assembly.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "french-revolution.i07",
-        "french-revolution.i08",
-        "french-revolution.i09"
-      ],
+      "heading": "The king tries to flee",
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s06"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "By 1791 the Revolution was growing more intense. The threat to the royal family's safety was growing too. King Louis XVI hoped to regain his freedom. He planned to go to Montmédy, where royalist troops would protect him.\n\nThe royal family included Louis XVI, Marie Antoinette, their two children, Madame Élisabeth and loyal members of their retinue. They left Paris secretly during the night of 20 to 21 June 1791. The king's brother, the comte de Provence, left the same night by another route. He escaped and later returned as King Louis XVIII.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s07"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The flight failed. It was undone by misadventures, delays, misinterpretations and poor judgements. People recognised the royal family at Sainte-Menehould. They were stopped and arrested at Varennes-en-Argonne.\n\nThe event shocked Paris. Many people had seen the king as a genuine supporter of the Revolution. They now saw that he had in effect repudiated its reforms. Hostility to the monarchy grew. Other European monarchs feared that revolution could spread to their own countries. The king's decisions and indecision, including on the means and timing of the journey, let small matters escalate.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "After the flight, republicanism quickly became the dominant ideal of Revolutionary leaders.",
+              "source_ids": [
+                "french-revolution.s07"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Varennes",
+              "tag": "Small town where the king was stopped",
+              "source_ids": [
+                "french-revolution.s07"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A heavy carriage stopped on a narrow town bridge at night by villagers holding torches",
+            "characters": [],
+            "setting": "Varennes-en-Argonne, June 1791",
+            "image_id": null
+          },
+          "source_ids": [
+            "french-revolution.s07"
+          ]
+        }
       ]
     },
     {
       "id": "french-revolution.l07",
       "title_id": "french-revolution",
       "index": 7,
-      "heading": "The king runs",
-      "body": "The Flight to Varennes during the night of 20–21 June 1791 was a significant event in the French Revolution in which the French royal family—comprising Louis XVI, Marie Antoinette, the Dauphin Louis Charles, Marie-Thérèse, Madame Royale, and Madame Élisabeth—unsuccessfully attempted to leave Paris for Montmédy, along with loyal members of their retinue. The King hoped to regain his freedom there, with the protection of royalist troops, as the Revolution was intensifying and the threat to the royal family's safety grew. They reached the small town of Varennes-en-Argonne, where they were stopped and arrested after being recognised at their earlier stop in Sainte-Menehould.\n\nThis incident was a turning point after which Parisian hostility towards the monarchy, as well as towards the King and Queen as individuals, became much more pronounced. The King's attempted flight provoked charges of treason that ultimately led to his execution in 1793. The flight failed due to a series of misadventures, delays, misinterpretations, and poor judgements. The King's decisions and indecision on a number of matters, including the means and timing of the journey, allowed seemingly small matters to escalate.\n\nThe King's flight was traumatic for Paris, inciting reactions. The realisation that the King had effectually repudiated the Revolutionary reforms made up to that point came as a shock to people who had seen him as genuinely supporting the Revolution. Republicanism quickly evolved from being merely a subject of coffee-house debate to the dominant ideal of Revolutionary leaders.\n\nThe King's brother, the comte de Provence, also fled on the same night, by a different route. He successfully escaped, and spent the French Revolution in exile, later returning as King Louis XVIII.\n\n![](french-revolution.i11)\n\n## The end of the monarchy\n\nThe King's failed escape attempt alarmed many other European monarchs, who feared that Revolutionary fervor would spread to their own countries and result in instability outside France. Relations between France and its neighbours, already strained because of the Revolution, deteriorated even further with some foreign ministries calling for war against the revolutionary government.\n\nThe outbreak of the war with Austria in April 1792 and the publication of a manifesto by the Duke of Brunswick threatened the destruction of Paris if the safety of the royal family was again endangered. Upon hearing this, Parisian radicals stormed the Tuileries Palace on 10 August 1792.\n\nThis attack led in turn to the suspension of the King's powers by the Legislative Assembly and the proclamation of the French First Republic on 21 September. In November, evidence of Louis XVI's secret dealings with the deceased Revolutionary politician, Honoré de Mirabeau, and of his counter-revolutionary intrigues with foreigners was found in a secret iron chest, the armoire de fer, in the Tuileries. It was now no longer possible to pretend that the reforms of the French Revolution had been made with the consent of the King. Some Republicans called for his deposition, others for his trial for treason and intended defection to the enemies of Revolutionary France. On 3 December, it was decided that Louis XVI, who together with his family had been imprisoned since August, should be brought to trial for treason. He appeared twice, on 11 and 23 December, before the National Convention.\n\nConvicted, Louis XVI was guillotined on 21 January 1793. Marie Antoinette was also convicted of treason, and guillotined on 16 October. The king's son, Louis XVII, died in 1795 at the age of ten.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "french-revolution.i10",
-        "french-revolution.i11"
-      ],
+      "heading": "The monarchy falls",
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s07"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The failed flight alarmed other European monarchs. They feared that revolutionary fervour would spread to their own countries and cause instability. Relations between France and its neighbours were already strained, and they worsened. Some foreign ministries called for war against the revolutionary government.\n\nWar with Austria began in April 1792, and French forces suffered military defeats. The Duke of Brunswick then published a manifesto. It threatened to destroy Paris if the royal family was endangered again. The flight also provoked charges of treason, which ultimately led to his execution in 1793. Parisian hostility towards the monarchy became much more pronounced.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s01",
+            "french-revolution.s07"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "On hearing of the manifesto, Parisian radicals stormed the Tuileries Palace on 10 August 1792. The Legislative Assembly then suspended the king's powers. Louis XVI and his family were imprisoned.\n\nThe three years since 1789 had been dominated by a struggle for political control. Military defeats had added to the pressure on the monarchy. In September the monarchy was replaced by the new Republic, and Louis XVI was executed in January 1793.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The French First Republic was proclaimed on 21 September 1792.",
+              "source_ids": [
+                "french-revolution.s01",
+                "french-revolution.s07"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Tuileries Palace",
+              "tag": "Royal residence in Paris",
+              "source_ids": [
+                "french-revolution.s07"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s01",
+            "french-revolution.s07"
+          ]
+        }
       ]
     },
     {
@@ -146,32 +395,101 @@
       "title_id": "french-revolution",
       "index": 8,
       "heading": "The king is executed",
-      "body": "Louis XVI, the deposed king of France, was publicly executed on 21 January 1793, during the French Revolution at the Place de la Révolution in Paris. At Louis XVI's trial four days prior, the National Convention had convicted Louis of high treason in a near-unanimous vote; while no one voted \"not guilty\", several deputies abstained. Ultimately, they condemned Louis to death by a simple majority of one vote. The execution by guillotine was performed by Charles-Henri Sanson, the high executioner of the French First Republic (and previous royal executioner under Louis XVI's reign).\n\nOften viewed as a turning point in both French and European history, the execution garnered differing reactions around the world. To some, Louis's death at the hands of his former subjects symbolized the end of an unbroken thousand-year period of monarchy in France and the true beginning of democracy within the nation, although Louis would not be the last king of France with the Bourbon Restoration by 1814. Others (even some who had supported major political reform) condemned the execution as an act of senseless bloodshed and saw it as a sign that France had devolved into a state of violent, amoral chaos.\n\n![](french-revolution.i13)\n\nLouis's death emboldened revolutionaries throughout the country, who continued to alter French political and social structure radically over the next several years. Nine months after Louis's death, his wife Marie Antoinette, formerly queen of France, met her own death at the guillotine at the same location in Paris.\n\n## 21 January 1793\n\nLouis exited the carriage and was received by the executioner Charles-Henri Sanson, and then took off his frock coat and cravat. After initially refusing to permit Sanson and his assistants to bind his hands together, the former king was ultimately convinced by Edgeworth, and his own handkerchief was used instead of rope. The executioner's men then cut his hair and opened his shirt's collar. Accompanied by drum rolls, Louis climbed the stairs of the scaffold and joined Sanson and his four assistants on the platform.\n\nAfter walking to the edge of the scaffold, Louis signaled to the drummers to stop and proclaimed his innocence to the crowd and expressed his concern for the future of France. He would have continued but a drum roll was ordered by Santerre, and the resulting noise made his final words difficult to understand. The order has also been attributed to others, including Santerre's aide-de-camp Dugazon, maréchal de camp Beaufranchet d'Ayat, and the drummer Pierrard. The executioners fastened Louis to the guillotine's bench (bascule), positioning his neck beneath the device's yoke (lunette) to hold it in place. At 10:22 a.m., the device was activated and the blade swiftly decapitated him. One of Sanson's assistants grabbed his severed head out of the receptacle into which it fell and exhibited it to the cheering crowd. Some of the spectators shouted \"Long live the Nation!\", \"Long live the Republic!\", and \"Long live Liberty!\", and gun salutes were fired while a few danced the farandole.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "french-revolution.i12",
-        "french-revolution.i13"
-      ],
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s08"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In November 1792, officials found a secret iron chest in the Tuileries. It held evidence of Louis XVI's secret dealings with the politician Honoré de Mirabeau. It also showed counter-revolutionary intrigues with foreigners.\n\nIt was now impossible to pretend that the Revolution's reforms had the king's consent. Some Republicans called for his deposition. Others wanted a trial for treason. On 3 December it was decided that he would be tried. He appeared before the National Convention twice, on 11 and 23 December. The charges were treason and an intended defection to the enemies of Revolutionary France.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "National Convention",
+              "tag": "Assembly that ruled France from 1792",
+              "source_ids": [
+                "french-revolution.s07"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s07"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Convention convicted Louis XVI of high treason in a near-unanimous vote. No deputy voted not guilty, but several abstained. It then condemned him to death. The execution took place on 21 January 1793 at the Place de la Révolution in Paris. Charles-Henri Sanson, the high executioner of the Republic, carried out the sentence by guillotine.\n\nReactions differed. To some, it was the end of a thousand years of monarchy. Others, even some who had backed reform, saw senseless bloodshed. Marie Antoinette was guillotined nine months later.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Convention condemned Louis XVI to death by a simple majority of one vote.",
+              "source_ids": [
+                "french-revolution.s08"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A crowd gathers around a tall wooden scaffold with a guillotine in a large city square under a grey sky",
+            "characters": [],
+            "setting": "Place de la Révolution, Paris, January 1793",
+            "image_id": null
+          },
+          "source_ids": [
+            "french-revolution.s08"
+          ]
+        }
       ]
     },
     {
       "id": "french-revolution.l09",
       "title_id": "french-revolution",
       "index": 9,
-      "heading": "The Terror",
-      "body": "The Reign of Terror was a period of the French Revolution when, following the creation of the First Republic, a series of massacres and numerous public executions took place in response to the Federalist revolts, revolutionary fervour, anticlerical sentiment, and accusations of treason by the Committee of Public Safety. While terror was never formally instituted as a legal policy by the convention, it was more often employed as a concept.\n\nHistorians disagree when exactly the \"Terror\" began. Some consider it to have begun in 1793, often giving the date as 5 September or 10 March, when the Revolutionary Tribunal came into existence. Others cite the earlier September Massacres in 1792, or even July 1789 when the first killing of the revolution occurred. Will Durant stated that \"strictly, it should be dated from the Law of Suspects, 17 September 1793, to the execution of Maximilien Robespierre, 28 July 1794.\"\n\n![](french-revolution.i15)\n\nThe Terror concluded with the fall of Robespierre and his alleged allies in July 1794, in what is known as the Thermidorian Reaction. By then, 16,594 official death sentences had been dispensed throughout France since June 1793, of which 2,639 were in Paris alone. In addition, an estimated ten- to twenty thousand people were executed without trial or died awaiting trial in prison.\n\n## Inside the Terror\n\nOn 10 March 1793, the National Convention set up the Revolutionary Tribunal. Among those charged by the tribunal, initially, about half of those arrested were acquitted, but the number dropped to about a quarter after the enactment of the Law of 22 Prairial on 10 June 1794. In March, rebellion broke out in the Vendée in response to mass conscription, which developed into a civil war. Discontent in the Vendée lasted—according to some accounts—until after the Terror.\n\nOn 6 April 1793, the National Convention established the Committee of Public Safety, which gradually became the de facto war-time government of France. The Committee oversaw the Reign of Terror. \"During the Reign of Terror, at least 300,000 suspects were arrested; 17,000 were officially executed, and perhaps 10,000 died in prison or without trial.\"\n\n![](french-revolution.i16)\n\nOn 2 June, the Parisian Sans-culottes surrounded the National Convention, calling for administrative and political purges, a fixed low price for bread, and a limitation of the electoral franchise to sans-culottes alone. With the backing of the national guard, they persuaded the convention to arrest 29 Girondist leaders. In reaction to the imprisonment of the Girondin deputies, some 13 departments started the Federalist revolts against the convention, which were ultimately crushed.\n\nOn 24 June, the convention adopted the first republican constitution of France, the French Constitution of 1793. It was ratified by public referendum, but never put into force. On 13 July, the assassination of Jean-Paul Marat—a Jacobin leader and journalist—resulted in a further increase in Jacobin political influence. Georges Danton, the leader of the August 1792 uprising against the king, was removed from the Committee of Public Safety on 10 July. On 27 July, Robespierre became part of the Committee of Public Safety.\n\nThe young men shall fight; the married man shall forge arms and transport provisions; the women shall make tents and clothes and shall serve in the hospitals; the children shall pick rags to lint [for bandages]; the old men shall betake themselves to the public square in order to arouse the courage of the warriors and preach hatred of kings and the unity of the Republic.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "french-revolution.i14",
-        "french-revolution.i15",
-        "french-revolution.i16"
-      ],
+      "heading": "The Terror begins",
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s09"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "France faced revolt at home and war abroad. On 10 March 1793, the National Convention set up the Revolutionary Tribunal. That month, rebellion broke out in the Vendée in response to mass conscription. It developed into a civil war. By some accounts, discontent in the Vendée lasted until after the Terror.\n\nOn 6 April, the Convention established the Committee of Public Safety. It gradually became the war-time government of France. On 2 June, Parisian sans-culottes surrounded the Convention. They demanded political purges and a fixed low price for bread. With the backing of the national guard, they persuaded the Convention to arrest 29 Girondist leaders. In June, the Convention adopted a republican constitution that was never put into force.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s09"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In reaction, about 13 departments started the Federalist revolts against the Convention. They were crushed. On 27 July 1793, Robespierre joined the Committee of Public Safety.\n\nThe Reign of Terror followed. It was a period of massacres and public executions. Terror was never formally made a legal policy, but it was used as a concept. Historians disagree about when it began. By July 1794, there had been 16,594 official death sentences, with 2,639 of them in Paris. Another count says that the Terror killed over 40,000 people.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Estimates of Terror deaths differ. Thousands more people may have died without trial or in prison.",
+              "source_ids": [
+                "french-revolution.s09",
+                "french-revolution.s10"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Robespierre",
+              "tag": "Jacobin leader on the Committee of Public Safety",
+              "source_ids": [
+                "french-revolution.s09",
+                "french-revolution.s10"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s09",
+            "french-revolution.s10"
+          ]
+        }
       ]
     },
     {
@@ -179,30 +497,156 @@
       "title_id": "french-revolution",
       "index": 10,
       "heading": "Robespierre falls",
-      "body": "In the historiography of the French Revolution, the Thermidorian Reaction is the common term for the period between the ousting of Maximilien Robespierre and politically-aligned deputies on 9 Thermidor II, or 27 July 1794, and the inauguration of the French Directory on 2 November 1795.\n\nThe Thermidorian Reaction was named after the month in which the coup took place and was the latter part of the National Convention's rule of France. It was marked by the end of the Reign of Terror, decentralization of executive powers from the Committee of Public Safety, and a turn from the radical Jacobin policies of the Montagnard Convention to more moderate positions.\n\nEconomic and general populism, dechristianization, and harsh wartime measures were largely abandoned, as the members of the convention, disillusioned and frightened of the centralized government of the Terror, preferred a more stable political order that would have the approval of the plurality. The reaction included the First White Terror, in which the left was violently suppressed; the Jacobin Club was disbanded; the sans-culottes were dispersed; and Montagnard ideology was renounced.\n\n## After Robespierre\n\nThe events of 9 Thermidor proved a watershed in the revolutionary process. The Thermidorian regime that followed proved to be an unpopular one, facing many rebellions after its execution of Robespierre and his allies, along with 70 members of the Paris Commune, the largest mass execution to have ever taken place in Paris. This led to a very fragile situation in France.\n\nThe hostility toward Robespierre did not vanish with his execution. Instead, the people decided to blame those who were involved with Robespierre in any way, namely the many members of the Jacobin Club, their supporters, and individuals suspected of being past revolutionaries. The massacre of these groups became known as the White Terror, and was partially carried out by the Muscadin, a group of dandyish street fighters organized by the new government.\n\nOften, members of these targeted groups were the victims of prison massacres or put on trial without due process, which were overall similar conditions to those provided to the counter-revolutionaries during the Reign of Terror. At the same time, its economic policies paved the way for rampant inflation. Ultimately, power devolved to the hands of the Directory, an executive of five men who assumed power in France in November 1795, in year IV of the French Revolutionary calendar.\n\nThe Thermidorian regime excluded the remaining Montagnards from power, even those who had joined in conspiring against Robespierre and Saint-Just. The White Terror of 1795 resulted in numerous imprisonments and several hundred executions, almost exclusively of people on the political left. These numbers, while significant, were considerably smaller than those associated with the previous Reign of Terror, which killed over 40,000. Many executions took place without a trial.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "french-revolution.i17"
-      ],
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s10"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Terror grew harsher in 1794. The Law of 22 Prairial, enacted on 10 June 1794, was one sign. Before it, about half of those arrested by the Revolutionary Tribunal were acquitted. After it, only about a quarter were.\n\nMaximilien Robespierre sat on the Committee of Public Safety and led the radical Jacobins. He and the deputies allied with him were ousted on 9 Thermidor, or 27 July 1794. The month gave the Thermidorian Reaction its name.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Members of the Convention were disillusioned and frightened of the centralised government of the Terror. They preferred a more stable political order.",
+              "source_ids": [
+                "french-revolution.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s09",
+            "french-revolution.s10"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Robespierre was executed with his allies and 70 members of the Paris Commune. It was the largest mass execution ever held in Paris.\n\nThis period is called the Thermidorian Reaction. The Committee of Public Safety lost its power. The Jacobin Club was disbanded. The Convention moved towards more moderate positions. The new regime proved unpopular and faced many rebellions. A White Terror followed, in which hundreds of people on the political left were executed. Many were killed without trial. The new government's economic policies paved the way for rampant inflation.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Thermidorian Reaction ended the Reign of Terror.",
+              "source_ids": [
+                "french-revolution.s10"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Jacobin Club",
+              "tag": "Radical political club",
+              "source_ids": [
+                "french-revolution.s10"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s10"
+          ]
+        }
       ]
     },
     {
       "id": "french-revolution.l11",
       "title_id": "french-revolution",
       "index": 11,
-      "heading": "The Directory",
-      "body": "The Directory (also called Directorate; French: le Directoire) was the system of government established by the French Constitution of\n\n1795. It takes its name from the committee of five men vested with executive power. The Directory governed the French First Republic from 26 October 1795 (4 Brumaire an IV) until 9 November 1799, when it was overthrown by Napoleon Bonaparte in the Coup of 18 Brumaire and replaced by the Consulate.\n\nThe Directory was continually at war with foreign coalitions, including Britain, Austria, Prussia, the Kingdom of Naples, Russia and the Ottoman Empire. It annexed Belgium and the left bank of the Rhine, while Bonaparte conquered a large part of Italy. The Directory established 29 short-lived sister republics in Italy, Switzerland and the Netherlands. The conquered cities and states were required to send France huge amounts of money, as well as art treasures, which were used to fill the new Louvre museum in Paris. An army led by Bonaparte tried to conquer Egypt and marched as far as Saint-Jean-d'Acre in Syria. The Directory defeated a resurgence of the War in the Vendée, the royalist-led civil war in the Vendée region, but failed in its venture to support the Irish Rebellion of 1798 and create an Irish Republic.\n\nThe French economy was in continual crisis during the Directory. At the beginning, the treasury was empty; the paper money, the assignat, had fallen to a fraction of its value, and prices soared. The Directory stopped printing assignats and restored the value of the money, but this caused a new crisis; prices and wages fell, and economic activity slowed to a standstill.\n\nIn its first two years, the Directory concentrated on ending the excesses of the Jacobin Reign of Terror; mass executions stopped, and measures taken against exiled priests and royalists were relaxed. The Jacobin political club was closed on 12 November 1794 and the government crushed an armed uprising planned by the Jacobins and an early socialist revolutionary, François-Noël Babeuf, known as \"Gracchus Babeuf\". But after the discovery of a royalist conspiracy including a prominent general, Jean-Charles Pichegru, the Jacobins took charge of the new Councils and hardened the measures against the Church and émigrés. They took two additional seats in the Directory, hopelessly dividing it.\n\nIn 1799, after several defeats, French victories in the Netherlands and Switzerland restored the French military position, but the Directory had lost all the political factions' support, including some of its Directors. Bonaparte returned from Egypt in October, and was engaged by Abbé Sieyès and others to carry out a parliamentary coup d'état on 9–10 November 1799. The coup abolished the Directory and replaced it with the French Consulate led by Bonaparte.\n\n## Napoleon takes power\n\nThe Coup of 18 Brumaire brought Napoleon Bonaparte to power as First Consul of the French First Republic. In the view of most historians, it ended the French Revolution and would soon lead to the coronation of Napoleon as Emperor of the French. This bloodless coup d'état overthrew the Directory, replacing it with the French Consulate. This occurred on 9 November 1799, which was 18 Brumaire, Year VIII, under the short-lived French Republican calendar system.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "french-revolution.i18"
-      ],
+      "heading": "The Directory takes charge",
       "read_aloud_text": null,
-      "source_ids": [
-        "french-revolution.s11",
-        "french-revolution.s12"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Constitution of 1795 created a new government. It was called the Directory, after the committee of five men who held executive power. The Directory governed the French First Republic from 26 October 1795, in year IV of the Revolutionary calendar.\n\nThe economy was in continual crisis. At the start the treasury was empty. The paper money, the assignat, had fallen to a fraction of its value, and prices soared. The Directory stopped printing assignats and restored the value of money. This caused a new crisis. Prices and wages fell, and economic activity slowed to a standstill. The Directory was continually at war with foreign coalitions.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s11"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Directory was continually at war with foreign coalitions, including Britain, Austria and Russia. It annexed Belgium and the left bank of the Rhine. Bonaparte conquered a large part of Italy. Conquered states had to send France huge sums of money and art treasures. The art filled the new Louvre museum.\n\nIn its first two years, the Directory worked to end the excesses of the Reign of Terror. Later, Jacobins took charge of the Councils and hardened measures against the Church. This divided the Directory.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "By 1799 the Directory had lost the support of all the political factions, including some of its own Directors.",
+              "source_ids": [
+                "french-revolution.s11"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Bonaparte",
+              "tag": "Army general who conquered much of Italy",
+              "source_ids": [
+                "french-revolution.s11"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "french-revolution.l12",
+      "title_id": "french-revolution",
+      "index": 12,
+      "heading": "Napoleon seizes power",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In 1799, French victories in the Netherlands and Switzerland restored the French military position after several defeats. The Directory had replaced the Committee of Public Safety in November 1795. It was weakened by external threats and internal opposition. Even so, it had lost the support of all the political factions, including some of its Directors.\n\nNapoleon Bonaparte returned from Egypt in October. Abbé Sieyès and others engaged him to carry out a parliamentary coup d'état. They wanted to replace the Directory. Bonaparte's army had tried to conquer Egypt and marched as far as Saint-Jean-d'Acre in Syria.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Napoleon Bonaparte",
+              "tag": "General who became First Consul",
+              "source_ids": [
+                "french-revolution.s12"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "french-revolution.s11",
+            "french-revolution.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The coup took place on 9 November 1799, called 18 Brumaire, Year VIII, in the Revolutionary calendar. It was bloodless. It overthrew the Directory and replaced it with the Consulate. Bonaparte became First Consul.\n\nThe French Revolution had begun with the Estates General of 1789. Many of its ideas are still seen as fundamental principles of liberal democracy. Its values remain central to French political discourse. The coup would soon lead to Napoleon's coronation as Emperor of the French.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In the view of most historians, the Coup of 18 Brumaire ended the French Revolution.",
+              "source_ids": [
+                "french-revolution.s12"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A young general in a dark coat and a bicorn hat stands before robed deputies in a stone hall",
+            "characters": [],
+            "setting": "Saint-Cloud, near Paris, November 1799",
+            "image_id": null
+          },
+          "source_ids": [
+            "french-revolution.s12",
+            "french-revolution.s01"
+          ]
+        }
       ]
     }
   ],
@@ -224,315 +668,850 @@
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i02",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i02-a305278918.jpg",
-      "width": 1600,
-      "height": 2915,
-      "alt": "Le Traité de la Policeby Nicolas de La Mare (1707): under the Ancien Régime, the police regulated price, quality and supply of bread.",
-      "kind": "other",
-      "author": "Nicolas de La Mare",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Trait%C3%A9_de_la_Police_par_Nicolas_de_La_Mare.jpg",
-      "credit_line": "Nicolas de La Mare · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i03",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i03-811123a431.png",
-      "width": 1600,
-      "height": 1042,
-      "alt": "Location within present-day Paris, France",
-      "kind": "map",
-      "author": "Eric Gaba+Xfigpower",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Paris_department_location_map_2.svg",
-      "credit_line": "Eric Gaba+Xfigpower · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i04",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i04-4527eb94e9.jpg",
-      "width": 1600,
-      "height": 1271,
-      "alt": "An eyewitness painting of the siege of the Bastille by Claude Cholat",
-      "kind": "painting",
-      "author": "Claude Cholat",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Siege_of_the_Bastille_(Claude_Cholat).jpg",
-      "credit_line": "Claude Cholat · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i05",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i05-2a0a2c3eb8.jpg",
-      "width": 1600,
-      "height": 2028,
-      "alt": "Declaration of the Rights of Man and of the Citizen, a portrait by Jean-Jacques-François Le Barbier",
-      "kind": "portrait",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "french-revolution.i06",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i06-8ca15650f9.jpg",
-      "width": 1600,
-      "height": 2015,
-      "alt": "Print of the 17 articles of the Declaration of the Rights of Man and of the Citizen in 1789 (Musée de la Révolution française)",
-      "kind": "other",
-      "author": "Milky",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%A9claration_des_droits_de_l%27Homme_-_Mus%C3%A9e_de_la_R%C3%A9volution_fran%C3%A7aise.jpg",
-      "credit_line": "Milky · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i07",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i07-4fa5d00c09.jpg",
-      "width": 1600,
-      "height": 1121,
-      "alt": "A contemporary illustration of the Women's March on Versailles, 5 October 1789",
-      "kind": "painting",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:A_Versailles,_%C3%A0_Versailles_5_octobre_1789_-_Restoration.jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i08",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i08-17d83b0507.jpg",
-      "width": 1600,
-      "height": 1175,
-      "alt": "Map of Versailles in 1789",
-      "kind": "map",
-      "author": "William Robert Shepherd",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Map_of_Versailles_in_1789_by_William_R_Shepherd_(died_1934).jpg",
-      "credit_line": "William Robert Shepherd · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i09",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i09-fd602e3c45.jpg",
-      "width": 1600,
-      "height": 2549,
-      "alt": "The king's bedchamber at the Palace of Versailles",
-      "kind": "other",
-      "author": "Carolus at Dutch Wikipedia",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Bed_Lodewijk_XIV.jpg",
-      "credit_line": "Carolus at Dutch Wikipedia · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i10",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i10-5a0ae17f9d.jpg",
-      "width": 1600,
-      "height": 595,
-      "alt": "The route from the Tuileries Palace to Varennes-en-Argonne (approximate distance 250 km)",
-      "kind": "map",
-      "author": "J. F. Horrabin (Illustrator)",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Map_to_illustrate_the_Flight_to_Varennes,_H._G._Wells%27_Outline_of_History,_page_461.jpg",
-      "credit_line": "J. F. Horrabin (Illustrator) · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i11",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i11-904f545564.jpg",
-      "width": 1600,
-      "height": 1159,
-      "alt": "Louis XVI and his family, dressed as bourgeois, arrested in Varennes. Painting by Thomas Falcon Marshall (1854)",
-      "kind": "painting",
-      "author": "Thomas Falcon Marshall",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Arrest_of_Louis_XVI_and_his_Family,_Varennes,_1791.jpg",
-      "credit_line": "Thomas Falcon Marshall · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i12",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i12-af2eae994b.jpg",
-      "width": 1600,
-      "height": 957,
-      "alt": "Execution of Louis XVI in the Place de la Concorde, facing the empty pedestal where the statue of his grandfather Louis XV previously stood",
-      "kind": "art",
-      "author": "Isidore Stanislas Helman / After Charles Monnet",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Execution_of_Louis_XVI.jpg",
-      "credit_line": "Isidore Stanislas Helman / After Charles Monnet · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i13",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i13-3e16b00479.png",
-      "width": 1600,
-      "height": 1038,
-      "alt": "Execution of Louis XVI in a contemporary German engraving",
-      "kind": "painting",
-      "author": "Georg Heinrich Sieveking",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Hinrichtung_Ludwig_des_XVI.png",
-      "credit_line": "Georg Heinrich Sieveking · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i14",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i14-3190510821.jpg",
-      "width": 1600,
-      "height": 941,
-      "alt": "Nine émigrés are executed by guillotine, 1793",
-      "kind": "other",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Octobre_1793,_supplice_de_9_%C3%A9migr%C3%A9s.jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i15",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i15-aecdcb4712.jpg",
-      "width": 1600,
-      "height": 1600,
-      "alt": "Historical caricature of the Reign of Terror.",
-      "kind": "painting",
-      "author": "artistes non identifiés XVIIIe siècle",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Epouvantail_pour_les_ennemis_de_la_France_Fleisch.jpg",
-      "credit_line": "artistes non identifiés XVIIIe siècle · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i16",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i16-802020d685.jpg",
-      "width": 1600,
-      "height": 2166,
-      "alt": "Bertrand Barère by Jean-Louis Laneuville.",
-      "kind": "other",
-      "author": "Jean-Louis Laneuville",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Barere.jpg",
-      "credit_line": "Jean-Louis Laneuville · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i17",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i17-973b17e220.jpg",
-      "width": 1600,
-      "height": 1386,
-      "alt": "Closing of the Jacobin Club by Louis Legendre, in the early morning of 28 July 1794. Four days later it was reopened by him.",
-      "kind": "other",
-      "author": "Claude-Nicolas Malapeau / After Jean Duplessis-Bertaux",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Cl%C3%B4ture_de_la_salle_des_Jacobins_1794.jpg",
-      "credit_line": "Claude-Nicolas Malapeau / After Jean Duplessis-Bertaux · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "french-revolution.i18",
-      "title_id": "french-revolution",
-      "url": "http://10.0.2.2:8000/media/french-revolution/i18-084c39b1f0.jpg",
-      "width": 1600,
-      "height": 1705,
-      "alt": "Bonaparte at the Council of Five Hundred at Saint-Cloud by François Bouchot",
-      "kind": "other",
-      "author": "François Bouchot",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents.jpg",
-      "credit_line": "François Bouchot · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "french-revolution.q001",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l05",
+      "prompt": "How did the lesson describe the march on Versailles?",
+      "options": [
+        "A defining moment of the Revolution",
+        "A minor riot",
+        "A royal parade",
+        "A failed coup"
+      ],
+      "correct_index": 0,
+      "explanation": "The march on Versailles was a defining moment of the Revolution.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "a defining moment of the Revolution"
+    },
+    {
+      "id": "french-revolution.q002",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l01",
+      "prompt": "What share of the French population made up the Third Estate?",
+      "options": [
+        "2 percent",
+        "40 percent",
+        "75 percent",
+        "98 percent"
+      ],
+      "correct_index": 3,
+      "explanation": "The first two estates made up 2 percent, and the third estate the other 98 percent.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The third estate made up the other 98 percent"
+    },
+    {
+      "id": "french-revolution.q003",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l01",
+      "prompt": "Who refused to help Louis XVI with the debt through the Assembly of Notables?",
+      "options": [
+        "The clergy",
+        "The peasants",
+        "The nobility",
+        "The Parlement of Paris"
+      ],
+      "correct_index": 2,
+      "explanation": "The nobles refused, and the king had to rely on the Estates-General.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "but the nobles refused"
+    },
+    {
+      "id": "french-revolution.q004",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l01",
+      "prompt": "What did the crown's debt force Louis XVI to do?",
+      "options": [
+        "Raise a new army",
+        "Call the Estates-General",
+        "Abdicate",
+        "Sell Versailles"
+      ],
+      "correct_index": 1,
+      "explanation": "The debt forced Louis XVI to call the Estates-General.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "forced Louis XVI to call the Estates-General"
+    },
+    {
+      "id": "french-revolution.q005",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l02",
+      "prompt": "What was the dispute that paralysed the Estates General for six weeks?",
+      "options": [
+        "Where to meet",
+        "How to vote",
+        "Who would be king",
+        "How to pay the army"
+      ],
+      "correct_index": 1,
+      "explanation": "The dispute over voting by estate or by head paralysed the body.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "paralysed the body for six weeks"
+    },
+    {
+      "id": "french-revolution.q006",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l02",
+      "prompt": "On 17 June 1789, what title did the Third Estate adopt?",
+      "options": [
+        "National Assembly",
+        "Convention",
+        "Directory",
+        "Commons"
+      ],
+      "correct_index": 0,
+      "explanation": "They voted 491 to 89 to adopt the title National Assembly.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "voted 491 to 89 to adopt the title National Assembly"
+    },
+    {
+      "id": "french-revolution.q007",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l03",
+      "prompt": "How many deaths occurred in the fighting at the Bastille?",
+      "options": [
+        "94",
+        "7",
+        "29",
+        "250"
+      ],
+      "correct_index": 0,
+      "explanation": "After four hours of fighting and 94 deaths, the insurgents entered the Bastille.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "After four hours of fighting and 94 deaths"
+    },
+    {
+      "id": "french-revolution.q008",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l03",
+      "prompt": "According to the lesson, how many prisoners did the Bastille hold?",
+      "options": [
+        "Thirty",
+        "Two hundred",
+        "None",
+        "Seven"
+      ],
+      "correct_index": 3,
+      "explanation": "The Bastille held only seven prisoners.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It held only seven prisoners"
+    },
+    {
+      "id": "french-revolution.q009",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l03",
+      "prompt": "According to the lesson, why did revolutionaries still attack the Bastille?",
+      "options": [
+        "They wanted its gold",
+        "They wanted to free its many prisoners",
+        "They saw it as a symbol of the monarchy's abuse of power",
+        "They had been ordered to by Louis XVI"
+      ],
+      "correct_index": 2,
+      "explanation": "Revolutionaries saw it as a symbol of royal abuse.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "a symbol of the monarchy's abuse of power"
+    },
+    {
+      "id": "french-revolution.q010",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l04",
+      "prompt": "Who drafted the first text of the Declaration with Jefferson's help?",
+      "options": [
+        "Abbé Sieyès",
+        "Robespierre",
+        "The Marquis de Lafayette",
+        "Mirabeau"
+      ],
+      "correct_index": 2,
+      "explanation": "Lafayette drafted a text with help from Jefferson.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "drafted a text with help from the American diplomat"
+    },
+    {
+      "id": "french-revolution.q011",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l04",
+      "prompt": "According to the Declaration, human rights are valid where?",
+      "options": [
+        "Only in France",
+        "At all times and in every place",
+        "Only for nobles",
+        "Only during war"
+      ],
+      "correct_index": 1,
+      "explanation": "The Declaration held that human rights are universal.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "valid at all times and in every place"
+    },
+    {
+      "id": "french-revolution.q012",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l05",
+      "prompt": "What did the women of Paris riot over on 5 October 1789?",
+      "options": [
+        "A new tax on salt",
+        "The high price of bread",
+        "The arrest of the king",
+        "Closing of churches"
+      ],
+      "correct_index": 1,
+      "explanation": "They rioted over the high price of bread.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "rioted over the high price of bread"
+    },
+    {
+      "id": "french-revolution.q013",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l05",
+      "prompt": "What did the crowd force the king and his family to do?",
+      "options": [
+        "Return to Paris",
+        "Flee to Austria",
+        "Dissolve the Assembly",
+        "Abdicate"
+      ],
+      "correct_index": 0,
+      "explanation": "The next day the crowd forced the king and his family to return to Paris.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "forced the king and his family to return with them to Paris"
+    },
+    {
+      "id": "french-revolution.q014",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l06",
+      "prompt": "After the flight, what became the dominant ideal of Revolutionary leaders?",
+      "options": [
+        "Republicanism",
+        "Absolute monarchy",
+        "Federalism",
+        "Socialism"
+      ],
+      "correct_index": 0,
+      "explanation": "Republicanism quickly became the dominant ideal.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "republicanism quickly became the dominant ideal of Revolutionary leaders"
+    },
+    {
+      "id": "french-revolution.q015",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l06",
+      "prompt": "At which town was the royal family stopped and arrested?",
+      "options": [
+        "Versailles",
+        "Rouen",
+        "Orléans",
+        "Varennes-en-Argonne"
+      ],
+      "correct_index": 3,
+      "explanation": "They were stopped and arrested at Varennes-en-Argonne.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "stopped and arrested at Varennes-en-Argonne"
+    },
+    {
+      "id": "french-revolution.q016",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l07",
+      "prompt": "When was the French First Republic proclaimed?",
+      "options": [
+        "14 July 1789",
+        "21 January 1793",
+        "9 November 1799",
+        "21 September 1792"
+      ],
+      "correct_index": 3,
+      "explanation": "The Republic was proclaimed on 21 September 1792.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "proclaimed on 21 September 1792"
+    },
+    {
+      "id": "french-revolution.q017",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l07",
+      "prompt": "With which country did France go to war in April 1792?",
+      "options": [
+        "Spain",
+        "Russia",
+        "Austria",
+        "Prussia"
+      ],
+      "correct_index": 2,
+      "explanation": "War with Austria began in April 1792.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "War with Austria began in April 1792"
+    },
+    {
+      "id": "french-revolution.q018",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l08",
+      "prompt": "By how many votes did the Convention condemn Louis XVI to death?",
+      "options": [
+        "A unanimous vote",
+        "A majority of twenty",
+        "A simple majority of one",
+        "A majority of one hundred"
+      ],
+      "correct_index": 2,
+      "explanation": "The Convention condemned him by a simple majority of one vote.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "condemned Louis XVI to death by a simple majority of one vote"
+    },
+    {
+      "id": "french-revolution.q019",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l08",
+      "prompt": "What was found in the Tuileries in November 1792?",
+      "options": [
+        "A hoard of gold",
+        "A secret iron chest of papers",
+        "The king's will",
+        "A plan to invade Austria"
+      ],
+      "correct_index": 1,
+      "explanation": "Officials found a secret iron chest with evidence of the king's dealings.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "a secret iron chest in the Tuileries"
+    },
+    {
+      "id": "french-revolution.q020",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l08",
+      "prompt": "On what date was Louis XVI executed?",
+      "options": [
+        "21 January 1793",
+        "14 July 1789",
+        "16 October 1793",
+        "28 July 1794"
+      ],
+      "correct_index": 0,
+      "explanation": "The execution took place on 21 January 1793.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The execution took place on 21 January 1793"
+    },
+    {
+      "id": "french-revolution.q021",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l09",
+      "prompt": "According to the lesson, how many official death sentences had there been by July 1794?",
+      "options": [
+        "16,594",
+        "1,659",
+        "165,940",
+        "2,639 in all"
+      ],
+      "correct_index": 0,
+      "explanation": "There had been 16,594 official death sentences.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "there had been 16,594 official death sentences"
+    },
+    {
+      "id": "french-revolution.q022",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l09",
+      "prompt": "Which body was set up on 10 March 1793?",
+      "options": [
+        "The Directory",
+        "The Jacobin Club",
+        "The Consulate",
+        "The Revolutionary Tribunal"
+      ],
+      "correct_index": 3,
+      "explanation": "The Convention set up the Revolutionary Tribunal on 10 March 1793.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "set up the Revolutionary Tribunal"
+    },
+    {
+      "id": "french-revolution.q023",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l09",
+      "prompt": "What do the Terror death figures show?",
+      "options": [
+        "Exactly 16,594 died in all",
+        "No one died without trial",
+        "Estimates differ and thousands more may have died untried",
+        "Only Paris had executions"
+      ],
+      "correct_index": 2,
+      "explanation": "Estimates of Terror deaths differ.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Estimates of Terror deaths differ"
+    },
+    {
+      "id": "french-revolution.q024",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l10",
+      "prompt": "What did the Thermidorian Reaction end?",
+      "options": [
+        "The monarchy",
+        "The Directory",
+        "The Reign of Terror",
+        "The Estates General"
+      ],
+      "correct_index": 2,
+      "explanation": "The Thermidorian Reaction ended the Reign of Terror.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Thermidorian Reaction ended the Reign of Terror"
+    },
+    {
+      "id": "french-revolution.q025",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l10",
+      "prompt": "What was disbanded after Robespierre's fall?",
+      "options": [
+        "The National Guard",
+        "The Jacobin Club",
+        "The Estates General",
+        "The Parlements"
+      ],
+      "correct_index": 1,
+      "explanation": "The Jacobin Club was disbanded.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Jacobin Club was disbanded"
+    },
+    {
+      "id": "french-revolution.q026",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l11",
+      "prompt": "Which art museum was filled with treasures taken from conquered states?",
+      "options": [
+        "The Prado",
+        "The Louvre",
+        "The Uffizi",
+        "The British Museum"
+      ],
+      "correct_index": 1,
+      "explanation": "The art filled the new Louvre museum.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The art filled the new Louvre museum"
+    },
+    {
+      "id": "french-revolution.q027",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l11",
+      "prompt": "By 1799, what had the Directory lost?",
+      "options": [
+        "The support of all political factions",
+        "Its army",
+        "The Louvre",
+        "Control of Paris's port"
+      ],
+      "correct_index": 0,
+      "explanation": "It had lost the support of all the political factions.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "lost the support of all the political factions"
+    },
+    {
+      "id": "french-revolution.q028",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l11",
+      "prompt": "What was the assignat?",
+      "options": [
+        "A tax collector",
+        "A royal decree",
+        "A war loan",
+        "The paper money"
+      ],
+      "correct_index": 3,
+      "explanation": "The assignat was the paper money.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The paper money, the assignat"
+    },
+    {
+      "id": "french-revolution.q029",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l12",
+      "prompt": "Which title did Bonaparte receive after the coup?",
+      "options": [
+        "Emperor",
+        "Director",
+        "King",
+        "First Consul"
+      ],
+      "correct_index": 3,
+      "explanation": "Bonaparte became First Consul.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Bonaparte became First Consul"
+    },
+    {
+      "id": "french-revolution.q030",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l12",
+      "prompt": "What did most historians think the Coup of 18 Brumaire did?",
+      "options": [
+        "Started the Revolution",
+        "Restored the monarchy",
+        "Ended the French Revolution",
+        "Created the Directory"
+      ],
+      "correct_index": 2,
+      "explanation": "In the view of most historians, the coup ended the Revolution.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the Coup of 18 Brumaire ended the French Revolution"
+    },
+    {
+      "id": "french-revolution.q031",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l01",
+      "prompt": "What old French maxim described the three estates?",
+      "options": [
+        "The king reigns, the people obey",
+        "All men are born free",
+        "The nobles fight, the clergy pray, the people pay",
+        "Bread for all, wealth for none"
+      ],
+      "correct_index": 2,
+      "explanation": "The maxim said the nobles fight, the clergy pray, and the people pay.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "the nobles fight, the clergy pray, and the people pay"
+    },
+    {
+      "id": "french-revolution.q032",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l02",
+      "prompt": "When was the Estates General last held before 1789?",
+      "options": [
+        "1715",
+        "1789",
+        "1614",
+        "1500"
+      ],
+      "correct_index": 2,
+      "explanation": "It was the first such meeting since 1614.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "the first such meeting since 1614"
+    },
+    {
+      "id": "french-revolution.q033",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l03",
+      "prompt": "What is the French holiday on 14 July called?",
+      "options": [
+        "Armistice Day",
+        "Bastille Prison Day",
+        "The Fête nationale française",
+        "Republic Day"
+      ],
+      "correct_index": 2,
+      "explanation": "14 July is a national holiday called the Fête nationale française.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "a national holiday in France, called the Fête nationale française"
+    },
+    {
+      "id": "french-revolution.q034",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l04",
+      "prompt": "Who wrote most of the final draft of the Declaration?",
+      "options": [
+        "Lafayette",
+        "Jefferson",
+        "Abbé Sieyès",
+        "Mounier"
+      ],
+      "correct_index": 2,
+      "explanation": "Most of the final draft came from Abbé Sieyès.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Most of the final draft came from Abbé Sieyès"
+    },
+    {
+      "id": "french-revolution.q035",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l05",
+      "prompt": "How long did the march from Paris to Versailles take?",
+      "options": [
+        "About one hour",
+        "About two days",
+        "About six hours",
+        "About one week"
+      ],
+      "correct_index": 2,
+      "explanation": "The journey took about six hours.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "The journey took about six hours"
+    },
+    {
+      "id": "french-revolution.q036",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l06",
+      "prompt": "On which night in 1791 did the royal family leave Paris?",
+      "options": [
+        "14 to 15 July",
+        "5 to 6 October",
+        "20 to 21 June",
+        "9 to 10 November"
+      ],
+      "correct_index": 2,
+      "explanation": "They left during the night of 20 to 21 June 1791.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "during the night of 20 to 21 June 1791"
+    },
+    {
+      "id": "french-revolution.q037",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l07",
+      "prompt": "Who published a manifesto threatening to destroy Paris?",
+      "options": [
+        "Marie Antoinette",
+        "The Abbé Sieyès",
+        "The Duke of Brunswick",
+        "Danton"
+      ],
+      "correct_index": 2,
+      "explanation": "The Duke of Brunswick published a manifesto.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "The Duke of Brunswick then published a manifesto"
+    },
+    {
+      "id": "french-revolution.q038",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l08",
+      "prompt": "Where was Louis XVI executed?",
+      "options": [
+        "The Bastille",
+        "Versailles",
+        "The Place de la Révolution",
+        "The Louvre"
+      ],
+      "correct_index": 2,
+      "explanation": "He was executed at the Place de la Révolution.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "at the Place de la Révolution in Paris"
+    },
+    {
+      "id": "french-revolution.q039",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l09",
+      "prompt": "What did the sans-culottes demand on 2 June 1793?",
+      "options": [
+        "A new king",
+        "Peace with Austria",
+        "Political purges and a low price for bread",
+        "Free trade"
+      ],
+      "correct_index": 2,
+      "explanation": "They demanded political purges and a fixed low price for bread. With the backing of the national guard, they persuaded the Convention to arrest 29 Girondist leaders.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "They demanded political purges and a fixed low price for bread"
+    },
+    {
+      "id": "french-revolution.q040",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l10",
+      "prompt": "About how many members of the Paris Commune died with Robespierre?",
+      "options": [
+        "12",
+        "300",
+        "70",
+        "1,000"
+      ],
+      "correct_index": 2,
+      "explanation": "Robespierre was executed with 70 members of the Paris Commune.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "70 members of the Paris Commune"
+    },
+    {
+      "id": "french-revolution.q041",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l11",
+      "prompt": "How many men held executive power in the Directory?",
+      "options": [
+        "Three",
+        "Seven",
+        "Five",
+        "Twelve"
+      ],
+      "correct_index": 2,
+      "explanation": "The Directory was named for a committee of five men.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "the committee of five men who held executive power"
+    },
+    {
+      "id": "french-revolution.q042",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l12",
+      "prompt": "On what day did the Coup of 18 Brumaire take place?",
+      "options": [
+        "14 July 1789",
+        "21 September 1792",
+        "9 November 1799",
+        "27 July 1794"
+      ],
+      "correct_index": 2,
+      "explanation": "The coup took place on 9 November 1799.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The coup took place on 9 November 1799"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
@@ -644,5 +1623,6 @@
       "license": "CC BY-SA 4.0",
       "confidence": null
     }
-  ]
+  ],
+  "lesson_format": 2
 }
