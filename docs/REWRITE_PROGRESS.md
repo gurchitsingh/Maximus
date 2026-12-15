@@ -28,3 +28,4 @@ Resume from the first title below that is not `done`.
 | 3 | ancient-india | done | Review docs/review/ancient-india.md risky claims. Maurya end: 185 BCE (lead) vs 180 BCE (body). Scope stays Maurya to Gupta; owner research on the Indus Valley was not used. |
 | 4 | vikings | done | Review docs/review/vikings.md risky claims (Polotsk and Turov in Belarus is general knowledge). |
 | 5 | mongol-empire | done | Review docs/review/mongol-empire.md risky claims. Draft quiz #72 explanation edited by hand (1300s to early 14th century). |
+| 6 | renaissance | done | Review docs/review/renaissance.md risky claims (Pazzi plot, Black Death theories, 1516 image date). |
