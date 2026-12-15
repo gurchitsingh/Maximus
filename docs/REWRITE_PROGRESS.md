@@ -34,3 +34,4 @@ Resume from the first title below that is not `done`.
 | 9 | sikh-history | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Title quiz is empty, so validator and gate FAIL on quiz only. Rerun finish.sh. Text needs owner review with Sikh sources: Guru execution accounts, Ghallughara dates, image briefs (no Gurus shown). |
 | 10 | maratha-empire | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Title quiz empty; validator and gate FAIL on quiz only. Rerun finish.sh. Review risky claims (Afzal Khan meeting, Agra escape hedge). |
 | 11 | rajput-history | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. 11 lessons. Review risky claims (jauhar wording, Padmavati legend hedge, Haldighati). |
+| 12 | indian-independence | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Review risky claims (death tolls as ranges, two-nation framing, INA impact). |
