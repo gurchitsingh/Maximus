@@ -174,11 +174,11 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Khwarazmian Empire ruled large lands in Central Asia and Iran. Its ruler was Muhammad II. Merchants on both sides were eager to trade. In 1218, a Mongol caravan of 450 merchants set off for Khwarazm with a large quantity of goods.\n\nThen Genghis sent envoys, and they were executed too. In 1219, Genghis invaded the Khwarazmian Empire. In autumn 1219 his army besieged the border town of Otrar. The siege dragged on for five months. Otrar fell in February 1220.",
+          "body": "The Khwarazmian Empire ruled large lands in Central Asia and Iran. Its ruler was Muhammad II. In 1218, a Mongol caravan of 450 merchants set off for Khwarazm with a large quantity of goods. At the border town of Otrar, the governor Inalchuq massacred the merchants as spies and seized their goods.\n\nGenghis then sent envoys, and they were executed too. In 1219, Genghis invaded the Khwarazmian Empire. His army besieged Otrar for five months. The town fell in February 1220.",
           "blocks": [
             {
               "type": "context",
-              "text": "Inalchuq, governor of the border town of Otrar, massacred the merchants as spies and seized their goods. Muhammad II had grown suspicious of Genghis's intentions.",
+              "text": "Muhammad II had grown suspicious of Genghis's intentions. The Mongol invasion came only after both the merchants and the envoys were killed.",
               "source_ids": [
                 "mongol-empire.s02"
               ]
@@ -193,7 +193,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The campaign toppled the Khwarazmian state. It devastated the regions of Transoxiana and Khorasan. Meanwhile the generals Jebe and Subutai led an expedition farther west. It reached Georgia and Kievan Rus'.\n\nIn 1227, Genghis Khan died while crushing a revolt by the Western Xia. After two years without a ruler, his third son Ögedei took the throne in 1229. Genghis remains a controversial figure. His armies killed millions of people. Yet his conquests also opened trade and contact across a vast area. Modern Mongolians see him as the founding father of their nation.",
+          "body": "The campaign toppled the Khwarazmian state. It devastated the regions of Transoxiana and Khorasan. Meanwhile the generals Jebe and Subutai led an expedition farther west. It reached Georgia and Kievan Rus'.\n\nIn 1227, Genghis Khan died while crushing a revolt by the Western Xia. After two years without a ruler, his third son Ögedei took the throne in 1229. Genghis remains a controversial figure. Historians estimate that his armies killed millions of people, but the exact numbers are disputed. Yet his conquests also opened trade and contact across a vast area. Modern Mongolians see him as the founding father of their nation.",
           "blocks": [
             {
               "type": "key",
@@ -284,7 +284,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The Mongols attacked Baghdad from all sides. On 17 January 1258, they routed a force from the city by flooding its camp. The city was left with about 30,000 troops. The assault began at the end of January. Siege engines broke the walls within days.\n\nThe caliph surrendered on 10 February. The Mongols began looting three days later. Hulegu then executed the caliph. The number of dead is unknown. Hulegu's own claim of over two million is likely exaggerated. Later, Baghdad recovered and prospered under Hulegu's Ilkhanate.",
+          "body": "The Mongols attacked Baghdad from all sides. On 17 January 1258, they routed a force from the city by flooding its camp. The assault began at the end of January. Siege engines broke the walls within days.\n\nThe caliph surrendered on 10 February. The Mongols began looting three days later. Hulegu then executed the caliph. Historians do not know how many people died. Later Muslim sources gave figures from 800,000 to two million. Hulegu's own claim of over two million is likely exaggerated. Later, Baghdad recovered and prospered under Hulegu's Ilkhanate.",
           "blocks": [
             {
               "type": "key",
@@ -317,7 +317,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After Baghdad, Hulegu's armies also took Damascus, the Ayyubid capital. He sent envoys to Cairo, demanding that Qutuz, the Mamluk ruler of Egypt, surrender. Qutuz killed the envoys and displayed their heads on a city gate.\n\nThen news arrived that Möngke Khan had died fighting the Southern Song in China. By Mongol custom, Hulegu went back toward Mongolia with most of his army. A new khan had to be elected. He left only about 10,000 troops west of the Euphrates. Their commander was Kitbuqa.",
+          "body": "After Baghdad, Hulegu's armies also took Damascus, the Ayyubid capital. He sent envoys to Cairo, demanding that Qutuz, the Mamluk ruler of Egypt, surrender. Qutuz killed the envoys and displayed their heads on a city gate.\n\nThen news arrived that Möngke Khan had died fighting the Southern Song in China. By Mongol custom, Hulegu went back toward Mongolia with most of his army. A new khan had to be elected at a great council called a kurultai. Hulegu was returning to attend it.",
           "blocks": [
             {
               "type": "key",
@@ -336,7 +336,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Learning of these events, Qutuz quickly led his army from Cairo toward Palestine. Kitbuqa sacked Sidon, then turned south to meet him. On 3 September 1260, the two sides met near the spring of Ain Jalut in Galilee.\n\nThe Mamluk general Baibars used hit-and-run attacks and a pretend retreat. Then Qutuz struck the Mongol flank. The Mongols fell back toward Bisan. A final Mamluk attack killed many of them, including Kitbuqa. Ain Jalut marked the first major halt to Mongol advances. The battle was fought in the Jezreel Valley. It stopped their push into Arabia and Europe. The Mongols lost to the Mamluks again in 1303.",
+          "body": "Learning of these events, Qutuz quickly led his army from Cairo toward Palestine. Kitbuqa sacked Sidon, then turned south to meet him. On 3 September 1260, the two sides met near the spring of Ain Jalut in Galilee.\n\nThe Mamluk general Baibars used hit-and-run attacks and a pretend retreat. Then Qutuz struck the Mongol flank. The Mongols fell back toward Bisan. A final Mamluk attack killed many of them, including Kitbuqa. The battle was fought in the Jezreel Valley. Ain Jalut marked the first major halt to Mongol advances. It stopped their push into Arabia and Europe. The Mongols lost to the Mamluks again in 1303.",
           "blocks": [],
           "names": [],
           "image": {
@@ -453,7 +453,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Korean kingdom of Goryeo had submitted to the Mongols. Kublai now looked across the sea to Japan. He sent envoys demanding an answer from Japan. In 1269, a mission of 70 Koreans and Mongols arrived at Tsushima Island.\n\nJapan did not submit to the khagan's demands. So Kublai prepared fleets to invade. In 1274 he launched the first attempt. In 1281 he sent a second, larger force. His plan for the second fleet was to attack Tsushima and Iki islands first. Then the fleet would land at Hakata Bay. Old sources say the second army had over 140,000 men.",
+          "body": "The Korean kingdom of Goryeo had submitted to the Mongols. Kublai now looked across the sea to Japan. He sent envoys demanding an answer from Japan. In 1269, a mission of 70 Koreans and Mongols arrived at Tsushima Island.\n\nJapan did not submit to the khagan's demands. So Kublai prepared fleets to invade. In 1274 he launched the first attempt. In 1281 he sent a second, larger force. His plan for the second fleet was to attack Tsushima and Iki islands first. Then the fleet would land at Hakata Bay. Old sources say the second force had over 140,000 men.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -464,7 +464,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Both invasions failed. Typhoons destroyed the Mongol fleets. The Japanese called these storms kamikaze, meaning divine wind. Centuries later, in World War II, the word was used for Japanese suicide pilots.\n\nThe invasions were among the earliest uses of gunpowder in war outside China. Soldiers threw explosive bombs by hand. The failure set a limit on Mongol expansion. In Japan, these events are still seen as shaping the nation. The two invasions are named after Japanese eras, Bun'ei and Kōan. Historians doubt the figure of 140,000. Some think the real army was nearer 14,000.",
+          "body": "Both invasions failed. Typhoons destroyed the Mongol fleets. The Japanese called these storms kamikaze, meaning divine wind. Centuries later, in World War II, the word was used for Japanese suicide pilots.\n\nThe invasions were among the earliest uses of gunpowder in war outside China. Soldiers threw explosive bombs by hand. The failure set a limit on Mongol expansion. In Japan, these events are still seen as shaping the nation. The two invasions are named after Japanese eras, Bun'ei and Kōan. Historians doubt the figure of 140,000. Their estimates range from about 14,000 to about 70,000.",
           "blocks": [
             {
               "type": "key",
@@ -542,7 +542,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In the 14th century, the khanates began to fall apart. The Ilkhanate in Iran was the first. It broke up between 1335 and 1353.\n\nAt the same time, the Black Death broke out in Asia. It spread along the trade routes the Mongols had opened. In the mid 14th century it reached much of the world. The end of the Pax Mongolica came with these two blows. In China, the Yuan lost control of the Tibetan Plateau in 1354. In 1351, the Red Turban Rebellion began. It grew into a nationwide uprising against Yuan rule.",
+          "body": "In the 14th century, the khanates began to fall apart. The Ilkhanate in Iran was the first. It broke up between 1335 and 1353.\n\nAt the same time, the Black Death broke out in Asia. It spread along the trade routes the Mongols had opened. In the mid 14th century it reached much of the world. The end of the Pax Mongolica came with these two blows. In China, the Red Turban Rebellion began in 1351. It grew into a nationwide uprising against Yuan rule. In 1354 the Yuan also lost control of the Tibetan Plateau.",
           "blocks": [
             {
               "type": "key",
@@ -718,7 +718,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "In 1215 it ended with the capture of the Jin capital, Zhongdu."
+      "quote": "In 1215, after a four-year campaign, the Mongols captured Zhongdu, the capital of the Jin dynasty."
     },
     {
       "id": "mongol-empire.q007",
@@ -858,7 +858,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "The most common reason given is the death of the Great Khan Ögedei on 11 December 1241."
+      "quote": "The Mongols withdrew from Central Europe after the Great Khan Ögedei died in December 1241."
     },
     {
       "id": "mongol-empire.q014",
@@ -1198,7 +1198,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "In 1351, the Red Turban Rebellion began. It grew into a nationwide uprising against Yuan rule."
+      "quote": "In China, the Red Turban Rebellion began in 1351. It grew into a nationwide uprising against Yuan rule."
     },
     {
       "id": "mongol-empire.q031",
@@ -1439,6 +1439,146 @@
       "quiz_set": "final",
       "page": 1,
       "quote": "In 1304, the three western khanates accepted the Yuan emperor as their overlord."
+    },
+    {
+      "id": "mongol-empire.q043",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "prompt": "After defeating Toghrul, the Naiman and Jamukha, what was Temüjin's position?",
+      "options": [
+        "Sole ruler of the Mongolian steppe",
+        "Vassal of the Jin dynasty",
+        "Co-ruler with Toghrul",
+        "Exiled from the steppe"
+      ],
+      "correct_index": 0,
+      "explanation": "With every rival beaten, Temüjin was left as the only ruler of the steppe.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Temüjin was left as the sole ruler of the Mongolian steppe."
+    },
+    {
+      "id": "mongol-empire.q044",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l02",
+      "prompt": "How far did the Mongol Empire stretch at its height?",
+      "options": [
+        "From the Sea of Japan to Eastern Europe",
+        "From India to Egypt",
+        "From Spain to Persia",
+        "From Siberia to Arabia only"
+      ],
+      "correct_index": 0,
+      "explanation": "It became the largest contiguous empire in history, from the Sea of Japan to Eastern Europe.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It stretched from the Sea of Japan to Eastern Europe."
+    },
+    {
+      "id": "mongol-empire.q045",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l04",
+      "prompt": "Which two regions did the Khwarazmian campaign of 1219 devastate?",
+      "options": [
+        "Transoxiana and Khorasan",
+        "Georgia and Armenia",
+        "Punjab and Sindh",
+        "Anatolia and Syria"
+      ],
+      "correct_index": 0,
+      "explanation": "The campaign toppled the Khwarazmian state and devastated Transoxiana and Khorasan.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "devastated Transoxiana and Khorasan"
+    },
+    {
+      "id": "mongol-empire.q046",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l08",
+      "prompt": "By 1294, into how many khanates had the Mongol Empire split?",
+      "options": [
+        "Four",
+        "Two",
+        "Three",
+        "Six"
+      ],
+      "correct_index": 0,
+      "explanation": "By Kublai's death the empire had split into four khanates, each with its own goals.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "By 1294, the Mongol Empire had split into four separate khanates"
+    },
+    {
+      "id": "mongol-empire.q047",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l09",
+      "prompt": "What was new about Kublai's rule over China after 1279?",
+      "options": [
+        "He was the first non-Han emperor to rule all of China proper",
+        "He was the first emperor to rule from Beijing",
+        "He ended the use of Chinese in government",
+        "He made Mongolian the only written language"
+      ],
+      "correct_index": 0,
+      "explanation": "After the Song fell in 1279, Kublai became the first non-Han emperor to rule all of China proper.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Kublai became the first non-Han emperor to rule all of China proper."
+    },
+    {
+      "id": "mongol-empire.q048",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l11",
+      "prompt": "What did the Pax Mongolica make easier across Eurasia?",
+      "options": [
+        "Trade and travel",
+        "Religious conversion by force",
+        "Farming on the steppe",
+        "Building city walls"
+      ],
+      "correct_index": 0,
+      "explanation": "Under a shared rule, trade and travel became easier, and merchants like Marco Polo reached China.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Pax Mongolica eased trade and travel across Eurasia"
+    },
+    {
+      "id": "mongol-empire.q049",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l12",
+      "prompt": "Which two blows ended the Pax Mongolica?",
+      "options": [
+        "The khanates broke up and the Black Death spread",
+        "Japan and Egypt invaded Mongolia",
+        "The Silk Road closed and the Yassa was abolished",
+        "Kublai died and Marco Polo left China"
+      ],
+      "correct_index": 0,
+      "explanation": "The khanates broke apart and the Black Death spread along the trade routes.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Pax Mongolica ended as the khanates broke up and the Black Death spread along trade routes."
     }
   ],
   "feed_facts": [],
