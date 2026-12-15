@@ -95,13 +95,13 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Most humanists were Christians. They wanted to purify and renew Christianity, not to abandon it. Their motto was ad fontes, meaning to the sources. They went back to the Gospels and the early Church writers.\n\nHumanists such as Poggio Bracciolini searched monastery libraries across Europe for lost Latin texts. After the Ottomans took Constantinople in 1453, Greek scholars fled west. They brought precious Greek manuscripts that the West had nearly forgotten. Humanism spread from Italy across Western Europe in the 14th, 15th and 16th centuries.",
+          "body": "Most Renaissance humanists were Christians. They wanted to purify and renew Christianity, not to abandon it. Their motto was ad fontes, meaning back to the sources. They went back to the Gospels and the early Church writers. They read the Greek and Latin classics in the same way.\n\nHumanists such as Poggio Bracciolini searched monastery libraries across Europe for lost Latin texts by ancient authors. Humanism spread from Italy across Western Europe in the 14th, 15th and 16th centuries.",
           "blocks": [
             {
               "type": "key",
-              "text": "Most humanists were Christians who wanted to renew Christianity by returning to its original sources.",
+              "text": "After the Ottomans took Constantinople in 1453, Greek scholars fled west. They brought Greek manuscripts that the West had nearly forgotten.",
               "source_ids": [
-                "renaissance.s03"
+                "renaissance.s01"
               ]
             }
           ],
@@ -141,7 +141,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The Medici Bank was founded in 1397. In the 15th century it became the largest bank in Europe. The Medici were for a time considered the wealthiest family in Europe. Their bank was one of the first to use double-entry bookkeeping, to track money in and out.\n\nFrom this wealth came power. Cosimo de' Medici and later his grandson Lorenzo dominated the government of Florence. Officially they remained citizens, not monarchs. They paid for Florence Cathedral and other great buildings. They supported artists and thinkers and helped art and humanism flourish.",
+          "body": "The family soon opened its own bank in Florence, with branches across Europe. The Medici were for a time considered the wealthiest family in Europe. Their bank was one of the first to use double-entry bookkeeping, to track money in and out.\n\nFrom this wealth came power. Cosimo de' Medici and later his grandson Lorenzo dominated the government of Florence. Officially they remained citizens, not monarchs. They paid for Florence Cathedral and other great buildings. They supported artists and thinkers and helped art and humanism flourish.",
           "blocks": [
             {
               "type": "key",
@@ -185,7 +185,7 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "The attack took place during the Easter service. Giuliano was killed. Lorenzo was wounded but survived. The plot to depose the Medici had failed.\n\nLorenzo stayed in charge of Florence. The Medici remained great patrons. Over the years they supported Donatello, Brunelleschi, Botticelli, Leonardo da Vinci, Michelangelo and Raphael. They also backed thinkers and scientists such as Machiavelli and Galileo. They even funded the invention of the piano. The family later produced four popes and two queens of France. The Medici, with families like them, helped inspire the Italian Renaissance.",
+          "body": "On 26 April 1478, armed men struck during the Easter Mass in Florence Cathedral. The plot to depose the Medici had failed.\n\nLorenzo stayed in charge of Florence. The Medici remained great patrons. Over the years they supported Donatello, Brunelleschi, Botticelli, Leonardo da Vinci, Michelangelo and Raphael. They also backed thinkers and scientists such as Machiavelli and Galileo. They even funded the invention of the piano. The family later produced four popes and two queens of France. The Medici, with families like them, helped inspire the Italian Renaissance.",
           "blocks": [
             {
               "type": "key",
@@ -218,7 +218,7 @@
         {
           "n": 1,
           "role": "situation_and_drive",
-          "body": "Before the press, books in Europe were handwritten manuscripts. Each copy could contain human errors. Movable type was already in use in East Asia, but not in Europe.\n\nJohannes Gutenberg was a German craftsman from Mainz. He was born sometime between about 1393 and 1406. He worked on a faster way to print. He developed a process for mass-producing metal type. His type was cast in a hand mould from an alloy of lead, tin and antimony. It melted at a low temperature, cast well and lasted. He also used oil-based ink and adjustable moulds.",
+          "body": "Before the press, books in Europe were handwritten manuscripts. Each copy could contain human errors. Movable type was already in use in East Asia, but it was unknown in Europe.\n\nJohannes Gutenberg was a German craftsman from Mainz. He was born sometime between about 1393 and 1406. He would go on to bring movable type printing to Europe. He developed a process for mass-producing metal type. His type was cast in a hand mould from an alloy of lead, tin and antimony. It melted at a low temperature, cast well and lasted. He also used oil-based ink and adjustable moulds.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -229,7 +229,7 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "By 1450, Gutenberg's press was working. It was a wooden screw press, like the farm presses of the time. In 1452, he began work on a printed Bible. He completed it in 1455. The Gutenberg Bible was the first printed version of the Bible. It is praised for its beauty and technical quality.\n\nThe press printed far faster than before. It spread across the world and led to an information revolution. Literature spread through Europe on an unheard-of scale. From the later 15th century, printing sped the spread of Renaissance ideas.",
+          "body": "By 1450, Gutenberg's press was working. It was a wooden screw press, like the farm presses of the time. In 1452, he began work on a printed Bible. He completed it in 1455. The Gutenberg Bible was the first printed version of the Bible. It is praised for its beauty and technical quality.\n\nBy the end of the 15th century, printers worked in cities across Europe. Literature spread through Europe on an unheard-of scale. From the later 15th century, printing sped the spread of Renaissance ideas.",
           "blocks": [
             {
               "type": "key",
@@ -274,7 +274,7 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "Leonardo is often credited as the founder of the High Renaissance. Fewer than 25 major works are attributed to him. Yet they include some of the most influential paintings in Western art. The Mona Lisa is seen as the world's most famous painting. The Last Supper is the most reproduced religious painting ever.\n\nHe also designed flying machines and an armoured fighting vehicle. Few of his designs were built in his lifetime. He made major discoveries in anatomy, optics and other fields. But he never published them, so they had little direct effect on later science.",
+          "body": "Leonardo is often credited as the founder of the High Renaissance. Fewer than 25 major works are attributed to him. Yet they include some of the most influential paintings in Western art. The Mona Lisa is seen as the world's most famous painting. The Last Supper is the most reproduced religious painting ever.\n\nHe also designed flying machines and an armoured fighting vehicle. Few of his designs were built in his lifetime. His studies covered anatomy, civil engineering, geology and optics.",
           "blocks": [
             {
               "type": "key",
@@ -318,7 +318,7 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "Two of Michelangelo's best-known works were carved before he was 30. They were the Pietà and the statue of David. He finished the David in 1504.\n\nFrom his 30s, he worked mostly in Rome. His contemporaries admired his terribilità, his power to fill viewers with awe. Later artists tried to copy the strong, muscular bodies in his work. This helped create a new style called Mannerism. Together with Leonardo, Michelangelo is seen as the model of a Renaissance man, skilled in many arts.",
+          "body": "For St. Peter's in Rome, he carved the Pietà, which shows Mary holding the dead Jesus. Back in Florence, he finished the statue of David in 1504.\n\nFrom his 30s, he worked mostly in Rome. His contemporaries admired his terribilità, his power to fill viewers with awe. Later artists tried to copy the strong, muscular bodies in his work. This helped create a new style called Mannerism. Together with Leonardo, Michelangelo is seen as the model of a Renaissance man, skilled in many arts.",
           "blocks": [
             {
               "type": "key",
@@ -351,7 +351,7 @@
         {
           "n": 1,
           "role": "situation_and_drive",
-          "body": "In Rome, the popes were great patrons of art. In 1505, the new Pope Julius II invited Michelangelo to Rome. He asked him to build the Pope's tomb, with forty statues. Both men had hot tempers and soon argued. In 1508, Michelangelo began painting the ceiling of the Sistine Chapel in the Vatican. He did not consider himself a painter.\n\nThe work took about four years. He persuaded the Pope to give him a free hand. He painted scenes from the Book of Genesis across the vast ceiling. Years later, he painted The Last Judgment on the chapel's altar wall. These became two of the most influential frescoes in Western art. He painted them high above the floor of the chapel.",
+          "body": "In Rome, the popes were great patrons of art. In 1505, the new Pope Julius II invited Michelangelo to Rome. He asked him to build the Pope's tomb, with forty statues. Both men had hot tempers and soon argued. In 1508, Michelangelo began painting the ceiling of the Sistine Chapel in the Vatican. He did not consider himself a painter.\n\nThe work took about four years. He persuaded the Pope to give him a free hand. He painted scenes from the Book of Genesis across the vast ceiling. Years later, he painted The Last Judgment on the chapel's altar wall. These became two of the most influential frescoes in Western art.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -362,7 +362,7 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "Michelangelo also became an architect. His design for the Laurentian Library in Florence pioneered a new style. At the age of 71, he became the architect of St. Peter's Basilica in Rome. He changed its plan, and its dome was finished to his design after his death.\n\nIn 1550, Giorgio Vasari published his Lives of the artists. Michelangelo was the only living artist in it. Vasari called his work the high point of the revival of the arts. He was the first Western artist whose biography appeared in his lifetime. He died in 1564.",
+          "body": "Michelangelo also became an architect. His design for the Laurentian Library in Florence pioneered a new style. At the age of 71, he became the architect of St. Peter's Basilica in Rome. He changed its plan, and its dome was finished to his design after his death.\n\nIn 1550, Giorgio Vasari published his Lives of the artists. Michelangelo was the only living artist in it. Vasari called his work the high point of the revival of the arts. He died in Rome in 1564, at the age of 88.",
           "blocks": [
             {
               "type": "key",
@@ -395,7 +395,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By the late 15th century, Italy was the model for all Europe. Its painting, building, music, science and exploration led the way. But the peninsula was split into many rival states.\n\nDomestic disputes made Italy weak. Foreign kings were drawn into the quarrels. Charles VIII of France claimed the Kingdom of Naples. Spain disputed his claim. In 1494, Charles VIII invaded Italy to take Naples. In Florence, Lorenzo's son Piero now led the Medici. He gave in to all of the French king's demands. This cost his family its rule.",
+          "body": "By the late 15th century, Italy was the model for all Europe. Its painting, building, music, science and exploration led the way. But the peninsula was split into many rival states, such as Milan, Venice, Florence and Naples.\n\nDomestic disputes made Italy weak. Foreign kings were drawn into the quarrels. Charles VIII of France claimed the Kingdom of Naples. Spain disputed his claim. In 1494, Charles VIII invaded Italy to take Naples. Lorenzo de' Medici had died in 1492. In Florence, his son Piero now led the family. He gave in to all of the French king's demands. This cost his family its rule.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -407,7 +407,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The Medici were expelled from Florence in 1494. They stayed in exile until 1512. The same year, 1494, the Medici Bank fell. Italy was plunged into the Italian Wars, which lasted until 1559.\n\nThe wars marked the peak of the Italian Renaissance. The Medici came back. In 1532, they took the hereditary title Duke of Florence. In 1569, their lands became the Grand Duchy of Tuscany. Medici rule lasted until 1737. Meanwhile, Italian sailors like Christopher Columbus explored new worlds for foreign kings.",
+          "body": "The Medici were expelled from Florence in 1494. They stayed in exile until 1512. The same year, 1494, the Medici Bank fell.\n\nThe Italian Renaissance reached its peak in the middle of the 16th century, during these wars. The Medici came back. In 1532, they took the hereditary title Duke of Florence. In 1569, their lands became the Grand Duchy of Tuscany. Medici rule in Florence lasted until the last Medici grand duke died in 1737. Meanwhile, Italian sailors like Christopher Columbus explored new worlds for foreign kings.",
           "blocks": [
             {
               "type": "key",
@@ -441,8 +441,16 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "North of the Alps, a cultural boom began later than in Italy. In most places, it started only in the last years of the 15th century. Historians call it the Northern Renaissance.\n\nTrade was growing fast. A new class of rich merchants appeared in cities like Bruges in the 15th century and Antwerp in the 16th. They paid for art. These links increased exchange between Italy and the Low Countries. Painters there drew more and more on Italian models. Early Netherlandish painting is often counted as part of this northern movement. Yet in building, late Gothic styles lasted until the Baroque. Universities and printed books also carried new ideas north.",
-          "blocks": [],
+          "body": "North of the Alps, a cultural boom began later than in Italy. Historians call it the Northern Renaissance.\n\nTrade was growing fast. A new class of rich merchants appeared in cities like Bruges in the 15th century and Antwerp in the 16th. They paid for art. These links increased exchange between Italy and the Low Countries. Painters there drew more and more on Italian models. Early Netherlandish painting is often counted as part of this northern movement. Yet in building, late Gothic styles lasted until the Baroque. Universities and printed books also carried new ideas north.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Northern Renaissance began in the last years of the 15th century, later than in Italy.",
+              "source_ids": [
+                "renaissance.s08"
+              ]
+            }
+          ],
           "names": [],
           "image": null,
           "source_ids": [
@@ -452,11 +460,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In France, King Francis I brought in Italian art and artists. He invited Leonardo da Vinci, who spent his last three years in France and died there in 1519. Francis built grand palaces and started the French Renaissance.\n\nIn England, Henry VII and Henry VIII were early patrons. Writers across the north, such as Erasmus and Rabelais, followed Italian humanist models. In England, Shakespeare and Marlowe wrote works of lasting influence. The Northern Renaissance was also closely tied to the Protestant Reformation and its long conflicts.",
+          "body": "In France, King Francis I brought in Italian art and artists. He invited Leonardo da Vinci, who spent his last three years in France and died there in 1519. Francis built grand palaces and started the French Renaissance.\n\nIn Germany, Albrecht Dürer brought Italian ideas into his paintings and prints. In England, Henry VII and Henry VIII were early patrons. Writers across the north, such as the Dutch scholar Erasmus and the French writer Rabelais, followed Italian humanist models. In England, Shakespeare and Marlowe wrote works of lasting influence.",
           "blocks": [
             {
               "type": "key",
-              "text": "The Northern Renaissance began in the last years of the 15th century, later than in Italy.",
+              "text": "The Northern Renaissance was closely tied to the Protestant Reformation and its long conflicts.",
               "source_ids": [
                 "renaissance.s08"
               ]
@@ -549,7 +557,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In February 1633, Galileo arrived in Rome and was charged before the Inquisition. He was found vehemently suspect of heresy. He was forced to take back his views.\n\nGalileo spent the rest of his life under house arrest. Even so, he kept working. In 1638 he published Two New Sciences, about motion and the strength of materials. He died on 8 January 1642. His work helped build the Scientific Revolution that followed the Renaissance. Some historians see the end of the era in the 17th century.",
+          "body": "In February 1633, Galileo arrived in Rome and was charged before the Inquisition. He was 69 years old. The trial ended in June 1633, and the Dialogue was banned.\n\nGalileo kept working to the end of his life. In 1638, in Holland, he published Two New Sciences, about motion and the strength of materials. He died on 8 January 1642. His work helped build the Scientific Revolution that followed the Renaissance. Some historians see the end of the era in the 17th century.",
           "blocks": [
             {
               "type": "key",
@@ -632,7 +640,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "People at the time gave the credit to the poet and scholar Petrarch."
+      "quote": "which people at the time credited to Petrarch"
     },
     {
       "id": "renaissance.q003",
@@ -672,7 +680,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "Their motto was ad fontes, meaning to the sources."
+      "quote": "Their motto was ad fontes, meaning back to the sources."
     },
     {
       "id": "renaissance.q005",
@@ -712,7 +720,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "The Medici Bank was founded in 1397."
+      "quote": "The Medici Bank, founded in 1397, became the largest bank in Europe in the 15th century."
     },
     {
       "id": "renaissance.q007",
@@ -832,7 +840,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "Movable type was already in use in East Asia, but not in Europe."
+      "quote": "Movable type was already in use in East Asia, but it was unknown in Europe."
     },
     {
       "id": "renaissance.q013",
@@ -912,7 +920,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "He finished the David in 1504."
+      "quote": "Back in Florence, he finished the statue of David in 1504."
     },
     {
       "id": "renaissance.q017",
@@ -1032,7 +1040,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "Italy was plunged into the Italian Wars, which lasted until 1559."
+      "quote": "plunged Italy into the Italian Wars, which lasted from 1494 to 1559."
     },
     {
       "id": "renaissance.q023",
@@ -1172,7 +1180,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "Galileo spent the rest of his life under house arrest."
+      "quote": "He lived under house arrest until he died."
     },
     {
       "id": "renaissance.q030",
@@ -1192,7 +1200,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "He was found vehemently suspect of heresy."
+      "quote": "Galileo was found vehemently suspect of heresy and forced to recant."
     },
     {
       "id": "renaissance.q031",
@@ -1432,7 +1440,167 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "He observed the four largest moons of Jupiter and the phases of Venus. He also saw craters on the Moon and spots on the Sun."
+      "quote": "Galileo's telescope showed Jupiter's four largest moons, the phases of Venus and craters on the Moon."
+    },
+    {
+      "id": "renaissance.q043",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l02",
+      "prompt": "What did Greek scholars bring west after the Ottomans took Constantinople in 1453?",
+      "options": [
+        "Greek manuscripts the West had nearly forgotten",
+        "Printing presses",
+        "Gunpowder weapons",
+        "Maps of the New World"
+      ],
+      "correct_index": 0,
+      "explanation": "Fleeing Greek scholars brought manuscripts that the West had nearly forgotten.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "They brought Greek manuscripts that the West had nearly forgotten."
+    },
+    {
+      "id": "renaissance.q044",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l04",
+      "prompt": "What happened to the Medici brothers in the Pazzi conspiracy of 1478?",
+      "options": [
+        "Giuliano was killed, but Lorenzo survived",
+        "Both brothers were killed",
+        "Lorenzo was killed, but Giuliano survived",
+        "Both escaped unhurt"
+      ],
+      "correct_index": 0,
+      "explanation": "Giuliano de' Medici was killed, but Lorenzo survived the attack.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Giuliano de' Medici was killed, but Lorenzo survived."
+    },
+    {
+      "id": "renaissance.q045",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l05",
+      "prompt": "What did Gutenberg's movable-type press lead to?",
+      "options": [
+        "An information revolution",
+        "The end of the Black Death",
+        "The fall of Constantinople",
+        "The Italian Wars"
+      ],
+      "correct_index": 0,
+      "explanation": "It printed much faster than earlier methods and led to an information revolution.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "it led to an information revolution"
+    },
+    {
+      "id": "renaissance.q046",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l06",
+      "prompt": "Why did Leonardo's scientific discoveries have little direct influence on later science?",
+      "options": [
+        "He did not publish them",
+        "They were all wrong",
+        "The Church destroyed them",
+        "They were written in Greek"
+      ],
+      "correct_index": 0,
+      "explanation": "Leonardo made major discoveries but did not publish them.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Leonardo made major discoveries, but he did not publish them, so they had little direct influence on later science."
+    },
+    {
+      "id": "renaissance.q047",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l07",
+      "prompt": "Before what age did Michelangelo carve the Pietà and the David?",
+      "options": [
+        "30",
+        "20",
+        "40",
+        "50"
+      ],
+      "correct_index": 0,
+      "explanation": "He carved two of his best-known works before the age of 30.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Michelangelo carved two of his best-known works, the Pietà and the David, before the age of 30."
+    },
+    {
+      "id": "renaissance.q048",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l08",
+      "prompt": "What was unusual about Michelangelo's biography?",
+      "options": [
+        "It was published during his own lifetime",
+        "It was written by the Pope",
+        "It was banned by the Inquisition",
+        "It was the first printed book"
+      ],
+      "correct_index": 0,
+      "explanation": "He was the first Western artist to have his biography published while he was alive.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Michelangelo was the first Western artist to have his biography published during his own lifetime."
+    },
+    {
+      "id": "renaissance.q049",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l10",
+      "prompt": "When did the Northern Renaissance begin, compared with Italy?",
+      "options": [
+        "In the last years of the 15th century, later than in Italy",
+        "In the 13th century, before Italy",
+        "At the same time as in Italy",
+        "In the 18th century"
+      ],
+      "correct_index": 0,
+      "explanation": "North of the Alps the Renaissance began later, in the last years of the 15th century.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Northern Renaissance began in the last years of the 15th century, later than in Italy."
+    },
+    {
+      "id": "renaissance.q050",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l10",
+      "prompt": "Which movement was the Northern Renaissance closely tied to?",
+      "options": [
+        "The Protestant Reformation",
+        "The Crusades",
+        "The Pax Mongolica",
+        "The Industrial Revolution"
+      ],
+      "correct_index": 0,
+      "explanation": "The Northern Renaissance was closely tied to the Protestant Reformation and its long conflicts.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Northern Renaissance was closely tied to the Protestant Reformation"
     }
   ],
   "feed_facts": [],
