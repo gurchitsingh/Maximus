@@ -96,7 +96,10 @@ class _RatingCircle extends StatelessWidget {
           semanticLabel: rating.label,
           selected: selected,
           fill: selected ? c.accent : null,
-          border: BorderSide(color: selected ? c.accent : c.divider, width: 2),
+          border: BorderSide(
+            color: selected ? c.accentOnLight : c.divider,
+            width: 2,
+          ),
           child: Center(
             child: MxIcon(
               rating.icon,

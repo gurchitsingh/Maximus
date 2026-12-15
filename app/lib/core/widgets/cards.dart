@@ -235,7 +235,7 @@ class MxTextField extends StatelessWidget {
           ),
           enabledBorder: b(c.divider),
           disabledBorder: b(c.divider),
-          focusedBorder: b(c.accent),
+          focusedBorder: b(c.accentOnLight),
           errorBorder: b(c.error),
           focusedErrorBorder: b(c.error),
         ),

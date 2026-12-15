@@ -5,6 +5,7 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/tokens.dart';
+import '../util/decode_size.dart';
 import '../util/image_cache.dart';
 import 'poster_art.dart';
 import 'poster_card.dart';
@@ -49,14 +50,24 @@ class TitleArt extends StatelessWidget {
     final url = data.imageUrl;
     Widget art = url == null
         ? fallback
-        : CachedNetworkImage(
-            imageUrl: url,
-            cacheManager: mxImageCache,
-            fit: BoxFit.cover,
-            alignment: Alignment(data.focalX * 2 - 1, data.focalY * 2 - 1),
-            placeholder: (_, _) => fallback,
-            errorWidget: (_, _, _) => fallback,
-            fadeInDuration: MxMotion.fade,
+        : LayoutBuilder(
+            builder: (context, box) {
+              final size = DecodeSize.of(
+                box,
+                MediaQuery.devicePixelRatioOf(context),
+              );
+              return CachedNetworkImage(
+                imageUrl: url,
+                cacheManager: mxImageCache,
+                memCacheWidth: size.width,
+                memCacheHeight: size.height,
+                fit: BoxFit.cover,
+                alignment: Alignment(data.focalX * 2 - 1, data.focalY * 2 - 1),
+                placeholder: (_, _) => fallback,
+                errorWidget: (_, _, _) => fallback,
+                fadeInDuration: MxMotion.fade,
+              );
+            },
           );
     final crop = data.crop;
     if (crop != null) {

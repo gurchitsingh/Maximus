@@ -82,10 +82,12 @@ class _MxPressableState extends State<MxPressable> {
         position: DecorationPosition.foreground,
         decoration: ShapeDecoration(
           shape: widget.borderRadius == null
-              ? StadiumBorder(side: BorderSide(color: c.accent, width: 2))
+              ? StadiumBorder(
+                  side: BorderSide(color: c.accentOnLight, width: 2),
+                )
               : RoundedRectangleBorder(
                   borderRadius: widget.borderRadius!,
-                  side: BorderSide(color: c.accent, width: 2),
+                  side: BorderSide(color: c.accentOnLight, width: 2),
                 ),
         ),
         child: body,
@@ -106,6 +108,24 @@ class _MxPressableState extends State<MxPressable> {
   }
 }
 
+/// A button body at least [minHeight] tall that grows with its label, so text
+/// at large OS scales is never clipped. [fullWidth] fills the parent.
+Widget _growingBox({
+  required double minHeight,
+  required Widget child,
+  bool fullWidth = true,
+}) => ConstrainedBox(
+  constraints: BoxConstraints(
+    minHeight: minHeight,
+    minWidth: fullWidth ? double.infinity : 0,
+  ),
+  child: child,
+);
+
+/// Vertical breathing room once a label wraps; invisible at normal scale
+/// because the minimum height is larger than label plus padding.
+const _wrapPad = EdgeInsets.symmetric(vertical: 10);
+
 Widget _labelRow(
   String label,
   TextStyle style,
@@ -115,7 +135,12 @@ Widget _labelRow(
   bool trailingIcon = false,
   double gap = 8,
 }) {
-  final text = Text(label, style: style.copyWith(color: color), maxLines: 1);
+  // No maxLines: at 200% text scale a long label wraps and the button grows.
+  final text = Text(
+    label,
+    style: style.copyWith(color: color),
+    textAlign: TextAlign.center,
+  );
   if (icon == null) return text;
   final i = MxIcon(icon, size: iconSize, color: color);
   return Row(
@@ -143,14 +168,17 @@ class PrimaryButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return SizedBox(
-      height: 56,
-      width: double.infinity,
+    return _growingBox(
+      minHeight: 56,
       child: MxPressable(
         onPressed: onPressed,
         fill: c.accent,
         child: Center(
-          child: _labelRow(label, MxText.buttonL, icon, 20, c.onAccent),
+          heightFactor: 1,
+          child: Padding(
+            padding: _wrapPad,
+            child: _labelRow(label, MxText.buttonL, icon, 20, c.onAccent),
+          ),
         ),
       ),
     );
@@ -175,14 +203,17 @@ class SecondaryButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return SizedBox(
-      height: height,
-      width: double.infinity,
+    return _growingBox(
+      minHeight: height,
       child: MxPressable(
         onPressed: onPressed,
         border: BorderSide(color: c.divider, width: 2),
         child: Center(
-          child: _labelRow(label, MxText.buttonM, icon, 22, c.text),
+          heightFactor: 1,
+          child: Padding(
+            padding: _wrapPad,
+            child: _labelRow(label, MxText.buttonM, icon, 22, c.text),
+          ),
         ),
       ),
     );
@@ -220,15 +251,18 @@ class AccentOutlineButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return SizedBox(
-      height: 52,
-      width: double.infinity,
+    return _growingBox(
+      minHeight: 52,
       child: MxPressable(
         onPressed: onPressed,
         toggled: toggled,
         border: BorderSide(color: c.accentText, width: 2),
         child: Center(
-          child: _labelRow(label, MxText.buttonM, icon, 22, c.accentText),
+          heightFactor: 1,
+          child: Padding(
+            padding: _wrapPad,
+            child: _labelRow(label, MxText.buttonM, icon, 22, c.accentText),
+          ),
         ),
       ),
     );
@@ -284,22 +318,25 @@ class _AddButtonState extends State<AddButton>
     final color = added ? c.accentText : c.onAccent;
     return ScaleTransition(
       scale: _scale,
-      child: SizedBox(
-        height: 48,
-        width: double.infinity,
+      child: _growingBox(
+        minHeight: 48,
         child: MxPressable(
           onPressed: widget.onPressed,
           toggled: added,
           fill: added ? null : c.accent,
           border: added ? BorderSide(color: c.accentText, width: 2) : null,
           child: Center(
-            child: _labelRow(
-              added ? 'Added' : 'Add',
-              MxText.buttonS,
-              added ? MxIcons.check : MxIcons.plus,
-              18,
-              color,
-              gap: 6,
+            heightFactor: 1,
+            child: Padding(
+              padding: _wrapPad,
+              child: _labelRow(
+                added ? 'Added' : 'Add',
+                MxText.buttonS,
+                added ? MxIcons.check : MxIcons.plus,
+                18,
+                color,
+                gap: 6,
+              ),
             ),
           ),
         ),
@@ -325,14 +362,23 @@ class TintButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      height: 56,
-      width: double.infinity,
+    return _growingBox(
+      minHeight: 56,
       child: MxPressable(
         onPressed: onPressed,
         fill: tint,
         child: Center(
-          child: _labelRow(label, MxText.buttonL, icon, 18, MxFixed.inkOnTint),
+          heightFactor: 1,
+          child: Padding(
+            padding: _wrapPad,
+            child: _labelRow(
+              label,
+              MxText.buttonL,
+              icon,
+              18,
+              MxFixed.inkOnTint,
+            ),
+          ),
         ),
       ),
     );
@@ -368,15 +414,17 @@ class PillCta extends StatelessWidget {
     final fill = size == PillSize.goDeeper
         ? MxFixed.ring
         : (tint ?? MxFixed.ring);
-    return SizedBox(
-      height: h,
+    return _growingBox(
+      minHeight: h,
+      fullWidth: false,
       child: MxPressable(
         onPressed: onPressed,
         fill: fill,
         child: Padding(
-          padding: EdgeInsets.symmetric(horizontal: pad),
+          padding: EdgeInsets.symmetric(horizontal: pad, vertical: 8),
           child: Center(
             widthFactor: 1,
+            heightFactor: 1,
             child: _labelRow(
               label,
               MxText.buttonS.copyWith(fontSize: font),
@@ -416,15 +464,17 @@ class MxTextButton extends StatelessWidget {
       MxTextButtonStyle.link => (MxText.chip, c.accentText),
       MxTextButtonStyle.toggleLink => (MxText.segment, c.accentText),
     };
-    return SizedBox(
-      height: 48,
+    return _growingBox(
+      minHeight: MxSpace.minTouch,
+      fullWidth: false,
       child: MxPressable(
         onPressed: onPressed,
         borderRadius: BorderRadius.circular(24),
         child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 12),
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
           child: Center(
             widthFactor: 1,
+            heightFactor: 1,
             child: Text(label, style: s.copyWith(color: color)),
           ),
         ),
@@ -453,7 +503,7 @@ class MxIconButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SizedBox.square(
-      dimension: 48,
+      dimension: MxSpace.minTouch,
       child: MxPressable(
         onPressed: onPressed,
         semanticLabel: label,

@@ -9,12 +9,14 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/widgets/widgets.dart';
+import '../../data/api/api_error.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/feed_repository.dart';
 import '../../domain/feed/feed_ranker.dart';
 import '../shared/title_visuals.dart';
 import 'feed_card.dart';
 import 'feed_providers.dart';
+import 'feed_skeleton.dart';
 
 const _seenAfter = Duration(seconds: 1);
 const _pageTurn = Duration(milliseconds: 260);
@@ -42,6 +44,9 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
   int _generation = 0;
   int _index = 0;
   bool _ready = false;
+
+  /// Why the first deck could not be built; null while loading or once ready.
+  Object? _error;
   bool _visible = false;
   Timer? _seenTimer;
 
@@ -87,6 +92,28 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
 
   Future<void> _reload(FeedInputs inputs) async {
     final generation = ++_generation;
+    try {
+      await _build(inputs, generation);
+    } catch (e) {
+      if (!mounted || generation != _generation) return;
+      // A failed try-pool fetch must not be reused by the retry.
+      _tries = null;
+      // With a deck already on screen, keep it; only a first load shows the error.
+      if (!_ready) setState(() => _error = e);
+    }
+  }
+
+  void _retry() {
+    final inputs = _inputs;
+    if (inputs == null) {
+      ref.invalidate(catalogueProvider);
+    } else {
+      setState(() => _error = null);
+      unawaited(_reload(inputs));
+    }
+  }
+
+  Future<void> _build(FeedInputs inputs, int generation) async {
     final repo = ref.read(feedRepositoryProvider);
     _tries ??= repo.tryEntries(
       inputs.catalogue,
@@ -130,7 +157,10 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
       if (_page.hasClients) _page.jumpToPage(page);
     }
     _dealAhead();
-    setState(() => _ready = true);
+    setState(() {
+      _ready = true;
+      _error = null;
+    });
     _startSeenTimer();
   }
 
@@ -237,7 +267,24 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
       );
     }
     final deck = _deck;
-    if (!_ready || deck == null) return const LoadingState();
+    if (!_ready || deck == null) {
+      if (_error == null) return const FeedSkeleton();
+      return SafeArea(
+        bottom: false,
+        child: Center(
+          child: SingleChildScrollView(
+            child: ErrorState(
+              title: 'Could not load the feed',
+              body: isOfflineError(_error)
+                  ? 'You are offline. Connect to the internet and try again.'
+                  : 'Something went wrong while building your feed.',
+              offline: isOfflineError(_error),
+              onRetry: _retry,
+            ),
+          ),
+        ),
+      );
+    }
     if (deck.cards.isEmpty) {
       return SafeArea(
         bottom: false,

@@ -41,7 +41,10 @@ class MxProgressBar extends StatelessWidget {
           widthFactor: value.clamp(0, 1).toDouble(),
           heightFactor: 1,
           child: DecoratedBox(
-            decoration: BoxDecoration(color: fill ?? c.accent, borderRadius: r),
+            decoration: BoxDecoration(
+              color: fill ?? c.accentOnLight,
+              borderRadius: r,
+            ),
           ),
         ),
       ),
@@ -69,7 +72,7 @@ class StepBar extends StatelessWidget {
               child: Container(
                 height: 6,
                 decoration: BoxDecoration(
-                  color: i <= current ? c.accent : c.surfaceRaised,
+                  color: i <= current ? c.accentOnLight : c.surfaceRaised,
                   borderRadius: BorderRadius.circular(MxRadius.bar),
                 ),
               ),

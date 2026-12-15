@@ -136,7 +136,7 @@ class LoadingState extends StatelessWidget {
           dimension: 32,
           child: CircularProgressIndicator(
             strokeWidth: 3,
-            color: context.mx.accent,
+            color: context.mx.accentOnLight,
             backgroundColor: context.mx.surfaceRaised,
           ),
         ),
