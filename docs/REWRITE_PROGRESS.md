@@ -48,3 +48,4 @@ Resume from the first title below that is not `done`.
 | 21 | ww1 | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Causes left plural; Versailles link to WWII hedged. |
 | 22 | ww2 | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Holocaust lesson needs owner read. Death toll and bomb toll given as ranges. |
 | 23 | cold-war | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Start and end dates hedged; USSR collapse causes left plural. |
+| 24 | space-history | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. No dated as-of figures used; Armstrong quote paraphrased. |
