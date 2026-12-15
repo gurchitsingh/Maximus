@@ -37,10 +37,23 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1943, India was still under British rule and the Second World War was raging. Japan had occupied Burma, which had supplied rice to Bengal. Prices rose quickly as wartime inflation took hold. A cyclone and crop disease also damaged harvests.\n\nTrade barriers between provinces made the shortage worse. Poor families in the countryside could no longer afford rice. Many left their villages to search for food in the towns. Historians still debate how much each of these factors added to the death toll. No single cause explains the disaster.",
+          "body": "In 1943 Bengal was mostly farmland. Between half and three-quarters of the rural poor lived in a semi-starved condition. Stagnant farm productivity could not cope with a rapidly increasing population. Many poor families sank into debt and lost their land.\n\nWorld War II added new pressure. War spending caused inflation. Many workers were paid money wages rather than a share of the harvest. Prices rose sharply, and wages did not. Rice imports were lost during the Japanese occupation of Burma. Trade barriers between provinces limited the grain that could move. Aid from Churchill's war cabinet was limited, ostensibly because of a shortage of shipping.",
           "blocks": [],
-          "names": [],
-          "image": null,
+          "names": [
+            {
+              "name": "Churchill",
+              "tag": "British wartime prime minister",
+              "source_ids": [
+                "green-revolution.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A crowded roadside beside a bare field, thin villagers waiting next to empty rice sacks",
+            "characters": [],
+            "setting": "Bengal countryside, 1943",
+            "image_id": null
+          },
           "source_ids": [
             "green-revolution.s01"
           ]
@@ -48,26 +61,20 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The famine swept through Bengal and nearby Orissa. The death toll ran into the hundreds of thousands, and possibly millions. Many died of starvation. Many more died of diseases that spread among the weak and hungry.\n\nThe famine left a deep mark on a generation of Indians. One young student, M. S. Swaminathan, saw its effects for himself. He also saw the rice shortages across the subcontinent. He decided to devote his life to making sure India had enough food. Two decades later, he would help lead a farming revolution.",
+          "body": "Natural disasters struck south-western Bengal too. A cyclone, tidal waves, flooding and a rice crop disease all played a part. Historians still debate how much each cause added to the death toll.\n\nThe provincial government never formally declared a famine. Its price controls on rice paddy created a black market. Aid grew once the British Indian Army took control of funding in October 1943. Effective relief came after a record rice harvest in December. Critics argue that Churchill's war priorities made the crisis worse.",
           "blocks": [
             {
               "type": "key",
-              "text": "The Bengal famine of 1943 killed an estimated 800,000 to 3.8 million people.",
+              "text": "An estimated 800,000 to 3.8 million people died in the Bengal region, from starvation, malaria and other diseases.",
               "source_ids": [
                 "green-revolution.s01"
               ]
             }
           ],
           "names": [],
-          "image": {
-            "scene_brief": "Hungry families sitting with empty bowls along a city street lined with closed shops",
-            "characters": [],
-            "setting": "a street in Calcutta, 1943",
-            "image_id": null
-          },
+          "image": null,
           "source_ids": [
-            "green-revolution.s01",
-            "green-revolution.s05"
+            "green-revolution.s01"
           ]
         }
       ]
@@ -76,43 +83,50 @@
       "id": "green-revolution.l02",
       "title_id": "green-revolution",
       "index": 2,
-      "heading": "Independent India rations its grain",
+      "heading": "New seeds, new methods",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
-          "body": "India became independent in 1947. It faced a hard problem. It did not grow enough food for its people, and prices were rising fast.\n\nDuring the war, the British had set up a system of food rationing. After the war, it was taken apart. But severe inflation at independence forced the new government to bring it back. Under rationing, the state sold grain at low prices through fair price shops, also called ration shops. At first, the system served mostly the cities. Much of its grain came from abroad.",
+          "role": "before_and_cause",
+          "body": "The Green Revolution, also called the Third Agricultural Revolution, was a period of technology transfer. It resulted in a significant increase in crop yields. These changes first emerged in developed countries in the early 20th century. They then spread around the world until the late 1980s.\n\nThe Ford Foundation and the Rockefeller Foundation were heavily involved in its early development in Mexico. Norman Borlaug, called the Father of the Green Revolution, was a key leader. Another important figure was Yuan Longping. His work on hybrid rice varieties is credited with saving at least as many lives.",
           "blocks": [],
-          "names": [],
+          "names": [
+            {
+              "name": "Rockefeller Foundation",
+              "tag": "US charity that backed early research in Mexico",
+              "source_ids": [
+                "green-revolution.s02"
+              ]
+            }
+          ],
           "image": null,
           "source_ids": [
-            "green-revolution.s07"
+            "green-revolution.s02"
           ]
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
-          "body": "The early ration system relied on imported grain. India's own farms could not yet feed its people.\n\nRation shops spread across the country. They became the backbone of the Public Distribution System. In later decades the system grew much larger. In 1997, it was changed to target families below the poverty line. But in the early 1960s, India's food supply still depended on ships arriving from overseas. The droughts of the mid-1960s would show how fragile that was.",
+          "role": "event_and_result",
+          "body": "The basic approach was a package of methods. Scientists developed high-yielding varieties of cereal grains, especially dwarf wheat and rice. Governments expanded irrigation and modernised farm management. Farmers received hybridised seeds, synthetic fertilisers and pesticides. Mechanisation often replaced traditional farm technology. Later, genetic modification was developed because crops reached the maximum improvement possible through selective breeding.\n\nThe package had a price. Loans were often conditional on policy changes in the countries that adopted it. Studies show that the Green Revolution averted hunger for millions, raised incomes and contributed to declines in infant mortality.",
           "blocks": [
             {
               "type": "key",
-              "text": "Food rationing was brought back at independence because of severe inflation, and ration shops sold grain at low prices.",
+              "text": "The new seeds required far more fertiliser than traditional varieties.",
               "source_ids": [
-                "green-revolution.s07"
+                "green-revolution.s02"
               ]
             }
           ],
           "names": [],
           "image": {
-            "scene_brief": "A long queue of people with cloth bags waiting outside a small shop with sacks of grain",
+            "scene_brief": "Farmers carry sacks of seed and fertiliser toward a green wheat field with a canal beside it",
             "characters": [],
-            "setting": "a ration shop in an Indian city, early 1950s",
+            "setting": "Irrigated wheat field",
             "image_id": null
           },
           "source_ids": [
-            "green-revolution.s07",
-            "green-revolution.s04"
+            "green-revolution.s02"
           ]
         }
       ]
@@ -121,43 +135,50 @@
       "id": "green-revolution.l03",
       "title_id": "green-revolution",
       "index": 3,
-      "heading": "Borlaug breeds wheat in Mexico",
+      "heading": "Borlaug's dwarf wheat",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
-          "body": "Norman Borlaug was born on 25 March 1914 in the United States. He trained in forestry and then in plant disease and genetics. In 1944, he joined a Rockefeller Foundation programme working with the Mexican government on farming.\n\nIn Mexico, Borlaug set out to breed better wheat. Wheat crops there suffered from disease. Tall wheat plants also tended to collapse under the weight of extra grain. Borlaug crossed many varieties. He developed new semi-dwarf wheat. It was short, gave high yields and resisted disease.",
+          "role": "before_and_cause",
+          "body": "Norman Borlaug was an American agronomist. He earned a B.S. in forestry in 1937. He then earned a PhD in plant pathology and genetics from the University of Minnesota in 1942. Later he took an agricultural research position with CIMMYT in Mexico.\n\nThere he developed semi-dwarf, high-yield, disease-resistant wheat varieties. During the mid-20th century he led the introduction of these varieties, with modern production techniques, to Mexico, Pakistan and India. His work contributed to the extensive increases in farm output called the Green Revolution. He lived from 1914 to 2009.",
           "blocks": [],
-          "names": [],
-          "image": null,
+          "names": [
+            {
+              "name": "Norman Borlaug",
+              "tag": "American agronomist, called father of the Green Revolution",
+              "source_ids": [
+                "green-revolution.s03"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A scientist in a Mexican field kneels beside short, sturdy wheat plants and compares them with tall ones",
+            "characters": [],
+            "setting": "Experimental wheat plots in Mexico",
+            "image_id": null
+          },
           "source_ids": [
             "green-revolution.s03"
           ]
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
-          "body": "The new wheat transformed farming in Mexico. By 1963, Mexico had become a net exporter of wheat. Borlaug's methods combined the new seeds with modern farming techniques. These included irrigation, fertilisers and pesticides.\n\nOther countries took notice. Researchers began sending his dwarf wheat to test fields around the world. In 1961 and 1962, his strains were tested in an international wheat nursery. Some were grown in India. Borlaug is often called the father of the Green Revolution. Some writers credit him with saving a billion lives, though that figure is an estimate.",
+          "role": "event_and_result",
+          "body": "The results came quickly. Between 1965 and 1970, wheat yields nearly doubled in Pakistan and India. Food security in those nations improved greatly.\n\nBorlaug won the Nobel Peace Prize in 1970 for his contributions to world peace through increasing food supply. He also won the Presidential Medal of Freedom and the Congressional Gold Medal. Only seven people have won all three awards. He is credited with saving over a billion people from starvation. That number traces to a 1997 article, which wrote that his farming may have prevented a billion deaths.",
           "blocks": [
             {
               "type": "key",
-              "text": "Borlaug's semi-dwarf, high-yield wheat helped make Mexico a net exporter of wheat by 1963.",
+              "text": "Mexico became a net exporter of wheat by 1963.",
               "source_ids": [
                 "green-revolution.s03"
               ]
             }
           ],
           "names": [],
-          "image": {
-            "scene_brief": "A scientist in a wide-brimmed hat kneeling among rows of short golden wheat in a dry field",
-            "characters": [],
-            "setting": "a test field in Mexico, around 1955",
-            "image_id": null
-          },
+          "image": null,
           "source_ids": [
-            "green-revolution.s03",
-            "green-revolution.s02"
+            "green-revolution.s03"
           ]
         }
       ]
@@ -166,52 +187,51 @@
       "id": "green-revolution.l04",
       "title_id": "green-revolution",
       "index": 4,
-      "heading": "Swaminathan invites Borlaug to India",
+      "heading": "India begins in 1968",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
-          "body": "In March 1962, a few of Borlaug's dwarf wheat strains were grown in New Delhi. They were planted at the Indian Agricultural Research Institute, or IARI. M. S. Swaminathan was a scientist in the institute's wheat programme.\n\nIn May 1962, he asked IARI's director to invite Borlaug to India. He also asked for a wide range of dwarf wheat seed. Swaminathan was critical of India importing food grains when seventy percent of its people depended on farming. In March 1963, Borlaug and Robert Glenn Anderson arrived in India.",
-          "blocks": [
-            {
-              "type": "context",
-              "text": "Swaminathan had seen the Bengal famine as a student. He decided then to devote his life to India's food supply. Borlaug's wheat now offered him a way.",
-              "source_ids": [
-                "green-revolution.s05"
-              ]
-            }
-          ],
+          "role": "before_and_cause",
+          "body": "The Green Revolution in India was a period that began in the 1960s. In it, farming was converted into a modern industrial system through new technology. It relied on high-yielding crop varieties and fertilisers.\n\nIt was part of the larger effort that Norman Borlaug initiated. That effort used research and technology to raise farm output in the developing world. Breeders selected crops for useful traits, such as disease resistance, response to fertilisers, quality and high yield. Agricultural scientist M. S. Swaminathan mainly led the work in India.",
+          "blocks": [],
           "names": [],
           "image": null,
           "source_ids": [
             "green-revolution.s03",
-            "green-revolution.s05"
+            "green-revolution.s04"
           ]
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
-          "body": "In October 1963, Borlaug supplied seed from his four most promising strains to IARI. Test plots were planted at Delhi, Ludhiana, Pant Nagar, Kanpur, Pune and Indore.\n\nMany farmers were unsure about the strange new wheat. So Swaminathan won funding for 150 demonstration plots of one hectare each. The results were promising, and the farmers' worries eased. Anderson stayed on to lead the Rockefeller wheat programme in New Delhi until 1975. The groundwork was ready.",
+          "role": "event_and_result",
+          "body": "Under the premiership of Indira Gandhi, the Green Revolution within India commenced in 1968. Food grain production increased, especially in Punjab, Haryana and Western Uttar Pradesh.\n\nTwo milestones stood out in this undertaking. Scientists developed high-yielding varieties of wheat. They also developed rust-resistant strains of wheat. Wheat yields in India and Pakistan nearly doubled between 1965 and 1970. This greatly improved food security in those nations.",
           "blocks": [
             {
               "type": "key",
-              "text": "In October 1963, Borlaug sent seed of his four best wheat strains to IARI for test plots.",
+              "text": "The Green Revolution within India commenced in 1968, under the premiership of Indira Gandhi.",
               "source_ids": [
                 "green-revolution.s03"
               ]
             }
           ],
-          "names": [],
+          "names": [
+            {
+              "name": "Indira Gandhi",
+              "tag": "Prime minister of India in 1968",
+              "source_ids": [
+                "green-revolution.s03"
+              ]
+            }
+          ],
           "image": {
-            "scene_brief": "Two scientists in shirt sleeves inspecting short wheat plants in a test plot beside a research building",
+            "scene_brief": "Farmers in Punjab spread new wheat seed by hand across a wide flat field at sunrise",
             "characters": [],
-            "setting": "the IARI fields at Pusa in New Delhi, 1963",
+            "setting": "Punjab wheat fields",
             "image_id": null
           },
           "source_ids": [
-            "green-revolution.s03",
-            "green-revolution.s05"
+            "green-revolution.s03"
           ]
         }
       ]
@@ -220,44 +240,45 @@
       "id": "green-revolution.l05",
       "title_id": "green-revolution",
       "index": 5,
-      "heading": "Droughts force India's hand",
+      "heading": "Swaminathan leads the way",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1964 to 1965, India suffered a severe drought. Another followed in 1965 to 1966. Harvests failed across large parts of the country. In 1966 and 1967, famine struck Bihar.\n\nIndia now depended on food aid from abroad. The United States shipped a fifth of its wheat production to India in 1966 and 1967. The droughts are listed among the reasons India adopted the new farming technology. The food and agriculture minister was Chidambaram Subramaniam. He has been called the political father of the Green Revolution.",
+          "body": "M. S. Swaminathan was an Indian geneticist and plant breeder. He introduced and developed high-yielding varieties of wheat and rice. He also did basic research on potato, wheat and rice. He led a mass movement with farmers and other scientists, backed by public policies.\n\nHe also worked closely with Norman Borlaug. Together their efforts saved India and Pakistan from certain famine-like conditions in the 1960s. For this reason he has been called the main architect of the green revolution in India. He was also an administrator and humanitarian, and a global leader of the green revolution.",
           "blocks": [],
-          "names": [],
+          "names": [
+            {
+              "name": "Swaminathan",
+              "tag": "Indian geneticist, main architect of India's green revolution",
+              "source_ids": [
+                "green-revolution.s05"
+              ]
+            }
+          ],
           "image": null,
           "source_ids": [
-            "green-revolution.s04",
-            "green-revolution.s03"
+            "green-revolution.s05"
           ]
         },
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In 1965, after careful testing, Borlaug's team began importing about 450 tons of Mexican seed. Two varieties were used, Lerma Rojo and Sonora 64. In 1966, India imported 18,000 tons of the seed. It was the largest import of any seed in the world at that time.\n\nIndia also built new institutions for food. The Food Corporation of India was set up on 14 January 1965. Its job was to buy, store and move grain. Farmers began planting the new wheat on a large scale.",
+          "body": "Swaminathan later led the International Rice Research Institute in the Philippines. His leadership there was instrumental in his winning the first World Food Prize in 1987.\n\nIn 1990 he coined the term Evergreen Revolution. It described his vision of productivity in perpetuity without associated ecological harm. In 2004 he chaired the National Commission on Farmers, which recommended far-reaching ways to improve India's farming system. In 2024 he was awarded the Bharat Ratna. He also served as president of the Pugwash Conferences and the International Union for Conservation of Nature.",
           "blocks": [
             {
               "type": "key",
-              "text": "In 1966, India imported 18,000 tons of Mexican wheat seed, then the largest seed import in the world.",
+              "text": "In 1990 Swaminathan coined the term Evergreen Revolution, aiming for productivity without ecological harm.",
               "source_ids": [
-                "green-revolution.s03"
+                "green-revolution.s05"
               ]
             }
           ],
           "names": [],
-          "image": {
-            "scene_brief": "Workers unloading heavy sacks of seed from a cargo ship onto a busy dock",
-            "characters": [],
-            "setting": "the port of Bombay, 1966",
-            "image_id": null
-          },
+          "image": null,
           "source_ids": [
-            "green-revolution.s03",
-            "green-revolution.s08"
+            "green-revolution.s05"
           ]
         }
       ]
@@ -266,52 +287,50 @@
       "id": "green-revolution.l06",
       "title_id": "green-revolution",
       "index": 6,
-      "heading": "Punjab plants the new wheat",
+      "heading": "White Revolution brings milk",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
-          "body": "The new seeds needed plenty of water and fertiliser. They would not do well everywhere. The government chose the state of Punjab as the first site to try them.\n\nPunjab had a reliable water supply. It lay on the Indus plains, among the most fertile land on Earth. It also had a history of farming success. Canals and wells could water the thirsty new wheat. Fertiliser and pesticides were brought in to help it grow.",
+          "role": "before_and_cause",
+          "body": "India was a milk-deficient nation. The White Revolution, also called Operation Flood, was launched on 13 January 1970. It became the world's largest dairy development programme and a landmark project of India's dairy development body, the NDDB.\n\nIts aim was to help farmers direct their own development. It also gave them control of the resources they created. Prime Minister Lal Bahadur Shastri named Verghese Kurien as chairman of the NDDB. Kurien pushed the programme towards success and is recognised as its architect.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Verghese Kurien",
+              "tag": "Dairy chairman, architect of Operation Flood",
+              "source_ids": [
+                "green-revolution.s06"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "Villagers carry steel milk cans toward a small cooperative collection shed at dawn",
+            "characters": [],
+            "setting": "Dairy cooperative village",
+            "image_id": null
+          },
+          "source_ids": [
+            "green-revolution.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "At Amul, a team made skimmed milk powder from buffalo milk. This was called the Anand Pattern Experiment, and Harichand Megha Dalaya made it possible alongside Kurien. It let Amul compete with cow milk suppliers such as Nestlé.\n\nWithin 30 years, the programme doubled the milk available per person in India. It also made dairy farming the largest self-sustainable rural employment generator. India passed the United States in milk output in 1998.",
           "blocks": [
             {
-              "type": "context",
-              "text": "The new seeds needed assured water. Regions with canals and wells could grow them well. Dry regions could not, so the gains were uneven from the start.",
+              "type": "key",
+              "text": "Operation Flood transformed India from a milk-deficient nation into the world's largest milk producer.",
               "source_ids": [
-                "green-revolution.s04"
+                "green-revolution.s06"
               ]
             }
           ],
           "names": [],
           "image": null,
           "source_ids": [
-            "green-revolution.s02",
-            "green-revolution.s04"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "deeds_and_result",
-          "body": "Under Prime Minister Indira Gandhi, the Green Revolution in India took off in 1968. Food grain production rose sharply. The biggest gains came in Punjab, Haryana and western Uttar Pradesh.\n\nIn 1968, wheat production reached 17 million tonnes. That was 5 million tonnes more than the previous harvest. Farmers who had doubted the new seeds now saw full granaries. The success spread to other wheat-growing regions. But areas without assured water gained much less.",
-          "blocks": [
-            {
-              "type": "key",
-              "text": "In 1968, India's wheat production reached 17 million tonnes, 5 million tonnes more than the previous harvest.",
-              "source_ids": [
-                "green-revolution.s05"
-              ]
-            }
-          ],
-          "names": [],
-          "image": {
-            "scene_brief": "A Sikh farmer standing in a golden field of short, heavy-headed wheat as a tractor works behind him",
-            "characters": [],
-            "setting": "a wheat field in Punjab, 1968",
-            "image_id": null
-          },
-          "source_ids": [
-            "green-revolution.s04",
-            "green-revolution.s05"
+            "green-revolution.s06"
           ]
         }
       ]
@@ -320,43 +339,42 @@
       "id": "green-revolution.l07",
       "title_id": "green-revolution",
       "index": 7,
-      "heading": "The world calls it a revolution",
+      "heading": "The ration shop network",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
-          "body": "News of the record harvests spread around the world. Many experts had feared mass famine in India. Paul Ehrlich wrote a book in 1968 called The Population Bomb. He said India could not feed two hundred million more people by 1980.\n\nOn 8 March 1968, William Gaud gave a speech in Washington. He was head of the US Agency for International Development. He described the rapid rise in farm output in developing countries. He called it a Green Revolution. He contrasted it with the violent Red Revolution of the Soviets.",
+          "role": "before_and_cause",
+          "body": "The Government of India set up the Public Distribution System as a food security system. It sold food and other items to the poor at subsidised rates. The main goods were staple grains such as wheat and rice, sugar and kerosene.\n\nThey moved through a network of fair price shops, also called ration shops, in several states. The Food Corporation of India, a government-owned corporation, bought and held the grain. State governments managed distribution to poor people. Each family below the poverty line was eligible for 35 kg of rice or wheat every month.",
           "blocks": [],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A queue of villagers with cloth bags waits at a small ration shop while a shopkeeper weighs grain",
+            "characters": [],
+            "setting": "Village ration shop",
+            "image_id": null
+          },
           "source_ids": [
-            "green-revolution.s02"
+            "green-revolution.s07"
           ]
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
-          "body": "The name stuck. The new wheat kept spreading across India and Pakistan, and harvests kept growing. The gloomy predictions did not come true.\n\nIn 1970, Norman Borlaug won the Nobel Peace Prize for his work. He also won the Presidential Medal of Freedom and the Congressional Gold Medal. Only seven people have won all three awards. New rice varieties followed the new wheat. Researchers at the International Rice Research Institute bred high-yielding rice. The Green Revolution spread across Asia.",
+          "role": "event_and_result",
+          "body": "Grain came mainly from surplus states. Haryana and Punjab provided 70 to 90 percent of the wheat in the system. They also provided 28 to 44 percent of the rice. In 2011 there were 5.51 lakh fair price shops across India.\n\nCritics raised problems. In the 1980s and 1990s the system was criticised for urban bias. It also failed to serve the poorer sections of the population effectively. Until the early 2000s there was a lot of corruption, so people did not get all they were entitled to.",
           "blocks": [
             {
               "type": "key",
-              "text": "Between 1965 and 1970, wheat yields nearly doubled in India and Pakistan.",
+              "text": "In coverage and public expenditure, it was considered the most important food security network.",
               "source_ids": [
-                "green-revolution.s03"
+                "green-revolution.s07"
               ]
             }
           ],
           "names": [],
-          "image": {
-            "scene_brief": "A man in a suit speaking at a wooden lectern to a small audience in a formal hall",
-            "characters": [],
-            "setting": "a meeting hall in Washington, 8 March 1968",
-            "image_id": null
-          },
+          "image": null,
           "source_ids": [
-            "green-revolution.s03",
-            "green-revolution.s02"
+            "green-revolution.s07"
           ]
         }
       ]
@@ -365,181 +383,47 @@
       "id": "green-revolution.l08",
       "title_id": "green-revolution",
       "index": 8,
-      "heading": "India grows enough to eat",
-      "read_aloud_text": null,
-      "pages": [
-        {
-          "n": 1,
-          "role": "situation_and_drive",
-          "body": "The new seeds kept spreading. More land came under irrigation from canals and wells. Farmers used more fertiliser. Each year, India's harvests grew larger.\n\nM. S. Swaminathan is seen as the main architect of the Green Revolution in India. He led the introduction of high-yielding wheat and rice. Others played key roles too. The scientist D. S. Athwal has been called the father of the wheat revolution. Rice production also rose. It depended on canals, groundwater and new varieties such as Jaya.",
-          "blocks": [],
-          "names": [],
-          "image": null,
-          "source_ids": [
-            "green-revolution.s05",
-            "green-revolution.s04"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "deeds_and_result",
-          "body": "In 1971, the government of India declared the country self-sufficient in food production. Only a few years earlier, India had depended on shiploads of foreign grain.\n\nThe rise in wheat and rice production is credited with making India self-sufficient. In time, it also made India a major food exporter. The Green Revolution changed the lives of millions of farmers. In 1987, Swaminathan received the first World Food Prize for his work. India no longer feared famine as it had in the 1940s and 1960s.",
-          "blocks": [
-            {
-              "type": "key",
-              "text": "In 1971, India was declared self-sufficient in food production.",
-              "source_ids": [
-                "green-revolution.s05"
-              ]
-            }
-          ],
-          "names": [],
-          "image": {
-            "scene_brief": "Tall stacks of grain sacks filling a huge warehouse as workers stack more by hand",
-            "characters": [],
-            "setting": "a government grain warehouse in Punjab, early 1970s",
-            "image_id": null
-          },
-          "source_ids": [
-            "green-revolution.s05",
-            "green-revolution.s04"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "green-revolution.l09",
-      "title_id": "green-revolution",
-      "index": 9,
-      "heading": "The state guarantees a price",
-      "read_aloud_text": null,
-      "pages": [
-        {
-          "n": 1,
-          "role": "situation_and_drive",
-          "body": "Farmers who grew more needed to be sure they could sell it. If prices crashed after a big harvest, they could lose money. Then they might stop planting the new crops.\n\nIn 1964, the Jha Committee studied food grain prices. Its report was the first step toward a national price policy. In January 1965, the government set up the Agricultural Prices Commission. In August 1965, it made its first report. It suggested a minimum support price for paddy, which is unhusked rice.",
-          "blocks": [],
-          "names": [],
-          "image": null,
-          "source_ids": [
-            "green-revolution.s09",
-            "green-revolution.s08"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "deeds_and_result",
-          "body": "A minimum support price, or MSP, is a price set by the government. The state promises to buy certain crops from farmers at that price. If market prices fall too low, farmers can still sell to the government.\n\nThe Food Corporation of India buys grain at these prices. It stores the grain and sends it to ration shops across the country. Together, MSP and public buying gave farmers confidence to invest. The system still runs today. But a 2013 survey found only 23 percent of farming households knew the MSP existed.",
-          "blocks": [
-            {
-              "type": "key",
-              "text": "The Agricultural Prices Commission made its first report in August 1965, suggesting a minimum support price for paddy.",
-              "source_ids": [
-                "green-revolution.s09"
-              ]
-            }
-          ],
-          "names": [],
-          "image": {
-            "scene_brief": "Farmers unloading sacks of grain from bullock carts at a busy government buying yard",
-            "characters": [],
-            "setting": "a grain market in Punjab, early 1970s",
-            "image_id": null
-          },
-          "source_ids": [
-            "green-revolution.s09",
-            "green-revolution.s08"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "green-revolution.l10",
-      "title_id": "green-revolution",
-      "index": 10,
-      "heading": "Kurien starts the White Revolution",
-      "read_aloud_text": null,
-      "pages": [
-        {
-          "n": 1,
-          "role": "situation_and_drive",
-          "body": "Verghese Kurien was born on 26 November 1921. He trained as an engineer. In 1949, the government sent him to run its creamery at Anand, in Gujarat.\n\nIn 1946, the farmer leader Tribhuvandas Patel had set up a dairy cooperative in Kaira district. Small farmers had been exploited by traders who set unfair milk prices. Kurien helped build it up. It later became Amul, a famous dairy brand. Farmers owned the cooperative and shared in its profits. In 1965, Kurien became head of the new National Dairy Development Board. He set out to copy the Anand model across India.",
-          "blocks": [],
-          "names": [],
-          "image": null,
-          "source_ids": [
-            "green-revolution.s10",
-            "green-revolution.s06"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "deeds_and_result",
-          "body": "On 13 January 1970, the government launched Operation Flood. It became known as the White Revolution. It linked village milk cooperatives to cities across India.\n\nThe programme turned India from a country short of milk into the world's largest milk producer. In 1998, India overtook the United States in milk production. Millions of small farmers earned income from their cows and buffaloes. Kurien is known as the father of the White Revolution. Like the Green Revolution, it changed rural India.",
-          "blocks": [
-            {
-              "type": "key",
-              "text": "Operation Flood, launched on 13 January 1970, made India the world's largest milk producer, ahead of the US by 1998.",
-              "source_ids": [
-                "green-revolution.s06"
-              ]
-            }
-          ],
-          "names": [],
-          "image": {
-            "scene_brief": "Village women carrying steel milk cans in a line toward a small cooperative collection centre",
-            "characters": [],
-            "setting": "a village near Anand in Gujarat, 1970s",
-            "image_id": null
-          },
-          "source_ids": [
-            "green-revolution.s06",
-            "green-revolution.s10"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "green-revolution.l11",
-      "title_id": "green-revolution",
-      "index": 11,
-      "heading": "Critics count the costs",
+      "heading": "A floor price for farmers",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Green Revolution brought great harvests. But it also brought new problems. The new seeds needed much more water, fertiliser and pesticide than old crops.\n\nSmall farmers had to pay for these inputs. Many also had to pay for wells and irrigation. Some fell into debt. Heavy use of chemical pesticides and fertilisers damaged the soil in some areas. Pumping water for crops lowered groundwater levels. Critics say these costs have grown over the decades. Many small farmers struggled to pay for expensive pesticides and irrigation.",
+          "body": "The minimum support price was the lowest price the government considered worthwhile for chosen crops. It covered crops raised in the kharif and rabi seasons. In the 1960s it was an incentive for farmers to adopt technology. Its aim was to raise the productivity of farmland.\n\nThe Indian government set the price for about two dozen crops twice a year. It announced the price before the sowing season. The price followed advice from the Commission for Agricultural Costs and Prices. Not all of its advice was adopted. The government approved the price to safeguard farmers' minimum profit and raise food security.",
           "blocks": [],
           "names": [],
           "image": null,
           "source_ids": [
-            "green-revolution.s04"
+            "green-revolution.s08"
           ]
         },
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The gains were also uneven. Regions with good water, like Punjab and Haryana, gained the most. Dry regions were often left behind.\n\nSwaminathan himself saw the need for change. In 1990, he coined the term Evergreen Revolution. He called for raising farm output without harming the environment. Today, India still grows far more food than it did in the 1960s. The debate continues on how to keep it that way while protecting soil and water.",
+          "body": "The Food Corporation of India was formed under the Food Corporation Act of 1964 and set up in 1965. It and a farm marketing federation helped to carry out the support price at state level. The price also supported the public distribution system, which provided subsidised food.\n\nThe policy had limits. Its effectiveness varied widely between states and commodities. Only about 20 to 25 percent of wheat and paddy produce was sold at the support price. The corporation's headquarters later moved from Chennai to New Delhi.",
           "blocks": [
             {
               "type": "key",
-              "text": "In 1990, Swaminathan coined the term Evergreen Revolution, calling for higher yields without harming the environment.",
+              "text": "Awareness of the support price among farmers was poor, at 23 percent.",
               "source_ids": [
-                "green-revolution.s05"
+                "green-revolution.s08",
+                "green-revolution.s09"
               ]
             }
           ],
-          "names": [],
-          "image": {
-            "scene_brief": "A farmer standing beside a deep dry well in a cracked field under a hot sky",
-            "characters": [],
-            "setting": "a farm in Punjab, 1990s",
-            "image_id": null
-          },
+          "names": [
+            {
+              "name": "Food Corporation of India",
+              "tag": "State agency set up in 1965",
+              "source_ids": [
+                "green-revolution.s09"
+              ]
+            }
+          ],
+          "image": null,
           "source_ids": [
-            "green-revolution.s04",
-            "green-revolution.s05"
+            "green-revolution.s08",
+            "green-revolution.s09"
           ]
         }
       ]
@@ -565,7 +449,608 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "green-revolution.q001",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l03",
+      "prompt": "By which year had Mexico become a net exporter of wheat?",
+      "options": [
+        "1943",
+        "1953",
+        "1963",
+        "1970"
+      ],
+      "correct_index": 2,
+      "explanation": "Mexico became a net exporter of wheat by 1963.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Mexico became a net exporter of wheat by 1963"
+    },
+    {
+      "id": "green-revolution.q002",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l08",
+      "prompt": "How aware were farmers of the support price, according to the lesson?",
+      "options": [
+        "Fully, at 98 percent",
+        "Mostly, at 75 percent",
+        "Poorly, at 23 percent",
+        "Not measured"
+      ],
+      "correct_index": 2,
+      "explanation": "Awareness among farmers was poor, at 23 percent.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Awareness of the support price among farmers was poor, at 23 percent"
+    },
+    {
+      "id": "green-revolution.q003",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l07",
+      "prompt": "According to the lesson, how was the ration system rated in coverage and spending?",
+      "options": [
+        "The most important food security network",
+        "A minor side scheme",
+        "A failed experiment",
+        "A scheme for cities only"
+      ],
+      "correct_index": 0,
+      "explanation": "It was considered the most important food security network.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "it was considered the most important food security network"
+    },
+    {
+      "id": "green-revolution.q004",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l01",
+      "prompt": "How many people are estimated to have died in the Bengal famine?",
+      "options": [
+        "Under 50,000",
+        "800,000 to 3.8 million",
+        "About 100,000",
+        "Over 10 million"
+      ],
+      "correct_index": 1,
+      "explanation": "An estimated 800,000 to 3.8 million people died in the Bengal region.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "An estimated 800,000 to 3.8 million people died"
+    },
+    {
+      "id": "green-revolution.q005",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l01",
+      "prompt": "Who took control of famine funding in October 1943?",
+      "options": [
+        "The British Indian Army",
+        "The Bengal Chamber of Commerce",
+        "The Red Cross",
+        "The Japanese military"
+      ],
+      "correct_index": 0,
+      "explanation": "Aid grew once the British Indian Army took control of funding in October 1943.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the British Indian Army took control of funding"
+    },
+    {
+      "id": "green-revolution.q006",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l02",
+      "prompt": "According to the lesson, what did the new seeds need far more of?",
+      "options": [
+        "Fertiliser",
+        "Labour",
+        "Rainfall",
+        "Land"
+      ],
+      "correct_index": 0,
+      "explanation": "The new seeds needed far more fertiliser than traditional varieties.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "required far more fertiliser than traditional varieties"
+    },
+    {
+      "id": "green-revolution.q007",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l02",
+      "prompt": "Which two foundations helped develop the early effort in Mexico?",
+      "options": [
+        "Gates and Carnegie",
+        "Nobel and Wellcome",
+        "Ford and Carnegie",
+        "Ford and Rockefeller"
+      ],
+      "correct_index": 3,
+      "explanation": "The Ford Foundation and the Rockefeller Foundation were heavily involved in Mexico.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Ford Foundation and the Rockefeller Foundation were heavily involved"
+    },
+    {
+      "id": "green-revolution.q008",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l03",
+      "prompt": "What happened to wheat yields in Pakistan and India between 1965 and 1970?",
+      "options": [
+        "They fell by half",
+        "They stayed flat",
+        "They rose by a tenth",
+        "They nearly doubled"
+      ],
+      "correct_index": 3,
+      "explanation": "Between 1965 and 1970, wheat yields nearly doubled in Pakistan and India.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "wheat yields nearly doubled in Pakistan and India"
+    },
+    {
+      "id": "green-revolution.q009",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l03",
+      "prompt": "Which prize did Borlaug win in 1970?",
+      "options": [
+        "Nobel Prize in Physics",
+        "World Food Prize",
+        "Nobel Peace Prize",
+        "Magsaysay Award"
+      ],
+      "correct_index": 2,
+      "explanation": "Borlaug won the Nobel Peace Prize in 1970.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Borlaug won the Nobel Peace Prize in 1970"
+    },
+    {
+      "id": "green-revolution.q010",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l04",
+      "prompt": "In which year did the Green Revolution in India begin, according to the lesson?",
+      "options": [
+        "1947",
+        "1958",
+        "1968",
+        "1975"
+      ],
+      "correct_index": 2,
+      "explanation": "The Green Revolution in India began in 1968 under Indira Gandhi.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "commenced in 1968"
+    },
+    {
+      "id": "green-revolution.q011",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l04",
+      "prompt": "Which state saw a rise in food grain production?",
+      "options": [
+        "Kerala",
+        "Punjab",
+        "Assam",
+        "Odisha"
+      ],
+      "correct_index": 1,
+      "explanation": "Food grain production rose especially in Punjab, Haryana and Western Uttar Pradesh.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "especially in Punjab, Haryana and Western Uttar Pradesh"
+    },
+    {
+      "id": "green-revolution.q012",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l05",
+      "prompt": "What did Swaminathan coin in 1990?",
+      "options": [
+        "White Revolution",
+        "Evergreen Revolution",
+        "Blue Revolution",
+        "Second Green Revolution"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1990 Swaminathan coined the term Evergreen Revolution.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "coined the term Evergreen Revolution"
+    },
+    {
+      "id": "green-revolution.q013",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l05",
+      "prompt": "Which prize did Swaminathan win first in 1987?",
+      "options": [
+        "The first World Food Prize",
+        "The Nobel Peace Prize",
+        "The Bharat Ratna",
+        "The Magsaysay Award"
+      ],
+      "correct_index": 0,
+      "explanation": "His leadership helped win him the first World Food Prize in 1987.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "instrumental in his winning the first World Food Prize in 1987"
+    },
+    {
+      "id": "green-revolution.q014",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l06",
+      "prompt": "What did Operation Flood turn India into?",
+      "options": [
+        "The world's largest milk producer",
+        "The world's largest rice exporter",
+        "The largest wheat grower",
+        "The top tea producer"
+      ],
+      "correct_index": 0,
+      "explanation": "India became the world's largest milk producer.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the world's largest milk producer"
+    },
+    {
+      "id": "green-revolution.q015",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l06",
+      "prompt": "Which dairy brand used the Anand Pattern Experiment?",
+      "options": [
+        "Mother Dairy",
+        "Nestlé",
+        "Britannia",
+        "Amul"
+      ],
+      "correct_index": 3,
+      "explanation": "At Amul, skimmed milk powder was made from buffalo milk.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Anand Pattern Experiment"
+    },
+    {
+      "id": "green-revolution.q016",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l07",
+      "prompt": "Which two states supplied most of the wheat in the public distribution system?",
+      "options": [
+        "Bihar and Odisha",
+        "Kerala and Goa",
+        "Assam and Gujarat",
+        "Haryana and Punjab"
+      ],
+      "correct_index": 3,
+      "explanation": "Haryana and Punjab provided 70 to 90 percent of the wheat.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Haryana and Punjab provided 70 to 90 percent of the wheat"
+    },
+    {
+      "id": "green-revolution.q017",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l07",
+      "prompt": "What was one problem in the system until the early 2000s?",
+      "options": [
+        "Shortage of ration cards",
+        "Too many shops",
+        "Corruption",
+        "Foreign control"
+      ],
+      "correct_index": 2,
+      "explanation": "Until the early 2000s there was a lot of corruption.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "there was a lot of corruption"
+    },
+    {
+      "id": "green-revolution.q018",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l08",
+      "prompt": "Roughly what share of wheat and paddy is sold at the support price?",
+      "options": [
+        "About 90 percent",
+        "About 60 percent",
+        "About 20 to 25 percent",
+        "Almost none"
+      ],
+      "correct_index": 2,
+      "explanation": "Only about 20 to 25 percent is sold at the support price.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "about 20 to 25 percent of wheat and paddy produce was sold"
+    },
+    {
+      "id": "green-revolution.q019",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l01",
+      "prompt": "According to the lesson, which group lived in a semi-starved condition in Bengal?",
+      "options": [
+        "The urban middle class",
+        "Only landless labourers",
+        "Between half and three-quarters of the rural poor",
+        "Soldiers of the Indian Army"
+      ],
+      "correct_index": 2,
+      "explanation": "The lesson says half to three-quarters of the rural poor lived semi-starved.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Between half and three-quarters of the rural poor lived"
+    },
+    {
+      "id": "green-revolution.q020",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l02",
+      "prompt": "What was the Green Revolution's basic approach?",
+      "options": [
+        "Only new seeds",
+        "Only more land",
+        "A package of seeds, irrigation, fertiliser and pesticides",
+        "Only imported food"
+      ],
+      "correct_index": 2,
+      "explanation": "The package combined seeds, irrigation, fertilisers and pesticides.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Farmers received hybridised seeds, synthetic fertilisers and pesticides"
+    },
+    {
+      "id": "green-revolution.q021",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l03",
+      "prompt": "In which country did Borlaug take up his research position?",
+      "options": [
+        "Pakistan",
+        "India",
+        "Mexico",
+        "Canada"
+      ],
+      "correct_index": 2,
+      "explanation": "He took up an agricultural research position with CIMMYT in Mexico.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "agricultural research position with CIMMYT in Mexico"
+    },
+    {
+      "id": "green-revolution.q022",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l04",
+      "prompt": "What did the Green Revolution turn Indian farming into?",
+      "options": [
+        "A fully organic system",
+        "A state-owned collective",
+        "A modern industrial system",
+        "A tribal barter system"
+      ],
+      "correct_index": 2,
+      "explanation": "Agriculture was converted into a modern industrial system.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "farming was converted into a modern industrial system"
+    },
+    {
+      "id": "green-revolution.q023",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l05",
+      "prompt": "What was Swaminathan's profession?",
+      "options": [
+        "Economist and banker",
+        "Civil engineer",
+        "Geneticist and plant breeder",
+        "Army general"
+      ],
+      "correct_index": 2,
+      "explanation": "He was an Indian geneticist and plant breeder.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "an Indian geneticist and plant breeder"
+    },
+    {
+      "id": "green-revolution.q024",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l05",
+      "prompt": "Which national commission did Swaminathan chair in 2004?",
+      "options": [
+        "National Dairy Board",
+        "National Commission on Farmers",
+        "Planning Commission",
+        "Food Corporation of India"
+      ],
+      "correct_index": 1,
+      "explanation": "In 2004 he chaired the National Commission on Farmers.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "he chaired the National Commission on Farmers"
+    },
+    {
+      "id": "green-revolution.q025",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l06",
+      "prompt": "Who was named chairman of the NDDB?",
+      "options": [
+        "Norman Borlaug",
+        "Verghese Kurien",
+        "M. S. Swaminathan",
+        "Lal Bahadur Shastri"
+      ],
+      "correct_index": 1,
+      "explanation": "Shastri named Verghese Kurien as chairman.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "named Verghese Kurien as chairman of the NDDB"
+    },
+    {
+      "id": "green-revolution.q026",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l06",
+      "prompt": "How did the milk available per person change within 30 years?",
+      "options": [
+        "It doubled",
+        "It halved",
+        "It rose by a tenth",
+        "It stayed the same"
+      ],
+      "correct_index": 0,
+      "explanation": "Within 30 years the milk available per person had doubled.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "doubled the milk available per person in India"
+    },
+    {
+      "id": "green-revolution.q027",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l07",
+      "prompt": "What are ration shops also called?",
+      "options": [
+        "Fair price shops",
+        "Grain banks",
+        "Cooperative stores",
+        "Free kitchens"
+      ],
+      "correct_index": 0,
+      "explanation": "The goods moved through fair price shops, also called ration shops.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "fair price shops, also called ration shops"
+    },
+    {
+      "id": "green-revolution.q028",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l07",
+      "prompt": "How many fair price shops were there across India in 2011?",
+      "options": [
+        "55,000",
+        "5.51 crore",
+        "1.2 lakh",
+        "5.51 lakh"
+      ],
+      "correct_index": 3,
+      "explanation": "In 2011 there were 5.51 lakh fair price shops.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "there were 5.51 lakh fair price shops"
+    },
+    {
+      "id": "green-revolution.q029",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l08",
+      "prompt": "Under which act was the Food Corporation of India formed?",
+      "options": [
+        "The Essential Commodities Act",
+        "The Grain Storage Act of 1950",
+        "The Agriculture Act of 1947",
+        "The Food Corporation Act of 1964"
+      ],
+      "correct_index": 3,
+      "explanation": "The Food Corporation of India was formed under the Food Corporation Act of 1964.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "formed under the Food Corporation Act of 1964"
+    },
+    {
+      "id": "green-revolution.q030",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l08",
+      "prompt": "Which body advises on the support price?",
+      "options": [
+        "Reserve Bank of India",
+        "Election Commission",
+        "Commission for Agricultural Costs and Prices",
+        "Planning Board of Punjab"
+      ],
+      "correct_index": 2,
+      "explanation": "The price follows advice from the Commission for Agricultural Costs and Prices.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "advice from the Commission for Agricultural Costs and Prices"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
@@ -616,8 +1101,8 @@
     },
     {
       "id": "green-revolution.s06",
-      "title": "White Revolution (India) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/White_Revolution_(India)",
+      "title": "White revolution (India) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/White_revolution_(India)",
       "publisher": "Wikipedia",
       "role": "text",
       "license": "CC BY-SA 4.0",
@@ -634,15 +1119,6 @@
     },
     {
       "id": "green-revolution.s08",
-      "title": "Food Corporation of India (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Food_Corporation_of_India",
-      "publisher": "Wikipedia",
-      "role": "text",
-      "license": "CC BY-SA 4.0",
-      "confidence": null
-    },
-    {
-      "id": "green-revolution.s09",
       "title": "Minimum support price (India) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Minimum_support_price_(India)",
       "publisher": "Wikipedia",
@@ -651,9 +1127,9 @@
       "confidence": null
     },
     {
-      "id": "green-revolution.s10",
-      "title": "Verghese Kurien (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+      "id": "green-revolution.s09",
+      "title": "Food Corporation of India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Food_Corporation_of_India",
       "publisher": "Wikipedia",
       "role": "text",
       "license": "CC BY-SA 4.0",
