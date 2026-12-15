@@ -10,14 +10,15 @@ Output  the title file gets `person` filled in and the cited pages added to `sou
 
 Rules
 - The title file must already exist with kind leader or thinker (the people lessons and editorial fields are not
-  made here). Text sources and everything else in the file are untouched; the title status is not changed.
+  made here; `wiki` makes a draft with person null). Text sources and everything else in the file are untouched; the title status is not changed.
 - Schema 2.1 gives every leader / thinker a person block (even a placeholder), so a `draft` title is simply
   overwritten: re-run after fixing the draft. A `reviewed` or `published` title is not overwritten without
   `replace`. Same content = no change.
 - With a research file, every cited URL must appear in it and a draft may not claim higher confidence than the
   research gave (high > medium > low). The model-facing draft cannot invent a source.
-- Claims with fewer than 2 distinct sources, or only low-confidence ones, and legend titles without a legend_note
-  import with a WARNING: they are allowed in a draft and stop `publish` (gate G7, G8).
+- One source per claim is enough, and a URL that is already the title's `role: text` Wikipedia source is cited as
+  that source (D64). Claims with only low-confidence citations, and legend titles without a legend_note, import
+  with a WARNING: they are allowed in a draft and stop `publish` (gate G7, G8).
 - All or nothing; atomic write; the whole title must pass G1 afterwards.
 """
 import json
@@ -195,28 +196,26 @@ def import_person(title_id: str, titles_dir: Path, drafts_dir: Path, *, research
                     res.warnings.append(f"{where}: the same source is listed twice")
                 else:
                     keys.append(k)
-            if len(keys) < 2:
-                res.warnings.append(f"{where}: {len(keys)} distinct source(s), publishing needs 2 (G7)")
-            elif all(registry[k]["confidence"] == "low" for k in keys):
-                res.warnings.append(f"{where}: only low-confidence sources (G7)")
-            out.append(({f: _trim(raw[f]) if f in raw else None for f in fields}, keys))
+            out.append(({f: _trim(raw[f]) if f in raw else None for f in fields}, keys, where))
         shaped[g] = out
     if err:
         return res
 
-    # 3. source ids: reuse an existing citation with the same URL, else the next free number
+    # 3. source ids: reuse an existing source with the same URL (a citation first, else the stored Wikipedia text
+    #    source, D64), else the next free number
     ids: dict[str, str] = {}
     stored: dict[str, dict] = {}
-    for s in title["sources"]:
-        if s["role"] == "citation":
-            ids.setdefault(norm_url(s["url"]), s["id"])
-            stored.setdefault(norm_url(s["url"]), s)
+    for role in ("citation", "text"):
+        for s in title["sources"]:
+            if s["role"] == role:
+                ids.setdefault(norm_url(s["url"]), s["id"])
+                stored.setdefault(norm_url(s["url"]), s)
     nums = [int(s["id"].rsplit(".s", 1)[1]) for s in title["sources"]]
     nxt = max(nums, default=0) + 1
     for k, s in registry.items():  # dict order = first use in the draft
         if k in ids:
             res.reused_sources += 1
-            if stored[k]["confidence"] != s["confidence"]:
+            if stored[k]["role"] == "citation" and stored[k]["confidence"] != s["confidence"]:
                 res.warnings.append(f"{ids[k]} ({s['url']}) is already stored as {stored[k]['confidence']} "
                                     f"confidence, the draft says {s['confidence']}; the stored source is kept")
             continue
@@ -224,7 +223,13 @@ def import_person(title_id: str, titles_dir: Path, drafts_dir: Path, *, research
         res.new_sources.append({"id": ids[k], "title": s["title"], "url": s["url"], "publisher": s["publisher"],
                                 "role": "citation", "license": None, "confidence": s["confidence"]})
         nxt += 1
-    shaped = {g: [{**c, "source_ids": [ids[k] for k in keys]} for c, keys in claims] for g, claims in shaped.items()}
+    # G7 (D64): one source is enough and stored Wikipedia text counts, but never low-confidence citations only
+    for claims in shaped.values():
+        for _, keys, where in claims:
+            if not any(stored.get(k, {}).get("role") == "text" or registry[k]["confidence"] != "low" for k in keys):
+                res.warnings.append(f"{where}: only low-confidence sources (G7)")
+    shaped = {g: [{**c, "source_ids": [ids[k] for k in keys]} for c, keys, _ in claims]
+              for g, claims in shaped.items()}
     res.claims = sum(len(v) for v in shaped.values())
 
     # 4. the person block against the schema, then the whole title

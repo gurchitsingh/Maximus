@@ -143,9 +143,25 @@ def test_g6_rule_itself(topic, monkeypatch):
     fails(topic, "G6")
 
 
-def test_g7_claim_needs_two_citations(person):
+def test_g7_one_source_is_enough(person):
+    """D64: a second source only where it matters, so one good source passes."""
     person["person"]["traits"][0]["source_ids"] = person["person"]["traits"][0]["source_ids"][:1]
-    fails(person, "G7")
+    assert gate.check(person).ok, gate.check(person).lines()
+
+
+def test_g7_wikipedia_text_source_is_accepted(person):
+    person["sources"].append({"id": "chanakya.s09", "title": "Chanakya (Wikipedia)",
+                              "url": "https://en.wikipedia.org/wiki/Chanakya_text", "publisher": "Wikipedia",
+                              "role": "text", "license": "CC BY-SA 4.0", "confidence": None})
+    for c in person["person"]["traits"] + person["person"]["changes"]:
+        c["source_ids"] = ["chanakya.s09"]
+    assert gate.check(person).ok, gate.check(person).lines()
+
+
+def test_g7_person_title_needs_a_person_block(person):
+    person["person"] = None
+    rep = fails(person, "G7")
+    assert any("no person block" in m for _, m in rep.errors)
 
 
 def test_g7_not_only_low_confidence(person):
@@ -153,6 +169,19 @@ def test_g7_not_only_low_confidence(person):
         if s["role"] == "citation":
             s["confidence"] = "low"
     fails(person, "G7")
+
+
+def test_g7_a_low_citation_beside_wikipedia_text_passes(person):
+    person["sources"].append({"id": "chanakya.s09", "title": "Chanakya (Wikipedia)",
+                              "url": "https://en.wikipedia.org/wiki/Chanakya_text", "publisher": "Wikipedia",
+                              "role": "text", "license": "CC BY-SA 4.0", "confidence": None})
+    for s in person["sources"]:
+        if s["role"] == "citation":
+            s["confidence"] = "low"
+    p = person["person"]
+    for c in p["traits"] + p["changes"] + p["odds_beaten"] + p["core_ideas"] + p["use_today"]:
+        c["source_ids"].append("chanakya.s09")
+    assert gate.check(person).ok, gate.check(person).lines()
 
 
 def test_g8_legend_note(person):

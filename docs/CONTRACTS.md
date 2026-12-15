@@ -74,7 +74,7 @@ Wire format: JSON, UTF-8, `snake_case` keys. Every field is always present (`nul
 | `sources` | source[] | 2.9, one list per title; claims and lessons point into it by id |
 | `lesson_format` | 1 \| 2 | `2` = lessons in the 2-page format (docs/LESSON_FORMAT.md). Import default `1`. Detail field only, so the catalogue does not change |
 
-**Kind rules (schema `kind_rules`):** topic → `person: null`; leader → `person.odds_beaten` ≥1; thinker → `person.core_ideas` ≥1.
+**Kind rules (schema `kind_rules`):** topic → `person: null`; leader → `person.odds_beaten` ≥1; thinker → `person.core_ideas` ≥1. Import files only (`title-import.schema.json`, D64): a `draft` leader or thinker may have `person: null` while its block is written; such a title is never served, and G7 blocks publishing it.
 
 **Taxonomy** (`common.schema.json`)
 
@@ -161,7 +161,7 @@ Inline, inside any text line: `*italic*` and `**bold**` only. Not allowed (the v
 | `use_today` | claim[1..3] | no | "Use it today" |
 | `legend_note` | string ≤400 | yes | Required for legendary or debated lives: `romulus`, `sun-tzu`, `chanakya` |
 
-Every claim carries `source_ids` (schema: ≥1). Publishing needs ≥2 per claim (gate G7, section 9).
+Every claim carries `source_ids` (schema: ≥1). One source is enough to publish: the title's stored Wikipedia `role: text` source, or a citation that is not only `low` confidence; a second source only where it matters (gate G7, section 9, D64). Traits and odds beaten are interpretation and are worded as such.
 
 ### 2.5 quiz_question
 
@@ -652,7 +652,7 @@ Topic routes share a ShellRoute with the topic bar (Lessons, Chat, Quiz). **V3: 
 | 6 Review | Owner, in chat or NotebookLM, with `report` and `review` (below) | statuses flipped, `review_note`s, `data/rejected/<id>.json` |
 | 7 Import / publish | `python -m ingest.cli publish <id> [--import]`, or `import data/titles/<id>.json` | DB rows; `published` only if the gate passes |
 
-**Person draft (`data/drafts/<id>.person.json`, gitignored)** = `{"person": {...}}`: the 2.4 fields with one change: every claim (`traits`, `changes`, `odds_beaten`, `core_ideas`, `use_today`) lists `sources: [{url, title, publisher?, confidence: high|medium|low}]` instead of `source_ids`. `died`, `odds_beaten`, `core_ideas` and `legend_note` may be left out (null, [], [], null). `people` turns each distinct URL into one `role: citation` source (`<id>.sNN`, after the existing ids, reused when the URL is already cited), fills `source_ids`, checks the block against the schema and the title against G1, and writes `person` plus the new sources into the title file (text sources and the title status are untouched). The title file must exist and be a leader or thinker; a `draft` title is overwritten on re-run, `reviewed` or `published` needs `--replace`. With `--research`, every cited URL must appear in that file and no source may claim more confidence than the research gave. Claims with fewer than 2 distinct sources, only low-confidence sources, or a missing `legend_note` import with a warning and are stopped by `publish` (G7, G8). All or nothing, atomic write.
+**Person draft (`data/drafts/<id>.person.json`, gitignored)** = `{"person": {...}}`: the 2.4 fields with one change: every claim (`traits`, `changes`, `odds_beaten`, `core_ideas`, `use_today`) lists `sources: [{url, title, publisher?, confidence: high|medium|low}]` instead of `source_ids`. `died`, `odds_beaten`, `core_ideas` and `legend_note` may be left out (null, [], [], null). `people` turns each distinct URL into one `role: citation` source (`<id>.sNN`, after the existing ids, reused when the URL is already cited; a URL that is the title's `role: text` Wikipedia source is cited as that source), fills `source_ids`, checks the block against the schema and the title against G1, and writes `person` plus the new sources into the title file (text sources and the title status are untouched). The title file must exist and be a leader or thinker; a `draft` title is overwritten on re-run, `reviewed` or `published` needs `--replace`. With `--research`, every cited URL must appear in that file and no source may claim more confidence than the research gave. Claims with only low-confidence citations, or a missing `legend_note`, import with a warning and are stopped by `publish` (G7, G8). The title file itself comes from `wiki <id>` with a leader or thinker seed entry (`person: null` until this step or the v2 rewrite fills it). All or nothing, atomic write.
 
 **Rejected log (`data/rejected/<id>.json`)** = list of the items removed by `review --reject`. It keeps their ids from being reused and keeps `merge` from adding the same draft again.
 
@@ -679,7 +679,7 @@ Typical order: `merge`, `report`, `review`, `review --title-reviewed`, `publish 
 | G4 | Topics: ≥1 `role: text` source; every `role: text` source has a licence |
 | G5 | Every served (reviewed) quiz question has 4 distinct options and an explanation. Fewer than 6 reviewed is allowed: the Quiz tab just stays hidden (7.1) |
 | G6 | Feed facts ≤40 words and ≤280 characters |
-| G7 | People: every trait, change, odds-beaten item, core idea and use-today line cites ≥2 distinct `role: citation` sources, and not only `low`-confidence ones (interpretive claims, TOPICS.md notes). Person card only: lessons and `context` blocks need only their stored source, Wikipedia accepted (D62) |
+| G7 | People: a leader or thinker has a person block, and every trait, change, odds-beaten item, core idea and use-today line cites ≥1 source that is the stored Wikipedia text (`role: text`) or a citation that is not `low` confidence. A second source only where it matters (D64). Lessons and `context` blocks need only their stored source, Wikipedia accepted (D63) |
 | G8 | `romulus`, `sun-tzu`, `chanakya` have a `legend_note` |
 | G9 | No text field contains the upper-case marker `SAMPLE` (samples can never be published) |
 | G10 | No item still `needs_check` is served: production filters them (3.1), and the gate reports how many are left |

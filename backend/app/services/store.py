@@ -71,13 +71,18 @@ def served_titles(db: Session) -> list[dict]:
     stmt = select(Title).options(selectinload("*")).order_by(Title.rank, Title.id)
     if not drafts:
         stmt = stmt.where(Title.status == "published")
-    return [title_detail(t, drafts) for t in db.scalars(stmt)]
+    return [title_detail(t, drafts) for t in db.scalars(stmt) if servable(t)]
+
+
+def servable(t: Title) -> bool:
+    """A draft leader / thinker may be stored before its person block exists; the wire needs one (CONTRACTS 2.1)."""
+    return t.kind == "topic" or t.person is not None
 
 
 def get_title(db: Session, title_id: str) -> dict | None:
     drafts = settings.serve_drafts
     t = db.get(Title, title_id)
-    if t is None or (not drafts and t.status != "published"):
+    if t is None or (not drafts and t.status != "published") or not servable(t):
         return None
     return title_detail(t, drafts)
 

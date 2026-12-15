@@ -23,7 +23,7 @@ SCHEMAS = BACKEND_DIR.parent / "docs" / "schemas"
 DATA_DIR = BACKEND_DIR / "data"
 BASE = "https://maximus.example/schemas/"
 ALLOWED_LICENCES = {"PD", "CC0", "CC BY", "CC BY-SA", "OWN"}
-LEGEND_IDS = {"romulus", "sun-tzu", "chanakya"}
+LEGEND_IDS = lesson_format.LEGEND_IDS
 BAD_LINE = re.compile(r"^(#(?!# )|###|<|\||```)|\]\(http|<[a-zA-Z/]")
 FILE_NAME = re.compile(r"(\.(jpe?g|png|svg|gif|tiff?|webp)\b|^File:|_)", re.I)
 LESSON_WORDS = (80, 700)
@@ -116,6 +116,11 @@ def referential_errors(t: dict) -> list[str]:
     return errs
 
 
+def person_claims(p: dict) -> list[tuple[str, list[dict]]]:
+    return [("trait", p["traits"]), ("change", p["changes"]), ("odds", p["odds_beaten"]),
+            ("idea", p["core_ideas"]), ("use_today", p["use_today"])]
+
+
 def g1_errors(t: dict) -> list[str]:
     errs = schema_errors(t)
     if errs:
@@ -196,18 +201,18 @@ def check(t: dict) -> Report:
         if len(f["text"]) > 280 or len(f["text"].split()) > 40:
             rep.add("G6", f"{f['id']}: longer than 40 words / 280 characters")
 
-    # G7 people claims
+    # G7 people claims (D64): one source is enough, the stored Wikipedia text counts; never low-confidence only
     p = t["person"]
+    if t["kind"] != "topic" and not p:
+        rep.add("G7", f"{t['kind']} title has no person block")
     if p:
-        cites = {s["id"]: s for s in t["sources"] if s["role"] == "citation"}
-        groups = [("trait", p["traits"]), ("change", p["changes"]), ("odds", p["odds_beaten"]),
-                  ("idea", p["core_ideas"]), ("use_today", p["use_today"])]
-        for label, claims in groups:
+        by_id = {s["id"]: s for s in t["sources"]}
+        for label, claims in person_claims(p):
             for n, c in enumerate(claims, 1):
-                used = {s for s in c["source_ids"] if s in cites}
-                if len(used) < 2:
-                    rep.add("G7", f"{label} {n}: cites {len(used)} citation source(s), needs 2")
-                elif all(cites[s]["confidence"] == "low" for s in used):
+                used = [by_id[s] for s in dict.fromkeys(c["source_ids"]) if s in by_id]
+                if not used:
+                    rep.add("G7", f"{label} {n}: no source")
+                elif not any(s["role"] == "text" or s["confidence"] != "low" for s in used):
                     rep.add("G7", f"{label} {n}: only low-confidence sources")
 
     # G8 legends

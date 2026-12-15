@@ -110,12 +110,18 @@ Reads `data/drafts/<id>.person.json` = `{"person": {...}}`: the CONTRACTS 2.4 pe
 lists `sources` (`url`, `title`, optional `publisher`, `confidence` high/medium/low) instead of `source_ids`.
 `died`, `odds_beaten`, `core_ideas` and `legend_note` may be left out. Claude writes this file from Perplexity's
 `claim | source URL | confidence` tables (llm/perplexity.md). The tool turns each distinct URL into one
-`role: citation` source (`<id>.sNN`, reused when the URL is already cited), assigns `source_ids`, checks the block
-against the schema and the title against G1, and writes `person` plus the new sources into the title file. With
-`--research`, every cited URL must appear in that file and no source may claim more confidence than the research
-gave. Claims with fewer than 2 distinct sources, only low-confidence sources, or a missing `legend_note` import
+`role: citation` source (`<id>.sNN`, reused when the URL is already cited; a URL that is the title's Wikipedia
+`role: text` source is cited as that source), assigns `source_ids`, checks the block against the schema and the
+title against G1, and writes `person` plus the new sources into the title file. With `--research`, every cited URL
+must appear in that file and no source may claim more confidence than the research gave. One source per claim is
+enough, Wikipedia included (D64); claims with only low-confidence citations, or a missing `legend_note`, import
 with a warning and are stopped by `publish` (G7, G8). The title file must already exist (kind leader or thinker);
 a `draft` title is overwritten on re-run, `reviewed` or `published` needs `--replace`.
+
+A people title starts like a topic: add its seed entry (`kind: leader` or `thinker`) and run `wiki <id>`. The draft
+has `person: null`, which only a `draft` may have and which is never served. Then `keep-source-text <id>`, and the
+v2 rewrite writes the lessons (`situation_and_drive` / `deeds_and_result` pages) and the person block, or `people`
+adds the block. `check <id>` fails G7 while the block is missing.
 
 ## Endpoints
 

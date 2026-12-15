@@ -1,0 +1,1238 @@
+{
+  "id": "cleopatra-vii",
+  "kind": "leader",
+  "name": "Cleopatra VII",
+  "subtitle": "Egypt · Ancient",
+  "poster_lines": [
+    "CLEOPATRA",
+    "VII"
+  ],
+  "group": "leaders-ancient",
+  "era": "ancient",
+  "region": "middle-east-africa",
+  "period_start": -69,
+  "period_end": -30,
+  "themes": [
+    "leadership",
+    "politics",
+    "empire",
+    "war"
+  ],
+  "bg": "#14425A",
+  "tint": "#E8C547",
+  "lettering": "carved",
+  "poster_image_id": null,
+  "hero_image_id": "cleopatra-vii.i01",
+  "brief": "The last active ruler of Ptolemaic Egypt, who used alliances with Rome's strongest men to keep her kingdom alive.",
+  "linked_title_ids": [
+    "ancient-egypt",
+    "roman-history"
+  ],
+  "rank": 41,
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "cleopatra-vii.l01",
+      "title_id": "cleopatra-vii",
+      "index": 1,
+      "heading": "A princess in a troubled kingdom",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Cleopatra was born in early 69 BC in Alexandria. Her father was Ptolemy XII, king of Egypt. Her family descended from Ptolemy I, a Macedonian Greek general who served Alexander the Great. The Ptolemies ruled Egypt as Greek monarchs. They lived in the largely Greek city of Alexandria and refused to learn the Egyptian language.\n\nHer father spent heavily on gifts to powerful Romans such as Pompey and Julius Caesar. He hoped to stop Rome from taking Egypt. The spending bankrupted him, and he borrowed from a Roman banker.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Rome had meddled in Egypt for years. An earlier Ptolemy willed the kingdom to Rome as security for loans. That gave the Romans legal grounds to take it over.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Ptolemy XII",
+              "tag": "Cleopatra's father, king of Egypt",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            },
+            {
+              "name": "Alexandria",
+              "tag": "Egypt's Greek capital on the sea",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A young princess reads a scroll among tall shelves in a great library by the sea",
+            "characters": [
+              "cleopatra"
+            ],
+            "setting": "Library of Alexandria, around 60 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Cleopatra's tutor Philostratos taught her Greek speaking and philosophy. She presumably studied at the Musaeum, which included the Library of Alexandria. Plutarch implies she spoke many languages, perhaps even Latin.\n\nIn 58 BC her father was driven out of Egypt. He stayed near Rome, apparently with Cleopatra, then about 11. In 55 BC a Roman army under Aulus Gabinius invaded Egypt and put him back on the throne. The 14-year-old Cleopatra would have travelled with it. A young cavalry officer named Mark Antony served in that army.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Cleopatra was the first ruler of her dynasty known to have learned the Egyptian language.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Mark Antony",
+              "tag": "Roman officer, later her partner",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleopatra-vii.l02",
+      "title_id": "cleopatra-vii",
+      "index": 2,
+      "heading": "A young queen alone",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In his will, Ptolemy XII named Cleopatra and her younger brother Ptolemy XIII as joint heirs. On 31 May 52 BC he made Cleopatra his regent. He died some time before 22 March 51 BC.\n\nThe new rulers inherited his debt to a Roman banker. They owed the Roman Republic 17.5 million drachmas. Egypt also faced famine. A drought and a low flood of the Nile had ruined the harvest. Roman soldiers left behind by Gabinius, the Gabiniani, behaved lawlessly in the streets of Alexandria.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Brother and sister rulers often married in the Ptolemaic family. Cleopatra had probably married Ptolemy XIII, but there is no record of it.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Ptolemy XIII",
+              "tag": "Cleopatra's younger brother and rival",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            },
+            {
+              "name": "Gabiniani",
+              "tag": "unruly Roman soldiers left in Egypt",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Cleopatra acted at once. In her first act as queen, she sailed to Hermonthis, near Thebes, to install a new sacred bull. She ordered the royal granaries to feed the starving. By 29 August 51 BC, official papers named her as sole ruler, leaving her brother out.\n\nHer brother still had powerful allies at court. By the autumn of 50 BC, Ptolemy XIII had the upper hand. Losing the fight, Cleopatra was forced to flee Alexandria. By 48 BC she had raised an army in Roman Syria and camped outside Pelousion.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Driven out by her brother's party, the young queen raised her own army abroad and marched back towards Egypt.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A young queen in a plain cloak stands before a small army camp in the desert at dusk",
+            "characters": [
+              "cleopatra",
+              "ptolemaic-soldier"
+            ],
+            "setting": "Outside Pelousion, eastern Nile Delta, 48 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleopatra-vii.l03",
+      "title_id": "cleopatra-vii",
+      "index": 3,
+      "heading": "Meeting Julius Caesar",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Far away in Greece, Julius Caesar beat his rival Pompey at the Battle of Pharsalus in 48 BC. Pompey fled to Egypt, hoping for help. The advisers of Ptolemy XIII feared Pompey would drag Egypt into Rome's civil war. They had him ambushed and stabbed to death on 28 September 48 BC.\n\nCaesar reached Alexandria soon after and moved into the royal palace. He expressed grief and outrage over the killing. Pompey's severed head had been sent to him. He called on both Ptolemy XIII and Cleopatra to disband their armies and make peace. Ptolemy XIII came to Alexandria at the head of his army, defying him.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Julius Caesar",
+              "tag": "Roman general who won the civil war",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            },
+            {
+              "name": "Pompey",
+              "tag": "Caesar's rival, killed in Egypt",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Cleopatra first sent messengers to Caesar. Then she came to Alexandria to see him herself, without telling her brother. Caesar took her side. He arrested Ptolemy XIII when he tried to stir up a riot.\n\nCaesar then brought the siblings before the assembly of Alexandria. He read out their father's will, which named them joint heirs. Ptolemy's regent judged that this deal favoured Cleopatra. He sent an army of 20,000 against Caesar's 4,000 troops. Caesar and Cleopatra were trapped together in the palace under siege.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Sources differ on how she reached Caesar: Cassius Dio says she charmed him with her wit. Plutarch says she was smuggled in inside a bed sack.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A young queen meets a Roman general face to face in a palace hall lit by oil lamps",
+            "characters": [
+              "cleopatra",
+              "julius-caesar"
+            ],
+            "setting": "Royal palace of Alexandria, 48 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleopatra-vii.l04",
+      "title_id": "cleopatra-vii",
+      "index": 4,
+      "heading": "Caesar's ally in Rome",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "The siege of the palace lasted into 47 BC. Then Caesar's reinforcements arrived. Caesar attacked the armies of Ptolemy XIII and his sister Arsinoe on the Nile. Ptolemy XIII drowned while trying to flee by boat.\n\nCaesar made the 12-year-old Ptolemy XIV joint ruler with the 22-year-old Cleopatra. It was a marriage in name only, and Cleopatra kept living with Caesar. When he left Egypt, he left three legions behind. They secured her shaky position, but perhaps also kept her in check.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Caesar was a married man. He may have wanted to avoid being seen with Cleopatra when she had their son.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Ptolemy XIV",
+              "tag": "her youngest brother, made co-ruler at twelve",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 47 BC Cleopatra gave birth to Caesarion. She repeatedly declared Caesar was the father. Caesar stayed publicly silent. In late 46 BC she visited Rome and stayed in Caesar's villa. Caesar named her a friend and ally of the Roman people. A golden statue of her stood in his new temple of Venus.\n\nThen, on 15 March 44 BC, Caesar was assassinated. Cleopatra stayed in Rome until about mid-April, hoping in vain to have Caesarion named his heir. Caesar's will named his grandnephew Octavian instead.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Back in Egypt, Ptolemy XIV soon died, allegedly poisoned by Cleopatra. She made her son Caesarion co-ruler.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Caesarion",
+              "tag": "her son, she said by Caesar",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            },
+            {
+              "name": "Octavian",
+              "tag": "Caesar's heir, later Augustus",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A queen and her small son stand in a sunny Roman villa garden beside the river",
+            "characters": [
+              "cleopatra"
+            ],
+            "setting": "Caesar's villa across the Tiber, Rome, 46 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleopatra-vii.l05",
+      "title_id": "cleopatra-vii",
+      "index": 5,
+      "heading": "Antony at Tarsos",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "After Caesar's death, Rome was at war again. In 43 BC Octavian, Mark Antony and Lepidus formed the Second Triumvirate to punish Caesar's killers. Cleopatra sent the four legions Caesar had left in Egypt to a loyal ally in Syria. She also took her fleet to Greece to help. A storm wrecked her ships, and she arrived too late.\n\nBy the end of 42 BC, Antony controlled the eastern half of the Roman world. In 41 BC he set up headquarters at Tarsos and summoned Cleopatra there.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The source says Cleopatra carefully chose Antony as her partner. He was the most powerful Roman after Caesar, and could give back lands her family had lost.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Tarsos",
+              "tag": "city in Anatolia where she met Antony",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "At first Cleopatra rebuffed Antony's letters. Then she sailed up the Kydnos River to Tarsos in a great pleasure barge. She hosted Antony and his officers for two nights of lavish banquets. She cleared her name of supporting Caesar's killers. She also persuaded Antony to execute her sister Arsinoe. He handed over the rebel governor of Cyprus for execution too.\n\nAntony visited Alexandria that winter. By the end of 40 BC Cleopatra had twins, Alexander Helios and Cleopatra Selene. Antony accepted them as his. She gave him 200 ships for his campaigns.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "By 38 BC Cilicia and Cyprus were both under her control. Antony had the power to restore such former Ptolemaic lands.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A queen on a golden barge welcomes a Roman general and officers to a feast on the river",
+            "characters": [
+              "cleopatra",
+              "mark-antony"
+            ],
+            "setting": "Kydnos River at Tarsos, 41 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleopatra-vii.l06",
+      "title_id": "cleopatra-vii",
+      "index": 6,
+      "heading": "The Donations of Alexandria",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In 40 BC Antony made peace with Octavian and married Octavian's sister Octavia. Even so, Cleopatra's position in Egypt was secure. In 37 BC Antony met her again at Antioch and enlarged her kingdom. She gained most of Phoenicia, Cyrene on the Libyan coast and parts of Crete. In 36 BC she marked a new era on her coins.\n\nThat year Antony invaded Parthia. The campaign failed, and he lost some 30,000 men. Cleopatra brought money and clothing for his battered troops.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "In Rome, Octavian used Antony's gifts of land to a foreign queen to turn people against him. He cast his sister Octavia as Antony's wronged and virtuous wife.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Octavia",
+              "tag": "Octavian's sister, married to Antony",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 34 BC Antony captured the king of Armenia. He held a victory parade in Alexandria. Soon after, at the gymnasium, Cleopatra dressed as the goddess Isis. She and Caesarion were declared Queen of Kings and King of Kings. Her young children were named rulers of lands from Armenia to Cyrene.\n\nA war of propaganda followed. Roman gossip said she had bewitched Antony with sorcery. Pliny the Elder told a story that she once dissolved a priceless pearl in vinegar to win a bet. Such tales shaped her image for centuries.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Octavian portrayed the Donations of Alexandria as an act of treason against Rome.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A queen dressed as a goddess sits on a golden throne beside her son before a cheering crowd",
+            "characters": [
+              "cleopatra"
+            ],
+            "setting": "Gymnasium of Alexandria, 34 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleopatra-vii.l07",
+      "title_id": "cleopatra-vii",
+      "index": 7,
+      "heading": "Defeat at Actium",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In 32 BC Octavian entered the Senate house with armed guards. The two consuls and over 200 senators fled Rome to join Antony. Cleopatra gave Antony 200 of his 800 ships and was funding the war. Some of Antony's officers wanted her sent home. She refused, judging that she could defend Egypt best by blocking Octavian in Greece.\n\nHer insistence on joining the battle led prominent Romans to defect. Octavian seized Antony's will and used it as propaganda. Rome then declared war on Cleopatra, not on Antony.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Antony's officer Canidius defended her place on the campaign. He said she was paying for the war and was a competent monarch.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "On 2 September 31 BC, Octavian's fleet under Agrippa met Antony and Cleopatra at the Battle of Actium in Greece. Cleopatra commanded 60 ships at the rear. Her ships carried their sails, and she used them to slip swiftly through the fighting. She escaped to the Peloponnese, and Antony followed her ship with its purple sails. Antony reportedly avoided her for the three-day voyage that followed.\n\nAfterwards, officers, troops and allied kings deserted to Octavian in great numbers. The war was lost.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Partisan Roman writers later accused her of cowardly deserting Antony. Keeping the sails on board may have been a plan to break the blockade.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Agrippa",
+              "tag": "Octavian's admiral at Actium",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "Warships with oars clash on the sea while one ship with purple sails slips away",
+            "characters": [
+              "cleopatra"
+            ],
+            "setting": "Off Actium, western Greece, 2 September 31 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleopatra-vii.l08",
+      "title_id": "cleopatra-vii",
+      "index": 8,
+      "heading": "The last queen of Egypt",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Back in Egypt, Cleopatra planned to flee by the Red Sea, perhaps to India. A rival king burned her fleet, so she had to stay and bargain with Octavian. She asked that her children inherit Egypt. She sent him lavish gifts. She threatened to burn herself and her treasure inside her tomb. No deal came.\n\nIn the spring of 30 BC Octavian invaded Egypt and swiftly took Pelousion. Antony won a small victory outside Alexandria. On 1 August, Antony's fleet and cavalry surrendered. Cleopatra hid in her tomb and sent word that she was dead. In despair, Antony stabbed himself. According to Plutarch, he was still dying when brought to her.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Octavian took the palace and her three youngest children. He promised to keep her alive. Learning he planned to take her to Rome, she prepared to die. She had no intention of being paraded in a Roman triumph like her sister Arsinoe. She died on 12 August 30 BC, aged 39.\n\nLegend says an asp, an Egyptian cobra, bit her. Ancient writers differ, naming a needle or an ointment. No venomous snake was found with her body. Octavian had Caesarion executed. Egypt became a Roman province.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "According to Livy, she told Octavian bluntly, I will not be led in a triumph.",
+              "source_ids": [
+                "cleopatra-vii.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A queen in royal dress sits calmly in a dim stone room with two servants beside her",
+            "characters": [
+              "cleopatra"
+            ],
+            "setting": "Alexandria, August 30 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "cleopatra-vii.s01"
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "cleopatra-vii.i01",
+      "title_id": "cleopatra-vii",
+      "url": "http://10.0.2.2:8000/media/cleopatra-vii/i01-8badb37672.jpg",
+      "width": 1600,
+      "height": 2121,
+      "alt": "The Berlin Cleopatra, a Roman sculpture of Cleopatra wearing a royal diadem, mid-1st century BC, now in the Altes Museum, Germany",
+      "kind": "portrait",
+      "author": "Louis le Grand",
+      "license": "PD",
+      "license_version": null,
+      "license_url": null,
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+      "credit_line": "Louis le Grand · Public domain · Wikimedia Commons · resized",
+      "modified": true,
+      "focal_x": 0.5,
+      "focal_y": 0.35
+    }
+  ],
+  "quiz": [
+    {
+      "id": "cleopatra-vii.q001",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l01",
+      "prompt": "In which city was Cleopatra born?",
+      "options": [
+        "Rome",
+        "Memphis",
+        "Alexandria",
+        "Athens"
+      ],
+      "correct_index": 2,
+      "explanation": "Cleopatra was born in early 69 BC in Alexandria.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Cleopatra was born in early 69 BC in Alexandria"
+    },
+    {
+      "id": "cleopatra-vii.q002",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l01",
+      "prompt": "What did the Ptolemy rulers before Cleopatra refuse to do?",
+      "options": [
+        "Live in Alexandria",
+        "Learn the Egyptian language",
+        "Speak Greek",
+        "Trade with Rome"
+      ],
+      "correct_index": 1,
+      "explanation": "The Ptolemies ruled as Greek monarchs and refused to learn the Egyptian language.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "refused to learn the Egyptian language"
+    },
+    {
+      "id": "cleopatra-vii.q003",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l01",
+      "prompt": "What made Cleopatra different from earlier rulers of her family?",
+      "options": [
+        "She was born in Rome",
+        "She learned the Egyptian language",
+        "She never left Egypt",
+        "She ruled alone from birth"
+      ],
+      "correct_index": 1,
+      "explanation": "Cleopatra was the first ruler of her dynasty known to have learned the Egyptian language.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the first ruler of her dynasty known to have learned the Egyptian language"
+    },
+    {
+      "id": "cleopatra-vii.q004",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l02",
+      "prompt": "What did Cleopatra inherit from her father?",
+      "options": [
+        "A huge debt to Rome",
+        "A Roman army",
+        "The island of Crete",
+        "A peace treaty with Parthia"
+      ],
+      "correct_index": 0,
+      "explanation": "The new rulers inherited his debt. They owed the Roman Republic 17.5 million drachmas.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "They owed the Roman Republic 17.5 million drachmas"
+    },
+    {
+      "id": "cleopatra-vii.q005",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l02",
+      "prompt": "How did Cleopatra respond to the famine?",
+      "options": [
+        "She raised taxes",
+        "She ordered the royal granaries to feed the starving",
+        "She left Egypt",
+        "She asked Rome for grain"
+      ],
+      "correct_index": 1,
+      "explanation": "She ordered the royal granaries to feed the starving.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "She ordered the royal granaries to feed the starving"
+    },
+    {
+      "id": "cleopatra-vii.q006",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l03",
+      "prompt": "What happened to Pompey when he fled to Egypt?",
+      "options": [
+        "He became king",
+        "He was ambushed and killed",
+        "He married Cleopatra",
+        "He sailed to India"
+      ],
+      "correct_index": 1,
+      "explanation": "The advisers of Ptolemy XIII had him ambushed and stabbed to death on 28 September 48 BC.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "They had him ambushed and stabbed to death on 28 September 48 BC"
+    },
+    {
+      "id": "cleopatra-vii.q007",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l03",
+      "prompt": "What do the sources say about how Cleopatra reached Caesar?",
+      "options": [
+        "They all agree she came by ship",
+        "Sources differ: Dio says charm, Plutarch says a bed sack",
+        "She never met Caesar",
+        "Caesar came to her camp"
+      ],
+      "correct_index": 1,
+      "explanation": "Sources differ: Cassius Dio says she charmed him with her wit, Plutarch says she was smuggled in inside a bed sack.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Sources differ on how she reached Caesar"
+    },
+    {
+      "id": "cleopatra-vii.q008",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l03",
+      "prompt": "How big was the army sent against Caesar's 4,000 troops?",
+      "options": [
+        "2,000",
+        "8,000",
+        "20,000",
+        "100,000"
+      ],
+      "correct_index": 2,
+      "explanation": "Ptolemy's regent sent an army of 20,000 against Caesar's 4,000 troops.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He sent an army of 20,000 against Caesar's 4,000 troops"
+    },
+    {
+      "id": "cleopatra-vii.q009",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l04",
+      "prompt": "How did Ptolemy XIII die?",
+      "options": [
+        "In battle",
+        "He drowned fleeing by boat",
+        "Of plague",
+        "He was poisoned"
+      ],
+      "correct_index": 1,
+      "explanation": "Ptolemy XIII drowned while trying to flee by boat.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Ptolemy XIII drowned while trying to flee by boat"
+    },
+    {
+      "id": "cleopatra-vii.q010",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l04",
+      "prompt": "Whom did Cleopatra make co-ruler after Ptolemy XIV died?",
+      "options": [
+        "Mark Antony",
+        "Her son Caesarion",
+        "Her sister Arsinoe",
+        "Octavian"
+      ],
+      "correct_index": 1,
+      "explanation": "Ptolemy XIV soon died, allegedly poisoned by Cleopatra. She made her son Caesarion co-ruler.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "She made her son Caesarion co-ruler"
+    },
+    {
+      "id": "cleopatra-vii.q011",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l05",
+      "prompt": "How did Cleopatra host Antony at Tarsos?",
+      "options": [
+        "With a battle",
+        "With two nights of lavish banquets",
+        "With a chariot race",
+        "She refused to meet him"
+      ],
+      "correct_index": 1,
+      "explanation": "She hosted Antony and his officers for two nights of lavish banquets.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "She hosted Antony and his officers for two nights of lavish banquets"
+    },
+    {
+      "id": "cleopatra-vii.q012",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l05",
+      "prompt": "Which two lands were under Cleopatra's control by 38 BC?",
+      "options": [
+        "Gaul and Spain",
+        "Cyprus and Cilicia",
+        "Greece and Macedon",
+        "Parthia and Media"
+      ],
+      "correct_index": 1,
+      "explanation": "By 38 BC Cilicia and Cyprus were both under her control.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "By 38 BC Cilicia and Cyprus were both under her control"
+    },
+    {
+      "id": "cleopatra-vii.q013",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l06",
+      "prompt": "How many men did Antony lose in Parthia in 36 BC?",
+      "options": [
+        "About 3,000",
+        "Some 30,000",
+        "About 300",
+        "None"
+      ],
+      "correct_index": 1,
+      "explanation": "Antony's Parthian campaign failed, and he lost some 30,000 men.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "he lost some 30,000 men"
+    },
+    {
+      "id": "cleopatra-vii.q014",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l06",
+      "prompt": "How did Octavian portray the Donations of Alexandria?",
+      "options": [
+        "As a gift to Rome",
+        "As an act of treason",
+        "As a peace treaty",
+        "As a religious festival"
+      ],
+      "correct_index": 1,
+      "explanation": "Octavian portrayed the Donations of Alexandria as an act of treason against Rome.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Octavian portrayed the Donations of Alexandria as an act of treason"
+    },
+    {
+      "id": "cleopatra-vii.q015",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l07",
+      "prompt": "On whom did Rome declare war in 32 BC?",
+      "options": [
+        "Antony",
+        "Cleopatra",
+        "Parthia",
+        "Armenia"
+      ],
+      "correct_index": 1,
+      "explanation": "Rome then declared war on Cleopatra, not on Antony.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Rome then declared war on Cleopatra, not on Antony"
+    },
+    {
+      "id": "cleopatra-vii.q016",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l07",
+      "prompt": "How many ships did Cleopatra command at Actium?",
+      "options": [
+        "6",
+        "60",
+        "600",
+        "None"
+      ],
+      "correct_index": 1,
+      "explanation": "Cleopatra commanded 60 ships at the rear.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Cleopatra commanded 60 ships at the rear"
+    },
+    {
+      "id": "cleopatra-vii.q017",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l08",
+      "prompt": "According to Livy, what did Cleopatra tell Octavian?",
+      "options": [
+        "I will marry you",
+        "I will not be led in a triumph",
+        "Egypt is yours",
+        "Spare my son"
+      ],
+      "correct_index": 1,
+      "explanation": "According to Livy, she told Octavian bluntly, I will not be led in a triumph.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "I will not be led in a triumph"
+    },
+    {
+      "id": "cleopatra-vii.q018",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l08",
+      "prompt": "What happened to Egypt after Cleopatra died?",
+      "options": [
+        "It became a Roman province",
+        "Caesarion ruled it",
+        "Parthia took it",
+        "It became a republic"
+      ],
+      "correct_index": 0,
+      "explanation": "Octavian had Caesarion executed. Egypt became a Roman province.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Egypt became a Roman province"
+    },
+    {
+      "id": "cleopatra-vii.q019",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l01",
+      "prompt": "Who served as a young officer in the army that restored her father?",
+      "options": [
+        "Julius Caesar",
+        "Mark Antony",
+        "Octavian",
+        "Agrippa"
+      ],
+      "correct_index": 1,
+      "explanation": "A young cavalry officer named Mark Antony served in that army.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "A young cavalry officer named Mark Antony served in that army"
+    },
+    {
+      "id": "cleopatra-vii.q020",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l02",
+      "prompt": "What did Cleopatra do after her brother's party drove her out?",
+      "options": [
+        "She gave up the throne",
+        "She raised her own army abroad",
+        "She sailed to Rome",
+        "She married Pompey"
+      ],
+      "correct_index": 1,
+      "explanation": "Driven out by her brother's party, the young queen raised her own army abroad and marched back towards Egypt.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "raised her own army abroad"
+    },
+    {
+      "id": "cleopatra-vii.q021",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l03",
+      "prompt": "What did Caesar read to the assembly of Alexandria?",
+      "options": [
+        "A peace treaty",
+        "Their father's will",
+        "A letter from Pompey",
+        "A Roman law"
+      ],
+      "correct_index": 1,
+      "explanation": "Caesar read out their father's will, which named them joint heirs.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "He read out their father's will, which named them joint heirs"
+    },
+    {
+      "id": "cleopatra-vii.q022",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l04",
+      "prompt": "What status did Caesar give Cleopatra in Rome?",
+      "options": [
+        "Citizen of Rome",
+        "Friend and ally of the Roman people",
+        "Queen of Rome",
+        "Priestess of Venus"
+      ],
+      "correct_index": 1,
+      "explanation": "Caesar named her a friend and ally of the Roman people.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Caesar named her a friend and ally of the Roman people"
+    },
+    {
+      "id": "cleopatra-vii.q023",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l04",
+      "prompt": "Whom did Caesar's will name as his heir?",
+      "options": [
+        "Caesarion",
+        "Mark Antony",
+        "Octavian",
+        "Brutus"
+      ],
+      "correct_index": 2,
+      "explanation": "Caesar's will named his grandnephew Octavian instead.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Caesar's will named his grandnephew Octavian instead"
+    },
+    {
+      "id": "cleopatra-vii.q024",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l05",
+      "prompt": "What were the names of Cleopatra's twins with Antony?",
+      "options": [
+        "Romulus and Remus",
+        "Alexander Helios and Cleopatra Selene",
+        "Ptolemy and Arsinoe",
+        "Caesarion and Octavia"
+      ],
+      "correct_index": 1,
+      "explanation": "By the end of 40 BC Cleopatra had twins, Alexander Helios and Cleopatra Selene.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "By the end of 40 BC Cleopatra had twins, Alexander Helios and Cleopatra Selene"
+    },
+    {
+      "id": "cleopatra-vii.q025",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l06",
+      "prompt": "Which goddess did Cleopatra dress as at the Donations?",
+      "options": [
+        "Venus",
+        "Athena",
+        "Isis",
+        "Hathor"
+      ],
+      "correct_index": 2,
+      "explanation": "At the gymnasium, Cleopatra dressed as the goddess Isis.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Cleopatra dressed as the goddess Isis"
+    },
+    {
+      "id": "cleopatra-vii.q026",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l07",
+      "prompt": "What is another way to read Cleopatra's escape at Actium?",
+      "options": [
+        "She was captured",
+        "It may have been a plan to break the blockade",
+        "She won the battle",
+        "She sank Octavian's flagship"
+      ],
+      "correct_index": 1,
+      "explanation": "Keeping the sails on board may have been a plan to break the blockade.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Keeping the sails on board may have been a plan to break the blockade"
+    },
+    {
+      "id": "cleopatra-vii.q027",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l08",
+      "prompt": "What did Antony do when told Cleopatra was dead?",
+      "options": [
+        "He surrendered",
+        "He fled to India",
+        "He stabbed himself",
+        "He sailed to Rome"
+      ],
+      "correct_index": 2,
+      "explanation": "Cleopatra sent word that she was dead. In despair, Antony stabbed himself.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Antony stabbed himself"
+    },
+    {
+      "id": "cleopatra-vii.q028",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l08",
+      "prompt": "How old was Cleopatra when she died?",
+      "options": [
+        "29",
+        "39",
+        "49",
+        "59"
+      ],
+      "correct_index": 1,
+      "explanation": "She died on 12 August 30 BC, aged 39.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "She died on 12 August 30 BC, aged 39"
+    }
+  ],
+  "feed_facts": [],
+  "person": {
+    "role": "Queen of Ptolemaic Egypt from 51 to 30 BC",
+    "born": {
+      "year": -69,
+      "display": "Early 69 BC, Alexandria"
+    },
+    "died": {
+      "year": -30,
+      "display": "12 August 30 BC, aged 39"
+    },
+    "region": "Egypt and the eastern Mediterranean",
+    "headline": "The last active ruler of Ptolemaic Egypt, who tied her kingdom's survival to Rome's strongest men.",
+    "traits": [
+      {
+        "name": "Gift for languages",
+        "text": "She was the first of her family known to learn Egyptian. The source reads her other languages as a sign she wanted lost Ptolemaic lands back.",
+        "source_ids": [
+          "cleopatra-vii.s01"
+        ]
+      },
+      {
+        "name": "Hands-on ruler",
+        "text": "At the start of her reign she ordered royal granaries to feed the starving. One of Antony's generals called her a competent monarch.",
+        "source_ids": [
+          "cleopatra-vii.s01"
+        ]
+      },
+      {
+        "name": "Bold under pressure",
+        "text": "Shut out of Alexandria by her brother, she raised an army and then went to Caesar in person. How she reached him, sources differ.",
+        "source_ids": [
+          "cleopatra-vii.s01"
+        ]
+      },
+      {
+        "name": "Careful with allies",
+        "text": "The source says she carefully chose Antony as her partner, since he was the most powerful Roman after Caesar died.",
+        "source_ids": [
+          "cleopatra-vii.s01"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "text": "Through her alliance with Antony, regained former Ptolemaic lands such as Cilicia, most of Phoenicia and Cyrene.",
+        "source_ids": [
+          "cleopatra-vii.s01"
+        ]
+      },
+      {
+        "text": "Fed the starving from the royal granaries during a drought at the start of her reign.",
+        "source_ids": [
+          "cleopatra-vii.s01"
+        ]
+      }
+    ],
+    "odds_beaten": [
+      {
+        "event": "Driven out by her brother",
+        "year_display": "49 to 47 BC",
+        "why_impossible": "Her brother's party held Alexandria, and his army of 20,000 dwarfed Caesar's 4,000 troops.",
+        "outcome": "With Caesar she survived the siege of the palace, and her brother drowned in the Nile.",
+        "outcome_kind": "won",
+        "source_ids": [
+          "cleopatra-vii.s01"
+        ]
+      },
+      {
+        "event": "War with Octavian",
+        "year_display": "32 to 30 BC",
+        "why_impossible": "Octavian had a fully professional navy, and his propaganda turned Rome against her.",
+        "outcome": "She lost at Actium and Egypt fell, but she chose death over being paraded in a Roman triumph.",
+        "outcome_kind": "lost",
+        "source_ids": [
+          "cleopatra-vii.s01"
+        ]
+      }
+    ],
+    "core_ideas": [],
+    "use_today": [
+      {
+        "text": "Learn the language of the people you serve. She was the first of her family known to learn Egyptian.",
+        "source_ids": [
+          "cleopatra-vii.s01"
+        ]
+      }
+    ],
+    "legend_note": "The bed sack, the dissolved pearl and the asp come from later writers or Roman propaganda. The lessons label them as stories, legend or disputed."
+  },
+  "sources": [
+    {
+      "id": "cleopatra-vii.s01",
+      "title": "Cleopatra (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cleopatra",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    }
+  ],
+  "lesson_format": 2
+}

@@ -3008,6 +3008,109 @@
           "heading": "Dodd–Frank"
         }
       ]
+    },
+    {
+      "id": "marcus-aurelius",
+      "kind": "leader",
+      "name": "Marcus Aurelius",
+      "subtitle": "Rome · Ancient",
+      "poster_lines": [
+        "MARCUS",
+        "AURELIUS"
+      ],
+      "group": "leaders-rome",
+      "era": "ancient",
+      "region": "europe",
+      "period_start": 121,
+      "period_end": 180,
+      "themes": [
+        "leadership",
+        "ideas",
+        "war",
+        "empire"
+      ],
+      "bg": "#2A1E3A",
+      "tint": "#E8C547",
+      "lettering": "roman",
+      "brief": "The emperor who fought wars and a plague for most of his reign, and wrote private notes on how to stay steady.",
+      "linked_title_ids": [
+        "roman-history"
+      ],
+      "rank": 40,
+      "pages": [
+        {
+          "page": "Marcus Aurelius"
+        }
+      ]
+    },
+    {
+      "id": "cleopatra-vii",
+      "kind": "leader",
+      "name": "Cleopatra VII",
+      "subtitle": "Egypt · Ancient",
+      "poster_lines": [
+        "CLEOPATRA",
+        "VII"
+      ],
+      "group": "leaders-ancient",
+      "era": "ancient",
+      "region": "middle-east-africa",
+      "period_start": -69,
+      "period_end": -30,
+      "themes": [
+        "leadership",
+        "politics",
+        "empire",
+        "war"
+      ],
+      "bg": "#14425A",
+      "tint": "#E8C547",
+      "lettering": "carved",
+      "brief": "The last active ruler of Ptolemaic Egypt, who used alliances with Rome's strongest men to keep her kingdom alive.",
+      "linked_title_ids": [
+        "ancient-egypt",
+        "roman-history"
+      ],
+      "rank": 41,
+      "pages": [
+        {
+          "page": "Cleopatra"
+        }
+      ]
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj",
+      "kind": "leader",
+      "name": "Chhatrapati Shivaji Maharaj",
+      "subtitle": "Maratha · Early modern",
+      "poster_lines": [
+        "SHIVAJI",
+        "MAHARAJ"
+      ],
+      "group": "leaders-india",
+      "era": "early-modern",
+      "region": "asia",
+      "period_start": 1630,
+      "period_end": 1680,
+      "themes": [
+        "war",
+        "leadership",
+        "strategy",
+        "independence"
+      ],
+      "bg": "#3A1F0C",
+      "tint": "#F08A24",
+      "lettering": "carved",
+      "brief": "Built an independent Maratha kingdom from hill forts while facing far larger empires.",
+      "linked_title_ids": [
+        "maratha-empire"
+      ],
+      "rank": 42,
+      "pages": [
+        {
+          "page": "Shivaji"
+        }
+      ]
     }
   ]
 }
