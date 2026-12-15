@@ -1,0 +1,1279 @@
+{
+  "id": "marcus-aurelius",
+  "kind": "leader",
+  "name": "Marcus Aurelius",
+  "subtitle": "Rome · Ancient",
+  "poster_lines": [
+    "MARCUS",
+    "AURELIUS"
+  ],
+  "group": "leaders-rome",
+  "era": "ancient",
+  "region": "europe",
+  "period_start": 121,
+  "period_end": 180,
+  "themes": [
+    "leadership",
+    "ideas",
+    "war",
+    "empire"
+  ],
+  "bg": "#2A1E3A",
+  "tint": "#E8C547",
+  "lettering": "roman",
+  "poster_image_id": null,
+  "hero_image_id": "marcus-aurelius.i01",
+  "brief": "The emperor who fought wars and a plague for most of his reign, and wrote private notes on how to stay steady.",
+  "linked_title_ids": [
+    "roman-history"
+  ],
+  "rank": 40,
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "marcus-aurelius.l01",
+      "title_id": "marcus-aurelius",
+      "index": 1,
+      "heading": "A boy raised by his grandfather",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Marcus was born in Rome on 26 April 121. His family was rich and well connected. His mother, Domitia Lucilla, had inherited a great fortune, including large brickworks outside Rome. He was related through marriage to the emperors Trajan and Hadrian.\n\nHis father probably died in 125 or 126, when Marcus was three. His mother did not remarry and probably spent little time with her son. Nurses cared for him, and his grandfather Marcus Annius Verus raised him. Marcus later thanked this grandfather for teaching him good character and avoidance of bad temper.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Marcus can hardly have known his father. Even so, he wrote in his Meditations that he learned modesty and manliness from memories of him.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Domitia Lucilla",
+              "tag": "Marcus's mother, heir to a great fortune",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            },
+            {
+              "name": "Marcus Annius Verus",
+              "tag": "grandfather who raised Marcus",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A small boy in a tunic listens to his stern grandfather in the garden of a Roman villa",
+            "characters": [
+              "roman-senator"
+            ],
+            "setting": "Villa on the Caelian Hill, Rome, around 128 CE",
+            "image_id": null
+          },
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "From a young age, Marcus loved wrestling and boxing. He learned to fight in armour. He joined the Salii, priests of the god Mars who looked after sacred shields. Like other rich boys of his time, he was taught at home.\n\nOne teacher, the painting master Diognetus, seems to have introduced him to the philosophic way of life. The boy studied in a rough Greek cloak. He slept on the ground until his mother persuaded him to use a bed. New tutors soon trained him in Greek literature and in Latin.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In April 132, urged on by Diognetus, Marcus took up the dress and habits of a philosopher.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Diognetus",
+              "tag": "painting master who turned Marcus to philosophy",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marcus-aurelius.l02",
+      "title_id": "marcus-aurelius",
+      "index": 2,
+      "heading": "Hadrian chooses his heirs",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In late 136, the emperor Hadrian almost died from a haemorrhage. While he recovered, he chose Lucius Ceionius Commodus as his heir and adopted son. This man was the father of the girl Marcus was meant to marry. He took the name Lucius Aelius Caesar.\n\nHis health was very poor. At one ceremony he was too weak to lift a large shield on his own. He was due to address the Senate on the first day of 138. The night before, he grew ill. He died of a haemorrhage later that day.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Hadrian's motives are not certain. It would appear that his goal was to put Marcus on the throne one day, when he was old enough.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Hadrian",
+              "tag": "emperor who planned who would rule next",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            },
+            {
+              "name": "Lucius Aelius Caesar",
+              "tag": "Hadrian's first heir, who died in 138",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "On 24 January 138, Hadrian chose Antoninus as his new successor. Antoninus was the husband of Marcus's aunt. Under Hadrian's terms, Antoninus adopted Marcus and Lucius, the son of the dead heir.\n\nMarcus reportedly greeted the news with sadness instead of joy. Only with reluctance did he move from his mother's house to Hadrian's home. The Senate let him become quaestor before the usual age. He served under Antoninus, the consul for 139. Hadrian died on 10 July 138, and Antoninus became emperor. For his dutiful behaviour, Antoninus was asked to accept the name Pius.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Through this adoption, Marcus became heir to the throne.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Antoninus",
+              "tag": "Marcus's uncle, adoptive father and emperor",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A sad teenage boy carries a small bundle out of his mother's house towards a palace",
+            "characters": [
+              "marcus-aurelius"
+            ],
+            "setting": "Caelian Hill, Rome, 138 CE",
+            "image_id": null
+          },
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marcus-aurelius.l03",
+      "title_id": "marcus-aurelius",
+      "index": 3,
+      "heading": "A philosopher in a palace",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "As heir, Marcus had to live in the imperial palace on the Palatine. Antoninus made him take up the pomp of the court, against his objections. Marcus struggled to fit court life with his love of philosophy. He told himself that if life is possible in a palace, a right life is possible there too.\n\nHis teachers were the best of the age. Herodes Atticus taught him Greek, and Marcus Cornelius Fronto taught him Latin. Fronto was thought second only to Cicero. Teacher and pupil grew very close.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Fronto disliked philosophy and warned Marcus against it. He thought Marcus had turned to it to escape his boring speech exercises. Marcus stayed close to Fronto but ignored his advice.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Herodes Atticus",
+              "tag": "rich Athenian who taught Marcus Greek",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            },
+            {
+              "name": "Marcus Cornelius Fronto",
+              "tag": "Latin tutor and close friend",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Another teacher, Quintus Junius Rusticus, had the strongest influence on Marcus. Fronto said Rusticus had wooed Marcus away from oratory. Rusticus taught him to avoid speeches, poetry and fine writing.\n\nIn April 145, Marcus married Faustina, the daughter of Antoninus. Coins were issued with the heads of the couple. On 30 November 147 their first child, a girl, was born. The next day, Antoninus gave Marcus the tribunician power and the imperium. This was authority over the emperor's armies and provinces. Marcus now shared in the work of ruling.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In spite of Herodes Atticus, who mocked the Stoics, Marcus became a Stoic philosopher.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Quintus Junius Rusticus",
+              "tag": "Stoic teacher who shaped Marcus most",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            },
+            {
+              "name": "Faustina",
+              "tag": "daughter of Antoninus and Marcus's wife",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A young man in a plain cloak reads a scroll beside an older bearded teacher in a palace room",
+            "characters": [
+              "marcus-aurelius"
+            ],
+            "setting": "Imperial palace on the Palatine, Rome, 140s CE",
+            "image_id": null
+          },
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marcus-aurelius.l04",
+      "title_id": "marcus-aurelius",
+      "index": 4,
+      "heading": "Antoninus's last word",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Faustina would bear at least thirteen children over the next twenty-three years. Many died young. Their first daughter was a sickly baby and died in 151. Twin sons born in 149 did not survive long. Another son born in 152 also died. Daughters born in 159 and 160 were named after dead sisters.\n\nMeanwhile, Antoninus grew old. In 156 he turned 70 and found it hard to keep upright. Marcus took on more and more of the work of government. Unlike earlier emperors, he had served no time in the provinces. He spent the whole of Antoninus's reign at the emperor's side.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Early in March 161, Antoninus fell ill at his estate at Lorium. He had a fever after a rich dinner. On 7 March he called the imperial council. He passed the state, and his daughter, to Marcus.\n\nThat night, the officer of the night watch came to ask for the password. Antoninus gave it, turned over as if going to sleep, and died. His reign was the longest since Augustus. Marcus was now, in effect, sole ruler of the Roman Empire.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The dying emperor's last word was aequanimitas, which means calm of mind. The source calls it the keynote of his life.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "An old emperor lies in bed at night while a soldier waits at the door with a lamp",
+            "characters": [
+              "antoninus-pius",
+              "roman-legionary"
+            ],
+            "setting": "Estate at Lorium in Etruria, March 161 CE",
+            "image_id": null
+          },
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marcus-aurelius.l05",
+      "title_id": "marcus-aurelius",
+      "index": 5,
+      "heading": "Two emperors at once",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "After Antoninus died, the Senate planned to confirm Marcus alone. Marcus made some show of resistance. His biographer says he was compelled to take power. This may have been a genuine fear of imperial power. Marcus preferred the philosophic life and found the office unappealing.\n\nHis Stoic training had made the choice clear to him. Taking power was his duty. He also seems to have felt bound by Hadrian's plan for the succession. Marcus showed no personal affection for Hadrian. Even so, he presumably believed it his duty to carry out Hadrian's wishes.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Marcus does not thank Hadrian in the first book of his Meditations. The source treats this as a sign of no personal affection.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Marcus refused to take office unless Lucius received equal powers. The Senate accepted. Lucius took the name Lucius Aurelius Verus. Marcus still held more authority. His biographer wrote that Verus obeyed Marcus as a lieutenant obeys a governor.\n\nThe emperors went to the camp of the Praetorian Guard. Each soldier was promised 20,000 sesterces, twice the size of past gifts. It was worth several years' pay. In return, the troops swore to protect the emperors. Marcus also lowered the silver in the denarius, the main Roman coin, from 83.5% to 79%.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "It was the first time that Rome was ruled by two emperors.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Lucius Aurelius Verus",
+              "tag": "adopted brother and co-emperor",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "Two emperors in purple cloaks stand side by side before rows of cheering soldiers",
+            "characters": [
+              "marcus-aurelius",
+              "lucius-verus",
+              "roman-legionary"
+            ],
+            "setting": "Camp of the Praetorian Guard, Rome, 161 CE",
+            "image_id": null
+          },
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marcus-aurelius.l06",
+      "title_id": "marcus-aurelius",
+      "index": 6,
+      "heading": "War with Parthia",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In 161, King Vologases IV of Parthia moved against Rome. He entered Armenia, a kingdom under Roman protection, and put his own king on its throne. A Roman governor led a legion into Armenia to stop him. It was trapped at Elegeia. The governor killed himself and his legion was massacred. The campaign had lasted only three days.\n\nThen the governor of Syria was defeated too. Three full legions were sent east as reinforcements. There was also a threat of war in Britain and on the German frontier.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Marcus was unprepared for war. Antoninus seems to have given him no military experience.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Vologases IV",
+              "tag": "king of Parthia who seized Armenia",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "Roman legionaries are trapped in a high mountain valley while horse archers circle above",
+            "characters": [
+              "roman-legionary",
+              "parthian-horseman"
+            ],
+            "setting": "Elegeia, near the upper Euphrates, 161 CE",
+            "image_id": null
+          },
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "It was decided that Lucius should lead the war in person. He was stronger and healthier than Marcus. Marcus stayed in Rome, since the city demanded the presence of an emperor. Roman forces captured the Armenian capital, Artaxata, in 163.\n\nIn 165 the Romans moved into Mesopotamia. An army under Avidius Cassius took Ctesiphon and set its royal palace on fire. The Greek city of Seleucia opened its gates, but it was sacked anyway. This left a black mark on the reputation of Lucius.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Cassius's army made it back to Roman territory, but it suffered from a plague caught in Seleucia.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Avidius Cassius",
+              "tag": "general who took Ctesiphon",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marcus-aurelius.l07",
+      "title_id": "marcus-aurelius",
+      "index": 7,
+      "heading": "Plague and war on the Danube",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "The Antonine Plague broke out in 165 or 166. It started in Mesopotamia at the end of the Parthian campaign. The doctor Galen was in Rome when it reached the city in 166. He described fever, diarrhoea, a sore throat and skin eruptions. It is believed the plague was smallpox.\n\nAt the same time, the northern frontier was weak. Experienced governors had been replaced by friends and relatives of the imperial family. In 166 the Marcomanni crossed the Danube with the Lombards and other Germanic tribes.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Antonine Plague devastated the empire and caused the deaths of five to ten million people.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Galen",
+              "tag": "doctor who described the plague",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            },
+            {
+              "name": "Marcomanni",
+              "tag": "Germanic people from Bohemia",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 168 the two emperors set out together. They drove the invading Marcomanni and Quadi out of Aquileia. On the way back to Rome, Lucius fell ill. He died early in 169, probably of the plague. Marcus now ruled alone.\n\nAfter a long struggle, Marcus pushed back the invaders. So many Germanic settlers arrived that two new frontier provinces were required beyond the Danube. Germanic settlers in Ravenna revolted and seized the city. In 168 he had raised the silver in the denarius. Two years later he lowered it again because of the military crises.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Marcus defeated the Marcomanni, Quadi and Iazyges in the Marcomannic Wars.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A tired bearded emperor in armour rides beside legionaries along a wide grey river",
+            "characters": [
+              "marcus-aurelius",
+              "roman-legionary"
+            ],
+            "setting": "Danube frontier, around 170 CE",
+            "image_id": null
+          },
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marcus-aurelius.l08",
+      "title_id": "marcus-aurelius",
+      "index": 8,
+      "heading": "Notes written in an army camp",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Like many emperors, Marcus spent much of his time on law. He heard disputes and answered petitions. Jurists called him an emperor most skilled in the law. He took special care over freeing slaves, protecting orphans and choosing city councillors. He also asked the Senate for permission to spend money, though as emperor he did not need to. In one speech he told the Senate the palace was really theirs.\n\nThe original title of his notes, if they had one, is unknown. Names such as Meditations and To Himself were adopted later.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "While on campaign between 170 and 180, Marcus wrote his Meditations in Greek for his own guidance.",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Meditations",
+              "tag": "Marcus's private notes on how to live",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A bearded emperor writes on a wax tablet by lamplight inside a plain army tent",
+            "characters": [
+              "marcus-aurelius"
+            ],
+            "setting": "Army camp on the Danube frontier, 170s CE",
+            "image_id": null
+          },
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Marcus died on 17 March 180, aged 58. He was in his army quarters at Vindobona or near Sirmium. The cause is unknown. He was immediately deified, and his ashes were taken to Rome. His son Commodus succeeded him. Historians have criticised this succession, citing Commodus's erratic behaviour. Some scholars see Marcus's death as the end of the Pax Romana.\n\nThe historian Cassius Dio admired Marcus for surviving great troubles and preserving the empire. He wrote that Rome then fell from a kingdom of gold to one of iron and rust. The Meditations was first published in 1558. In 2019, 100,000 copies were sold.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Commodus",
+              "tag": "Marcus's son and successor",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            },
+            {
+              "name": "Cassius Dio",
+              "tag": "historian who wrote about Marcus's reign",
+              "source_ids": [
+                "marcus-aurelius.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "marcus-aurelius.s01"
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "marcus-aurelius.i01",
+      "title_id": "marcus-aurelius",
+      "url": "http://10.0.2.2:8000/media/marcus-aurelius/i01-1fca4e5ca7.jpg",
+      "width": 1600,
+      "height": 2133,
+      "alt": "Bust, Musée Saint-Raymond",
+      "kind": "portrait",
+      "author": "Daniel Martin",
+      "license": "CC BY-SA",
+      "license_version": "4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg",
+      "credit_line": "Daniel Martin · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "modified": true,
+      "focal_x": 0.5,
+      "focal_y": 0.35
+    }
+  ],
+  "quiz": [
+    {
+      "id": "marcus-aurelius.q001",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l01",
+      "prompt": "Where was Marcus Aurelius born?",
+      "options": [
+        "Athens",
+        "Rome",
+        "Alexandria",
+        "Antioch"
+      ],
+      "correct_index": 1,
+      "explanation": "Marcus was born in Rome on 26 April 121.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Marcus was born in Rome on 26 April 121"
+    },
+    {
+      "id": "marcus-aurelius.q002",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l01",
+      "prompt": "Who raised Marcus after his father died?",
+      "options": [
+        "His uncle Antoninus",
+        "The emperor Hadrian",
+        "His grandfather",
+        "His tutor Fronto"
+      ],
+      "correct_index": 2,
+      "explanation": "After his father died, his grandfather Marcus Annius Verus raised him.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "his grandfather Marcus Annius Verus raised him"
+    },
+    {
+      "id": "marcus-aurelius.q003",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l01",
+      "prompt": "What did Marcus start doing in April 132?",
+      "options": [
+        "He joined the army",
+        "He took up a philosopher's dress and habits",
+        "He became a priest of Jupiter",
+        "He moved to Athens"
+      ],
+      "correct_index": 1,
+      "explanation": "In April 132, urged on by Diognetus, Marcus took up the dress and habits of a philosopher.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Marcus took up the dress and habits of a philosopher"
+    },
+    {
+      "id": "marcus-aurelius.q004",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l02",
+      "prompt": "How did Marcus reportedly react to being made an heir?",
+      "options": [
+        "With joy",
+        "With sadness",
+        "With anger",
+        "He refused it"
+      ],
+      "correct_index": 1,
+      "explanation": "Marcus reportedly greeted the news with sadness instead of joy.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Marcus reportedly greeted the news with sadness instead of joy"
+    },
+    {
+      "id": "marcus-aurelius.q005",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l02",
+      "prompt": "Why did Antoninus adopting Marcus matter?",
+      "options": [
+        "It made Marcus a senator",
+        "It made Marcus heir to the throne",
+        "It freed Marcus from school",
+        "It sent Marcus to the army"
+      ],
+      "correct_index": 1,
+      "explanation": "Through this adoption, Marcus became heir to the throne.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Through this adoption, Marcus became heir to the throne"
+    },
+    {
+      "id": "marcus-aurelius.q006",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l03",
+      "prompt": "Which tutor taught Marcus Latin?",
+      "options": [
+        "Herodes Atticus",
+        "Diognetus",
+        "Marcus Cornelius Fronto",
+        "Galen"
+      ],
+      "correct_index": 2,
+      "explanation": "Herodes Atticus taught him Greek, and Marcus Cornelius Fronto taught him Latin.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Marcus Cornelius Fronto taught him Latin"
+    },
+    {
+      "id": "marcus-aurelius.q007",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l03",
+      "prompt": "Which philosophy did Marcus follow?",
+      "options": [
+        "Stoic",
+        "Epicurean",
+        "Cynic",
+        "Platonist"
+      ],
+      "correct_index": 0,
+      "explanation": "In spite of Herodes Atticus, who mocked the Stoics, Marcus became a Stoic philosopher.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Marcus became a Stoic philosopher"
+    },
+    {
+      "id": "marcus-aurelius.q008",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l03",
+      "prompt": "Which teacher had the strongest influence on Marcus?",
+      "options": [
+        "Quintus Junius Rusticus",
+        "Herodes Atticus",
+        "Fronto",
+        "Diognetus"
+      ],
+      "correct_index": 0,
+      "explanation": "Quintus Junius Rusticus had the strongest influence on Marcus.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Quintus Junius Rusticus, had the strongest influence on Marcus"
+    },
+    {
+      "id": "marcus-aurelius.q009",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l04",
+      "prompt": "What was Antoninus's last word?",
+      "options": [
+        "Victory",
+        "Aequanimitas",
+        "Roma",
+        "Duty"
+      ],
+      "correct_index": 1,
+      "explanation": "The dying emperor's last word was aequanimitas, which means calm of mind.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The dying emperor's last word was aequanimitas, which means calm of mind"
+    },
+    {
+      "id": "marcus-aurelius.q010",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l04",
+      "prompt": "Where did Marcus spend Antoninus's reign?",
+      "options": [
+        "Governing a province",
+        "Fighting in Parthia",
+        "At the emperor's side",
+        "Studying in Athens"
+      ],
+      "correct_index": 2,
+      "explanation": "Unlike earlier emperors, he spent the whole of Antoninus's reign at the emperor's side.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He spent the whole of Antoninus's reign at the emperor's side"
+    },
+    {
+      "id": "marcus-aurelius.q011",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l05",
+      "prompt": "What was new about Marcus's rule in 161?",
+      "options": [
+        "Rome had two emperors",
+        "Rome had no Senate",
+        "Rome had a woman as ruler",
+        "Rome moved its capital"
+      ],
+      "correct_index": 0,
+      "explanation": "It was the first time that Rome was ruled by two emperors.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "It was the first time that Rome was ruled by two emperors"
+    },
+    {
+      "id": "marcus-aurelius.q012",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l05",
+      "prompt": "Why did Marcus accept power though he found it unappealing?",
+      "options": [
+        "He wanted riches",
+        "His Stoic training made it his duty",
+        "The army forced him",
+        "Lucius begged him"
+      ],
+      "correct_index": 1,
+      "explanation": "His Stoic training had made the choice clear to him: taking power was his duty.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "His Stoic training had made the choice clear to him. Taking power was his duty"
+    },
+    {
+      "id": "marcus-aurelius.q013",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l06",
+      "prompt": "How long did the Roman governor's campaign into Armenia last?",
+      "options": [
+        "Three days",
+        "Three months",
+        "One year",
+        "Three years"
+      ],
+      "correct_index": 0,
+      "explanation": "The legion was trapped at Elegeia and massacred. The campaign had lasted only three days.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The campaign had lasted only three days"
+    },
+    {
+      "id": "marcus-aurelius.q014",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l06",
+      "prompt": "What did Cassius's army bring back from Seleucia?",
+      "options": [
+        "Gold from the palace",
+        "A plague",
+        "Parthian prisoners",
+        "A new king"
+      ],
+      "correct_index": 1,
+      "explanation": "Cassius's army made it back to Roman territory, but it suffered from a plague caught in Seleucia.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "it suffered from a plague caught in Seleucia"
+    },
+    {
+      "id": "marcus-aurelius.q015",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l07",
+      "prompt": "How many people did the Antonine Plague kill?",
+      "options": [
+        "About ten thousand",
+        "About one hundred thousand",
+        "Five to ten million",
+        "Half of all Romans"
+      ],
+      "correct_index": 2,
+      "explanation": "The Antonine Plague devastated the empire and caused the deaths of five to ten million people.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "caused the deaths of five to ten million people"
+    },
+    {
+      "id": "marcus-aurelius.q016",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l07",
+      "prompt": "Which peoples did Marcus defeat in the Marcomannic Wars?",
+      "options": [
+        "The Parthians and Armenians",
+        "The Marcomanni, Quadi and Iazyges",
+        "The Britons and Picts",
+        "The Egyptians and Nubians"
+      ],
+      "correct_index": 1,
+      "explanation": "Marcus defeated the Marcomanni, Quadi and Iazyges in the Marcomannic Wars.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Marcus defeated the Marcomanni, Quadi and Iazyges in the Marcomannic Wars"
+    },
+    {
+      "id": "marcus-aurelius.q017",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l08",
+      "prompt": "Why did Marcus write the Meditations?",
+      "options": [
+        "To teach his son",
+        "For his own guidance",
+        "To win over the Senate",
+        "To sell in the markets"
+      ],
+      "correct_index": 1,
+      "explanation": "While on campaign between 170 and 180, Marcus wrote his Meditations in Greek for his own guidance.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Marcus wrote his Meditations in Greek for his own guidance"
+    },
+    {
+      "id": "marcus-aurelius.q018",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l08",
+      "prompt": "Who succeeded Marcus as emperor?",
+      "options": [
+        "Lucius Verus",
+        "Avidius Cassius",
+        "Commodus",
+        "Antoninus"
+      ],
+      "correct_index": 2,
+      "explanation": "His son Commodus succeeded him.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "His son Commodus succeeded him"
+    },
+    {
+      "id": "marcus-aurelius.q019",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l01",
+      "prompt": "How old was Marcus when his father died?",
+      "options": [
+        "Three",
+        "Ten",
+        "Sixteen",
+        "Twenty"
+      ],
+      "correct_index": 0,
+      "explanation": "His father probably died in 125 or 126, when Marcus was three.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "His father probably died in 125 or 126, when Marcus was three"
+    },
+    {
+      "id": "marcus-aurelius.q020",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l02",
+      "prompt": "Under Hadrian's terms, whom did Antoninus adopt?",
+      "options": [
+        "Marcus and Lucius",
+        "Marcus and Commodus",
+        "Only Marcus",
+        "Fronto and Rusticus"
+      ],
+      "correct_index": 0,
+      "explanation": "Under Hadrian's terms, Antoninus adopted Marcus and Lucius, the son of the dead heir.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Antoninus adopted Marcus and Lucius"
+    },
+    {
+      "id": "marcus-aurelius.q021",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l03",
+      "prompt": "How did Marcus try to make peace with court life?",
+      "options": [
+        "He refused to live in the palace",
+        "He told himself a right life is possible even in a palace",
+        "He left Rome for Athens",
+        "He gave up philosophy"
+      ],
+      "correct_index": 1,
+      "explanation": "He told himself that if life is possible in a palace, a right life is possible there too.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "if life is possible in a palace, a right life is possible there too"
+    },
+    {
+      "id": "marcus-aurelius.q022",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l03",
+      "prompt": "What powers did Antoninus give Marcus in 147?",
+      "options": [
+        "The tribunician power and the imperium",
+        "Command of the fleet",
+        "The office of chief priest",
+        "Rule over Egypt"
+      ],
+      "correct_index": 0,
+      "explanation": "The day after his first child was born, Antoninus gave Marcus the tribunician power and the imperium.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Antoninus gave Marcus the tribunician power and the imperium"
+    },
+    {
+      "id": "marcus-aurelius.q023",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l04",
+      "prompt": "What record did Antoninus's reign set?",
+      "options": [
+        "The shortest reign",
+        "The longest reign since Augustus",
+        "The first reign with no wars",
+        "The first reign by a Greek"
+      ],
+      "correct_index": 1,
+      "explanation": "His reign was the longest since Augustus.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "His reign was the longest since Augustus"
+    },
+    {
+      "id": "marcus-aurelius.q024",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l05",
+      "prompt": "What did each Praetorian soldier get promised in 161?",
+      "options": [
+        "Land in Italy",
+        "20,000 sesterces",
+        "Freedom from taxes",
+        "A new sword"
+      ],
+      "correct_index": 1,
+      "explanation": "Each soldier was promised 20,000 sesterces, twice the size of past gifts.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Each soldier was promised 20,000 sesterces"
+    },
+    {
+      "id": "marcus-aurelius.q025",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l06",
+      "prompt": "What did Vologases IV do in 161?",
+      "options": [
+        "He attacked Egypt",
+        "He entered Armenia and put his own king there",
+        "He made peace with Rome",
+        "He sailed to Britain"
+      ],
+      "correct_index": 1,
+      "explanation": "He entered Armenia, a kingdom under Roman protection, and put his own king on its throne.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "He entered Armenia, a kingdom under Roman protection"
+    },
+    {
+      "id": "marcus-aurelius.q026",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l07",
+      "prompt": "How did Lucius Verus probably die?",
+      "options": [
+        "In battle",
+        "Of the plague",
+        "In a shipwreck",
+        "Of old age"
+      ],
+      "correct_index": 1,
+      "explanation": "On the way back to Rome, Lucius fell ill and died early in 169, probably of the plague.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "He died early in 169, probably of the plague"
+    },
+    {
+      "id": "marcus-aurelius.q027",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l08",
+      "prompt": "How did Cassius Dio describe the change after Marcus died?",
+      "options": [
+        "From iron to gold",
+        "From a kingdom of gold to one of iron and rust",
+        "From war to peace",
+        "From east to west"
+      ],
+      "correct_index": 1,
+      "explanation": "Cassius Dio wrote that Rome then fell from a kingdom of gold to one of iron and rust.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Rome then fell from a kingdom of gold to one of iron and rust"
+    },
+    {
+      "id": "marcus-aurelius.q028",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l08",
+      "prompt": "What did jurists call Marcus?",
+      "options": [
+        "The soldier emperor",
+        "An emperor most skilled in the law",
+        "The last Roman",
+        "The father of the army"
+      ],
+      "correct_index": 1,
+      "explanation": "Jurists called him an emperor most skilled in the law.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Jurists called him an emperor most skilled in the law"
+    }
+  ],
+  "feed_facts": [],
+  "person": {
+    "role": "Roman emperor from 161 to 180 and Stoic philosopher",
+    "born": {
+      "year": 121,
+      "display": "26 April 121, Rome"
+    },
+    "died": {
+      "year": 180,
+      "display": "17 March 180, Vindobona or near Sirmium"
+    },
+    "region": "Rome and the Danube frontier",
+    "headline": "An emperor who wanted the quiet life of a philosopher and spent most of his reign at war.",
+    "traits": [
+      {
+        "name": "Duty first",
+        "text": "His letters suggest duty came before rest. On a short holiday he wrote that he had duties hanging over him that could hardly be put off.",
+        "source_ids": [
+          "marcus-aurelius.s01"
+        ]
+      },
+      {
+        "name": "Shared power",
+        "text": "He refused to rule unless Lucius had equal powers. The source reads this as duty to Hadrian's plan, not warmth for Hadrian.",
+        "source_ids": [
+          "marcus-aurelius.s01"
+        ]
+      },
+      {
+        "name": "Learning for life",
+        "text": "As an old emperor he still went to the philosopher Sextus, saying it is good even for an old man to learn.",
+        "source_ids": [
+          "marcus-aurelius.s01"
+        ]
+      },
+      {
+        "name": "Steady under strain",
+        "text": "Cassius Dio admired him for surviving extraordinary difficulties, and poor health, while still preserving the empire. That is Dio's judgement.",
+        "source_ids": [
+          "marcus-aurelius.s01"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "text": "Made Rome's first joint rule by two emperors, with Lucius Verus in 161.",
+        "source_ids": [
+          "marcus-aurelius.s01"
+        ]
+      },
+      {
+        "text": "Took great care over the law, above all freeing slaves, guarding orphans and choosing city councillors.",
+        "source_ids": [
+          "marcus-aurelius.s01"
+        ]
+      },
+      {
+        "text": "Wrote the Meditations, one of the most important sources for understanding ancient Stoic philosophy.",
+        "source_ids": [
+          "marcus-aurelius.s01"
+        ]
+      }
+    ],
+    "odds_beaten": [
+      {
+        "event": "The Marcomannic Wars",
+        "year_display": "166 to 180",
+        "why_impossible": "He had no military experience, the northern frontier was weak, and the Antonine Plague was killing millions.",
+        "outcome": "After a long struggle he pushed back the invaders and defeated the Marcomanni, Quadi and Iazyges.",
+        "outcome_kind": "won",
+        "source_ids": [
+          "marcus-aurelius.s01"
+        ]
+      }
+    ],
+    "core_ideas": [],
+    "use_today": [
+      {
+        "text": "He reminded himself that if life is possible in a palace, a right life is possible there too. Where you are need not stop you living well.",
+        "source_ids": [
+          "marcus-aurelius.s01"
+        ]
+      },
+      {
+        "text": "He kept learning in old age. It is never too late to go back to school.",
+        "source_ids": [
+          "marcus-aurelius.s01"
+        ]
+      }
+    ],
+    "legend_note": null
+  },
+  "sources": [
+    {
+      "id": "marcus-aurelius.s01",
+      "title": "Marcus Aurelius (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    }
+  ],
+  "lesson_format": 2
+}

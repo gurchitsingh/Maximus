@@ -1,0 +1,1297 @@
+{
+  "id": "chhatrapati-shivaji-maharaj",
+  "kind": "leader",
+  "name": "Chhatrapati Shivaji Maharaj",
+  "subtitle": "Maratha · Early modern",
+  "poster_lines": [
+    "SHIVAJI",
+    "MAHARAJ"
+  ],
+  "group": "leaders-india",
+  "era": "early-modern",
+  "region": "asia",
+  "period_start": 1630,
+  "period_end": 1680,
+  "themes": [
+    "war",
+    "leadership",
+    "strategy",
+    "independence"
+  ],
+  "bg": "#3A1F0C",
+  "tint": "#F08A24",
+  "lettering": "carved",
+  "poster_image_id": null,
+  "hero_image_id": "chhatrapati-shivaji-maharaj.i01",
+  "brief": "Built an independent Maratha kingdom from hill forts while facing far larger empires.",
+  "linked_title_ids": [
+    "maratha-empire"
+  ],
+  "rank": 42,
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "chhatrapati-shivaji-maharaj.l01",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "index": 1,
+      "heading": "A boy between three sultanates",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Shivaji was born in the hill fort of Shivneri, near Junnar in western India. Scholars disagree on the date. Maharashtra marks 19 February 1630 as his birthday. He was named after a local goddess, Shivai Devi.\n\nAt the time, power in the Deccan was shared by three sultanates and the Mughal Empire. His father, Shahaji Bhonsle, was a Maratha general. He often changed his loyalty between these powers. He always kept his jagir, a grant of land, at Pune, and his small army.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Shahaji was a rebel from brief Mughal service and was constantly pursued by the Mughal army. As a result, Shivaji and his mother Jijabai had to move from fort to fort.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Shahaji Bhonsle",
+              "tag": "Shivaji's father, a Maratha general",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            },
+            {
+              "name": "Deccan",
+              "tag": "plateau region of southern and western India",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A young mother holds her small son's hand on the stone walls of a hill fort above green valleys",
+            "characters": [
+              "jijabai"
+            ],
+            "setting": "Shivneri hill fort, western India, 1630s",
+            "image_id": null
+          },
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 1636 Shahaji joined the service of the Bijapur Sultanate and was granted Poona, now Pune. He was posted far south in Bangalore. He left Dadoji Kondadeo to run Poona. Shivaji and his mother Jijabai settled there.\n\nKondadeo died in 1647, and Shivaji took over the running of Poona. That year the Bijapur court was in confusion because the sultan was ill. Shivaji used the treasure he found at Torna to build a new fort, Rajgad. It served as his seat of government for over a decade.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1647 the 16-year-old Shivaji captured Torna Fort and seized the large treasure he found there.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Jijabai",
+              "tag": "Shivaji's mother",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            },
+            {
+              "name": "Rajgad",
+              "tag": "fort that was his first capital",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.l02",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "index": 2,
+      "heading": "Bijapur strikes back",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In the two years after Torna, Shivaji took several important forts near Pune, including Purandar, Kondhana and Chakan. He brought areas east of Pune, around Supa, Baramati and Indapur, under his direct control. Then he turned west to the Konkan coast and took the town of Kalyan.\n\nThe Bijapur government took note and acted. On 25 July 1648, on Bijapur's orders, Shahaji was imprisoned by another Maratha chief. The aim was to contain Shivaji. Shahaji was released in 1649, after the capture of Jinji secured Bijapur's position in Karnataka. From 1649 to 1655, Shivaji paused his conquests and quietly consolidated his gains.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Konkan",
+              "tag": "coastal strip of western India",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "After his father's release, Shivaji began raiding again. In 1656, under controversial circumstances, he killed Chandrarao More, another Maratha chief who served Bijapur. He seized the valley of Javali, near Mahabaleshwar. Javali let him extend his raids into south and southwest Maharashtra.\n\nMany powerful Maratha families served Bijapur. Shivaji dealt with them in different ways. He formed marriage alliances, dealt directly with village chiefs, or subdued them by force. Meanwhile, Shahaji disowned his son's rebellious acts. He told Bijapur to do whatever they wanted with Shivaji.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The capture of Javali in 1656 opened south and southwest Maharashtra to Shivaji's raids.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Javali",
+              "tag": "valley near Mahabaleshwar seized in 1656",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "Maratha horsemen ride down a forested hill path toward a valley village at dawn",
+            "characters": [
+              "maratha-soldier"
+            ],
+            "setting": "Javali valley, Sahyadri hills, 1656",
+            "image_id": null
+          },
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.l03",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "index": 3,
+      "heading": "Face to face with Afzal Khan",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "By 1657 the Bijapur government was more stable and turned its attention to Shivaji. The sultan, or more likely his mother, sent the veteran general Afzal Khan to arrest him. On the way, the Bijapuri forces desecrated two temples. One was the Tulja Bhavani Temple, a holy site for Shivaji's family. The other was the Vithoba temple at Pandharpur, a major Hindu pilgrimage site.\n\nShivaji retreated to Pratapgad fort. Many of his colleagues pressed him to surrender. Afzal Khan had a powerful cavalry but no siege equipment. Neither side could win. After two months, Afzal Khan proposed a private meeting outside the fort.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Afzal Khan",
+              "tag": "veteran Bijapur general",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            },
+            {
+              "name": "Pratapgad",
+              "tag": "hill fort where Shivaji held out",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "They met in a hut below Pratapgad on 10 November 1659. Each was to come with one sword and one follower. Shivaji suspected Afzal Khan would arrest or attack him. He wore armour under his clothes and hid a metal tiger claw on his left hand.\n\nThe two men ended up in a struggle that proved fatal for Afzal Khan. Shivaji then signalled his hidden troops to attack. In the Battle of Pratapgarh, his forces decisively defeated the Bijapur army. Afterwards he freed the captured soldiers and sent them home with money and food.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "What happened inside the hut is not known for certain. Mainly Maratha legends tell the tale.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A small thatched hut stands below a tall hill fort while soldiers wait hidden in the trees",
+            "characters": [
+              "maratha-soldier"
+            ],
+            "setting": "Foothills of Pratapgad fort, November 1659",
+            "image_id": null
+          },
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.l04",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "index": 4,
+      "heading": "The stand at Pavan Khind",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "After Pratapgarh, Shivaji marched to the Konkan coast and Kolhapur and seized Panhala fort. In 1660 Bijapur struck back. Its general Siddi Jauhar attacked from the south, in alliance with the Mughals, who planned to attack from the north.\n\nAt that time, Shivaji was camped at Panhala with his forces. Siddi Jauhar's army besieged Panhala in mid-1660 and cut off its supplies. He bought grenades from the English East India Company and hired English gunners. They flew the company's flag openly. Shivaji saw this as a betrayal. He later plundered the company's factory at Rajapur and held four of its staff until 1663.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Siddi Jauhar",
+              "tag": "Bijapur general who besieged Panhala",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            },
+            {
+              "name": "Panhala",
+              "tag": "fort where Shivaji was trapped",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "After months of siege, Shivaji escaped from Panhala under cover of night. Enemy cavalry chased him. His commander Baji Prabhu Deshpande and 300 soldiers volunteered to fight to the death at a narrow mountain pass. They would hold back the enemy while Shivaji reached Vishalgad fort. The pass was called Ghod Khind, the horse ravine.\n\nThe smaller Maratha force held back the larger enemy. Baji Prabhu was wounded but kept fighting. The pass was later renamed Pavan Khind, the sacred pass, to honour those who fought there.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Baji Prabhu fought on until cannon fire from Vishalgad signalled Shivaji was safe, on 22 September 1660.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Baji Prabhu Deshpande",
+              "tag": "commander who held the pass",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A few soldiers with swords and shields hold a narrow rocky pass against a crowd of riders",
+            "characters": [
+              "maratha-soldier"
+            ],
+            "setting": "Ghod Khind mountain pass, 22 September 1660",
+            "image_id": null
+          },
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.l05",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "index": 5,
+      "heading": "A night raid in Pune",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Until 1657, Shivaji kept the peace with the Mughal Empire. That year his officers raided Mughal lands near Ahmednagar and Junnar. The Mughal prince Aurangzeb was soon busy fighting his brothers for the throne.\n\nBy 1660 Aurangzeb was emperor. He sent his uncle Shaista Khan with a huge, well-equipped army to attack Shivaji. Shaista Khan seized Pune. He took the nearby fort of Chakan after a siege of a month and a half. He even lived in Shivaji's own palace, the Lal Mahal.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Shivaji had first offered to help Aurangzeb conquer Bijapur, in return for recognition of his forts. Dissatisfied with the reply, and offered more by Bijapur, he raided the Mughals instead.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Aurangzeb",
+              "tag": "Mughal emperor and Shivaji's great rival",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            },
+            {
+              "name": "Shaista Khan",
+              "tag": "Aurangzeb's uncle and general",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "On the night of 5 April 1663, Shivaji led a daring attack on Shaista Khan's camp. With 400 men he broke into the general's bedroom and wounded him. Shaista Khan lost three fingers. His son was killed in the fighting. Aurangzeb punished him for this embarrassment by moving him to Bengal.\n\nIn 1664 Shivaji sacked the port of Surat, a wealthy Mughal trading city. He did it in revenge for Shaista Khan's attacks and to refill his empty treasury. He carried off plunder worth more than Rs 10 million.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The raid on Shaista Khan and the sack of Surat enraged Aurangzeb.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Surat",
+              "tag": "rich Mughal port Shivaji sacked",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "Soldiers with torches slip over a garden wall into a large mansion at night",
+            "characters": [
+              "shivaji",
+              "maratha-soldier"
+            ],
+            "setting": "Lal Mahal, Pune, night of 5 April 1663",
+            "image_id": null
+          },
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.l06",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "index": 6,
+      "heading": "Defeat at Purandar, escape from Agra",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Aurangzeb sent the Rajput general Jai Singh with an army of around 15,000 against Shivaji. Through 1665, Jai Singh's cavalry razed the countryside and besieged Shivaji's forts. He lured several of Shivaji's key commanders into Mughal service. By mid-1665 the fortress of Purandar was near capture. Shivaji was forced to come to terms.\n\nIn the Treaty of Purandar, signed on 11 June 1665, Shivaji became a vassal of the Mughal Empire. He paid 400,000 gold hun. His son Sambhaji was to serve the Mughals with 5,000 horsemen.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Under the treaty, Shivaji gave up 23 of his forts and kept 12.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Jai Singh",
+              "tag": "Rajput general who served Aurangzeb",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            },
+            {
+              "name": "Sambhaji",
+              "tag": "Shivaji's eldest son",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 1666 Aurangzeb summoned Shivaji to Agra with his nine-year-old son. Aurangzeb planned to send him to Kandahar to guard the northwest frontier. On 12 May, Shivaji was made to stand at court among low-ranking nobles, men he had already beaten in battle. He took offence and stormed out. He was put under house arrest, while the court debated whether to kill him.\n\nOn 17 August 1666 he got away. The traditional story says he and his son hid in baskets of sweets. The historian Stewart Gordon says no contemporary evidence supports this. He thinks Shivaji likely bribed the guards.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "Servants carry large covered baskets out of a guarded gate at dusk",
+            "characters": [
+              "mughal-soldier"
+            ],
+            "setting": "Agra, August 1666",
+            "image_id": null
+          },
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.l07",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "index": 7,
+      "heading": "Crowned at Raigad",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "After his escape, peace with the Mughals lasted until 1670. Then Shivaji went back on the attack. In four months he recovered much of the land he had surrendered. He sacked Surat a second time.\n\nBy now he held wide lands and wealth but no formal title. Technically he was still a Mughal landholder. He sought a royal title to give his rule a legal basis. It would also stop challenges from other Maratha leaders, who were his equals.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Brahmins at his court refused to crown him, saying kingship was for the Kshatriya warrior class. A pandit from Varanasi, Gaga Bhatt, produced a family tree linking him to Sisodia Rajputs. Historical evidence suggests the claim is tenuous, or even invented.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "On 6 June 1674, Shivaji was crowned in a lavish ceremony at Raigad fort. Gaga Bhatt poured water from seven sacred rivers over his head. Nearly fifty thousand people gathered for the ceremonies. Shivaji bowed before his mother and touched her feet. Jijabai died twelve days later, on 18 June. He was also titled Shakakarta, founder of an era.\n\nA second coronation followed on 24 September 1674. Shivaji ruled with a council of eight ministers, the Ashta Pradhan. At his court, Marathi replaced Persian as the language of government. His royal seal was engraved in Sanskrit.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "At Raigad he took the title Chhatrapati, Lord of the Umbrella.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Gaga Bhatt",
+              "tag": "Varanasi scholar who led the coronation",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            },
+            {
+              "name": "Ashta Pradhan",
+              "tag": "Shivaji's council of eight ministers",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A crowned king sits on a throne in a hill fort while a priest pours water from a gold pot",
+            "characters": [
+              "shivaji"
+            ],
+            "setting": "Raigad fort, 6 June 1674",
+            "image_id": null
+          },
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.l08",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "index": 8,
+      "heading": "The last campaign",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In 1677 Shivaji spent a month in Hyderabad. He made a treaty with the ruler of the Golkonda sultanate against the Mughals. Golkonda gave up its alliance with Bijapur. He then invaded Karnataka with 30,000 cavalry and 40,000 infantry. He seized the forts of Vellore and Gingee. Gingee would later serve as a Maratha capital under his son Rajaram. This gave him wide lands on the Mysore plateau holding 100 forts.\n\nHis heir caused trouble. In 1678 he confined his son Sambhaji to Panhala Fort. Sambhaji escaped and fought for the Mughals against his father. When he came home, he was confined again.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Gingee",
+              "tag": "southern fort taken in 1677",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": {
+            "scene_brief": "A long column of horsemen and foot soldiers marches past a rocky southern hill fort",
+            "characters": [
+              "shivaji",
+              "maratha-soldier"
+            ],
+            "setting": "Gingee fort, Carnatic, 1677",
+            "image_id": null
+          },
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In late March 1680, Shivaji fell ill with fever and dysentery. He died at Raigad Fort around 3 to 5 April 1680, aged 50. The cause is disputed. British records say bloody flux. A Portuguese work says anthrax. His biographer Sabhasad says fever.\n\nAfter a struggle at court, Sambhaji took the throne in July 1680. Shivaji left some 240 to 280 forts, each run by three officers of equal rank. He also left a navy based at Sindhudurg.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "His military organisation lasted until the end of the Maratha Empire. Today he is a national hero in India, especially in Maharashtra.",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Sindhudurg",
+              "tag": "first sea fort, base of his navy",
+              "source_ids": [
+                "chhatrapati-shivaji-maharaj.s01"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "chhatrapati-shivaji-maharaj.s01"
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "chhatrapati-shivaji-maharaj.i01",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "url": "http://10.0.2.2:8000/media/chhatrapati-shivaji-maharaj/i01-058ee0c601.jpg",
+      "width": 1600,
+      "height": 2254,
+      "alt": "Portrait of Shivaji (c. 1680s)",
+      "kind": "portrait",
+      "author": "Unknown author",
+      "license": "PD",
+      "license_version": null,
+      "license_url": null,
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Shivaji_British_Museum.jpg",
+      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
+      "modified": true,
+      "focal_x": 0.5,
+      "focal_y": 0.35
+    }
+  ],
+  "quiz": [
+    {
+      "id": "chhatrapati-shivaji-maharaj.q001",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l01",
+      "prompt": "Where was Shivaji born?",
+      "options": [
+        "Raigad fort",
+        "Shivneri hill fort",
+        "Pratapgad fort",
+        "Agra"
+      ],
+      "correct_index": 1,
+      "explanation": "Shivaji was born in the hill fort of Shivneri, near Junnar.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Shivaji was born in the hill fort of Shivneri"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q002",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l01",
+      "prompt": "After whom was Shivaji named?",
+      "options": [
+        "Lord Shiva",
+        "A local goddess, Shivai Devi",
+        "His grandfather",
+        "A Mughal emperor"
+      ],
+      "correct_index": 1,
+      "explanation": "He was named after a local goddess, Shivai Devi.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He was named after a local goddess, Shivai Devi"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q003",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l01",
+      "prompt": "Which fort did Shivaji capture in 1647?",
+      "options": [
+        "Torna Fort",
+        "Raigad",
+        "Panhala",
+        "Sindhudurg"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1647 the 16-year-old Shivaji captured Torna Fort and seized the large treasure he found there.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the 16-year-old Shivaji captured Torna Fort"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q004",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l02",
+      "prompt": "Why did Bijapur imprison Shivaji's father in 1648?",
+      "options": [
+        "For unpaid taxes",
+        "To contain Shivaji",
+        "For helping the Mughals",
+        "For losing a battle"
+      ],
+      "correct_index": 1,
+      "explanation": "On Bijapur's orders, Shahaji was imprisoned. The aim was to contain Shivaji.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Shahaji was imprisoned by another Maratha chief. The aim was to contain Shivaji"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q005",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l02",
+      "prompt": "What did the capture of Javali give Shivaji?",
+      "options": [
+        "A port on the sea",
+        "Access to raid south and southwest Maharashtra",
+        "A treaty with the Mughals",
+        "The title of king"
+      ],
+      "correct_index": 1,
+      "explanation": "The capture of Javali in 1656 opened south and southwest Maharashtra to Shivaji's raids.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The capture of Javali in 1656 opened south and southwest Maharashtra"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q006",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l03",
+      "prompt": "Whom did Bijapur send to arrest Shivaji?",
+      "options": [
+        "Shaista Khan",
+        "Jai Singh",
+        "Afzal Khan",
+        "Siddi Jauhar"
+      ],
+      "correct_index": 2,
+      "explanation": "The sultan, or more likely his mother, sent the veteran general Afzal Khan to arrest him.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "sent the veteran general Afzal Khan to arrest him"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q007",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l03",
+      "prompt": "Why is the meeting with Afzal Khan uncertain?",
+      "options": [
+        "No one survived it",
+        "Mainly Maratha legends tell the tale",
+        "It happened at night",
+        "Afzal Khan wrote a false report"
+      ],
+      "correct_index": 1,
+      "explanation": "What happened inside the hut is not known for certain. Mainly Maratha legends tell the tale.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Mainly Maratha legends tell the tale"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q008",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l03",
+      "prompt": "What did Shivaji do with captured enemy soldiers after Pratapgarh?",
+      "options": [
+        "Executed them",
+        "Sold them",
+        "Freed them and sent them home with money and food",
+        "Made them build forts"
+      ],
+      "correct_index": 2,
+      "explanation": "Afterwards he freed the captured soldiers and sent them home with money and food.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "he freed the captured soldiers and sent them home with money and food"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q009",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l04",
+      "prompt": "What signal told Baji Prabhu that Shivaji was safe?",
+      "options": [
+        "A trumpet",
+        "Cannon fire from Vishalgad",
+        "A rider with a flag",
+        "A fire on the hill"
+      ],
+      "correct_index": 1,
+      "explanation": "Baji Prabhu fought on until cannon fire from Vishalgad signalled Shivaji was safe.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Baji Prabhu fought on until cannon fire from Vishalgad signalled"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q010",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l04",
+      "prompt": "Who sold grenades to Siddi Jauhar for the siege of Panhala?",
+      "options": [
+        "The Portuguese",
+        "The English East India Company",
+        "The Dutch",
+        "The Mughals"
+      ],
+      "correct_index": 1,
+      "explanation": "He bought grenades from the English East India Company and hired English gunners.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He bought grenades from the English East India Company"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q011",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l05",
+      "prompt": "What happened to Shaista Khan in the night raid?",
+      "options": [
+        "He was killed",
+        "He lost three fingers",
+        "He was captured",
+        "He was unhurt"
+      ],
+      "correct_index": 1,
+      "explanation": "Shivaji broke into his bedroom and wounded him. Shaista Khan lost three fingers.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Shaista Khan lost three fingers"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q012",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l05",
+      "prompt": "Which Mughal port did Shivaji sack in 1664?",
+      "options": [
+        "Bombay",
+        "Surat",
+        "Goa",
+        "Calicut"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1664 Shivaji sacked the port of Surat, a wealthy Mughal trading city.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1664 Shivaji sacked the port of Surat"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q029",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l05",
+      "prompt": "How did Aurangzeb react to the raid on Shaista Khan and the sack of Surat?",
+      "options": [
+        "He made peace",
+        "He was enraged",
+        "He ignored them",
+        "He gave Shivaji a title"
+      ],
+      "correct_index": 1,
+      "explanation": "The raid on Shaista Khan and the sack of Surat enraged Aurangzeb, who then sent Jai Singh.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The raid on Shaista Khan and the sack of Surat enraged Aurangzeb"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q013",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l06",
+      "prompt": "How many forts did Shivaji give up in the Treaty of Purandar?",
+      "options": [
+        "12",
+        "23",
+        "100",
+        "240"
+      ],
+      "correct_index": 1,
+      "explanation": "Under the treaty, Shivaji gave up 23 of his forts and kept 12.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Shivaji gave up 23 of his forts and kept 12"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q014",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l06",
+      "prompt": "What does historian Stewart Gordon say about the sweet-basket escape?",
+      "options": [
+        "It is proven by letters",
+        "No contemporary evidence supports it",
+        "It happened in Delhi",
+        "It was Jai Singh's plan"
+      ],
+      "correct_index": 1,
+      "explanation": "The historian Stewart Gordon says no contemporary evidence supports this. He thinks Shivaji likely bribed the guards.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Stewart Gordon says no contemporary evidence supports this"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q015",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l07",
+      "prompt": "What does the title Chhatrapati mean?",
+      "options": [
+        "King of Kings",
+        "Lord of the Umbrella",
+        "Lord of the Forts",
+        "Protector of the Sea"
+      ],
+      "correct_index": 1,
+      "explanation": "At Raigad he took the title Chhatrapati, Lord of the Umbrella.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "he took the title Chhatrapati, Lord of the Umbrella"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q016",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l07",
+      "prompt": "Which language did Marathi replace at Shivaji's court?",
+      "options": [
+        "Sanskrit",
+        "Persian",
+        "Arabic",
+        "Portuguese"
+      ],
+      "correct_index": 1,
+      "explanation": "At his court, Marathi replaced Persian as the language of government.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Marathi replaced Persian as the language of government"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q017",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l08",
+      "prompt": "Which forts did Shivaji seize in the south in 1677?",
+      "options": [
+        "Vellore and Gingee",
+        "Torna and Rajgad",
+        "Panhala and Vishalgad",
+        "Purandar and Chakan"
+      ],
+      "correct_index": 0,
+      "explanation": "He seized the forts of Vellore and Gingee.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He seized the forts of Vellore and Gingee"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q018",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l08",
+      "prompt": "How long did Shivaji's military organisation last?",
+      "options": [
+        "Until his death",
+        "Until the end of the Maratha Empire",
+        "Ten years",
+        "Until 1700"
+      ],
+      "correct_index": 1,
+      "explanation": "His military organisation lasted until the end of the Maratha Empire.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "His military organisation lasted until the end of the Maratha Empire"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q019",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l01",
+      "prompt": "What did Shivaji build with the treasure found at Torna?",
+      "options": [
+        "A navy",
+        "The fort of Rajgad",
+        "A palace in Pune",
+        "A temple"
+      ],
+      "correct_index": 1,
+      "explanation": "Shivaji used the treasure he found at Torna to build a new fort, Rajgad.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Shivaji used the treasure he found at Torna to build a new fort, Rajgad"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q020",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l02",
+      "prompt": "What did Shivaji do from 1649 to 1655?",
+      "options": [
+        "Raided Surat",
+        "Paused and consolidated his gains",
+        "Served the Mughals",
+        "Lived in Agra"
+      ],
+      "correct_index": 1,
+      "explanation": "From 1649 to 1655, Shivaji paused his conquests and quietly consolidated his gains.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "From 1649 to 1655, Shivaji paused his conquests and quietly consolidated his gains"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q021",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l03",
+      "prompt": "What did Shivaji hide when he met Afzal Khan?",
+      "options": [
+        "A pistol",
+        "A metal tiger claw",
+        "A letter",
+        "A bow"
+      ],
+      "correct_index": 1,
+      "explanation": "He wore armour under his clothes and hid a metal tiger claw on his left hand.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "hid a metal tiger claw on his left hand"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q022",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l04",
+      "prompt": "What was the pass renamed to honour the soldiers who fought there?",
+      "options": [
+        "Pavan Khind",
+        "Pratapgad",
+        "Raigad",
+        "Javali"
+      ],
+      "correct_index": 0,
+      "explanation": "The pass was later renamed Pavan Khind, the sacred pass.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The pass was later renamed Pavan Khind, the sacred pass"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q023",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l05",
+      "prompt": "Where did Shaista Khan live after seizing Pune?",
+      "options": [
+        "Raigad fort",
+        "Shivaji's palace, the Lal Mahal",
+        "A tent outside the city",
+        "Torna Fort"
+      ],
+      "correct_index": 1,
+      "explanation": "Shaista Khan even lived in Shivaji's own palace, the Lal Mahal.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "He even lived in Shivaji's own palace, the Lal Mahal"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q024",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l06",
+      "prompt": "What offended Shivaji at Aurangzeb's court in 1666?",
+      "options": [
+        "He was refused food",
+        "He was made to stand among low-ranking nobles",
+        "His son was taken away",
+        "He was not allowed to speak"
+      ],
+      "correct_index": 1,
+      "explanation": "Shivaji was made to stand at court among low-ranking nobles, men he had already beaten in battle.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Shivaji was made to stand at court among low-ranking nobles"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q025",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l07",
+      "prompt": "Why did Shivaji seek a royal title?",
+      "options": [
+        "To give his rule a legal basis",
+        "To please the Mughals",
+        "To marry again",
+        "To end his wars"
+      ],
+      "correct_index": 0,
+      "explanation": "He sought a royal title to give his rule a legal basis.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "He sought a royal title to give his rule a legal basis"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q026",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l07",
+      "prompt": "When was Shivaji crowned at Raigad?",
+      "options": [
+        "6 June 1674",
+        "11 June 1665",
+        "17 August 1666",
+        "3 April 1680"
+      ],
+      "correct_index": 0,
+      "explanation": "On 6 June 1674, Shivaji was crowned in a lavish ceremony at Raigad fort.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "On 6 June 1674, Shivaji was crowned"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q027",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l08",
+      "prompt": "What is known about the cause of Shivaji's death?",
+      "options": [
+        "It is disputed",
+        "He died in battle",
+        "He was poisoned by the Mughals",
+        "He drowned"
+      ],
+      "correct_index": 0,
+      "explanation": "The cause is disputed: British records say bloody flux, a Portuguese work says anthrax, Sabhasad says fever.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The cause is disputed"
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.q028",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l08",
+      "prompt": "How was each of Shivaji's forts run?",
+      "options": [
+        "By one governor",
+        "By three officers of equal rank",
+        "By a Mughal officer",
+        "By his sons"
+      ],
+      "correct_index": 1,
+      "explanation": "Shivaji left some 240 to 280 forts, each run by three officers of equal rank.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "each run by three officers of equal rank"
+    }
+  ],
+  "feed_facts": [],
+  "person": {
+    "role": "Founder and first Chhatrapati of the Maratha kingdom",
+    "born": {
+      "year": 1630,
+      "display": "c. 19 February 1630, Shivneri"
+    },
+    "died": {
+      "year": 1680,
+      "display": "c. 3 to 5 April 1680, Raigad"
+    },
+    "region": "Deccan, western India",
+    "headline": "Built an independent Maratha kingdom from hill forts while facing far larger empires.",
+    "traits": [
+      {
+        "name": "Master of the hills",
+        "text": "The source credits him with guerilla tactics, Ganimi Kawa: cutting supply lines and luring big armies into hills of his choosing.",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      },
+      {
+        "name": "Ready for a trap",
+        "text": "He suspected Afzal Khan would attack him at their meeting, so he came wearing hidden armour. That reads as careful preparation.",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      },
+      {
+        "name": "Came back from defeat",
+        "text": "After losing 23 forts at Purandar and his arrest at Agra, he recovered much of the lost land within four months in 1670.",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      },
+      {
+        "name": "Open to all faiths",
+        "text": "Many modern commentators call his religious policy tolerant. His army had Muslim leaders from early on, and his admiral was a Muslim.",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "text": "Founded the Maratha kingdom and was crowned Chhatrapati at Raigad in 1674.",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      },
+      {
+        "text": "Set up the Ashta Pradhan, a council of eight ministers.",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      },
+      {
+        "text": "Built a navy, with its first sea fort at Sindhudurg.",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      },
+      {
+        "text": "Made Marathi, not Persian, the language of his court.",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      }
+    ],
+    "odds_beaten": [
+      {
+        "event": "Afzal Khan's campaign",
+        "year_display": "1659",
+        "why_impossible": "A veteran Bijapur general with a powerful cavalry had him shut in Pratapgad, and his colleagues urged surrender.",
+        "outcome": "Afzal Khan died at their meeting, and Shivaji's forces decisively defeated the Bijapur army.",
+        "outcome_kind": "won",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      },
+      {
+        "event": "The Mughal Empire",
+        "year_display": "1660 to 1680",
+        "why_impossible": "Aurangzeb sent huge, well-equipped armies against his small standing army.",
+        "outcome": "He lost 23 forts at Purandar and was arrested at Agra, but escaped, won back his lands and was crowned king.",
+        "outcome_kind": "mixed",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      }
+    ],
+    "core_ideas": [],
+    "use_today": [
+      {
+        "text": "Pick your ground. He refused pitched battles and fought where the terrain helped him.",
+        "source_ids": [
+          "chhatrapati-shivaji-maharaj.s01"
+        ]
+      }
+    ],
+    "legend_note": "Parts of his story, such as what happened in the hut with Afzal Khan and the escape in baskets of sweets, come mainly from Maratha legends or later stories. The lessons label them."
+  },
+  "sources": [
+    {
+      "id": "chhatrapati-shivaji-maharaj.s01",
+      "title": "Shivaji (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shivaji",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    }
+  ],
+  "lesson_format": 2
+}
