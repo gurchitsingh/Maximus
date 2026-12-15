@@ -1,0 +1,26 @@
+# Rewrite progress (lesson format v2)
+
+Branch `content/rewrite`. Prompt: Plan `prompts/rewrite.txt`. roman-history is the approved pilot and is not redone.
+Resume from the first title below that is not `done`.
+
+## Notes for every title
+
+- Lessons follow docs/LESSON_FORMAT_RULES.md. Every title passes `tools/validate_lessons.py` with 0 FAIL and the publish gate.
+- Status stays `draft`. Quiz items stay `needs_check`.
+- Each title holds a picked quiz: 5 mini questions per lesson pair and a 12-question final, chosen from the Gemini bank.
+- The full Gemini bank (about 9 questions per pair plus a final pool of about 25) and 25 feed facts are in
+  `backend/data/drafts/<id>.quiz.json` and `<id>.feed.json`. These are gitignored (backend/.gitignore), so they exist
+  only in this worktree. `check_quiz_grounding.py` reports 0 FAIL on each bank.
+- Open for the owner, all titles: `backend/data/characters.json` only has Roman characters and is outside this session's
+  edit scope. Image briefs therefore list `characters: []` and describe people in the brief. Add character ids later.
+- Open for the owner, all titles: no `backend/data/source_text/<id>.json` exists outside roman-history (also outside edit
+  scope), so the validator WARNs that grounding is not checked. Facts were checked by hand against the stored text
+  and the live Wikipedia article.
+- `check_quiz_grounding.py` reads `lesson["body"]`, which v2 title files do not store. It was run on a copy of the
+  title expanded with `ingest.lesson_format.expand_title`.
+
+## Titles
+
+| # | Title | State | Open issues |
+|---|---|---|---|
+| 1 | ancient-greece | done | Review docs/review/ancient-greece.md risky claims. 9 key blocks have no quiz question. |
