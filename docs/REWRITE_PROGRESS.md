@@ -45,3 +45,4 @@ Resume from the first title below that is not `done`.
 
 - 2026-12-15 session paused (usage limit): 19 of 27 done. Next: american-civil-war (facts pulled for 1860 to Gettysburg, no spec written yet), then ww1, ww2, cold-war, space-history, great-depression, dotcom-bubble, housing-crisis. Quiz still NOT drafted for sikh-history onward: Gemini daily quota (HTTP 429); rerun scratchpad finish.sh per title when quota resets, plus black-death feed facts.
 | 20 | american-civil-war | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. 11 lessons. Death toll given as 700,000 with higher newer estimates noted. |
+| 21 | ww1 | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Causes left plural; Versailles link to WWII hedged. |
