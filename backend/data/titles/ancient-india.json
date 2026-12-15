@@ -35,40 +35,52 @@
       "id": "ancient-india.l01",
       "title_id": "ancient-india",
       "index": 1,
-      "heading": "Chandragupta overthrows the Nanda kings",
+      "heading": "Chandragupta founds the Maurya Empire",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
-          "body": "In 323 BCE, Alexander the Great died young, soon after his campaign in India. A period of unrest and local warfare followed in the northwest. In the east, the Nanda dynasty ruled Magadha, a rich kingdom on the Ganges. The Nandas were unpopular.\n\nInto this unrest stepped Chandragupta Maurya. Nothing certain is known of his origins or early life. Only legends survive. A much later play, the Mudrarakshasa, says his mentor Chanakya helped him. Most of what we know of his reign comes from scraps of Greek, Roman and Indian texts. All of them were written centuries after his death.",
-          "blocks": [],
-          "names": [],
-          "image": null,
-          "source_ids": [
-            "ancient-india.s02"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "deeds_and_result",
-          "body": "Chandragupta started a war against the Nanda dynasty and defeated it. He then founded his own dynasty, the Maurya Empire, with its power base in Magadha. He also raised an army against the Greeks in the northwest. He beat them and took control of the eastern Indus Valley.\n\nHis conquest of Magadha is usually dated to about 322 to 319 BCE. His push into Punjab is dated to about 317 to 312 BCE. Some historians place all these events later, around 311 to 305 BCE. The exact order of events is still debated.",
+          "role": "before_and_cause",
+          "body": "Alexander the Great's Indian campaign ended with his early death in 323 BCE. Unrest and local warfare followed. In this period Chandragupta Maurya began his rise to power. Historians still debate the exact order of events.\n\nThe Nanda dynasty ruled Magadha in the Ganges Valley, in present-day Bihar. The Nandas were unpopular. Magadha became the power base of the Maurya Empire.",
           "blocks": [
             {
-              "type": "key",
-              "text": "Chandragupta Maurya founded the Maurya Empire around 320 BCE, with its power base in Magadha.",
+              "type": "context",
+              "text": "There are no historical facts about Chandragupta's origins and early life, only legends. The story of his reign comes from a few fragments in Greek and Roman sources and some Indian religious texts. All of them were written centuries after his death.",
               "source_ids": [
-                "ancient-india.s01"
+                "ancient-india.s02"
               ]
             }
           ],
           "names": [],
-          "image": {
-            "scene_brief": "A young Indian king on a war elephant leading soldiers with spears across a green river plain",
-            "characters": [],
-            "setting": "Ganges plain in Magadha, around 320 BCE",
-            "image_id": null
-          },
+          "image": null,
+          "source_ids": [
+            "ancient-india.s02",
+            "ancient-india.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Chandragupta started a war against the Nandas, defeated them and founded his own dynasty. The Maurya Empire dates from around 320 BCE. He also raised an army to resist the Greeks, defeated them and took control of the eastern Indus Valley.\n\nHis conquest of Magadha is generally dated to around 322 to 319 BCE. His expansion into Punjab followed around 317 to 312 BCE. Some scholars suggest he first built his base in Punjab. Around 305 to 303 BCE a marriage alliance with Seleucus I Nicator widened his reach. According to the play Mudrarakshasa, his mentor Chanakya helped him and later became his minister.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Chandragupta Maurya defeated the Nanda dynasty and founded the Maurya Empire around 320 BCE.",
+              "source_ids": [
+                "ancient-india.s02"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Chanakya",
+              "tag": "Mentor and later minister of Chandragupta",
+              "source_ids": [
+                "ancient-india.s02"
+              ]
+            }
+          ],
+          "image": null,
           "source_ids": [
             "ancient-india.s02",
             "ancient-india.s01"
@@ -80,43 +92,44 @@
       "id": "ancient-india.l02",
       "title_id": "ancient-india",
       "index": 2,
-      "heading": "Seleucus trades land for elephants",
+      "heading": "Mauryan roads link an empire",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After Alexander, his general Seleucus I Nicator ruled the eastern part of his empire. Seleucus claimed the lands near the Indus River. These lands bordered Chandragupta's growing kingdom.\n\nThe two powers faced each other along the Indus. Chandragupta now ruled from Pataliputra, today's Patna, in Magadha. His empire had other core regions. They included Taxila in the northwest and Ujjain on the Malwa Plateau. Beyond these centres, his rule depended on loyal military commanders. They held armed cities scattered across the land. Much of what is known about this time comes from Megasthenes, a Greek writer. His lost history survives only in parts quoted by later Roman texts.",
+          "body": "The Maurya economy gained from the earlier rise of Buddhism and Jainism. These creeds promoted nonviolence and discouraged ostentation and superfluous sacrifices. This reduced the costs of economic transactions. Coinage and the use of writing also helped. Writing might have boosted more intricate business dealings.\n\nThe eastern Gangetic plain was fertile and its agriculture was profitable. Even so, trade by sea and river was essential. It brought goods for consumption and metals of high economic value. The empire had an estimated 15 to 30 million people. The main written sources are partial records of Megasthenes in later Roman texts and the Edicts of Ashoka.",
           "blocks": [],
           "names": [],
           "image": null,
           "source_ids": [
-            "ancient-india.s02",
             "ancient-india.s01"
           ]
         },
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Around 305 to 303 BCE, Chandragupta and Seleucus made a marriage alliance between their families. Chandragupta gained lands in the western Indus Valley and possibly eastern Afghanistan. Seleucus received 500 war elephants. They later helped him win the Battle of Ipsus in 301 BCE.\n\nThe Mauryas built roads to move goods and armies. The main one was the Uttarapath. It linked eastern Afghanistan to Pataliputra in winter, when rivers were low enough to cross. Other roads reached the Arabian Sea and mines in the south. Chandragupta's empire now stretched from Afghanistan to the northern Deccan.",
+          "body": "To promote movement and trade, the Maurya dynasty built roads. The most prominent was the Uttarapath. It was a chiefly winter-time road. It connected eastern Afghanistan to the capital, Pataliputra, when river levels were low and could be forded easily.\n\nOther roads linked the Ganges basin to the Arabian Sea coast in the west. Further roads reached precious metal-rich mines in the south. Beyond the core of Magadha, technology and infrastructure limited how deeply Mauryan rule reached. Outside the core regions the empire relied on the loyalty of military commanders. They controlled the armed cities.",
           "blocks": [
             {
               "type": "key",
-              "text": "In a marriage alliance, Chandragupta gained land in the western Indus Valley, and Seleucus received 500 war elephants.",
+              "text": "The Uttarapath, a winter-time road, connected eastern Afghanistan to the Mauryan capital Pataliputra.",
               "source_ids": [
-                "ancient-india.s02"
+                "ancient-india.s01"
               ]
             }
           ],
-          "names": [],
-          "image": {
-            "scene_brief": "Rows of armoured war elephants led by handlers past a Greek officer and Indian officials",
-            "characters": [],
-            "setting": "camp near the Indus River, about 303 BCE",
-            "image_id": null
-          },
+          "names": [
+            {
+              "name": "Pataliputra",
+              "tag": "Mauryan capital, near present-day Patna",
+              "source_ids": [
+                "ancient-india.s01"
+              ]
+            }
+          ],
+          "image": null,
           "source_ids": [
-            "ancient-india.s02",
             "ancient-india.s01"
           ]
         }
@@ -126,43 +139,41 @@
       "id": "ancient-india.l03",
       "title_id": "ancient-india",
       "index": 3,
-      "heading": "Ashoka inherits a vast empire",
+      "heading": "The Kalinga War, around 261 BCE",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
-          "body": "Chandragupta's grandson was Ashoka. Around 268 BCE, he became emperor of Magadha and the third Maurya ruler. His capital was Pataliputra.\n\nAshoka's empire covered a large part of the Indian subcontinent. It stretched from present-day Afghanistan in the west to present-day Bangladesh in the east. For a short time it controlled the main cities and trade routes of the subcontinent. Only the deep south lay outside it. Between 15 and 30 million people may have lived in South Asia at this time.",
+          "role": "before_and_cause",
+          "body": "Ashoka was the third ruler of the Maurya Empire and the grandson of Chandragupta. He became emperor of Magadha around 268 BCE and ruled until around 232 BCE. His empire covered a large part of the subcontinent, from present-day Afghanistan to present-day Bangladesh.\n\nUnder Ashoka the empire briefly held the major cities and routes of the subcontinent, except the deep south. Taxila in the northwest and Ujjain on the Malwa Plateau were core regions. Kalinga, on the Bay of Bengal coast, was another. Before Ashoka, Kalinga was an independent feudal kingdom. It lay in present-day Odisha and northern Andhra Pradesh.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-india.s04",
+            "ancient-india.s01",
+            "ancient-india.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Edicts of Ashoka say he conquered Kalinga in his eighth regnal year, around 260 BCE. The war was brutal. The war ended around 261 BCE, so the sources differ by about a year. It is presumed that the fighting took place on the Dhauli hills, on the banks of the Daya River.\n\nAshoka's troops inflicted much violence on the region. The Kalinga War was one of the largest and deadliest battles in Indian history. It was the only major war Ashoka fought after he took the throne. It marked the close of the conquests that began with Chandragupta Maurya.",
           "blocks": [
             {
               "type": "key",
-              "text": "Under Ashoka, the empire briefly controlled every major city and trade route of the subcontinent except the deep south.",
+              "text": "The Kalinga War cost nearly 250,000 lives and was one of the deadliest battles in Indian history.",
               "source_ids": [
-                "ancient-india.s01"
+                "ancient-india.s05"
               ]
             }
           ],
           "names": [],
           "image": null,
           "source_ids": [
-            "ancient-india.s04",
-            "ancient-india.s01"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "deeds_and_result",
-          "body": "The Mauryan economy grew strong. Farming was rich on the fertile plain of the eastern Ganges. Coins made buying and selling easier across the region. Writing may have helped more complex business deals.\n\nBuddhism and Jainism had spread earlier. These faiths taught nonviolence and frowned on showy rituals. According to Wikipedia, they lowered the cost of doing business. River and sea trade grew, bringing goods and valuable metals. Rich mines on the Deccan Plateau supplied precious metals. The age produced great art, buildings and inscriptions. But caste also became more fixed on the plains of the Indus and Ganges, and women's rights declined.",
-          "blocks": [],
-          "names": [],
-          "image": {
-            "scene_brief": "Merchants loading cloth and metal goods onto river boats at a busy wooden dock on the Ganges",
-            "characters": [],
-            "setting": "river port at Pataliputra, around 260 BCE",
-            "image_id": null
-          },
-          "source_ids": [
-            "ancient-india.s01"
+            "ancient-india.s05",
+            "ancient-india.s01",
+            "ancient-india.s04"
           ]
         }
       ]
@@ -171,94 +182,52 @@
       "id": "ancient-india.l04",
       "title_id": "ancient-india",
       "index": 4,
-      "heading": "Ashoka conquers Kalinga",
-      "read_aloud_text": null,
-      "pages": [
-        {
-          "n": 1,
-          "role": "before_and_cause",
-          "body": "Kalinga was an independent kingdom on the east coast of India. It lay in today's Odisha and the north of Andhra Pradesh. It sat on the Bay of Bengal, beside the Mauryan heartland.\n\nChandragupta had begun an age of empire-building and conquest in ancient India. His grandson Ashoka had become emperor around 268 BCE. Kalinga still lay outside his growing empire at that time. In his eighth year as ruler, around 260 BCE, Ashoka went to war against it. His own edicts later recorded the year. The battle is thought to have been fought on the Dhauli hills, beside the Daya River.",
-          "blocks": [],
-          "names": [],
-          "image": null,
-          "source_ids": [
-            "ancient-india.s05",
-            "ancient-india.s04"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "event_and_result",
-          "body": "The Kalinga War ended around 261 BCE with Ashoka's victory. It was one of the largest and deadliest wars in Indian history. Ashoka's own edicts say the war was brutal. Ashoka's troops caused great violence in the region.\n\nThis was the only major war Ashoka fought after he took the throne. It also closed the age of empire-building that Chandragupta had begun. Ashoka's own Rock Edict 13 later described the killing, deaths and people carried off as captives. In the edicts placed in Kalinga itself, this passage was left out.",
-          "blocks": [
-            {
-              "type": "key",
-              "text": "The Kalinga War cost nearly 250,000 lives. It was the only major war Ashoka fought as emperor.",
-              "source_ids": [
-                "ancient-india.s05"
-              ]
-            }
-          ],
-          "names": [],
-          "image": {
-            "scene_brief": "Mauryan soldiers with bows and tall shields on a rocky hill above a river, a coastal plain below",
-            "characters": [],
-            "setting": "Dhauli hills by the Daya River, about 261 BCE",
-            "image_id": null
-          },
-          "source_ids": [
-            "ancient-india.s05",
-            "ancient-india.s04"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ancient-india.l05",
-      "title_id": "ancient-india",
-      "index": 5,
       "heading": "Ashoka turns to dhamma",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
-          "body": "After Kalinga, Ashoka looked back on the suffering his war had caused. He wrote about it in a stone edict. His edicts suggest that a few years after the war, he was slowly drawn towards Buddhism.\n\nSome earlier writers believed he converted suddenly after seeing the suffering. The edicts point to a slower change. Because his edicts were carved in stone across his empire, Ashoka's own words survive.",
+          "role": "before_and_cause",
+          "body": "After the Kalinga War, Ashoka devoted himself to spreading dhamma, or righteous conduct. It is the major theme of his edicts. They also suggest that a few years after the war he was gradually drawn towards Buddhism. He is credited with an important role in spreading Buddhism across ancient Asia.\n\nThe war had ended his own conquests. His troops had inflicted much violence on Kalinga. After it, he embraced Buddhism and promoted its teachings in edicts across South Asia.",
           "blocks": [
             {
               "type": "context",
-              "text": "In Rock Edict 13, Ashoka said he felt deep remorse for conquering Kalinga. Conquest meant the slaughter, death and capture of its people. He said this remorse led him to devote himself to dhamma.",
+              "text": "Buddhist legends credit Ashoka with building many stupas and patronising the Third Buddhist council. The edicts themselves only suggest he was gradually drawn towards Buddhism.",
               "source_ids": [
                 "ancient-india.s04"
               ]
             }
           ],
-          "names": [],
+          "names": [
+            {
+              "name": "dhamma",
+              "tag": "Ashoka's idea of righteous conduct",
+              "source_ids": [
+                "ancient-india.s04"
+              ]
+            }
+          ],
           "image": null,
           "source_ids": [
-            "ancient-india.s04"
+            "ancient-india.s04",
+            "ancient-india.s01"
           ]
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
-          "body": "Ashoka devoted himself to spreading dhamma, meaning righteous conduct. It is the main theme of his edicts. He had them carved on rocks and pillars across South Asia, often along busy roads. His edicts forbade killing wild animals and cutting down forests.\n\nHe sent Buddhist missionaries to Sri Lanka, northwest India and Central Asia. This helped Buddhism become a world religion. Buddhist legends say he built many stupas and supported the Third Buddhist council. In 1947, India took his Lion Capital as its State Emblem. His wheel, the Ashoka Chakra, sits at the centre of India's flag.",
+          "role": "event_and_result",
+          "body": "The edicts stood in clusters along the well-travelled road networks. Ashoka sponsored Buddhist missionaries to Sri Lanka, northwest India and Central Asia.\n\nHis edicts also forbade the killing of wild animals and the destruction of forests. Some modern environmental historians therefore see him as an early example of that ethos. Ashoka was nearly forgotten until the 19th century, when sources in the Brahmi script were deciphered. The Maurya Empire lasted in loose-knit form until 185 BCE. In December 1947 the Constituent Assembly of India accepted the Lion Capital of Ashoka at Sarnath as the State Emblem. The Ashoka Chakra became the centre of the national flag.",
           "blocks": [
             {
               "type": "key",
-              "text": "Ashoka's missionaries to Sri Lanka, northwest India and Central Asia helped Buddhism become a world religion.",
+              "text": "Ashoka's support for missionaries played a salient role in Buddhism becoming a world religion.",
               "source_ids": [
                 "ancient-india.s01"
               ]
             }
           ],
           "names": [],
-          "image": {
-            "scene_brief": "A stone pillar topped by four lions back to back, with monks and travellers on the road below",
-            "characters": [],
-            "setting": "roadside in northern India, around 250 BCE",
-            "image_id": null
-          },
+          "image": null,
           "source_ids": [
             "ancient-india.s04",
             "ancient-india.s01"
@@ -267,42 +236,103 @@
       ]
     },
     {
-      "id": "ancient-india.l06",
+      "id": "ancient-india.l05",
       "title_id": "ancient-india",
-      "index": 6,
-      "heading": "The Maurya Empire comes apart",
+      "index": 5,
+      "heading": "The Arthashastra is rediscovered, 1905",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Maurya Empire was huge, but it was loosely held together. Beyond the core of Magadha, technology and roads limited how deeply its rule could reach. Many regions governed themselves. Outside the core, the empire depended on the loyalty of military commanders.\n\nThe government was also decentralised. It had provinces, local governments and large self-ruling regions. Ashoka had ruled for some 36 years. He died in 232 BCE, and the empire passed to later Maurya kings. These rulers are far less known than Ashoka or Chandragupta. Within about fifty years, the dynasty that Chandragupta had founded came to its end.",
-          "blocks": [],
-          "names": [],
-          "image": null,
-          "source_ids": [
-            "ancient-india.s01",
-            "ancient-india.s02"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "event_and_result",
-          "body": "The Maurya Empire existed in its loose form until 185 BCE. Its last ruler, Brihadratha, was killed by his own general, Pushyamitra Shunga, during a military parade. Brihadratha had no heir. The general founded a new power, the Shunga Empire.\n\nOver time, Ashoka himself was almost forgotten as an emperor. In the 19th century, scholars deciphered the Brahmi script. They could then read his edicts again. Since then, Ashoka has been seen as one of the greatest Indian emperors. His Lion Capital and wheel became symbols of modern India.",
+          "body": "Kautilya's Arthashastra is an ancient Indian Sanskrit treatise on statecraft, politics, economic policy and military strategy. It is likely the work of several authors over centuries.\n\nIt began as a compilation of earlier arthashastras, which date from the 2nd century BCE to the 1st century CE. The scholars Olivelle and McClish argue that it was compiled in the 1st century CE. Its author was either Kautilya or an anonymous writer. Later it was expanded and given the title Kautilya's Arthashastra.",
           "blocks": [
             {
-              "type": "key",
-              "text": "Ashoka was almost forgotten until the Brahmi script of his edicts was deciphered in the 19th century.",
+              "type": "context",
+              "text": "Gupta-era and medieval traditions identified Kautilya with Chanakya, the legendary counsellor of Chandragupta Maurya. Since 1965 the main studies have rejected this link. The text shows several authors and details that fit the first centuries CE.",
               "source_ids": [
-                "ancient-india.s04"
+                "ancient-india.s03"
               ]
             }
           ],
           "names": [],
           "image": null,
           "source_ids": [
-            "ancient-india.s01",
-            "ancient-india.s04"
+            "ancient-india.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The word artha has a broad scope. The text covers government, law, courts, ethics, economics, markets and trade. It also deals with screening ministers, diplomacy, theories of war, the nature of peace and the duties of a king.\n\nIt advises the king to start public projects after famine, epidemic or war. These include irrigation waterways and forts around major towns. The king should also exempt those affected from taxes. The Arthashastra was influential until the 12th century, when it disappeared. R. Shamasastry rediscovered it in 1905 and published it in 1909. His English translation followed in 1915.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Arthashastra disappeared in the 12th century and was rediscovered by R. Shamasastry in 1905.",
+              "source_ids": [
+                "ancient-india.s03"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Shamasastry",
+              "tag": "Scholar who rediscovered and published the text",
+              "source_ids": [
+                "ancient-india.s03"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "ancient-india.s03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancient-india.l06",
+      "title_id": "ancient-india",
+      "index": 6,
+      "heading": "The Gupta Empire rises",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Gupta Empire was an Indian empire of the classical period. It existed from the mid 3rd century to the mid 6th century CE. Its ruling dynasty was founded by Gupta. At its peak the dynasty ruled much of the northern subcontinent.\n\nHinduism was followed by the rulers, and the Brahmins flourished. The Guptas were tolerant of people of other faiths. Trade ties were strong, and the region became an important cultural centre. It also influenced nearby kingdoms in India and Southeast Asia.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The Gupta rulers presented themselves as heirs of the Mauryas. The tradition that named Kautilya as Chanakya began in their time. It strengthened that claim.",
+              "source_ids": [
+                "ancient-india.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-india.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The high points came under Samudragupta, Chandragupta II, Kumaragupta I and Skandagupta. Great cultural developments took place in their reigns. The epics Mahabharata and Ramayana were canonised in this period. The Puranas, earlier long poems on many subjects, are also thought to have been written down around this time.\n\nThe age produced scholars such as Kalidasa, Aryabhata, Varahamihira and Vatsyayana. Science and government reached new heights. The period is sometimes called Pax Gupta. Architecture, sculpture and painting set standards for later art, in India and far beyond.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Some historians call the Gupta period the Golden Age of India. Others dispute this.",
+              "source_ids": [
+                "ancient-india.s06"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-india.s06"
           ]
         }
       ]
@@ -311,103 +341,23 @@
       "id": "ancient-india.l07",
       "title_id": "ancient-india",
       "index": 7,
-      "heading": "The Arthashastra shapes statecraft",
+      "heading": "Chandragupta II wins the west",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Ruling a large state raised hard questions. How should a king pick ministers, collect taxes, judge crimes and fight wars? In ancient India, writers answered such questions in texts called arthashastras.\n\nSeveral of these texts were later combined into one great treatise. It came to be called Kautilya's Arthashastra. The earlier texts it drew on date from about the 2nd century BCE to the 1st century CE. The new compilation was expanded again in the 2nd or 3rd century CE. It is likely the work of several authors over centuries. The Sanskrit word artha has many meanings. So the title can be read as political science, economic science or simply statecraft.",
+          "body": "Chandragupta II was also called Vikramaditya. He was emperor of the Gupta Empire from around 375 to around 415 CE. Modern scholars generally identify him with King Chandra of the Delhi iron pillar inscription. He continued the expansionist policy of his father, Samudragupta. He used military conquests and marital alliances. He was a devout Vaishnava but tolerated other faiths. He was also a great patron of learning. The cave shrines at Udayagiri were built during his rule.\n\nShort Sanskrit inscriptions at the Sacred Rock of Hunza in Gilgit-Baltistan mention Chandra. Chandra is generally identified as Chandragupta II. The Sanskrit poet Kalidasa may have been his court poet.",
           "blocks": [],
-          "names": [],
-          "image": null,
-          "source_ids": [
-            "ancient-india.s03"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "event_and_result",
-          "body": "The Arthashastra covers government, law, courts, economics, markets, diplomacy, war and the duties of a king. It also advises rulers to help their people after famine, disease or war. A king should build irrigation channels and forts, and cancel taxes for those affected.\n\nLater tradition said its author was Chanakya, Chandragupta's legendary adviser. This claim began in the Gupta period. Main studies since 1965 reject it. The text was influential until the 12th century, when it disappeared. R. Shamasastry rediscovered it in 1905 and published it in 1909.",
-          "blocks": [
+          "names": [
             {
-              "type": "key",
-              "text": "The Arthashastra vanished after the 12th century and was rediscovered only in 1905.",
+              "name": "Vikramaditya",
+              "tag": "Title of Chandragupta II",
               "source_ids": [
-                "ancient-india.s03"
+                "ancient-india.s07"
               ]
             }
           ],
-          "names": [],
-          "image": {
-            "scene_brief": "A scholar reading a long palm-leaf manuscript by lamplight, piles of tied leaves beside him",
-            "characters": [],
-            "setting": "a library room in southern India, 1905",
-            "image_id": null
-          },
-          "source_ids": [
-            "ancient-india.s03"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ancient-india.l08",
-      "title_id": "ancient-india",
-      "index": 8,
-      "heading": "The Guptas rise in Magadha",
-      "read_aloud_text": null,
-      "pages": [
-        {
-          "n": 1,
-          "role": "before_and_cause",
-          "body": "After the Mauryas, northern India was divided among many powers for centuries. In the mid 3rd century CE, a new family rose in the Ganges region. Its founder was named Gupta. The dynasty took his name, the Gupta Empire.\n\nGupta and his son Ghatotkacha used the title Maharaja, or Great King. The next ruler, Chandragupta I, married Kumaradevi, a princess of the Licchavi clan. This marriage may have helped him to gain more power and land. He took a grander title, Maharajadhiraja, or King of Great Kings. Historians know these royal titles from a later inscription on the Allahabad Pillar.",
-          "blocks": [],
-          "names": [],
-          "image": null,
-          "source_ids": [
-            "ancient-india.s06"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "event_and_result",
-          "body": "Chandragupta I chose his son Samudragupta as the next emperor. Samudragupta won wide military conquests. His courtier Harisena praised them in a Sanskrit eulogy, carved on the Allahabad Pillar. The inscription says he reached as far as the Pallava kingdom of Kanchi in the south.\n\nThe Gupta Empire lasted from the mid 3rd century to the mid 6th century CE. At its peak it ruled much of northern India. Its greatest age came under Samudragupta, Chandragupta II, Kumaragupta I and Skandagupta.",
-          "blocks": [
-            {
-              "type": "key",
-              "text": "The Gupta Empire lasted from the mid 3rd to the mid 6th century CE and ruled much of northern India.",
-              "source_ids": [
-                "ancient-india.s06"
-              ]
-            }
-          ],
-          "names": [],
-          "image": {
-            "scene_brief": "A Gupta king in a jewelled turban and gold ornaments on a throne, his poet reading from a scroll",
-            "characters": [],
-            "setting": "royal court of the Guptas, around 350 CE",
-            "image_id": null
-          },
-          "source_ids": [
-            "ancient-india.s06"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ancient-india.l09",
-      "title_id": "ancient-india",
-      "index": 9,
-      "heading": "Chandragupta II reaches the Oxus",
-      "read_aloud_text": null,
-      "pages": [
-        {
-          "n": 1,
-          "role": "situation_and_drive",
-          "body": "Chandragupta II, also called Vikramaditya, became emperor around 375 CE. He was the son of Samudragupta. He continued his father's policy of expanding the empire. He used both war and marriage alliances.\n\nHis father had already pushed Gupta power far to the south, as far as Kanchi. Now the son looked west. In the west, the Western Kshatrapas still ruled Gujarat and nearby lands. To the south lay the Vakataka kingdom. Chandragupta II married his daughter Prabhavatigupta into the Vakataka royal family. She later ruled as regent for 20 years. Through her, the Vakatakas were drawn into the Gupta Empire.",
-          "blocks": [],
-          "names": [],
           "image": null,
           "source_ids": [
             "ancient-india.s07"
@@ -415,12 +365,12 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
-          "body": "Chandragupta II conquered the Western Kshatrapas. He also won victories over the Sassanids and brought the Hunas under his power. Under him, the Gupta Empire reached its peak.\n\nHis empire ran from the Oxus River in the west to Bengal in the east. It reached from the Himalayan foothills in the north to the Narmada River in the south. Through a marriage alliance with the Kadambas, he also gained influence in Karnataka. Scholars generally identify him with King Chandra of the iron pillar in Delhi. He ruled until his death around 415 CE.",
+          "role": "event_and_result",
+          "body": "Historical evidence attests his victories. He defeated the Sassanids, conquered the Western Kshatrapas and made the Hunas his vassals. Under him the Gupta Empire reached its zenith. It stretched from the Oxus River in the west to Bengal in the east.\n\nA marriage alliance with the Kadambas gave him indirect rule over the Kuntala region of Karnataka. During the 20-year regency of his daughter Prabhavatigupta he effectively brought the Vakataka dynasty into the empire. The Chinese pilgrim Faxian found a peaceful and prosperous kingdom. His court is said to have hosted nine scholars, the Navaratnas. The legendary Vikramaditya is probably based on him.",
           "blocks": [
             {
               "type": "key",
-              "text": "Under Chandragupta II, the Gupta Empire stretched from the Oxus River to Bengal.",
+              "text": "Under Chandragupta II the Gupta Empire reached its zenith.",
               "source_ids": [
                 "ancient-india.s07"
               ]
@@ -435,62 +385,16 @@
       ]
     },
     {
-      "id": "ancient-india.l10",
+      "id": "ancient-india.l08",
       "title_id": "ancient-india",
-      "index": 10,
-      "heading": "Faxian finds a peaceful kingdom",
+      "index": 8,
+      "heading": "Aryabhata writes the Aryabhatiya, 499 CE",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Chandragupta II was a devout follower of Vishnu. He also tolerated other faiths. The Guptas as a whole were Hindu, yet they were open to people of other beliefs.\n\nHe was a great patron of learning. His court is said to have hosted nine scholars, known as the Navaratnas, or nine gems. The great Sanskrit poet Kalidasa may have been his court poet. The cave shrines at Udayagiri were built during his rule. The legendary King Vikramaditya of later Indian stories is probably based partly on him. Around this time, a Buddhist pilgrim set out from China to visit India.",
-          "blocks": [],
-          "names": [],
-          "image": null,
-          "source_ids": [
-            "ancient-india.s07",
-            "ancient-india.s06"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "event_and_result",
-          "body": "The Chinese pilgrim Faxian spent about six years in the Gupta kingdom. He described the middle region, southeast of Mathura, as populous, with a good climate and happy people. His account suggests a peaceful and prosperous kingdom.\n\nThe Gupta age saw great work in literature, science, art and building. The Mahabharata and Ramayana took their final form in this period. Some historians call it the Golden Age of India, but others dispute this label. Its art set standards of form and taste followed far beyond India. Trade spread its influence into Southeast Asia.",
-          "blocks": [
-            {
-              "type": "key",
-              "text": "Some historians call the Gupta period India's Golden Age, but others dispute this description.",
-              "source_ids": [
-                "ancient-india.s06"
-              ]
-            }
-          ],
-          "names": [],
-          "image": {
-            "scene_brief": "A Chinese monk with a walking staff and pack talking with townspeople in a busy Indian street",
-            "characters": [],
-            "setting": "a town in the Gupta kingdom, around 405 CE",
-            "image_id": null
-          },
-          "source_ids": [
-            "ancient-india.s07",
-            "ancient-india.s06"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ancient-india.l11",
-      "title_id": "ancient-india",
-      "index": 11,
-      "heading": "Aryabhata calculates the heavens",
-      "read_aloud_text": null,
-      "pages": [
-        {
-          "n": 1,
-          "role": "situation_and_drive",
-          "body": "Aryabhata was born in 476 CE, late in the Gupta age. He called himself a native of Kusumapura, another name for Pataliputra. He most likely went there for advanced studies. The Gupta period had already produced many great scholars, such as the poet Kalidasa and the writers Varahamihira and Vatsyayana.\n\nAryabhata wrote that he was 23 years old in the year 499 CE. In that year he finished his best-known work, the Aryabhatiya. It is a short text, written entirely in verse. It covers mathematics and astronomy. He is the first of the major mathematician-astronomers of India's classical age.",
+          "body": "In the Gupta age science and government reached new heights. Chandragupta II had been a great patron of learning. Scholars of the time made advances in many academic fields. They included Kalidasa, Aryabhata, Varahamihira and Vatsyayana. Hindu epics and other literary sources were canonised in the same period. Strong trade ties made the region an important cultural centre.\n\nAryabhata, also called Aryabhata I, lived from 476 to 550 CE. He was the first of the major mathematician-astronomers. He belonged to the classical age of Indian mathematics and Indian astronomy. He was also an early physicist. His birth year of 476 CE fits the age he gives in his own work.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -501,69 +405,21 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
-          "body": "In the Aryabhatiya, numbers are written with a place-value system. Each position stands for a power of ten. He did not use a symbol for zero. But the historian Georges Ifrah argues that zero was implied as a place holder in his system.\n\nOne part of the book covers the shape of the Earth and the cause of day and night. In some passages, Aryabhata seems to explain the turning of the sky by the Earth's own rotation. He also wrote another work, the Arya-siddhanta. He lived until about 550 CE.",
+          "role": "event_and_result",
+          "body": "Aryabhata's works include the Aryabhatiya and the Arya-siddhanta. The Aryabhatiya says that in the year 3600 of the Kali Yuga he was 23 years old. That year is 499 CE.\n\nThe Gupta Empire ruled from the mid 3rd to the mid 6th century CE. It eventually died out. It lost much territory and imperial authority to its own former feudatories. The Huna peoples from Central Asia also invaded, namely the Kidarites and the Alchon Huns. After the collapse in the 6th century, numerous regional kingdoms again ruled India.",
           "blocks": [
             {
               "type": "key",
-              "text": "Aryabhata wrote the Aryabhatiya at 23, in 499 CE, using a place-value number system.",
+              "text": "The Aryabhatiya says that in 499 CE Aryabhata was 23 years old.",
               "source_ids": [
                 "ancient-india.s08"
               ]
             }
           ],
           "names": [],
-          "image": {
-            "scene_brief": "An Indian astronomer at night on a flat rooftop, pointing at the stars beside a simple sundial",
-            "characters": [],
-            "setting": "rooftop in Pataliputra, around 499 CE",
-            "image_id": null
-          },
-          "source_ids": [
-            "ancient-india.s08"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ancient-india.l12",
-      "title_id": "ancient-india",
-      "index": 12,
-      "heading": "Huna invasions break the Guptas",
-      "read_aloud_text": null,
-      "pages": [
-        {
-          "n": 1,
-          "role": "before_and_cause",
-          "body": "After Chandragupta II, his son Kumaragupta I ruled. Near the end of his reign, a people called the Kidarites, a Huna group, probably attacked the empire. The country then fell into disarray.\n\nHis son Skandagupta set out to reorganise it. He later recorded these efforts on the Bhitari pillar inscription. First he defeated a rival group called the Pushyamitras. Then he faced invading Kidarites from the northwest. They were sometimes called the White Huns. Around 455 CE, he drove back a Huna attack. But the cost of these wars drained the empire's resources. It helped bring on the empire's decline.",
-          "blocks": [],
-          "names": [],
           "image": null,
           "source_ids": [
-            "ancient-india.s06"
-          ]
-        },
-        {
-          "n": 2,
-          "role": "event_and_result",
-          "body": "Over the following decades, the Gupta Empire weakened further. Its own former vassals took land and power away from it. The Huna peoples, the Kidarites and the Alchon Huns, invaded from Central Asia.\n\nIn the late 490s, the Alchon Huns under Toramana and Mihirakula broke through the northwest defences. By 500 they had overrun much of the empire's northwest. In 528, King Yashodharman of Malwa drove the Huns out of India. But the Guptas did not recover. By the mid 6th century the empire had collapsed. India was again ruled by many regional kingdoms.",
-          "blocks": [
-            {
-              "type": "key",
-              "text": "Land lost to its own vassals and invasions by the Hunas brought down the Gupta Empire.",
-              "source_ids": [
-                "ancient-india.s06"
-              ]
-            }
-          ],
-          "names": [],
-          "image": {
-            "scene_brief": "Horse riders in fur caps with long bows charging a fortified hill town at dusk",
-            "characters": [],
-            "setting": "northwest frontier of the Gupta Empire, around 500 CE",
-            "image_id": null
-          },
-          "source_ids": [
+            "ancient-india.s08",
             "ancient-india.s06"
           ]
         }
@@ -595,841 +451,641 @@
       "id": "ancient-india.q001",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l01",
-      "prompt": "Around 320 BCE, which empire did Chandragupta Maurya found?",
+      "prompt": "Which dynasty did Chandragupta Maurya defeat?",
       "options": [
         "The Nanda dynasty",
-        "The Shunga Empire",
-        "The Maurya Empire",
-        "The Gupta Empire"
+        "The Gupta dynasty",
+        "The Kadamba dynasty",
+        "The Vakataka dynasty"
       ],
-      "correct_index": 2,
-      "explanation": "Chandragupta Maurya founded the Maurya Empire around 320 BCE, with its power base in Magadha.",
+      "correct_index": 0,
+      "explanation": "Chandragupta Maurya defeated the Nanda dynasty and founded the Maurya Empire.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "Chandragupta Maurya founded the Maurya Empire around 320 BCE, with its power base in Magadha."
+      "quote": "Chandragupta Maurya defeated the Nanda dynasty and founded the Maurya Empire"
     },
     {
       "id": "ancient-india.q002",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l01",
-      "prompt": "Which kingdom on the Ganges was ruled by the Nanda dynasty before Chandragupta Maurya's rise?",
+      "prompt": "According to the lesson, what exists about Chandragupta's early life?",
       "options": [
-        "Kalinga",
-        "Gujarat",
-        "Malwa",
-        "Magadha"
+        "Detailed court records",
+        "His own diary",
+        "Temple inscriptions at his birthplace",
+        "Only legends"
       ],
       "correct_index": 3,
-      "explanation": "The Nanda dynasty ruled Magadha, a rich kingdom located on the Ganges.",
-      "difficulty": "easy",
+      "explanation": "The context block says there are only legends about his origins and early life.",
+      "difficulty": "hard",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "In the east, the Nanda dynasty ruled Magadha, a rich kingdom on the Ganges."
+      "quote": "no historical facts about Chandragupta's origins and early life, only legends"
     },
     {
       "id": "ancient-india.q003",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l01",
-      "prompt": "In what year did Alexander the Great die young following his campaign in India?",
+      "prompt": "When did the Maurya Empire begin, according to the lesson?",
       "options": [
-        "185 BCE",
-        "268 BCE",
-        "323 BCE",
-        "301 BCE"
+        "Around 520 BCE",
+        "Around 185 BCE",
+        "Around 320 BCE",
+        "Around 375 CE"
       ],
       "correct_index": 2,
-      "explanation": "Alexander the Great died in 323 BCE, soon after campaigning in India.",
+      "explanation": "The Maurya Empire dates from around 320 BCE.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 1,
-      "quote": "In 323 BCE, Alexander the Great died young, soon after his campaign in India."
+      "page": 2,
+      "quote": "The Maurya Empire dates from around 320 BCE"
     },
     {
       "id": "ancient-india.q004",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l02",
-      "prompt": "What did Seleucus receive in his marriage alliance with Chandragupta Maurya?",
+      "prompt": "Which two creeds helped the Mauryan economy by promoting nonviolence?",
       "options": [
-        "Armed cities across Punjab",
-        "300 iron chariots",
-        "500 war elephants",
-        "Control of Pataliputra"
+        "Zoroastrianism and Islam",
+        "Hinduism and Christianity",
+        "Buddhism and Jainism",
+        "Atenism and Stoicism"
       ],
       "correct_index": 2,
-      "explanation": "Under the marriage alliance, Seleucus received 500 war elephants from Chandragupta.",
-      "difficulty": "easy",
+      "explanation": "The Mauryan economy gained from the earlier rise of Buddhism and Jainism.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 2,
-      "quote": "In a marriage alliance, Chandragupta gained land in the western Indus Valley, and Seleucus received 500 war elephants."
+      "page": 1,
+      "quote": "gained from the earlier rise of Buddhism and Jainism"
     },
     {
       "id": "ancient-india.q005",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l02",
-      "prompt": "From which capital city in Magadha did Chandragupta Maurya rule?",
+      "prompt": "Which winter-time road linked eastern Afghanistan to Pataliputra?",
       "options": [
-        "Taxila",
-        "Ujjain",
-        "Kanchi",
-        "Pataliputra"
+        "The Silk Road",
+        "The Uttarapath",
+        "The Volga route",
+        "The Royal Road"
       ],
-      "correct_index": 3,
-      "explanation": "Chandragupta ruled from Pataliputra, which is today's Patna, in Magadha.",
-      "difficulty": "easy",
+      "correct_index": 1,
+      "explanation": "The Uttarapath connected eastern Afghanistan to the capital Pataliputra.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 1,
-      "quote": "Chandragupta now ruled from Pataliputra, today's Patna, in Magadha."
+      "page": 2,
+      "quote": "connected eastern Afghanistan to the Mauryan capital Pataliputra"
     },
     {
       "id": "ancient-india.q006",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l03",
-      "prompt": "Which part of the subcontinent remained outside Ashoka's control?",
+      "prompt": "Who was Ashoka's grandfather?",
       "options": [
-        "The eastern Indus Valley",
-        "The Malwa Plateau",
-        "The deep south",
-        "Present-day Bangladesh"
+        "Samudragupta",
+        "Chandragupta Maurya",
+        "Bindusara of Kalinga",
+        "Kautilya"
       ],
-      "correct_index": 2,
-      "explanation": "Under Ashoka, the empire controlled every major city and trade route except the deep south.",
+      "correct_index": 1,
+      "explanation": "Ashoka was the grandson of Chandragupta.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "Under Ashoka, the empire briefly controlled every major city and trade route of the subcontinent except the deep south."
+      "quote": "the grandson of Chandragupta"
     },
     {
       "id": "ancient-india.q007",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l03",
-      "prompt": "Around what year did Ashoka become the emperor of Magadha?",
+      "prompt": "Roughly how many lives did the Kalinga War cost?",
       "options": [
-        "305 BCE",
-        "232 BCE",
-        "320 BCE",
-        "268 BCE"
+        "Nearly 250,000",
+        "About 2,500",
+        "About 25,000",
+        "More than 2 million"
       ],
-      "correct_index": 3,
-      "explanation": "Ashoka became emperor of Magadha and third Maurya ruler around 268 BCE.",
-      "difficulty": "easy",
+      "correct_index": 0,
+      "explanation": "The Kalinga War cost nearly 250,000 lives.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 1,
-      "quote": "Around 268 BCE, he became emperor of Magadha and the third Maurya ruler."
+      "page": 2,
+      "quote": "cost nearly 250,000 lives"
     },
     {
       "id": "ancient-india.q008",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l03",
-      "prompt": "How was the emperor Ashoka related to Chandragupta Maurya?",
+      "prompt": "Where is it presumed the Kalinga fighting took place?",
       "options": [
-        "He was his mentor",
-        "He was his brother",
-        "He was his son",
-        "He was his grandson"
+        "The Himalayan passes",
+        "The Indus delta",
+        "The Narmada banks",
+        "The Dhauli hills"
       ],
       "correct_index": 3,
-      "explanation": "Ashoka was the grandson of Chandragupta Maurya.",
-      "difficulty": "easy",
+      "explanation": "It is presumed the fighting took place on the Dhauli hills.",
+      "difficulty": "hard",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 1,
-      "quote": "Chandragupta's grandson was Ashoka."
+      "page": 2,
+      "quote": "the fighting took place on the Dhauli hills"
     },
     {
       "id": "ancient-india.q009",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l04",
-      "prompt": "Which conflict was the only major war fought by Ashoka as emperor?",
+      "prompt": "What is the major theme of Ashoka's edicts?",
       "options": [
-        "The conquest of Magadha",
-        "The invasion of Kanchi",
-        "The Kalinga War",
-        "The war against Seleucus"
+        "Conquest of the south",
+        "Trade taxes",
+        "The worship of Aten",
+        "Dhamma, or righteous conduct"
       ],
-      "correct_index": 2,
-      "explanation": "The Kalinga War was the only major war Ashoka fought after taking the throne.",
+      "correct_index": 3,
+      "explanation": "Ashoka devoted himself to dhamma, the major theme of his edicts.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 2,
-      "quote": "The Kalinga War cost nearly 250,000 lives. It was the only major war Ashoka fought as emperor."
+      "page": 1,
+      "quote": "spreading dhamma, or righteous conduct"
     },
     {
       "id": "ancient-india.q010",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l04",
-      "prompt": "Where was the independent kingdom of Kalinga located geographically?",
+      "prompt": "What did Ashoka's support for missionaries help Buddhism become?",
       "options": [
-        "In today's Odisha and northern Andhra Pradesh",
-        "Along the Indus Valley in Punjab",
-        "In eastern Afghanistan and Gandhara",
-        "In present-day Gujarat and Malwa"
+        "A state tax",
+        "A royal secret",
+        "A world religion",
+        "A Greek cult"
       ],
-      "correct_index": 0,
-      "explanation": "Kalinga lay on the east coast of India in today's Odisha and northern Andhra Pradesh.",
-      "difficulty": "easy",
+      "correct_index": 2,
+      "explanation": "Ashoka's support for missionaries played a salient role in Buddhism becoming a world religion.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 1,
-      "quote": "Kalinga was an independent kingdom on the east coast of India. It lay in today's Odisha and the north of Andhra Pradesh."
+      "page": 2,
+      "quote": "played a salient role in Buddhism becoming a world religion"
     },
     {
       "id": "ancient-india.q011",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l05",
-      "prompt": "To which regions did Ashoka dispatch missionaries, helping Buddhism become a world religion?",
+      "prompt": "According to the lesson, since which year have the main studies rejected the link between Kautilya and Chanakya?",
       "options": [
-        "Rome, Egypt and Mesopotamia",
-        "Sri Lanka, northwest India and Central Asia",
-        "Bengal, Gujarat and the Deccan",
-        "Patna, Ujjain and Taxila"
+        "1905",
+        "1915",
+        "1965",
+        "1947"
       ],
-      "correct_index": 1,
-      "explanation": "Ashoka sent missionaries to Sri Lanka, northwest India, and Central Asia.",
-      "difficulty": "easy",
+      "correct_index": 2,
+      "explanation": "Since 1965 the main studies have rejected this link.",
+      "difficulty": "hard",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 2,
-      "quote": "Ashoka's missionaries to Sri Lanka, northwest India and Central Asia helped Buddhism become a world religion."
+      "page": 1,
+      "quote": "Since 1965 the main studies have rejected this link"
     },
     {
       "id": "ancient-india.q012",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l05",
-      "prompt": "What did India adopt in 1947 as its State Emblem?",
+      "prompt": "Who rediscovered the Arthashastra in 1905?",
       "options": [
-        "The Dhauli Rock",
-        "Ashoka's Lion Capital",
-        "The Daya Pillar",
-        "The Iron Pillar"
+        "Olivelle",
+        "R. Shamasastry",
+        "Aryabhata",
+        "Faxian"
       ],
       "correct_index": 1,
-      "explanation": "In 1947, India adopted Ashoka's Lion Capital as its State Emblem.",
+      "explanation": "R. Shamasastry rediscovered it in 1905.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "In 1947, India took his Lion Capital as its State Emblem."
+      "quote": "R. Shamasastry rediscovered it in 1905"
     },
     {
       "id": "ancient-india.q013",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l05",
-      "prompt": "What symbol sits at the centre of modern India's flag?",
+      "prompt": "When did the Arthashastra disappear?",
       "options": [
-        "The Lotus Throne",
-        "The Lion Capital",
-        "The Sanchi Gate",
-        "The Ashoka Chakra"
+        "In the 12th century",
+        "In the 2nd century BCE",
+        "In the 1st century CE",
+        "In 1905"
       ],
-      "correct_index": 3,
-      "explanation": "The Ashoka Chakra, a wheel, sits at the centre of India's flag.",
-      "difficulty": "easy",
+      "correct_index": 0,
+      "explanation": "The Arthashastra disappeared in the 12th century.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "His wheel, the Ashoka Chakra, sits at the centre of India's flag."
+      "quote": "disappeared in the 12th century"
     },
     {
       "id": "ancient-india.q014",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l06",
-      "prompt": "Which script was deciphered in the 19th century, allowing scholars to read Ashoka's edicts?",
+      "prompt": "According to the lesson, whose heirs did the Gupta rulers present themselves as?",
       "options": [
-        "Brahmi script",
-        "Aramaic script",
-        "Sanskrit script",
-        "Greek script"
+        "The Mauryas",
+        "The Nandas",
+        "The Kushans",
+        "The Sassanids"
       ],
       "correct_index": 0,
-      "explanation": "Scholars deciphered the Brahmi script in the 19th century to read Ashoka's edicts.",
-      "difficulty": "easy",
+      "explanation": "The Gupta rulers presented themselves as heirs of the Mauryas.",
+      "difficulty": "hard",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 2,
-      "quote": "In the 19th century, scholars deciphered the Brahmi script. They could then read his edicts again."
+      "page": 1,
+      "quote": "presented themselves as heirs of the Mauryas"
     },
     {
       "id": "ancient-india.q015",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l06",
-      "prompt": "Until what year did the Maurya Empire continue to exist before collapsing?",
+      "prompt": "Which two epics were canonised in the Gupta period?",
       "options": [
-        "185 BCE",
-        "268 BCE",
-        "105 BCE",
-        "232 BCE"
+        "The Iliad and the Odyssey",
+        "The Aeneid and the Edda",
+        "The Gilgamesh and the Avesta",
+        "The Mahabharata and the Ramayana"
       ],
-      "correct_index": 0,
-      "explanation": "The Maurya Empire lasted in its loose form until 185 BCE.",
-      "difficulty": "easy",
+      "correct_index": 3,
+      "explanation": "The epics Mahabharata and Ramayana were canonised in this period.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "The Maurya Empire existed in its loose form until 185 BCE."
+      "quote": "The epics Mahabharata and Ramayana were canonised"
     },
     {
       "id": "ancient-india.q016",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l07",
-      "prompt": "In what year was the lost text of the Arthashastra rediscovered?",
+      "prompt": "Who was Chandragupta II's father?",
       "options": [
-        "1905",
-        "1909",
-        "1947",
-        "185 BCE"
+        "Kumaragupta I",
+        "Skandagupta",
+        "Ashoka",
+        "Samudragupta"
       ],
-      "correct_index": 0,
-      "explanation": "The Arthashastra vanished after the 12th century and was rediscovered in 1905.",
+      "correct_index": 3,
+      "explanation": "He continued the expansionist policy of his father, Samudragupta.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 2,
-      "quote": "The Arthashastra vanished after the 12th century and was rediscovered only in 1905."
+      "page": 1,
+      "quote": "his father, Samudragupta"
     },
     {
       "id": "ancient-india.q017",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l07",
-      "prompt": "Who rediscovered the Arthashastra manuscript in 1905?",
+      "prompt": "What did the Gupta Empire reach under Chandragupta II?",
       "options": [
-        "Faxian",
-        "Georges Ifrah",
-        "R. Shamasastry",
-        "Harisena"
+        "Its end",
+        "Its founding",
+        "Its zenith",
+        "Its first defeat"
       ],
       "correct_index": 2,
-      "explanation": "R. Shamasastry rediscovered the Arthashastra text in 1905.",
+      "explanation": "Under Chandragupta II the Gupta Empire reached its zenith.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "R. Shamasastry rediscovered it in 1905 and published it in 1909."
+      "quote": "Under Chandragupta II the Gupta Empire reached its zenith"
     },
     {
       "id": "ancient-india.q018",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l07",
-      "prompt": "What traditional name is given to the ancient treatise on statecraft?",
+      "prompt": "Which Chinese pilgrim visited during his reign?",
       "options": [
-        "Aryabhatiya",
-        "Kautilya's Arthashastra",
-        "Harisena's Eulogy",
-        "Mudrarakshasa"
+        "Xuanzang",
+        "Faxian",
+        "Zhang Qian",
+        "Marco Polo"
       ],
       "correct_index": 1,
-      "explanation": "The compilation on governance came to be called Kautilya's Arthashastra.",
-      "difficulty": "easy",
+      "explanation": "The Chinese pilgrim Faxian found a peaceful and prosperous kingdom.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 1,
-      "quote": "It came to be called Kautilya's Arthashastra."
+      "page": 2,
+      "quote": "The Chinese pilgrim Faxian"
     },
     {
       "id": "ancient-india.q019",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l08",
-      "prompt": "Across which period did the Gupta Empire rule much of northern India?",
+      "prompt": "In which years did Aryabhata live?",
       "options": [
-        "322 BCE to 185 BCE",
-        "1st century BCE to 2nd century CE",
-        "Late 6th to late 9th century CE",
-        "Mid 3rd to mid 6th century CE"
+        "320 to 298 BCE",
+        "476 to 550 CE",
+        "375 to 415 CE",
+        "268 to 232 BCE"
       ],
-      "correct_index": 3,
-      "explanation": "The Gupta Empire existed from the mid 3rd century to the mid 6th century CE.",
-      "difficulty": "easy",
+      "correct_index": 1,
+      "explanation": "Aryabhata lived from 476 to 550 CE.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 2,
-      "quote": "The Gupta Empire lasted from the mid 3rd to the mid 6th century CE and ruled much of northern India."
+      "page": 1,
+      "quote": "lived from 476 to 550 CE"
     },
     {
       "id": "ancient-india.q020",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l08",
-      "prompt": "Who was the founder of the dynasty that rose in the Ganges region in the mid 3rd century CE?",
+      "prompt": "How old was Aryabhata in 499 CE, according to the Aryabhatiya?",
       "options": [
-        "Gupta",
-        "Samudragupta",
-        "Brihadratha",
-        "Ashoka"
+        "23",
+        "13",
+        "33",
+        "50"
       ],
       "correct_index": 0,
-      "explanation": "The dynasty was founded by a ruler named Gupta in the mid 3rd century CE.",
-      "difficulty": "easy",
+      "explanation": "The Aryabhatiya says he was 23 years old in 499 CE.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
-      "page": 1,
-      "quote": "In the mid 3rd century CE, a new family rose in the Ganges region. Its founder was named Gupta."
+      "page": 2,
+      "quote": "in 499 CE Aryabhata was 23 years old"
     },
     {
       "id": "ancient-india.q021",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l09",
-      "prompt": "Between which limits did the Gupta Empire stretch under Chandragupta II?",
+      "lesson_id": "ancient-india.l01",
+      "prompt": "Which ally helped Chandragupta, according to the play Mudrarakshasa?",
       "options": [
-        "From the Daya River to Gujarat",
-        "From the Danube to Sri Lanka",
-        "From the Indus to the Deccan",
-        "From the Oxus River to Bengal"
+        "His mentor Chanakya",
+        "Seleucus Nicator",
+        "Ashoka",
+        "Megasthenes"
       ],
-      "correct_index": 3,
-      "explanation": "Under Chandragupta II, the Gupta Empire stretched from the Oxus River to Bengal.",
-      "difficulty": "easy",
+      "correct_index": 0,
+      "explanation": "According to the play, his mentor Chanakya helped him.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
-      "quiz_set": "mini",
+      "quiz_set": "final",
       "page": 2,
-      "quote": "Under Chandragupta II, the Gupta Empire stretched from the Oxus River to Bengal."
+      "quote": "According to the play Mudrarakshasa, his mentor Chanakya helped him"
     },
     {
       "id": "ancient-india.q022",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l09",
-      "prompt": "By what other title or name was Chandragupta II known?",
+      "lesson_id": "ancient-india.l02",
+      "prompt": "What limited how deeply Mauryan rule reached beyond Magadha?",
       "options": [
-        "Vikramaditya",
-        "Skandagupta",
-        "Pushyamitra",
-        "Harisena"
+        "Technology and infrastructure",
+        "Floods",
+        "Lack of coins",
+        "Buddhist monks"
       ],
       "correct_index": 0,
-      "explanation": "Chandragupta II was also called Vikramaditya.",
-      "difficulty": "easy",
+      "explanation": "Technology and infrastructure limited how deeply Mauryan rule reached.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
-      "quiz_set": "mini",
-      "page": 1,
-      "quote": "Chandragupta II, also called Vikramaditya, became emperor around 375 CE."
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "technology and infrastructure limited how deeply Mauryan rule reached"
     },
     {
       "id": "ancient-india.q023",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l09",
-      "prompt": "Through an alliance with which family did Chandragupta II gain influence in Karnataka?",
+      "lesson_id": "ancient-india.l03",
+      "prompt": "What was Kalinga before Ashoka conquered it?",
       "options": [
-        "The Shungas",
-        "The Licchavis",
-        "The Nandas",
-        "The Kadambas"
+        "An independent feudal kingdom",
+        "A Greek colony",
+        "A Nanda province",
+        "A Gupta vassal"
       ],
-      "correct_index": 3,
-      "explanation": "Chandragupta II gained influence in Karnataka via a marriage alliance with the Kadambas.",
+      "correct_index": 0,
+      "explanation": "Kalinga was an independent feudal kingdom on the east coast.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
-      "quiz_set": "mini",
-      "page": 2,
-      "quote": "Through a marriage alliance with the Kadambas, he also gained influence in Karnataka."
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Before Ashoka, Kalinga was an independent feudal kingdom"
     },
     {
       "id": "ancient-india.q024",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l10",
-      "prompt": "Which term is used by some historians to describe the Gupta period, though disputed by others?",
+      "lesson_id": "ancient-india.l03",
+      "prompt": "According to the Edicts, in which regnal year did Ashoka conquer Kalinga?",
       "options": [
-        "The Middle Era",
-        "The Age of Unrest",
-        "The Iron Age",
-        "The Golden Age of India"
+        "The first",
+        "The third",
+        "The twentieth",
+        "The eighth"
       ],
       "correct_index": 3,
-      "explanation": "Some historians refer to the Gupta period as the Golden Age of India, though others dispute it.",
-      "difficulty": "easy",
+      "explanation": "The Edicts say he conquered Kalinga in his eighth regnal year.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
-      "quiz_set": "mini",
+      "quiz_set": "final",
       "page": 2,
-      "quote": "Some historians call the Gupta period India's Golden Age, but others dispute this description."
+      "quote": "in his eighth regnal year"
     },
     {
       "id": "ancient-india.q025",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l10",
-      "prompt": "How many years did the Chinese pilgrim Faxian spend in the Gupta kingdom?",
+      "lesson_id": "ancient-india.l04",
+      "prompt": "Which script's decipherment in the 19th century revived Ashoka's fame?",
       "options": [
-        "About thirty-six years",
-        "About six years",
-        "About twenty years",
-        "About two years"
+        "Linear B",
+        "Hieroglyphs",
+        "Cuneiform",
+        "Brahmi"
       ],
-      "correct_index": 1,
-      "explanation": "Faxian spent approximately six years traveling and studying in the Gupta kingdom.",
-      "difficulty": "easy",
+      "correct_index": 3,
+      "explanation": "Sources in the Brahmi script were deciphered in the 19th century.",
+      "difficulty": "hard",
       "status": "needs_check",
       "review_note": null,
-      "quiz_set": "mini",
+      "quiz_set": "final",
       "page": 2,
-      "quote": "The Chinese pilgrim Faxian spent about six years in the Gupta kingdom."
+      "quote": "sources in the Brahmi script were deciphered"
     },
     {
       "id": "ancient-india.q026",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l11",
-      "prompt": "In what year and at what age did Aryabhata compose the Aryabhatiya?",
+      "lesson_id": "ancient-india.l05",
+      "prompt": "Which text is described as a treatise on statecraft in Sanskrit?",
       "options": [
-        "At 36 in 550 CE",
-        "At 30 in 528 CE",
-        "At 23 in 499 CE",
-        "At 18 in 476 CE"
+        "The Mudrarakshasa",
+        "The Aryabhatiya",
+        "The Puranas",
+        "The Arthashastra"
       ],
-      "correct_index": 2,
-      "explanation": "Aryabhata finished the Aryabhatiya in 499 CE at the age of 23.",
-      "difficulty": "easy",
+      "correct_index": 3,
+      "explanation": "Kautilya's Arthashastra is a Sanskrit treatise on statecraft.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
-      "quiz_set": "mini",
-      "page": 2,
-      "quote": "Aryabhata wrote the Aryabhatiya at 23, in 499 CE, using a place-value number system."
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "ancient Indian Sanskrit treatise on statecraft"
     },
     {
       "id": "ancient-india.q027",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l11",
-      "prompt": "Which place did Aryabhata claim to be a native of?",
+      "lesson_id": "ancient-india.l06",
+      "prompt": "The Guptas followed Hinduism. How did they treat other faiths?",
       "options": [
-        "Ujjain",
-        "Taxila",
-        "Mathura",
-        "Kusumapura"
+        "They banned them",
+        "They taxed them heavily",
+        "They expelled them",
+        "They were tolerant"
       ],
       "correct_index": 3,
-      "explanation": "Aryabhata identified himself as a native of Kusumapura, another name for Pataliputra.",
-      "difficulty": "easy",
+      "explanation": "The Guptas were tolerant of people of other faiths.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
-      "quiz_set": "mini",
+      "quiz_set": "final",
       "page": 1,
-      "quote": "He called himself a native of Kusumapura, another name for Pataliputra."
+      "quote": "The Guptas were tolerant of people of other faiths"
     },
     {
       "id": "ancient-india.q028",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l11",
-      "prompt": "In what literary form was Aryabhata's Aryabhatiya written?",
+      "lesson_id": "ancient-india.l06",
+      "prompt": "What do some historians call the Gupta period?",
       "options": [
-        "Entirely in verse",
-        "Bilingual inscriptions",
-        "Prose dialogues",
-        "Imperial decrees"
+        "The Age of Pyramids",
+        "The Iron Age",
+        "The Golden Age of India",
+        "The Axial Age"
       ],
-      "correct_index": 0,
-      "explanation": "The Aryabhatiya is a short scientific text written entirely in verse.",
-      "difficulty": "medium",
+      "correct_index": 2,
+      "explanation": "Some historians call it the Golden Age of India, while others dispute this.",
+      "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
-      "quiz_set": "mini",
-      "page": 1,
-      "quote": "It is a short text, written entirely in verse. It covers mathematics and astronomy."
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Some historians call the Gupta period the Golden Age of India"
     },
     {
       "id": "ancient-india.q029",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l12",
-      "prompt": "What two major factors brought down the Gupta Empire?",
+      "lesson_id": "ancient-india.l07",
+      "prompt": "Which dynasty did Chandragupta II bring into the empire during his daughter's regency?",
       "options": [
-        "Peasant rebellions and famines in Magadha",
-        "Religious civil wars over the Buddhist council",
-        "Naval wars against Rome and Seleucus",
-        "Loss of land to vassals and Huna invasions"
+        "The Nandas",
+        "The Kadambas",
+        "The Vakatakas",
+        "The Sassanids"
       ],
-      "correct_index": 3,
-      "explanation": "The loss of land to former vassals and Huna invasions caused the fall of the Gupta Empire.",
-      "difficulty": "easy",
+      "correct_index": 2,
+      "explanation": "He effectively brought the Vakataka dynasty into the empire.",
+      "difficulty": "hard",
       "status": "needs_check",
       "review_note": null,
-      "quiz_set": "mini",
+      "quiz_set": "final",
       "page": 2,
-      "quote": "Land lost to its own vassals and invasions by the Hunas brought down the Gupta Empire."
+      "quote": "brought the Vakataka dynasty into the empire"
     },
     {
       "id": "ancient-india.q030",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l12",
-      "prompt": "Which king of Malwa drove the Huns out of India in 528 CE?",
+      "lesson_id": "ancient-india.l07",
+      "prompt": "According to the lesson, who is the legendary Vikramaditya probably based on?",
       "options": [
-        "King Chandra",
-        "King Yashodharman",
-        "King Brihadratha",
-        "King Ghatotkacha"
+        "Ashoka",
+        "Chandragupta II",
+        "Chandragupta Maurya",
+        "Samudragupta"
       ],
       "correct_index": 1,
-      "explanation": "In 528 CE, King Yashodharman of Malwa drove the Huns out of India.",
-      "difficulty": "easy",
+      "explanation": "The legendary Vikramaditya is probably based on him.",
+      "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
-      "quiz_set": "mini",
+      "quiz_set": "final",
       "page": 2,
-      "quote": "In 528, King Yashodharman of Malwa drove the Huns out of India."
+      "quote": "The legendary Vikramaditya is probably based on him"
     },
     {
       "id": "ancient-india.q031",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l01",
-      "prompt": "Which territory did Chandragupta Maurya control after defeating the Greeks in the northwest?",
+      "lesson_id": "ancient-india.l08",
+      "prompt": "Who invaded the Gupta Empire from Central Asia?",
       "options": [
-        "The eastern Indus Valley",
-        "The Malwa Plateau",
-        "The deep south",
-        "Present-day Bangladesh"
+        "The Greeks",
+        "The Huna peoples",
+        "The Romans",
+        "The Mongols"
       ],
-      "correct_index": 0,
-      "explanation": "After defeating the Greeks in the northwest, Chandragupta took control of the eastern Indus Valley.",
+      "correct_index": 1,
+      "explanation": "The Huna peoples from Central Asia also invaded.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "He also raised an army against the Greeks in the northwest. He beat them and took control of the eastern Indus Valley."
+      "quote": "The Huna peoples from Central Asia also invaded"
     },
     {
       "id": "ancient-india.q032",
       "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l01",
-      "prompt": "To which time range is Chandragupta Maurya's conquest of Magadha usually dated?",
+      "lesson_id": "ancient-india.l08",
+      "prompt": "What happened after the Gupta collapse in the 6th century?",
       "options": [
-        "322 to 319 BCE",
-        "232 to 185 BCE",
-        "305 to 303 BCE",
-        "268 to 260 BCE"
+        "Numerous regional kingdoms again ruled India",
+        "One empire united India",
+        "The Mauryas returned",
+        "The Nandas ruled again"
       ],
       "correct_index": 0,
-      "explanation": "Chandragupta Maurya's conquest of Magadha is commonly dated to around 322 to 319 BCE.",
+      "explanation": "After the collapse numerous regional kingdoms again ruled India.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "His conquest of Magadha is usually dated to about 322 to 319 BCE."
-    },
-    {
-      "id": "ancient-india.q033",
-      "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l01",
-      "prompt": "Around which alternate date range do some historians place Chandragupta's early conquests?",
-      "options": [
-        "261 to 255 BCE",
-        "185 to 175 BCE",
-        "323 to 320 BCE",
-        "311 to 305 BCE"
-      ],
-      "correct_index": 3,
-      "explanation": "Some historians place Chandragupta's conquests later, around 311 to 305 BCE.",
-      "difficulty": "hard",
-      "status": "needs_check",
-      "review_note": null,
-      "quiz_set": "final",
-      "page": 2,
-      "quote": "His push into Punjab is dated to about 317 to 312 BCE. Some historians place all these events later, around 311 to 305 BCE."
-    },
-    {
-      "id": "ancient-india.q034",
-      "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l02",
-      "prompt": "Which major road connected eastern Afghanistan to Pataliputra during the winter?",
-      "options": [
-        "The Deccan Road",
-        "The Dhauli Route",
-        "The Uttarapath",
-        "The Royal Highway"
-      ],
-      "correct_index": 2,
-      "explanation": "The Uttarapath was the main road linking eastern Afghanistan to Pataliputra in winter.",
-      "difficulty": "medium",
-      "status": "needs_check",
-      "review_note": null,
-      "quiz_set": "final",
-      "page": 2,
-      "quote": "The main one was the Uttarapath. It linked eastern Afghanistan to Pataliputra in winter, when rivers were low enough to cross."
-    },
-    {
-      "id": "ancient-india.q035",
-      "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l02",
-      "prompt": "Which city on the Malwa Plateau served as one of Chandragupta's core regional centres?",
-      "options": [
-        "Taxila",
-        "Ujjain",
-        "Mathura",
-        "Bhitari"
-      ],
-      "correct_index": 1,
-      "explanation": "Core regions outside Pataliputra included Taxila in the northwest and Ujjain on the Malwa Plateau.",
-      "difficulty": "hard",
-      "status": "needs_check",
-      "review_note": null,
-      "quiz_set": "final",
-      "page": 1,
-      "quote": "His empire had other core regions. They included Taxila in the northwest and Ujjain on the Malwa Plateau."
-    },
-    {
-      "id": "ancient-india.q036",
-      "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l03",
-      "prompt": "Where were the rich mines located that supplied precious metals to the Mauryan economy?",
-      "options": [
-        "In western Afghanistan",
-        "On the Deccan Plateau",
-        "On the Malwa Plateau",
-        "In the Dhauli hills"
-      ],
-      "correct_index": 1,
-      "explanation": "Precious metals were supplied by rich mines located on the Deccan Plateau.",
-      "difficulty": "medium",
-      "status": "needs_check",
-      "review_note": null,
-      "quiz_set": "final",
-      "page": 2,
-      "quote": "Rich mines on the Deccan Plateau supplied precious metals."
-    },
-    {
-      "id": "ancient-india.q037",
-      "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l03",
-      "prompt": "What is the estimated population of South Asia during Ashoka's reign?",
-      "options": [
-        "15 to 30 million",
-        "40 to 60 million",
-        "5 to 10 million",
-        "70 to 90 million"
-      ],
-      "correct_index": 0,
-      "explanation": "Historians estimate between 15 and 30 million people lived in South Asia at that time.",
-      "difficulty": "medium",
-      "status": "needs_check",
-      "review_note": null,
-      "quiz_set": "final",
-      "page": 1,
-      "quote": "Between 15 and 30 million people may have lived in South Asia at this time."
-    },
-    {
-      "id": "ancient-india.q038",
-      "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l03",
-      "prompt": "Which values were taught by Buddhism and Jainism as they spread prior to Ashoka?",
-      "options": [
-        "Expansion of military garrisons across frontiers",
-        "Elaborate royal sacrifices and warfare",
-        "Strict caste enforcement and tax boycotts",
-        "Nonviolence and disapproval of showy rituals"
-      ],
-      "correct_index": 3,
-      "explanation": "Buddhism and Jainism taught nonviolence and frowned on showy rituals.",
-      "difficulty": "medium",
-      "status": "needs_check",
-      "review_note": null,
-      "quiz_set": "final",
-      "page": 2,
-      "quote": "Buddhism and Jainism had spread earlier. These faiths taught nonviolence and frowned on showy rituals."
-    },
-    {
-      "id": "ancient-india.q039",
-      "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l05",
-      "prompt": "What is the meaning of the concept 'dhamma' that Ashoka devoted himself to spreading?",
-      "options": [
-        "Military victory",
-        "Vedic sacrifice",
-        "Righteous conduct",
-        "Imperial taxation"
-      ],
-      "correct_index": 2,
-      "explanation": "Dhamma is defined as righteous conduct in Ashoka's edicts.",
-      "difficulty": "medium",
-      "status": "needs_check",
-      "review_note": null,
-      "quiz_set": "final",
-      "page": 2,
-      "quote": "Ashoka devoted himself to spreading dhamma, meaning righteous conduct."
-    },
-    {
-      "id": "ancient-india.q040",
-      "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l07",
-      "prompt": "How can the Sanskrit word 'artha' in the title Arthashastra be understood?",
-      "options": [
-        "Strictly religious devotion and prayer",
-        "Political science, economic science or statecraft",
-        "Poetic composition and theatrical drama",
-        "Mathematical geometry and astronomical cycles"
-      ],
-      "correct_index": 1,
-      "explanation": "Artha carries meanings related to political science, economics, or statecraft.",
-      "difficulty": "medium",
-      "status": "needs_check",
-      "review_note": null,
-      "quiz_set": "final",
-      "page": 1,
-      "quote": "The Sanskrit word artha has many meanings. So the title can be read as political science, economic science or simply statecraft."
-    },
-    {
-      "id": "ancient-india.q041",
-      "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l09",
-      "prompt": "Which group ruled Gujarat and nearby lands before being conquered by Chandragupta II?",
-      "options": [
-        "The Western Kshatrapas",
-        "The Licchavis",
-        "The Kidarites",
-        "The Pallavas"
-      ],
-      "correct_index": 0,
-      "explanation": "The Western Kshatrapas ruled Gujarat and adjacent lands until Chandragupta II conquered them.",
-      "difficulty": "medium",
-      "status": "needs_check",
-      "review_note": null,
-      "quiz_set": "final",
-      "page": 1,
-      "quote": "In the west, the Western Kshatrapas still ruled Gujarat and nearby lands."
-    },
-    {
-      "id": "ancient-india.q042",
-      "title_id": "ancient-india",
-      "lesson_id": "ancient-india.l11",
-      "prompt": "How did Aryabhata explain the turning of the sky in passages of the Aryabhatiya?",
-      "options": [
-        "By the Earth's own rotation",
-        "By seasonal solar eclipses",
-        "By the shifting positions of stars",
-        "By the motion of celestial spheres"
-      ],
-      "correct_index": 0,
-      "explanation": "Aryabhata appeared to explain the apparent turning of the sky through the Earth's rotation.",
-      "difficulty": "hard",
-      "status": "needs_check",
-      "review_note": null,
-      "quiz_set": "final",
-      "page": 2,
-      "quote": "In some passages, Aryabhata seems to explain the turning of the sky by the Earth's own rotation."
+      "quote": "numerous regional kingdoms again ruled India"
     }
   ],
   "feed_facts": [],
