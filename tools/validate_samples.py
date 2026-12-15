@@ -28,6 +28,8 @@ SAMPLES = ROOT / "backend" / "data" / "samples"
 TITLES = ROOT / "backend" / "data" / "titles"
 EXAMPLES = ROOT / "docs" / "examples"
 BASE = "https://maximus.example/schemas/"
+sys.path.insert(0, str(ROOT / "backend"))
+from ingest import lesson_format  # noqa: E402  (standard library only: builds the fields of v2 lessons)
 TITLE_SAMPLES = ["roman-history.json", "shivaji-maharaj.json", "chanakya.json"]
 LEGEND_IDS = {"romulus", "sun-tzu", "chanakya"}
 BAD_LINE = re.compile(r"^(#(?!# )|###|<|\||```)|\]\(http|<[a-zA-Z/]")
@@ -433,8 +435,8 @@ def main():
     for path in sorted(TITLES.glob("*.json")):
         doc = load(path)
         errs = schema_errors(doc, "title-import.schema.json", reg)
-        if not errs:
-            errs = title_checks(doc, sample=False)
+        if not errs:  # v2 lessons get their built body first; tools/validate_lessons.py checks the format itself
+            errs = title_checks(lesson_format.expand_title(doc), sample=False)
         failed |= report("titles/" + path.name, errs)
 
     if not EXAMPLES.is_dir():

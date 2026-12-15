@@ -13,8 +13,12 @@
     python -m ingest.cli import <file.json>              load one title file (refused if invalid, or published
                                                          and failing the gate)
     python -m ingest.cli seed-samples                    load data/samples/*.json
+    python -m ingest.cli keep-source-text <id>           store a v1 title's lesson text by source id in
+                                                         data/source_text/<id>.json before the v2 rewrite
+                                                         (docs/LESSON_FORMAT.md 2.6); never overwrites
 `wiki` options: --no-download (skip copying images to backend/media), --refresh (ignore the HTTP cache),
---delay SECONDS between requests (default 1.0), --force (overwrite a title that is already reviewed/published).
+--delay SECONDS between requests (default 1.0), --force (overwrite a title that is already reviewed/published, or
+a lesson_format 2 rewrite).
 `people` options: --research research/people-<batch>.md (cited URLs must appear in it), --replace (overwrite an
 existing person block), --dry-run, --titles DIR, --drafts DIR.
 `merge` options: --dry-run (report only), --skip-invalid (merge the good items, list the bad ones; default is all or
@@ -27,7 +31,7 @@ from pathlib import Path
 
 from app.config import BACKEND_DIR, settings
 from app.db import SessionLocal
-from ingest import gate, merge, people, review
+from ingest import gate, lesson_format, merge, people, review
 from ingest.build import SeedError, build
 from ingest.client import WikiClient
 from ingest.import_title import ImportRefused, import_file
@@ -91,6 +95,11 @@ def cmd_wiki(args) -> int:
                       f"Use --force to overwrite.")
                 failed += 1
                 continue
+            if existing and lesson_format.is_v2(existing) and not args.force:
+                print(f"{tid}: {out} is a lesson_format 2 rewrite; re-ingesting would replace it with raw Wikipedia "
+                      f"text. Use --force to overwrite.")
+                failed += 1
+                continue
             try:
                 draft, rep = build(seeds[tid], client, existing=existing, media_dir=Path(settings.media_dir),
                                    media_base_url=settings.media_base_url, download=not args.no_download)
@@ -105,6 +114,25 @@ def cmd_wiki(args) -> int:
             print_report(rep, g, out)
         print(f"(network requests this run: {client.requests})")
     return 1 if failed else 0
+
+
+def cmd_keep_source_text(args) -> int:
+    try:
+        _, title = load_title(args.id, Path(args.titles))
+    except UsageError as e:
+        print(f"{args.id}: {e}")
+        return 2
+    out = Path(args.titles).parent / "source_text" / f"{args.id}.json"
+    if lesson_format.is_v2(title):
+        print(f"{args.id}: already lesson_format 2; its lessons are no longer the source text")
+        return 1
+    if out.exists():
+        print(f"{args.id}: {out} exists; not overwritten")
+        return 1
+    sources = lesson_format.source_text_from_v1(title)
+    write_json(out, {"title_id": args.id, "sources": sources})
+    print(f"{args.id}: wrote {out} ({len(sources)} source(s))")
+    return 0
 
 
 def cmd_check(args) -> int:
@@ -238,6 +266,9 @@ def main(argv=None) -> int:
     sub.add_parser("seed-samples")
     sub.add_parser("import").add_argument("file", type=Path)
     sub.add_parser("check").add_argument("target")
+    k = sub.add_parser("keep-source-text")
+    k.add_argument("id")
+    k.add_argument("--titles", default=str(TITLES_DIR))
     pp = sub.add_parser("people")
     pp.add_argument("id")
     pp.add_argument("--research")
@@ -288,6 +319,8 @@ def main(argv=None) -> int:
         return cmd_wiki(args)
     if args.cmd == "check":
         return cmd_check(args)
+    if args.cmd == "keep-source-text":
+        return cmd_keep_source_text(args)
     if args.cmd == "merge":
         return cmd_merge(args)
     if args.cmd == "people":

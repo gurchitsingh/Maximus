@@ -1,0 +1,16 @@
+{
+  "characters": [
+    { "id": "roman-citizen", "name": "Roman citizen", "kind": "type", "look": "plain wool tunic, sandals, short hair" },
+    { "id": "roman-senator", "name": "Roman senator", "kind": "type", "look": "white toga with a broad purple stripe, sandals" },
+    { "id": "roman-legionary", "name": "Roman legionary", "kind": "type", "look": "red tunic, segmented iron armour, rectangular red shield, helmet" },
+    { "id": "carthaginian-soldier", "name": "Carthaginian soldier", "kind": "type", "look": "bronze helmet, linen armour, round shield, short spear" },
+    { "id": "gallic-warrior", "name": "Gallic warrior", "kind": "type", "look": "checked trousers, long hair and moustache, oval shield" },
+    { "id": "germanic-warrior", "name": "Germanic warrior", "kind": "type", "look": "wool cloak with a brooch, trousers, round wooden shield" },
+    { "id": "hannibal", "name": "Hannibal", "kind": "person", "look": "Carthaginian general, short dark beard, bronze helmet, red cloak" },
+    { "id": "julius-caesar", "name": "Julius Caesar", "kind": "person", "look": "lean older man, thin hair, purple-bordered toga" },
+    { "id": "augustus", "name": "Augustus (Octavian)", "kind": "person", "look": "young clean-shaven man, short fringe, general's cuirass or white toga" },
+    { "id": "aurelian", "name": "Aurelian", "kind": "person", "look": "stern soldier-emperor, short beard, armour and purple cloak" },
+    { "id": "odoacer", "name": "Odoacer", "kind": "person", "look": "Germanic king, long hair, moustache, fur-trimmed cloak" },
+    { "id": "romulus-augustulus", "name": "Romulus Augustulus", "kind": "person", "look": "young boy emperor, purple robe, plain gold band" }
+  ]
+}

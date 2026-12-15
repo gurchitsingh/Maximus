@@ -18,7 +18,7 @@ from sqlalchemy.orm import Session
 from app.models import FeedFact, Image, IngestRun, Lesson, QuizQuestion, Source, Title
 from app.services.etag import short_hash
 from app.services.store import now_iso
-from ingest import gate
+from ingest import gate, lesson_format
 
 COMPUTED = {"reading_minutes", "lesson_count", "quiz_count", "content_version", "updated_at"}
 DEFAULTS = {"subtitle": None, "period_start": None, "period_end": None, "poster_image_id": None,
@@ -73,7 +73,9 @@ def import_title(db: Session, data: dict) -> str:
         for model in (Lesson, Image, QuizQuestion, FeedFact, Source):
             db.execute(delete(model).where(model.title_id == tid))
         db.expire(t)
+    data = lesson_format.expand_title(data)  # v2 lessons get their built body; defaults for the new fields
     t.group_key, t.payload_hash, t.content_version, t.updated_at = data["group"], h, version, stamp
+    t.lesson_format = data["lesson_format"]
     for col in SUMMARY_COLS:
         setattr(t, col, data.get(col))
     db.flush()
@@ -81,7 +83,8 @@ def import_title(db: Session, data: dict) -> str:
     db.add_all(Image(**{**i, "title_id": tid}) for i in data["images"])
     db.add_all(Lesson(id=l["id"], title_id=tid, idx=l["index"], heading=l["heading"], body=l["body"],
                       reading_minutes=reading_minutes(l["body"]), image_ids=l["image_ids"],
-                      read_aloud_text=l.get("read_aloud_text"), source_ids=l["source_ids"]) for l in data["lessons"])
+                      read_aloud_text=l.get("read_aloud_text"), source_ids=l["source_ids"], pages=l["pages"])
+               for l in data["lessons"])
     db.add_all(QuizQuestion(**{**q, "title_id": tid}) for q in data["quiz"])
     db.add_all(FeedFact(**{**f, "title_id": tid}) for f in data["feed_facts"])
     db.add(IngestRun(title_id=tid, kind="import", started_at=now, finished_at=now_iso(), status=state, notes=None))

@@ -23,7 +23,7 @@ from pathlib import Path
 
 from ingest import gate
 from ingest.titlefile import UsageError, load_rejected, load_title, valid_before, write_json
-QUIZ_QUESTION = "title.schema.json#/$defs/quiz_question"
+QUIZ_QUESTION = "title.schema.json#/$defs/quiz_question_fields"  # quiz_set, page, quote optional
 FEED_FACT = "title.schema.json#/$defs/feed_fact"
 SERVER_FIELDS = ("id", "title_id", "status", "review_note")  # set by this tool, never by the draft
 LIMITS = {"quiz": 80, "feed_facts": 60}  # title.schema.json maxItems
@@ -33,10 +33,11 @@ FENCE = re.compile(r"^\s*```[a-zA-Z]*\s*\n(.*?)\n\s*```\s*$", re.S)
 
 KINDS = {
     "quiz": dict(file="quiz", label="quiz", id_letter="q", ref=QUIZ_QUESTION, text="prompt",
-                 fields=("lesson_id", "prompt", "options", "correct_index", "explanation", "difficulty"),
+                 fields=("lesson_id", "prompt", "options", "correct_index", "explanation", "difficulty",
+                         "quiz_set", "page", "quote"),
                  required=("lesson_id", "prompt", "options", "correct_index", "explanation", "difficulty"),
                  order=("id", "title_id", "lesson_id", "prompt", "options", "correct_index", "explanation",
-                        "difficulty", "status", "review_note")),
+                        "difficulty", "quiz_set", "page", "quote", "status", "review_note")),
     "feed_facts": dict(file="feed", label="feed", id_letter="f", ref=FEED_FACT, text="text",
                        fields=("lesson_id", "text", "image_id"), required=("lesson_id", "text"),
                        order=("id", "title_id", "lesson_id", "text", "image_id", "status", "review_note")),
@@ -187,7 +188,7 @@ def merge_title(title_id: str, titles_dir: Path, drafts_dir: Path, *, dry_run: b
             known[key] = new_id
             number += 1
             full = {"id": new_id, "title_id": title_id, **item, "status": "needs_check", "review_note": None}
-            added[kind].append({k: full[k] for k in spec["order"]})
+            added[kind].append({k: full[k] for k in spec["order"] if k in full})
 
     for kind in KINDS:
         total = len(title[kind]) + len(added[kind])

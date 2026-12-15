@@ -1,5 +1,7 @@
 # CONTRACTS: Maximus v1 (S3, 2026-11-22), with V3 additions (2026-11-24)
 
+> **Lesson format v2 (14 Dec 2026).** `docs/LESSON_FORMAT.md` adds `lesson_format`, lesson `pages`, quiz `quiz_set`/`page`/`quote` and gate G11 (D63). The owner rules in `docs/LESSON_FORMAT_RULES.md` win over this file for lesson content.
+
 > **V3 (24 Nov 2026).** Sections 14 to 21 add accounts and auth, sync, chat history, account deletion, Postgres and hosting, the 4-tab navigation, Fact of the day and the SVG poster assets. Where they conflict with sections 1 to 13 (P5, 3.1 "no auth", 4 request fields, 5.1 Clear my data, 8.3 routes, 11 server data), **sections 14 to 21 win**. Section 6 (match %) is unchanged. Decisions: DECISIONS D34 to D56 (later changes: no email verification D48, chat kept 5 days D46, poster manifest D47, sync D49 to D53, sign-up screens D54, `PosterImage` D55, chat session memory D56).
 
 Single source of truth for data, API, device storage, match %, folder layout and content rules.
@@ -70,6 +72,7 @@ Wire format: JSON, UTF-8, `snake_case` keys. Every field is always present (`nul
 | `feed_facts` | feed_fact[≤60] | 2.6 |
 | `person` | person \| null | 2.4. `null` for topics, object for leader and thinker |
 | `sources` | source[] | 2.9, one list per title; claims and lessons point into it by id |
+| `lesson_format` | 1 \| 2 | `2` = lessons in the 2-page format (docs/LESSON_FORMAT.md). Import default `1`. Detail field only, so the catalogue does not change |
 
 **Kind rules (schema `kind_rules`):** topic → `person: null`; leader → `person.odds_beaten` ≥1; thinker → `person.core_ideas` ≥1.
 
@@ -106,6 +109,7 @@ Catalogue mapping: TOPICS.md is the catalogue (DESIGN_SPEC 12.4). Napoleon is bo
 | `image_ids` | image id[≤6] | no | `[0]` is the hero above the heading. Others are placed by `![](id)` lines; any not placed are shown after the last paragraph. `[]` = no hero: use the title hero art |
 | `read_aloud_text` | string ≤8000 | yes | Plain text for TTS when the body reads badly aloud. `null` = speak the body with markup stripped and image lines skipped |
 | `source_ids` | source id[] | no | Sources this lesson's text comes from (attribution line under the lesson) |
+| `pages` | page[0 or 2] | no | `[]` in a v1 title. In a v2 title: 2 pages, and `body`, `reading_minutes`, `image_ids`, `source_ids` are built from them by the importer (docs/LESSON_FORMAT.md 2.2 to 2.4, section 3) |
 
 **Markdown subset (exact).** The app renders it with its own small parser, no package. One construct per line:
 
@@ -173,6 +177,9 @@ Every claim carries `source_ids` (schema: ≥1). Publishing needs ≥2 per claim
 | `difficulty` | enum | no | `easy` \| `medium` \| `hard` (Gemini target mix 40/40/20) |
 | `status` | enum | no | `needs_check` \| `reviewed` |
 | `review_note` | string ≤300 | yes | Reviewer's note |
+| `quiz_set` | enum | yes | `mini` \| `final`; `null` in v1 titles (docs/LESSON_FORMAT.md 4) |
+| `page` | 1 \| 2 | yes | Page of `lesson_id` that proves the answer; `null` in v1 titles |
+| `quote` | string ≤200 | yes | Words from that page that prove the answer; `null` in v1 titles |
 
 Bank: about 50 per title (BRIEF). Answers ship to the device on purpose: grading is on the device and offline (DECISIONS).
 
@@ -672,10 +679,11 @@ Typical order: `merge`, `report`, `review`, `review --title-reviewed`, `publish 
 | G4 | Topics: ≥1 `role: text` source; every `role: text` source has a licence |
 | G5 | Every served (reviewed) quiz question has 4 distinct options and an explanation. Fewer than 6 reviewed is allowed: the Quiz tab just stays hidden (7.1) |
 | G6 | Feed facts ≤40 words and ≤280 characters |
-| G7 | People: every trait, change, odds-beaten item, core idea and use-today line cites ≥2 distinct `role: citation` sources, and not only `low`-confidence ones (interpretive claims, TOPICS.md notes) |
+| G7 | People: every trait, change, odds-beaten item, core idea and use-today line cites ≥2 distinct `role: citation` sources, and not only `low`-confidence ones (interpretive claims, TOPICS.md notes). Person card only: lessons and `context` blocks need only their stored source, Wikipedia accepted (D62) |
 | G8 | `romulus`, `sun-tzu`, `chanakya` have a `legend_note` |
 | G9 | No text field contains the upper-case marker `SAMPLE` (samples can never be published) |
 | G10 | No item still `needs_check` is served: production filters them (3.1), and the gate reports how many are left |
+| G11 | `lesson_format: 2` titles pass every FAIL check of `tools/validate_lessons.py` (docs/LESSON_FORMAT.md 6). WARNs are reported, never block |
 
 ---
 

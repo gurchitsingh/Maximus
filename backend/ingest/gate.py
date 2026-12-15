@@ -1,5 +1,7 @@
-"""Publish gate (CONTRACTS 9.3). `check(title)` returns a Report; `report.ok` is False when any rule G1 to G9
+"""Publish gate (CONTRACTS 9.3). `check(title)` returns a Report; `report.ok` is False when any rule G1 to G9 or G11
 fails. G10 (items still `needs_check`) never blocks: production filters those items, the report counts them.
+G11 runs the lesson format v2 checks (ingest/lesson_format.py) on `lesson_format: 2` titles; their WARNs are listed.
+A v2 title's lessons are built (lesson_format.expand_title) before the referential checks and G2.
 
 The importer runs G1 on every file and the whole gate when the file says `status: published`
 (`python -m ingest.cli check <id>` runs it on demand).
@@ -14,9 +16,11 @@ from jsonschema import Draft202012Validator, FormatChecker
 from referencing import Registry, Resource
 
 from app.config import BACKEND_DIR
+from ingest import lesson_format
 from ingest.split import words
 
 SCHEMAS = BACKEND_DIR.parent / "docs" / "schemas"
+DATA_DIR = BACKEND_DIR / "data"
 BASE = "https://maximus.example/schemas/"
 ALLOWED_LICENCES = {"PD", "CC0", "CC BY", "CC BY-SA", "OWN"}
 LEGEND_IDS = {"romulus", "sun-tzu", "chanakya"}
@@ -30,6 +34,7 @@ class Report:
     title_id: str
     errors: list[tuple[str, str]] = field(default_factory=list)   # (rule, message)
     needs_check: dict = field(default_factory=dict)                # G10 counts
+    warnings: list[str] = field(default_factory=list)             # G11 WARNs, never block
 
     @property
     def ok(self) -> bool:
@@ -45,6 +50,7 @@ class Report:
         out = [f"{r} {m}" for r, m in self.errors]
         q, f = self.needs_check.get("quiz", 0), self.needs_check.get("feed_facts", 0)
         out.append(f"G10 note: {q} quiz question(s) and {f} feed fact(s) still needs_check (not served)")
+        out += [f"G11 WARN {w}" for w in self.warnings]
         return out
 
 
@@ -114,7 +120,7 @@ def g1_errors(t: dict) -> list[str]:
     errs = schema_errors(t)
     if errs:
         return errs  # referential checks assume the shape is right
-    return referential_errors(t)
+    return referential_errors(lesson_format.expand_title(t))
 
 
 def _strings(x):
@@ -134,6 +140,7 @@ def check(t: dict) -> Report:
         rep.add("G1", e)
     if not rep.ok:
         return rep  # later rules read fields G1 guarantees
+    raw, t = t, lesson_format.expand_title(t)
 
     # G2 lessons
     if not t["lessons"]:
@@ -210,6 +217,14 @@ def check(t: dict) -> Report:
     # G9 sample marker
     if any("SAMPLE" in s for s in _strings(t)):
         rep.add("G9", "contains the SAMPLE marker")
+
+    # G11 lesson format v2
+    if lesson_format.is_v2(raw):
+        res = lesson_format.check(raw, lesson_format.load_characters(DATA_DIR),
+                                  lesson_format.load_source_text(DATA_DIR, raw["id"]))
+        for msg in res.fails:
+            rep.add("G11", msg)
+        rep.warnings = res.warns
 
     # G10 (report only)
     rep.needs_check = {"quiz": sum(q["status"] == "needs_check" for q in t["quiz"]),

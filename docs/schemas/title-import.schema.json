@@ -2,17 +2,36 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://maximus.example/schemas/title-import.schema.json",
   "title": "Title import file: backend/data/titles/<id>.json",
-  "$comment": "Same shape as TitleDetail. Computed fields (counts, minutes, content_version, updated_at) may be left out; the importer fills them. CONTRACTS.md section 9.",
+  "$comment": "Same shape as TitleDetail. Computed fields (counts, minutes, content_version, updated_at) may be left out; the importer fills them. lesson_format 2 titles hold v2 lessons (docs/LESSON_FORMAT.md 2). CONTRACTS.md section 9.",
   "type": "object",
   "allOf": [
     { "$ref": "title.schema.json#/$defs/summary_properties" },
-    { "$ref": "title.schema.json#/$defs/detail_properties" },
-    { "$ref": "title.schema.json#/$defs/kind_rules" }
+    { "$ref": "#/$defs/detail_properties" },
+    { "$ref": "title.schema.json#/$defs/kind_rules" },
+    {
+      "if": { "properties": { "lesson_format": { "const": 2 } }, "required": ["lesson_format"] },
+      "then": { "properties": { "lessons": { "items": { "$ref": "title.schema.json#/$defs/lesson_v2_import" } } } },
+      "else": { "properties": { "lessons": { "items": { "$ref": "title.schema.json#/$defs/lesson_v1_import" } } } }
+    }
   ],
   "required": [
     "id", "kind", "name", "poster_lines", "group", "era", "region", "themes",
     "bg", "tint", "lettering", "brief", "status",
     "lessons", "images", "quiz", "feed_facts", "person", "sources"
   ],
-  "unevaluatedProperties": false
+  "unevaluatedProperties": false,
+  "$defs": {
+    "detail_properties": {
+      "$comment": "title.schema.json detail_properties, with the import forms of lessons and quiz questions.",
+      "properties": {
+        "lessons": { "type": "array", "maxItems": 40 },
+        "images": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/image" } },
+        "quiz": { "type": "array", "maxItems": 80, "items": { "$ref": "title.schema.json#/$defs/quiz_question_fields" } },
+        "feed_facts": { "type": "array", "maxItems": 60, "items": { "$ref": "title.schema.json#/$defs/feed_fact" } },
+        "person": { "oneOf": [{ "$ref": "title.schema.json#/$defs/person" }, { "type": "null" }] },
+        "sources": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/source" } },
+        "lesson_format": { "$ref": "title.schema.json#/$defs/lesson_format" }
+      }
+    }
+  }
 }
