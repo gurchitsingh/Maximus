@@ -42,3 +42,5 @@ Resume from the first title below that is not `done`.
 | 17 | napoleon | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Russia losses hedged as uncertain; Waterloo credit shared. |
 | 18 | russian-revolution | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Old Style and New Style dates explained in L4 context block; Romanov order hedged. |
 | 19 | british-empire | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Opium War framed from both sides; Bengal famine figure avoided. |
+
+- 2026-12-15 session paused (usage limit): 19 of 27 done. Next: american-civil-war (facts pulled for 1860 to Gettysburg, no spec written yet), then ww1, ww2, cold-war, space-history, great-depression, dotcom-bubble, housing-crisis. Quiz still NOT drafted for sikh-history onward: Gemini daily quota (HTTP 429); rerun scratchpad finish.sh per title when quota resets, plus black-death feed facts.
