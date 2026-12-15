@@ -1,7 +1,7 @@
 # French Revolution: lesson rewrite for review
 
 Title id `french-revolution`, 12 lessons, status draft. Format: docs/LESSON_FORMAT_RULES.md.
-Total words: 2316.
+Total words: 2326.
 
 
 ## Sources
@@ -63,11 +63,11 @@ On 17 June 1789, the Third Estate broke away. Joined by some clergy and nobles, 
 
 ## 3. Deputies swear the Tennis Court Oath
 
-### Page 1 (situation_and_drive), 77 words, sources s13
+### Page 1 (situation_and_drive), 87 words, sources s13
 
 On the morning of 20 June 1789, the deputies of the new National Assembly arrived at their meeting hall. They found the doors locked and guarded by soldiers.
 
-The deputies were shocked. They feared that an attack was coming and that the king meant to shut them down. They needed somewhere to meet. They gathered instead in a large indoor tennis court nearby, in the grounds of Versailles. There, they decided to make a solemn promise together.
+The deputies were shocked. They feared that an attack was coming and that the king meant to shut them down. They needed somewhere to meet at once. Bailly and Mirabeau were among the Assembly's leaders. They gathered instead in a large indoor tennis court nearby, in the grounds of Versailles. There, they decided to make a solemn promise together.
 
 ### Page 2 (deeds_and_result), 116 words, sources s13, s01
 
