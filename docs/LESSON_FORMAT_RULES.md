@@ -78,7 +78,8 @@ Use a `context` block only when the text proves the motive. Interpretation by hi
 
 - A lesson may only state facts present in its stored source text.
 - Motives, revenge, "what he was thinking", and the world-before context are the risky parts. Wikipedia text is an accepted source for them (owner decision). Add an extra source only when a fact is important to the story and Wikipedia lacks it. Not every lesson needs one. Never invent or guess a motive.
-- The ingest schema currently asks for 2 non-Wikipedia sources per claim on people titles. That rule is relaxed for lessons and context blocks; record it in docs/DECISIONS.md.
+- People titles: the old rule of 2 non-Wikipedia sources per claim is relaxed for lessons, context blocks and the person card (D63, D64). Wikipedia is accepted; a second source only where it matters.
+- People titles: traits and wins against the odds are interpretation. Word them as such ("His letters suggest...", "Historians such as X argue..."), never as plain fact. Label legend as legend ("Legend says...", "A later story says...").
 - If sources disagree, write "Sources differ" and state both, or leave the point out.
 - Words like "probably" and "may have" stay as hedges. Do not turn them into facts.
 
@@ -144,7 +145,7 @@ Use a `context` block only when the text proves the motive. Interpretation by hi
 
 1. Should the `key` block be a tap-to-reveal card or always shown? Always shown is the default.
 2. Show `context` as a pull-out card in a different colour from `key`? Default: yes, two colours.
-3. People titles are not in v1. Their lessons follow the same rules when they ship.
+3. People titles follow the same rules (pilots: marcus-aurelius, cleopatra-vii, chhatrapati-shivaji-maharaj, D64).
 
 ## 11. Images (updated 14 Dec 2026)
 

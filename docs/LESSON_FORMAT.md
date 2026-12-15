@@ -225,7 +225,8 @@ Not checked by the tool (review checklist, rules 10): past tense, plain words, p
 
 - **G11 (new):** a v2 title passes every FAIL check of section 6. WARNs are printed by `report` and `check`, never block.
 - **G2:** for v2 lessons the 80 to 700 word check runs on the built `body` as before (2 pages always land inside it).
-- **G7 unchanged for the person card.** Lessons and `context` blocks need only their stored source, and Wikipedia is accepted for motives (rules 6, D63). An extra source is added only when an important fact is missing from Wikipedia.
+- **G7 relaxed for the person card too (D64).** Lessons and `context` blocks need only their stored source, and Wikipedia is accepted for motives (rules 6, D63). Each person claim (trait, change, odds beaten, core idea, use today) needs 1 source: the stored Wikipedia text, or a citation that is not only `low`. A second source is added only where it matters: a disputed fact, or a fact Wikipedia lacks. A leader or thinker with no person block fails G7.
+- **People titles (D64).** Page roles are `situation_and_drive` / `deeds_and_result`, and a topic may not use them (or a person title the topic pair): FAIL. A person claim that cites the stored text is grounded like a lesson sentence: WARN. When `legend_note` is set, or the id is `romulus`, `sun-tzu` or `chanakya`, at least one page or block must say "legend": WARN. A draft leader or thinker may be stored with `person: null` (only a draft, never served).
 - `ingest.cli wiki <id>` refuses to overwrite a v2 title without `--force` (it would replace the rewrite with raw Wikipedia text).
 
 ---
