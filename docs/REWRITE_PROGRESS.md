@@ -37,3 +37,4 @@ Resume from the first title below that is not `done`.
 | 12 | indian-independence | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Review risky claims (death tolls as ranges, two-nation framing, INA impact). |
 | 13 | green-revolution | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. 11 lessons. Review Bengal famine toll range and Gaud quote. |
 | 14 | industrial-revolution | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Bessemer lesson is post-1840 by design. |
+| 15 | american-revolution | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. 11 lessons. Who fired first at Lexington left open. |
