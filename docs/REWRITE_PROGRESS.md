@@ -50,3 +50,4 @@ Resume from the first title below that is not `done`.
 | 23 | cold-war | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Start and end dates hedged; USSR collapse causes left plural. |
 | 24 | space-history | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. No dated as-of figures used; Armstrong quote paraphrased. |
 | 25 | great-depression | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Causes left plural; crash hedged as trigger; New Deal effect hedged. 11 lessons. |
+| 26 | dotcom-bubble | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. 9 lessons. Gemini file facts from blogs/forex not used unless on Wikipedia. No single burst cause stated. |
