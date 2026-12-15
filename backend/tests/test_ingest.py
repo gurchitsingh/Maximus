@@ -12,7 +12,7 @@ from ingest import commons, gate, wikidata, wikipedia
 from ingest.build import SeedError, brief_from, build
 from ingest.client import FetchError, WikiClient, user_agent
 from ingest.split import MAX_WORDS, MIN_WORDS, body, chunk, plan_lessons, trim, words
-from tests.conftest import schema_errors
+from tests.conftest import SAMPLES, schema_errors
 from tests.wiki_fake import COMMONS, SEED, FakeWiki, fake_client, para
 
 
@@ -456,9 +456,24 @@ def test_unknown_section_and_page_errors(tmp_path):
         build_fake(tmp_path, seed={**SEED, "pages": [{"page": "Nope"}]})
 
 
-def test_people_titles_need_a_person_block_first(tmp_path):
-    with pytest.raises(SeedError, match="person block"):
-        build_fake(tmp_path, seed={**SEED, "kind": "leader", "group": "leaders-rome"})
+def test_people_titles_build_as_drafts_with_person_null(tmp_path):
+    """D64: the Wikipedia ingest starts a leader / thinker title; its person block comes later."""
+    draft, *_ = build_fake(tmp_path, seed={**SEED, "kind": "leader", "group": "leaders-rome"})
+    assert draft["kind"] == "leader" and draft["person"] is None and draft["status"] == "draft"
+    assert gate.g1_errors(draft) == []
+    rep = gate.check(draft)
+    assert any("no person block" in m for r, m in rep.errors if r == "G7")
+    reviewed = {**draft, "status": "reviewed"}
+    assert any("person" in e for e in gate.g1_errors(reviewed))  # only a draft may wait for its person block
+
+
+def test_people_rebuild_keeps_the_person_block(tmp_path):
+    seed = {**SEED, "kind": "thinker", "group": "thinkers"}
+    draft, *_ = build_fake(tmp_path, seed=seed)
+    person = json.loads((SAMPLES / "chanakya.json").read_text("utf-8"))["person"]
+    draft["person"] = person
+    new, *_ = build_fake(tmp_path / "again", seed=seed, existing=draft)
+    assert new["person"] == person
 
 
 # ---------- CLI ----------

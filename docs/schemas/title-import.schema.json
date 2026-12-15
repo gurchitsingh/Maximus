@@ -2,12 +2,12 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://maximus.example/schemas/title-import.schema.json",
   "title": "Title import file: backend/data/titles/<id>.json",
-  "$comment": "Same shape as TitleDetail. Computed fields (counts, minutes, content_version, updated_at) may be left out; the importer fills them. lesson_format 2 titles hold v2 lessons (docs/LESSON_FORMAT.md 2). CONTRACTS.md section 9.",
+  "$comment": "Same shape as TitleDetail. Computed fields (counts, minutes, content_version, updated_at) may be left out; the importer fills them. lesson_format 2 titles hold v2 lessons (docs/LESSON_FORMAT.md 2). A draft leader or thinker may still have person null (its person block is added later, CONTRACTS 9.2 step 4); reviewed and published ones need it. CONTRACTS.md section 9.",
   "type": "object",
   "allOf": [
     { "$ref": "title.schema.json#/$defs/summary_properties" },
     { "$ref": "#/$defs/detail_properties" },
-    { "$ref": "title.schema.json#/$defs/kind_rules" },
+    { "$ref": "#/$defs/import_kind_rules" },
     {
       "if": { "properties": { "lesson_format": { "const": 2 } }, "required": ["lesson_format"] },
       "then": { "properties": { "lessons": { "items": { "$ref": "title.schema.json#/$defs/lesson_v2_import" } } } },
@@ -32,6 +32,30 @@
         "sources": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/source" } },
         "lesson_format": { "$ref": "title.schema.json#/$defs/lesson_format" }
       }
+    },
+    "import_kind_rules": {
+      "$comment": "title.schema.json kind_rules, except that a draft leader or thinker may have person null.",
+      "allOf": [
+        {
+          "if": { "properties": { "kind": { "const": "topic" } }, "required": ["kind"] },
+          "then": { "properties": { "person": { "type": "null" } } }
+        },
+        {
+          "if": {
+            "properties": { "kind": { "enum": ["leader", "thinker"] }, "status": { "not": { "const": "draft" } } },
+            "required": ["kind", "status"]
+          },
+          "then": { "properties": { "person": { "type": "object" } } }
+        },
+        {
+          "if": { "properties": { "kind": { "const": "leader" } }, "required": ["kind"] },
+          "then": { "properties": { "person": { "properties": { "odds_beaten": { "minItems": 1 } } } } }
+        },
+        {
+          "if": { "properties": { "kind": { "const": "thinker" } }, "required": ["kind"] },
+          "then": { "properties": { "person": { "properties": { "core_ideas": { "minItems": 1 } } } } }
+        }
+      ]
     }
   }
 }

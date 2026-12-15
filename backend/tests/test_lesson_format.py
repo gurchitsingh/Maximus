@@ -337,3 +337,80 @@ def test_committed_pilot_passes_every_check():
     res = lf.check(t, lf.load_characters(data), lf.load_source_text(data, "roman-history"))
     assert res.fails == [] and res.warns == []
     assert gate.check(t).ok
+
+
+# ---------- people titles (D64, rules 3 "People") ----------
+
+def person_block(src=SRC) -> dict:
+    named = lambda n: {"name": f"Trait {n}", "text": f"Sentence number {n} shows a steady temper.", "source_ids": [src]}
+    return {"role": "Test ruler", "born": {"year": 121, "display": "121 CE"}, "died": None, "region": "Rome",
+            "headline": "A test ruler", "traits": [named(1), named(2), named(3)],
+            "changes": [{"text": "He changed one plain fact.", "source_ids": [src]}],
+            "odds_beaten": [{"event": "A hard war", "year_display": "170 CE", "why_impossible": "The enemy was many.",
+                             "outcome": "He held the river.", "outcome_kind": "survived", "source_ids": [src]}],
+            "core_ideas": [], "use_today": [{"text": "Keep calm.", "source_ids": [src]}], "legend_note": None}
+
+
+def people_title(kind: str = "leader") -> dict:
+    t = make_title()
+    t.update(kind=kind, group="leaders-rome" if kind == "leader" else "thinkers", person=person_block())
+    if kind == "thinker":
+        t["person"]["core_ideas"] = [{"name": "Idea", "text": "One plain fact.", "source_ids": [SRC]}]
+    for l in t["lessons"]:
+        l["pages"][0]["role"], l["pages"][1]["role"] = "situation_and_drive", "deeds_and_result"
+    return t
+
+
+@pytest.mark.parametrize("kind", ["leader", "thinker"])
+def test_people_title_is_valid_and_passes(kind):
+    t = people_title(kind)
+    assert schema_errors(t, "title-import.schema.json") == []
+    assert gate.g1_errors(t) == []
+    assert fails(t) == []
+
+
+def test_people_title_must_use_people_roles():
+    t = people_title()
+    for l in t["lessons"]:
+        l["pages"][0]["role"], l["pages"][1]["role"] = "before_and_cause", "event_and_result"
+    assert any("situation_and_drive" in f for f in fails(t))
+
+
+def test_topic_must_use_topic_roles():
+    t = make_title()
+    t["lessons"][0]["pages"][0]["role"], t["lessons"][0]["pages"][1]["role"] = "situation_and_drive", "deeds_and_result"
+    assert any("before_and_cause" in f for f in fails(t))
+
+
+def test_people_title_without_person_block_fails_but_imports_as_draft():
+    t = people_title()
+    t["person"] = None
+    assert gate.g1_errors(t) == []
+    assert any("no person block" in f for f in fails(t))
+    rep = gate.check(t)
+    assert {"G7", "G11"} <= rep.rules()
+
+
+def test_person_claims_are_grounded_against_stored_text():
+    t = people_title()
+    t["person"]["changes"][0]["text"] = "He beat Vologases in 166 CE."
+    res = lf.check(t, CHARACTERS, {SRC: "Sentence number 1 tells the reader one plain fact."})
+    assert any(w.startswith("person changes 1") and "vologases" in w and "166" in w for w in res.warns), res.warns
+
+
+def test_person_claims_citing_other_pages_are_not_grounded():
+    t = people_title()
+    t["sources"].append({"id": f"{TID}.s02", "title": "A book", "url": "https://example.org/book",
+                         "publisher": None, "role": "citation", "license": None, "confidence": "high"})
+    t["person"]["changes"][0] = {"text": "He beat Vologases in 166 CE.", "source_ids": [f"{TID}.s02"]}
+    res = lf.check(t, CHARACTERS, {SRC: "Sentence number 1 tells the reader one plain fact."})
+    assert not any(w.startswith("person changes") for w in res.warns)
+
+
+def test_legend_note_needs_a_lesson_that_says_legend():
+    t = people_title()
+    t["person"]["legend_note"] = "Parts of this life are legend."
+    assert any("legend" in w for w in lf.check(t, CHARACTERS, None).warns)
+    t["lessons"][0]["pages"][0]["body"] = t["lessons"][0]["pages"][0]["body"].replace(
+        "Sentence number 1 tells", "Legend says sentence number 1 tells")
+    assert not any("labels the legend" in w for w in lf.check(t, CHARACTERS, None).warns)

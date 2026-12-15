@@ -8,6 +8,7 @@ words); without `sections` every article section becomes its own lesson. `headin
 
 Re-running on an existing draft keeps what other tools own: quiz, feed_facts, person and `role: citation`
 sources (S13), and reuses source and image ids by URL so references stay stable.
+A leader / thinker seed builds the same way; its draft has `person: null` until the person block is written.
 """
 import hashlib
 from pathlib import Path
@@ -93,9 +94,7 @@ def _picks(seed: dict, pages: dict) -> list[dict]:
 def build(seed: dict, client, *, existing: dict | None = None, media_dir: Path, media_base_url: str,
           download: bool = True) -> tuple[dict, dict]:
     tid = seed["id"]
-    if seed["kind"] != "topic" and not (existing and existing.get("person")):
-        raise SeedError(f"{tid}: {seed['kind']} titles need their person block first (S13 / Perplexity draft); "
-                        "the Wikipedia ingest only adds lessons, images and text sources")
+    # A new leader / thinker draft gets person null (allowed in a draft only); `people` or the v2 rewrite adds it.
     old = existing or {}
     report = {"title_id": tid, "pages": [], "rejected": [], "warnings": [], "wikidata": None, "lessons": []}
 

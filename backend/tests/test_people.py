@@ -184,9 +184,10 @@ def test_single_source_and_low_only_claims_warn_and_publish_gate_blocks(dirs):
                                     use_today=[claim(2, src(ARTH, "low"), src(THIRD, "low"))]))
     res = run(dirs)
     text = "\n".join(res.warnings)
-    assert res.ok and "changes #1" in text and "1 distinct" in text and "use_today #1" in text and "low-confidence" in text
+    assert res.ok and "changes #1" not in text  # one source is enough (D64)
+    assert "use_today #1" in text and "low-confidence" in text
     rep = gate.check({**stored(dirs), "brief": "Fine brief."})
-    assert "G7" in rep.rules()
+    assert [m for r, m in rep.errors if r == "G7"] == ["use_today 1: only low-confidence sources"]
 
 
 def test_legend_without_note_warns(dirs):
@@ -346,3 +347,44 @@ def test_cli_people_research_flag(dirs, capsys, tmp_path):
     f.write_text("| a | https://example.org/x | high |\n", "utf-8")
     assert cli.main(["people", "chanakya", "--titles", str(dirs[0]), "--drafts", str(dirs[1]), "--research", str(f)]) == 1
     assert "not in the research file" in capsys.readouterr().out
+
+
+# ---- people titles started by `wiki` (D64) --------------------------------------------------------------------------
+
+TEXT_URL = "https://en.wikipedia.org/wiki/Chanakya_lessons"
+
+
+def with_text_source(dirs, person=None):
+    """The title as `wiki` leaves it: a Wikipedia `role: text` source and, for a new title, person null."""
+    t = stored(dirs)
+    t["sources"].append({"id": "chanakya.s04", "title": "Chanakya (Wikipedia)", "url": TEXT_URL,
+                         "publisher": "Wikipedia", "role": "text", "license": "CC BY-SA 4.0", "confidence": None})
+    t["person"] = person
+    (dirs[0] / "chanakya.json").write_text(json.dumps(t, ensure_ascii=False, indent=2), "utf-8")
+
+
+def test_draft_with_person_null_gets_its_block(dirs):
+    with_text_source(dirs)
+    put(dirs)
+    res = run(dirs)
+    assert res.ok and res.written, res.errors
+    assert stored(dirs)["person"]["headline"] == "Fake headline"
+
+
+def test_wikipedia_text_source_is_reused_not_duplicated(dirs):
+    with_text_source(dirs)
+    mutate(dirs, lambda p: p.update(changes=[claim(1, src(TEXT_URL, "medium"))]))
+    res = run(dirs)
+    assert res.ok, res.errors
+    t = stored(dirs)
+    assert t["person"]["changes"][0]["source_ids"] == ["chanakya.s04"]
+    assert [s["url"] for s in t["sources"]].count(TEXT_URL) == 1
+    assert not any("changes #1" in w for w in res.warnings)
+    assert not any("chanakya.s04" in w and "confidence" in w for w in res.warnings)
+
+
+def test_low_citation_with_wikipedia_text_does_not_warn(dirs):
+    with_text_source(dirs)
+    mutate(dirs, lambda p: p.update(use_today=[claim(2, src(TEXT_URL, "low"), src(THIRD, "low"))]))
+    res = run(dirs)
+    assert res.ok and not any("use_today" in w for w in res.warnings), res.warnings

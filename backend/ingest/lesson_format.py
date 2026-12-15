@@ -26,6 +26,11 @@ BRIEF_WORDS = (8, 25)
 MINI_BANK = (4, 8)
 FINAL_BANK = (10, 12)
 ROLE_PAIRS = {"before_and_cause": "event_and_result", "situation_and_drive": "deeds_and_result"}
+FIRST_ROLE = {"topic": "before_and_cause", "leader": "situation_and_drive", "thinker": "situation_and_drive"}
+LEGEND_IDS = {"romulus", "sun-tzu", "chanakya"}
+LEGEND_WORD = re.compile(r"\blegends?\b|\blegendary\b", re.I)
+PERSON_TEXT = {"traits": ("name", "text"), "changes": ("text",), "odds_beaten": ("event", "why_impossible", "outcome"),
+               "core_ideas": ("name", "text"), "use_today": ("text",)}
 BLOCK_LABEL = {"key": "Key point", "context": "Behind the story"}
 ACCORDING = "according to the lesson"
 BANNED = [(re.compile(r"[()\[\]{}]"), "parentheses"), (re.compile(";"), "a semicolon"),
@@ -365,6 +370,29 @@ def _quiz_checks(t: dict, res: Result):
             res.warn(f"{lid} p{n}", "key block has no question quoting it")
 
 
+def _person_checks(t: dict, source_text: dict | None, res: Result):
+    """People titles (rules 3, TOPICS C): a person block, its claims grounded like lesson text when they cite the
+    stored text, and a legendary or debated life says "legend" somewhere in its lessons."""
+    p = t.get("person")
+    if t["kind"] == "topic":
+        return
+    if not p:
+        res.fail(t["id"], f"{t['kind']} title has no person block")
+        return
+    text_ids = {s["id"] for s in t["sources"] if s["role"] == "text"}
+    for group, fields in PERSON_TEXT.items():
+        for n, c in enumerate(p[group], 1):
+            sids = [s for s in c["source_ids"] if s in text_ids]
+            if sids:  # citations of other pages have no stored text to check against
+                text = ". ".join(c[f] for f in fields if c.get(f))
+                _grounding(f"person {group} {n}", text, sids, source_text, res)
+    if t["id"] in LEGEND_IDS or p.get("legend_note"):
+        said = any(LEGEND_WORD.search(pg["body"] + " " + " ".join(b["text"] for b in pg["blocks"]))
+                   for l in t["lessons"] for pg in l["pages"])
+        if not said:
+            res.warn(t["id"], "legend_note is set but no lesson page labels the legend as legend")
+
+
 def check(t: dict, characters: dict | None = None, source_text: dict | None = None) -> Result:
     """Rules section 9 on a v2 title in import form (the shape guaranteed by title-import.schema.json)."""
     res = Result(t.get("id", "?"))
@@ -391,9 +419,13 @@ def check(t: dict, characters: dict | None = None, source_text: dict | None = No
             continue
         if ROLE_PAIRS.get(pages[0]["role"]) != pages[1]["role"]:
             res.fail(lid, f"page roles {pages[0]['role']} / {pages[1]['role']} are not a pair")
+        elif pages[0]["role"] != FIRST_ROLE[t["kind"]]:
+            first = FIRST_ROLE[t["kind"]]
+            res.fail(lid, f"a {t['kind']} title uses page roles {first} / {ROLE_PAIRS[first]}, not {pages[0]['role']}")
         if sum(b["type"] == "context" for p in pages for b in p["blocks"]) > 1:
             res.fail(lid, "more than 1 context block")
         for p in pages:
             _page_checks(lid, p, t, src_ids, image_ids, characters, source_text, chipped, res)
+    _person_checks(t, source_text, res)
     _quiz_checks(t, res)
     return res

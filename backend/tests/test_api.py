@@ -223,3 +223,14 @@ def test_production_serves_published_only(client, seeded, monkeypatch):
     assert detail["quiz"] == [] and detail["feed_facts"] == []
     assert detail["quiz_count"] == 0 and cat["titles"][0]["quiz_count"] == 0
     assert schema_errors(detail, "title.schema.json") == []
+
+
+def test_person_title_without_person_block_is_never_served(client, seeded):
+    """D64: a draft leader may be stored before its person block; the wire always needs one (CONTRACTS 2.1)."""
+    with seeded() as db:
+        db.get(Title, "shivaji-maharaj").person = None
+        db.commit()
+    check_error(client.get("/v1/titles/shivaji-maharaj"), 404, "title_not_found")
+    cat = client.get("/v1/catalogue").json()
+    assert "shivaji-maharaj" not in [t["id"] for t in cat["titles"]]
+    assert schema_errors(cat, "catalogue.schema.json") == []
