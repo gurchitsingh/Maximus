@@ -35,13 +35,13 @@
       "id": "maratha-empire.l01",
       "title_id": "maratha-empire",
       "index": 1,
-      "heading": "Shivaji seizes his first forts",
+      "heading": "Shivaji Maharaj seizes his first forts",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "situation_and_drive",
-          "body": "Shivaji was born on 19 February 1630 at Shivneri fort, near Junnar. His father, Shahaji Bhonsle, was a Maratha general who served the Deccan Sultanates. His mother was Jijabai, the daughter of a Mughal-aligned noble.\n\nIn Shivaji's youth, the Deccan was split between rival powers. The Bijapur Sultanate held much of the land around Pune. The Mughal Empire pressed down from the north. Shivaji grew up on his father's lands around Pune. Shahaji himself was posted far south in Bangalore by the Bijapur ruler. He appointed an administrator, Dadoji Kondadeo, to run Pune.",
+          "body": "Shivaji Maharaj was born at Shivneri fort, near Junnar. Scholars disagree on his exact date of birth. The usual date is 19 February 1630. His father, Shahaji Bhonsle, was a Maratha general who served the Deccan Sultanates. His mother was Jijabai, the daughter of a Mughal-aligned noble.\n\nIn his youth, the Deccan was split between rival powers. The Bijapur Sultanate held much of the land around Pune. The Mughal Empire pressed down from the north. He grew up on his father's lands around Pune. Shahaji himself was posted far south in Bangalore. An administrator, Dadoji Kondadeo, ran Pune.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -52,11 +52,11 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "In 1647, the 16-year-old Shivaji captured the fort of Torna. He used treasure found there to build up his strength. Over the next years he took more forts and outposts from the Bijapur Sultanate.\n\nHis gains alarmed Bijapur. In 1657, the court sent Afzal Khan, a veteran general, to arrest him. Shivaji took refuge in the hill fort of Pratapgad. Afzal Khan had powerful cavalry but no siege equipment. Shivaji could not break the siege either. The two sides reached a stalemate. After two months, Afzal Khan proposed a private meeting outside the fort.",
+          "body": "In 1647, the 16-year-old Shivaji Maharaj captured the fort of Torna. He used treasure found there to build up his strength. Over the next years he took more forts and outposts from the Bijapur Sultanate.\n\nHis gains alarmed Bijapur. In 1657, the court sent Afzal Khan, a veteran general, to arrest him. Shivaji Maharaj took refuge in the hill fort of Pratapgad. Afzal Khan had powerful cavalry but no siege equipment. Shivaji could not break the siege either. The two sides reached a stalemate. After two months, Afzal Khan proposed a private meeting outside the fort.",
           "blocks": [
             {
               "type": "key",
-              "text": "In 1647, at the age of 16, Shivaji captured the fort of Torna, his first major gain.",
+              "text": "In 1647, at the age of 16, Shivaji Maharaj captured the fort of Torna, his first major gain.",
               "source_ids": [
                 "maratha-empire.s02"
               ]
@@ -79,13 +79,13 @@
       "id": "maratha-empire.l02",
       "title_id": "maratha-empire",
       "index": 2,
-      "heading": "Shivaji defeats Afzal Khan",
+      "heading": "Shivaji Maharaj defeats Afzal Khan",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Afzal Khan's offer led to a meeting between the two leaders outside Pratapgad. Shivaji suspected that Afzal Khan would arrest or attack him. He wore armour under his clothes. He hid a metal tiger claw, the bagh nakh, on his left arm and carried a dagger. At the meeting, Afzal Khan's dagger failed to pierce Shivaji's armour. Shivaji killed him.\n\nShivaji then fired a cannon to signal his hidden troops. They attacked the Bijapur army. On 10 November 1659, the Battle of Pratapgarh was fought near the fort. It was the first major victory of Shivaji's forces against a major regional power. His small army had defeated the army of a great sultanate.",
+          "body": "Afzal Khan's offer led to a meeting between the two leaders outside Pratapgad. What happened there is not known with certainty. Most of the story comes from Maratha accounts. In these, Shivaji Maharaj suspected a trap. He wore armour under his clothes and hid a metal tiger claw, the bagh nakh. Afzal Khan's dagger failed to pierce the armour, and Shivaji Maharaj killed him.\n\nHis hidden troops then attacked the Bijapur army. On 10 November 1659, the Battle of Pratapgarh was fought near the fort. It was the first major victory of his forces against a major regional power.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -97,11 +97,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The victory brought huge spoils. Shivaji captured 65 elephants, 4,000 horses and 1,200 camels. He also took about one million rupees in cash and jewels.\n\nThe win made Shivaji famous across the Deccan. His power grew. But it also drew the attention of a far greater enemy. In January 1660, the Mughal emperor Aurangzeb sent his uncle Shaista Khan against Shivaji. A huge Mughal army marched south with powerful artillery. Shaista Khan seized Pune and set up camp there.",
+          "body": "The victory brought huge spoils. Shivaji Maharaj's forces captured 65 elephants, 4,000 horses and 1,200 camels. He also took about one million rupees in cash and jewels.\n\nThe win made Shivaji Maharaj famous across the Deccan. His power grew. But it also drew the attention of a far greater enemy. In January 1660, the Mughal emperor Aurangzeb sent his uncle Shaista Khan against him. A huge Mughal army marched south with powerful artillery. Shaista Khan seized Pune and set up camp there.",
           "blocks": [
             {
               "type": "key",
-              "text": "After Pratapgarh in 1659, Shivaji captured 65 elephants, 4,000 horses and 1,200 camels.",
+              "text": "After Pratapgarh in 1659, Shivaji Maharaj captured 65 elephants, 4,000 horses and 1,200 camels.",
               "source_ids": [
                 "maratha-empire.s03"
               ]
@@ -125,13 +125,13 @@
       "id": "maratha-empire.l03",
       "title_id": "maratha-empire",
       "index": 3,
-      "heading": "Shivaji raids Pune and Surat",
+      "heading": "Shivaji Maharaj raids Pune and Surat",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Shaista Khan's army occupied Pune, Shivaji's home ground. It was far larger and better supplied than Shivaji's forces. With about 80,000 men, Shaista Khan seized Pune and made it his base.\n\nOn the night of 5 April 1663, Shivaji led a daring raid on Shaista Khan's camp at Pune. The Mughal general was wounded and fled. Then, in 1664, Shivaji struck again. He sacked the port city of Surat, a wealthy Mughal trading centre. He wanted revenge for Shaista Khan's attacks and money for his empty treasury. He took plunder worth over ten million rupees.",
+          "body": "Shaista Khan's army of about 80,000 men occupied Pune, the home ground of Shivaji Maharaj. It was far larger and better supplied than his forces.\n\nOn the night of 5 April 1663, Shivaji Maharaj led a daring raid on Shaista Khan's camp at Pune. The Mughal general was wounded and fled. Then, in 1664, the Marathas struck again. They sacked the port city of Surat, a wealthy Mughal trading centre. Shivaji Maharaj acted in retaliation for Shaista Khan's attacks and to refill his empty treasury. He took plunder worth over ten million rupees.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -142,11 +142,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The attacks on Shaista Khan and Surat enraged Aurangzeb. He sent the Rajput general Jai Singh I against Shivaji. Throughout 1665, Jai Singh's forces razed the countryside and besieged Shivaji's forts. Several of Shivaji's commanders went over to the Mughals.\n\nBy mid-1665, the fortress of Purandar was near capture. Shivaji had to make terms. On 11 June 1665, he signed the Treaty of Purandar. He gave up 23 forts and kept 12. He agreed to pay 400,000 gold hun. He became a vassal of the Mughal Empire.",
+          "body": "The attacks on Shaista Khan and Surat enraged Aurangzeb. He sent the Rajput general Jai Singh I against the Marathas. Throughout 1665, Jai Singh's forces razed the countryside and besieged Maratha forts. Several Maratha commanders went over to the Mughals.\n\nBy mid-1665, the fortress of Purandar was near capture. Shivaji Maharaj had to make terms. On 11 June 1665, he signed the Treaty of Purandar. He gave up 23 forts and kept 12. He agreed to pay 400,000 gold hun. He became a vassal of the Mughal Empire.",
           "blocks": [
             {
               "type": "key",
-              "text": "By the Treaty of Purandar in 1665, Shivaji gave up 23 forts, kept 12, and became a Mughal vassal.",
+              "text": "By the Treaty of Purandar in 1665, Shivaji Maharaj gave up 23 forts, kept 12, and became a Mughal vassal.",
               "source_ids": [
                 "maratha-empire.s02"
               ]
@@ -169,13 +169,13 @@
       "id": "maratha-empire.l04",
       "title_id": "maratha-empire",
       "index": 4,
-      "heading": "Shivaji escapes from Agra",
+      "heading": "Shivaji Maharaj escapes from Agra",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Under the treaty, Shivaji's son Sambhaji was held as a political hostage. Shivaji hoped to avoid going to the Mughal court himself. He wrote letters to Aurangzeb asking for forgiveness and safety.\n\nIn 1666, Aurangzeb summoned Shivaji to Agra. In March 1666, Shivaji arrived at the Mughal court with Sambhaji. On 12 May 1666, Shivaji was made to stand at court among low-ranking nobles. Some were men he had already beaten in battle. He was soon placed under house arrest in Agra, far from his homeland in the Deccan. Aurangzeb's court debated whether to kill him or keep him in service.",
+          "body": "Under the treaty, Shivaji Maharaj's son Sambhaji was held as a political hostage. He hoped to avoid going to the Mughal court himself. He wrote letters to Aurangzeb asking for forgiveness and safety.\n\nIn 1666, Aurangzeb summoned Shivaji to Agra. In March 1666, Shivaji Maharaj arrived at the Mughal court with Sambhaji. On 12 May 1666, he was made to stand at court among low-ranking nobles. Some were men he had already beaten in battle. He was soon placed under house arrest in Agra, far from his homeland in the Deccan. Aurangzeb's court debated whether to kill him or keep him in service.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -186,11 +186,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Shivaji pretended to be ill. He began sending out large baskets of sweets, as gifts for Brahmins and the poor. On 17 August 1666, according to the popular story, he and Sambhaji hid in two baskets and escaped. The historian Stewart Gordon notes there is no contemporary evidence for this story.\n\nBy whatever means, Shivaji got away and returned home. In the years that followed, he took back several important forts near Pune, including Purandar. His power was greater than ever.",
+          "body": "Shivaji Maharaj pretended to be ill. He began sending out large baskets of sweets, as gifts for Brahmins and the poor. On 17 August 1666, he and Sambhaji escaped. A popular legend says they hid inside two of the baskets. The historian Stewart Gordon notes there is no contemporary evidence for this story. He likely bribed the guards.\n\nHe returned home to the Deccan. In the years that followed, he took back several important forts near Pune, including Purandar. His power was greater than ever.",
           "blocks": [
             {
               "type": "key",
-              "text": "Shivaji escaped from house arrest in Agra on 17 August 1666 and returned to the Deccan.",
+              "text": "Shivaji Maharaj escaped from house arrest in Agra on 17 August 1666 and returned to the Deccan.",
               "source_ids": [
                 "maratha-empire.s02"
               ]
@@ -214,17 +214,17 @@
       "id": "maratha-empire.l05",
       "title_id": "maratha-empire",
       "index": 5,
-      "heading": "Shivaji is crowned at Raigad",
+      "heading": "Shivaji Maharaj is crowned at Raigad",
       "read_aloud_text": null,
       "pages": [
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By the 1670s, Shivaji ruled wide lands and held great wealth. But he had no formal royal title. In law, he was still a Mughal zamindar or the son of a Bijapur vassal. According to the Shivaji article, a royal title would give his rule a legal footing. It would also give Hindu Marathas a Hindu sovereign in a region ruled by Muslims.\n\nThere was a problem. Some Brahmins at his court refused to crown him. They said kingship was for those of the Kshatriya caste. Shivaji's family came from farming village headmen, so they called him a Maratha, not a Kshatriya.",
+          "body": "By the 1670s, Shivaji Maharaj ruled wide lands and held great wealth. But he had no formal royal title. In law, he was still a Mughal zamindar or the son of a Bijapur vassal.\n\nThere was a problem. Some local Brahmins refused to crown him. They said kingship was for those of the Kshatriya caste. His family came from farming village headmen, so they called him a Maratha, not a Kshatriya.",
           "blocks": [
             {
               "type": "context",
-              "text": "Shivaji ruled large lands but was technically still a Mughal zamindar, with no legal title. A coronation would give his rule a legal footing.",
+              "text": "Without a royal title, Shivaji Maharaj had no legal basis to rule the lands he held. A coronation would give his rule a legal footing.",
               "source_ids": [
                 "maratha-empire.s02"
               ]
@@ -239,11 +239,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The objection was overcome. On 6 June 1674, Shivaji was crowned king, or Chhatrapati, at Raigad Fort. Raigad had been newly built as the capital of the young Maratha kingdom.\n\nAs king, Shivaji governed with a council of eight ministers, the Ashta Pradhan. He built a chain of forts and a navy. His first sea fort was at Sindhudurg. His navy fought the Siddis of Janjira but could not drive them out. Shivaji fell ill with fever and died at Raigad around 3 to 5 April 1680. He was about 50 years old.",
+          "body": "The scholar Gaga Bhatt produced a genealogy linking the family to the Sisodias. The objection was set aside. On 6 June 1674, Shivaji Maharaj was crowned king, or Chhatrapati, at Raigad Fort. Raigad had been newly built as the capital of the young Maratha kingdom.\n\nAs king, he governed with a council of eight ministers, the Ashta Pradhan. He built a chain of forts and a navy. His first sea fort was at Sindhudurg. His navy fought the Siddis of Janjira but could not drive them out. Shivaji Maharaj fell ill with fever and died at Raigad around 3 to 5 April 1680. He was about 50 years old.",
           "blocks": [
             {
               "type": "key",
-              "text": "On 6 June 1674, Shivaji was crowned Chhatrapati at Raigad Fort.",
+              "text": "On 6 June 1674, Shivaji Maharaj was crowned Chhatrapati at Raigad Fort.",
               "source_ids": [
                 "maratha-empire.s02"
               ]
@@ -272,7 +272,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Shivaji had two sons, Sambhaji and Rajaram. Sambhaji ruled as the second Chhatrapati from 1681. Aurangzeb's rebel son, Akbar, had allied with the Marathas. To break that alliance, Aurangzeb headed south in 1681. He moved his court to Aurangabad and took command of the Deccan campaign himself.\n\nThe war went on for years. In February 1689, Sambhaji and 25 of his advisers were captured by the Mughal forces of Muqarrab Khan. It happened in a skirmish at Sangameshwar. On 11 March 1689, Sambhaji was executed. The Mughals seemed close to victory.",
+          "body": "Shivaji Maharaj had two sons, Sambhaji and Rajaram. Sambhaji ruled as the second Chhatrapati from 1681. Aurangzeb's rebel son, Akbar, had allied with the Marathas. To break that alliance, Aurangzeb headed south in 1681. He moved his court to Aurangabad and took command of the Deccan campaign himself.\n\nThe war went on for years. In February 1689, Sambhaji and 25 of his advisers were captured by the Mughal forces of Muqarrab Khan. It happened in a skirmish at Sangameshwar. On 11 March 1689, Sambhaji was executed. The Mughals seemed close to victory.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -329,7 +329,7 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "The new Mughal emperor granted Shahu valuable rights. The Marathas could collect taxes called chauth and sardeshmukhi from six Mughal provinces of the Deccan. They also got full possession of the lands Shivaji had held in 1680.\n\nBalaji Vishwanath died in 1720. Shahu gave the post of Peshwa to his son, Bajirao. From then on, the office became hereditary. Real power shifted from the royal house to the Peshwas. The Bhat family ruled as Peshwas from Pune. The Marathas still recognised the Mughal emperor as their overlord, but only in name.",
+          "body": "The new Mughal emperor granted Shahu valuable rights. The Marathas could collect taxes called chauth and sardeshmukhi from six Mughal provinces of the Deccan. They also got full possession of the lands Shivaji Maharaj had held in 1680.\n\nBalaji Vishwanath died in 1720. Shahu gave the post of Peshwa to his son, Bajirao. From then on, the office became hereditary. Real power shifted from the royal house to the Peshwas. The Bhat family ruled as Peshwas from Pune. The Marathas still recognised the Mughal emperor as their overlord, but only in name.",
           "blocks": [
             {
               "type": "key",
@@ -363,7 +363,7 @@
         {
           "n": 1,
           "role": "situation_and_drive",
-          "body": "Bajirao I was born on 18 August 1700. He became Peshwa in 1720, after his father's death. Shahu appointed him despite opposition from other chieftains. Bajirao was only about 20 years old.\n\nThe Nizam of Hyderabad was the strongest of them in the Deccan. On 25 February 1728, Bajirao's army faced the Nizam at Palkhed, near Aurangabad. Bajirao won. The victory secured Maratha power in the Deccan. It freed several kingdoms and vassals from Mughal control. Bajirao now looked north.",
+          "body": "Bajirao I was born on 18 August 1700. He became Peshwa in 1720, after his father's death. Shahu appointed him despite opposition from other chieftains. Bajirao was only about 20 years old.\n\nHis strongest rival in the Deccan was the Nizam of Hyderabad. On 25 February 1728, Bajirao's army faced the Nizam at Palkhed, near Aurangabad. The Marathas surrounded and trapped the Nizam. He was forced to make peace. He recognised the Maratha right to collect taxes in the Deccan. Bajirao now looked north.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -374,13 +374,13 @@
         {
           "n": 2,
           "role": "deeds_and_result",
-          "body": "In 1737, Bajirao struck at Delhi itself. He fought a battle at Rikabganj, on the outskirts of the Mughal capital. Later that year, he defeated the combined forces of the Mughals, the Nizam and the Nawab of Awadh at Bhopal. This secured the rich land of Malwa for the Marathas.\n\nAfter Bhopal, Maratha borders stretched from Maharashtra to Gwalior in the north and Orissa in the east. That was about a third of the subcontinent. Bajirao died on 28 April 1740.",
+          "body": "In 1737, Bajirao struck at Delhi itself. He fought a battle at Rikabganj, on the outskirts of the Mughal capital. Later that year, he defeated the combined forces of the Mughals, the Nizam and the Nawab of Awadh at Bhopal.\n\nThe Maratha Empire had now reached its greatest extent yet. It was among the largest powers of the subcontinent. He died on 28 April 1740.",
           "blocks": [
             {
               "type": "key",
-              "text": "After Bhopal in 1737, the Maratha realm covered about a third of the subcontinent.",
+              "text": "After the Battle of Bhopal in 1737, the rich land of Malwa was ceded to the Marathas.",
               "source_ids": [
-                "maratha-empire.s01"
+                "maratha-empire.s07"
               ]
             }
           ],
@@ -408,7 +408,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Marathas kept pushing north. By 1758, with local allies, they drove Afghan garrisons from Lahore. Punjab came under Maratha rule. This put them in direct conflict with Ahmad Shah Durrani, ruler of the Afghan Durrani Empire.\n\nDurrani raised a large army. In India, he found three key allies. Najib-ud-Daula won the support of the Rohilla chiefs. Shuja-ud-Daula of Awadh also joined him. The Maratha army was led by Sadashivrao Bhau. With him went Vishwasrao, the son of the Peshwa. The two armies faced each other near Panipat for weeks. The Maratha camp struggled with supplies.",
+          "body": "The Marathas kept pushing north. By 1758, with local allies, they drove Afghan garrisons from Lahore. Punjab came under Maratha rule.\n\nAhmad Shah Durrani, ruler of the Afghan Durrani Empire, raised a large army. In India, he found allies. Najib-ud-Daula won the support of the Rohilla chiefs. Shuja-ud-Daula of Awadh also joined him. The Maratha army was led by Sadashivrao Bhau. With him went Vishwasrao, the son of the Peshwa. The two armies faced each other near Panipat for weeks. The Maratha camp struggled with supplies.",
           "blocks": [
             {
               "type": "context",
@@ -616,7 +616,728 @@
       "focal_y": 0.35
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "maratha-empire.q001",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l01",
+      "prompt": "Which fort did Shivaji Maharaj capture in 1647?",
+      "options": [
+        "Torna",
+        "Raigad",
+        "Purandar",
+        "Sindhudurg"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1647, the 16-year-old Shivaji Maharaj captured the fort of Torna.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Shivaji Maharaj captured the fort of Torna"
+    },
+    {
+      "id": "maratha-empire.q002",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l01",
+      "prompt": "Where was Shivaji Maharaj born?",
+      "options": [
+        "Raigad",
+        "Shivneri fort, near Junnar",
+        "Agra",
+        "Satara"
+      ],
+      "correct_index": 1,
+      "explanation": "Shivaji Maharaj was born at Shivneri fort, near Junnar.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "born at Shivneri fort, near Junnar"
+    },
+    {
+      "id": "maratha-empire.q003",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l02",
+      "prompt": "In the Maratha accounts, what did Shivaji Maharaj hide on his arm?",
+      "options": [
+        "A pistol",
+        "A short sword",
+        "A metal tiger claw, the bagh nakh",
+        "A bow"
+      ],
+      "correct_index": 2,
+      "explanation": "He wore armour under his clothes and hid a metal tiger claw, the bagh nakh.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "hid a metal tiger claw, the bagh nakh"
+    },
+    {
+      "id": "maratha-empire.q004",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l02",
+      "prompt": "How many elephants were captured after the Battle of Pratapgarh?",
+      "options": [
+        "12",
+        "400",
+        "1,200",
+        "65"
+      ],
+      "correct_index": 3,
+      "explanation": "Shivaji Maharaj's forces captured 65 elephants, 4,000 horses and 1,200 camels.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "captured 65 elephants"
+    },
+    {
+      "id": "maratha-empire.q005",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l03",
+      "prompt": "How many forts did Shivaji Maharaj give up under the Treaty of Purandar?",
+      "options": [
+        "23",
+        "12",
+        "65",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "He gave up 23 forts and kept 12.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He gave up 23 forts and kept 12"
+    },
+    {
+      "id": "maratha-empire.q006",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l03",
+      "prompt": "Which port city did the Marathas sack in 1664?",
+      "options": [
+        "Bombay",
+        "Surat",
+        "Goa",
+        "Cochin"
+      ],
+      "correct_index": 1,
+      "explanation": "They sacked the port city of Surat, a wealthy Mughal trading centre.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "They sacked the port city of Surat"
+    },
+    {
+      "id": "maratha-empire.q007",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l04",
+      "prompt": "What does a popular legend say about the escape from Agra?",
+      "options": [
+        "They dressed as soldiers",
+        "They dug a tunnel",
+        "They hid inside baskets",
+        "They swam a river"
+      ],
+      "correct_index": 2,
+      "explanation": "A popular legend says they hid inside two of the baskets.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "A popular legend says they hid inside two of the baskets"
+    },
+    {
+      "id": "maratha-empire.q008",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l04",
+      "prompt": "In which city was Shivaji Maharaj placed under house arrest in 1666?",
+      "options": [
+        "Bijapur",
+        "Surat",
+        "Junnar",
+        "Agra"
+      ],
+      "correct_index": 3,
+      "explanation": "He was soon placed under house arrest in Agra, far from his homeland in the Deccan.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He was soon placed under house arrest in Agra"
+    },
+    {
+      "id": "maratha-empire.q009",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l05",
+      "prompt": "Where was Shivaji Maharaj crowned Chhatrapati in 1674?",
+      "options": [
+        "Raigad Fort",
+        "Shivneri",
+        "Torna",
+        "Satara"
+      ],
+      "correct_index": 0,
+      "explanation": "On 6 June 1674, Shivaji Maharaj was crowned Chhatrapati at Raigad Fort.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "crowned Chhatrapati at Raigad Fort"
+    },
+    {
+      "id": "maratha-empire.q010",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l05",
+      "prompt": "What was Shivaji Maharaj's council of eight ministers called?",
+      "options": [
+        "The Sarbat Khalsa",
+        "The Ashta Pradhan",
+        "The Diwan-i-Khas",
+        "The Peshwa Daftar"
+      ],
+      "correct_index": 1,
+      "explanation": "As king, he governed with a council of eight ministers, the Ashta Pradhan.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "a council of eight ministers, the Ashta Pradhan"
+    },
+    {
+      "id": "maratha-empire.q011",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l06",
+      "prompt": "When was Sambhaji executed?",
+      "options": [
+        "6 June 1674",
+        "3 April 1680",
+        "11 March 1689",
+        "14 January 1761"
+      ],
+      "correct_index": 2,
+      "explanation": "On 11 March 1689, Sambhaji was executed.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "On 11 March 1689, Sambhaji was executed"
+    },
+    {
+      "id": "maratha-empire.q012",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l06",
+      "prompt": "Who led the Maratha fight after Rajaram died in 1700?",
+      "options": [
+        "Jijabai",
+        "Shahu",
+        "Bajirao",
+        "His widow, Tarabai"
+      ],
+      "correct_index": 3,
+      "explanation": "His widow, Tarabai, then took control in the name of her young son, Shivaji II. She led the Maratha fight against the Mughals.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "His widow, Tarabai, then took control"
+    },
+    {
+      "id": "maratha-empire.q013",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l07",
+      "prompt": "Whom did Shahu appoint as Peshwa in 1713?",
+      "options": [
+        "Balaji Vishwanath",
+        "Bajirao",
+        "Mahadji Shinde",
+        "Baji Rao II"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1713, he appointed Balaji Vishwanath as Peshwa, or prime minister.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "he appointed Balaji Vishwanath as Peshwa"
+    },
+    {
+      "id": "maratha-empire.q014",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l07",
+      "prompt": "What happened to the office of Peshwa from 1720?",
+      "options": [
+        "It was abolished",
+        "It became hereditary",
+        "It moved to Delhi",
+        "It was shared by four houses"
+      ],
+      "correct_index": 1,
+      "explanation": "From then on, the office became hereditary.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the office became hereditary"
+    },
+    {
+      "id": "maratha-empire.q015",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l08",
+      "prompt": "Where did Bajirao's army face the Nizam in 1728?",
+      "options": [
+        "Bhopal",
+        "Panipat",
+        "Palkhed",
+        "Wadgaon"
+      ],
+      "correct_index": 2,
+      "explanation": "On 25 February 1728, Bajirao's army faced the Nizam at Palkhed, near Aurangabad.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "faced the Nizam at Palkhed"
+    },
+    {
+      "id": "maratha-empire.q016",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l08",
+      "prompt": "Which land was ceded to the Marathas after Bhopal in 1737?",
+      "options": [
+        "Punjab",
+        "Bengal",
+        "Mysore",
+        "Malwa"
+      ],
+      "correct_index": 3,
+      "explanation": "After the Battle of Bhopal in 1737, the rich land of Malwa was ceded to the Marathas.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the rich land of Malwa was ceded to the Marathas"
+    },
+    {
+      "id": "maratha-empire.q017",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l09",
+      "prompt": "When was the Third Battle of Panipat fought?",
+      "options": [
+        "14 January 1761",
+        "25 February 1728",
+        "10 November 1659",
+        "3 June 1818"
+      ],
+      "correct_index": 0,
+      "explanation": "On 14 January 1761, the Third Battle of Panipat was fought.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 14 January 1761, the Third Battle of Panipat was fought"
+    },
+    {
+      "id": "maratha-empire.q018",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l09",
+      "prompt": "Who led the Maratha army at Panipat?",
+      "options": [
+        "Bajirao",
+        "Sadashivrao Bhau",
+        "Mahadji Shinde",
+        "Shahu"
+      ],
+      "correct_index": 1,
+      "explanation": "The Maratha army was led by Sadashivrao Bhau.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Maratha army was led by Sadashivrao Bhau"
+    },
+    {
+      "id": "maratha-empire.q019",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l10",
+      "prompt": "Which Mughal emperor did Mahadji Shinde escort back to his capital?",
+      "options": [
+        "Aurangzeb",
+        "Farrukhsiyar",
+        "Shah Alam II",
+        "Bahadur Shah I"
+      ],
+      "correct_index": 2,
+      "explanation": "Mahadji then escorted Shah Alam II back to his capital under Maratha protection.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "escorted Shah Alam II back to his capital"
+    },
+    {
+      "id": "maratha-empire.q020",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l10",
+      "prompt": "Which treaty did Mahadji Shinde help make in 1782?",
+      "options": [
+        "The Treaty of Bassein",
+        "The Treaty of Purandar",
+        "The Treaty of Poona",
+        "The Treaty of Salbai"
+      ],
+      "correct_index": 3,
+      "explanation": "In 1782, he helped make peace through the Treaty of Salbai.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "through the Treaty of Salbai"
+    },
+    {
+      "id": "maratha-empire.q021",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l11",
+      "prompt": "Who defeated the armies of Baji Rao II and Scindia in October 1802?",
+      "options": [
+        "Yashwantrao Holkar",
+        "Mahadji Shinde",
+        "Arthur Wellesley",
+        "Mudhoji II Bhonsle"
+      ],
+      "correct_index": 0,
+      "explanation": "In October 1802, Yashwantrao Holkar defeated the armies of Peshwa Baji Rao II and Scindia.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Yashwantrao Holkar defeated the armies"
+    },
+    {
+      "id": "maratha-empire.q022",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l11",
+      "prompt": "What did the Treaty of Bassein make Baji Rao II?",
+      "options": [
+        "Emperor of India",
+        "A client of the British East India Company",
+        "A Mughal governor",
+        "Ruler of Bengal"
+      ],
+      "correct_index": 1,
+      "explanation": "The Treaty of Bassein in 1802 made Peshwa Baji Rao II a client of the British East India Company.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "a client of the British East India Company"
+    },
+    {
+      "id": "maratha-empire.q023",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l12",
+      "prompt": "Which envoy's murder raised tension with the British in 1817?",
+      "options": [
+        "Trimbak Dengle",
+        "Gaga Bhatt",
+        "Gangadhar Shastri",
+        "Dadoji Kondadeo"
+      ],
+      "correct_index": 2,
+      "explanation": "The Gaekwad of Baroda sent an envoy, Gangadhar Shastri, to Pune about a revenue dispute.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "an envoy, Gangadhar Shastri"
+    },
+    {
+      "id": "maratha-empire.q024",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l12",
+      "prompt": "When did Peshwa Baji Rao II surrender?",
+      "options": [
+        "31 December 1802",
+        "13 June 1817",
+        "14 January 1761",
+        "3 June 1818"
+      ],
+      "correct_index": 3,
+      "explanation": "On 3 June 1818, Baji Rao II surrendered.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 3 June 1818, Baji Rao II surrendered"
+    },
+    {
+      "id": "maratha-empire.q025",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l01",
+      "prompt": "Who was Shivaji Maharaj's mother?",
+      "options": [
+        "Jijabai",
+        "Tarabai",
+        "Ahilyabai",
+        "Lakshmibai"
+      ],
+      "correct_index": 0,
+      "explanation": "His mother was Jijabai, the daughter of a Mughal-aligned noble.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "His mother was Jijabai"
+    },
+    {
+      "id": "maratha-empire.q026",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l02",
+      "prompt": "When was the Battle of Pratapgarh fought?",
+      "options": [
+        "6 June 1674",
+        "10 November 1659",
+        "14 January 1761",
+        "17 August 1666"
+      ],
+      "correct_index": 1,
+      "explanation": "On 10 November 1659, the Battle of Pratapgarh was fought near the fort.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "On 10 November 1659, the Battle of Pratapgarh was fought"
+    },
+    {
+      "id": "maratha-empire.q027",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l03",
+      "prompt": "Whose camp did Shivaji Maharaj raid at night in April 1663?",
+      "options": [
+        "Jai Singh's",
+        "Aurangzeb's",
+        "Shaista Khan's",
+        "The Nizam's"
+      ],
+      "correct_index": 2,
+      "explanation": "On the night of 5 April 1663, Shivaji Maharaj led a daring raid on Shaista Khan's camp at Pune.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "led a daring raid on Shaista Khan's camp at Pune"
+    },
+    {
+      "id": "maratha-empire.q028",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l04",
+      "prompt": "Which historian notes there is no contemporary evidence for the basket story?",
+      "options": [
+        "Jadunath Sarkar",
+        "Grant Duff",
+        "Satish Chandra",
+        "Stewart Gordon"
+      ],
+      "correct_index": 3,
+      "explanation": "The historian Stewart Gordon notes there is no contemporary evidence for this story.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The historian Stewart Gordon notes"
+    },
+    {
+      "id": "maratha-empire.q029",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l05",
+      "prompt": "According to the lesson, what would a coronation give Shivaji Maharaj's rule?",
+      "options": [
+        "A legal footing",
+        "A larger army",
+        "A navy",
+        "Mughal approval"
+      ],
+      "correct_index": 0,
+      "explanation": "A coronation would give his rule a legal footing.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "A coronation would give his rule a legal footing"
+    },
+    {
+      "id": "maratha-empire.q030",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l06",
+      "prompt": "Which emperor released Shahu after Aurangzeb's death?",
+      "options": [
+        "Shah Alam II",
+        "Bahadur Shah I",
+        "Farrukhsiyar",
+        "Akbar"
+      ],
+      "correct_index": 1,
+      "explanation": "The new emperor, Bahadur Shah I, released Shahu, Sambhaji's son, who had grown up as a Mughal captive.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Bahadur Shah I, released Shahu"
+    },
+    {
+      "id": "maratha-empire.q031",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l07",
+      "prompt": "From where did Shahu rule after the Marathas split in 1707?",
+      "options": [
+        "Kolhapur",
+        "Raigad",
+        "Satara",
+        "Gwalior"
+      ],
+      "correct_index": 2,
+      "explanation": "Shahu ruled from Satara and Tarabai from Kolhapur.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Shahu ruled from Satara"
+    },
+    {
+      "id": "maratha-empire.q032",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l08",
+      "prompt": "When did Bajirao die?",
+      "options": [
+        "18 August 1700",
+        "25 February 1728",
+        "14 January 1761",
+        "28 April 1740"
+      ],
+      "correct_index": 3,
+      "explanation": "He died on 28 April 1740.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "He died on 28 April 1740"
+    },
+    {
+      "id": "maratha-empire.q033",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l09",
+      "prompt": "Under which Peshwa did the Marathas retake most of their lost lands after Panipat?",
+      "options": [
+        "Madhavrao I",
+        "Baji Rao II",
+        "Balaji Vishwanath",
+        "Bajirao I"
+      ],
+      "correct_index": 0,
+      "explanation": "Yet ten years later, under Peshwa Madhavrao I, the Marathas retook most of their lost lands.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "under Peshwa Madhavrao I"
+    },
+    {
+      "id": "maratha-empire.q034",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l10",
+      "prompt": "At which battle did Mahadji Shinde defeat the British?",
+      "options": [
+        "Khadki",
+        "Wadgaon",
+        "Panipat",
+        "Sitabuldi"
+      ],
+      "correct_index": 1,
+      "explanation": "During the First Anglo-Maratha War, he defeated the British at the Battle of Wadgaon.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the British at the Battle of Wadgaon"
+    },
+    {
+      "id": "maratha-empire.q035",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l11",
+      "prompt": "Who led British forces in the Deccan in 1803?",
+      "options": [
+        "Lord Dalhousie",
+        "Lord Curzon",
+        "Arthur Wellesley",
+        "Robert Clive"
+      ],
+      "correct_index": 2,
+      "explanation": "Arthur Wellesley led British forces in the Deccan.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Arthur Wellesley led British forces in the Deccan"
+    },
+    {
+      "id": "maratha-empire.q036",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l12",
+      "prompt": "Where did the British send Baji Rao II to live?",
+      "options": [
+        "Satara",
+        "Raigad",
+        "Calcutta",
+        "Bithur, near Kanpur"
+      ],
+      "correct_index": 3,
+      "explanation": "The British sent him to live on a pension at Bithur, near Kanpur.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "on a pension at Bithur, near Kanpur"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
