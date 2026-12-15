@@ -32,143 +32,549 @@
       "id": "industrial-revolution.l01",
       "title_id": "industrial-revolution",
       "index": 1,
-      "heading": "Steam, iron and factories",
-      "body": "The Industrial Revolution, sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution, was a transitional period of the global economy toward more widespread, efficient and stable manufacturing processes, succeeding the Second Agricultural Revolution. Beginning in Great Britain around 1760, the Industrial Revolution had spread to continental Europe and the United States by about 1840. Economic historians agree that the onset of the Industrial Revolution is the most important event in human history, comparable only to the adoption of agriculture for material advancement.\n\nThis transition included going from hand production methods to machines; new chemical manufacturing and iron production processes; the increasing use of water power and steam power; the development of machine tools; and rise of the mechanised factory system. Output greatly increased, and the result was an unprecedented rise in population and population growth. Many technological and architectural innovations were British. By the mid-18th century, Britain was the leading commercial nation, with GDP per capita considerably over the world average. The textile industry was the first to use modern production methods, and textiles became the dominant industry in terms of employment, value of output, and capital invested.\n\nThe precise start and end of the Industrial Revolution is debated among historians, as is the pace of economic and social changes. Rapid adoption of mechanized textiles spinning occurred in Britain in the 1780s, and high rates of growth in steam power and iron production occurred after 1800. Mechanised textile production spread from Britain to continental Europe and the US in the early 19th century.\n\nA recession occurred from the late 1830s when the adoption of the Industrial Revolution's early innovations, such as mechanised spinning and weaving, slowed as markets matured despite increased adoption of locomotives, steamships, and hot blast iron smelting. New technologies such as the electrical telegraph, widely introduced in the 1840s in the UK and US, were not sufficient to drive high rates of growth. Rapid growth reoccurred after 1870, springing from new innovations in the Second Industrial Revolution. These included steel-making processes, mass production, assembly lines, electrical grid systems, large-scale manufacture of machine tools, and use of advanced machinery in steam-powered factories.\n\nThe Industrial Revolution influenced almost every aspect of life. In particular, average income and population began to exhibit unprecedented sustained growth, with the standard of living improving for most in the Western world, though others have said it did not begin to improve meaningfully until the 20th century. Prior to the Industrial Revolution, most manufacturing occurred in China and India; after the Industrial Revolution, most manufacturing took place in North America and Western Europe.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "industrial-revolution.i01"
-      ],
+      "heading": "Britain wants cheaper cloth",
       "read_aloud_text": null,
-      "source_ids": [
-        "industrial-revolution.s01"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In the early 1700s, most cloth in Britain was made by hand. Families spun thread and wove cloth at home. Fine cotton cloth came from India.\n\nBritish cloth could not compete with Indian cloth. Indian labour cost about one-fifth of British labour. In 1700 and 1721, Britain passed the Calico Acts. They protected British wool and linen makers from Indian cotton imports. In Lancashire, a home industry grew up making fustian, a heavy cloth of linen and cotton. The race to make cloth faster had begun.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Historians debate why Britain went first. Economic historian Bob Allen argues that Britain had high wages, cheap capital and very cheap energy. That made labour-saving machines worth the cost there.",
+              "source_ids": [
+                "industrial-revolution.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Beginning in Britain around 1760, a great change took hold. Work moved from hand tools and homes to machines and factories. Historians still debate exactly when it began and ended. Many date it from about 1760 to about 1840.\n\nThe change is called the Industrial Revolution. New machines spun and wove cloth. Steam engines powered them. Iron and coal were produced on a vast new scale. Output grew greatly. Average income and population began to grow in a way never seen before. Some historians say ordinary living standards did not improve much until the 20th century.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Industrial Revolution began in Britain around 1760, as work moved from hand tools to machines and factories.",
+              "source_ids": [
+                "industrial-revolution.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A woman spinning thread at a wooden wheel beside a fireplace in a small cottage",
+            "characters": [],
+            "setting": "a cottage in Lancashire, early 1700s",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s01"
+          ]
+        }
       ]
     },
     {
       "id": "industrial-revolution.l02",
       "title_id": "industrial-revolution",
       "index": 2,
-      "heading": "Farming changes first",
-      "body": "The British Agricultural Revolution, or Second Agricultural Revolution, was an unprecedented increase in agricultural production in Britain arising from increases in the productivity of labour and land between the mid-17th (or earlier) and late 19th centuries. Agricultural output grew faster than the population over the hundred-year period ending in 1770, and thereafter productivity remained among the highest in the world.\n\nThis increase in the food supply contributed to the rapid growth of the population in England and Wales, from 5.5 million in 1700 to over 9 million by 1801, though domestic production gave way increasingly to food imports in the 19th century as the population almost quadrupled to over 35 million.\n\nFrom 1700 to 1850, agricultural productivity per labourer increased by a factor of 2.5. The rise in productivity accelerated the decline of the agricultural share of the labour force, adding to the urban workforce on which industrialisation depended: the Agricultural Revolution has therefore been cited as an enabling factor for the Industrial Revolution.\n\nHowever, historians continue to dispute when exactly such a \"revolution\" took place and of what it consisted. Rather than a single event, G. E. Mingay states that there were a \"profusion of agricultural revolutions, one for two centuries before 1650, another emphasising the century after 1650, a third for the period 1750–1780, and a fourth for the middle decades of the nineteenth century\". This has led more recent historians to argue that any general statements about \"the Agricultural Revolution\" are difficult to sustain.\n\nOne important change in farming methods was the move in crop rotation to turnips and clover in place of fallow under the Norfolk four-course system. Turnips can be grown in winter and are deep-rooted, allowing them to gather elements unavailable to shallow-rooted crops. Clover fixes nitrogen from the atmosphere into a form of fertiliser. This permitted the intensive arable cultivation of light soils on enclosed farms and provided fodder to support increased livestock numbers whose manure added further to soil fertility.",
-      "reading_minutes": 2,
-      "image_ids": [],
+      "heading": "Darby smelts iron with coke",
       "read_aloud_text": null,
-      "source_ids": [
-        "industrial-revolution.s02"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "For centuries, iron had been smelted using charcoal, which is made from wood. But wood was growing scarce. Coal was plentiful, but its sulphur spoiled the iron.\n\nAbraham Darby was an ironmaster from a Quaker family. He worked in Bristol. He had cast brass and iron pots there. He knew that brewers used coke, made by baking coal, to dry malt without spoiling the beer. In September 1708, Darby leased a furnace at Coalbrookdale, in Shropshire. He set out to make iron with coke instead of charcoal.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In January 1709, Darby's account book shows him making coke. On 10 January 1709, the furnace was brought into blast. That year, Darby sold 81 tons of iron goods, mostly cast pots and other wares.\n\nDarby's coke-fuelled blast furnace freed ironmaking from its dependence on wood. At first, coke iron was used mainly for cast goods. Later ironmasters improved the process. In time, cheap iron would be used for engines, machines, bridges and rails. Coal and iron became the backbone of the Industrial Revolution.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1709, Abraham Darby brought a coke-fuelled blast furnace into blast at Coalbrookdale.",
+              "source_ids": [
+                "industrial-revolution.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A tall stone blast furnace glowing orange at night in a wooded river valley",
+            "characters": [],
+            "setting": "the ironworks at Coalbrookdale in Shropshire, 1709",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s02",
+            "industrial-revolution.s01"
+          ]
+        }
       ]
     },
     {
       "id": "industrial-revolution.l03",
       "title_id": "industrial-revolution",
       "index": 3,
-      "heading": "Spinning and weaving",
-      "body": "Textile manufacture during the British Industrial Revolution was centred in south Lancashire and the towns on both sides of the Pennines in the United Kingdom. The main drivers of the Industrial Revolution were textile manufacturing, iron founding, steam power, oil drilling, the discovery of electricity and its many industrial applications, the telegraph and many others. Railways, steamboats, the telegraph and other innovations massively increased worker productivity and raised standards of living by greatly reducing time spent during travel, transportation and communications.\n\nBefore the 18th century, the manufacture of cloth was performed by individual workers, in the premises in which they lived and goods were transported around the country by packhorses or by river navigations and contour-following canals that had been constructed in the early 18th century. In the mid-18th century, artisans were inventing ways to become more productive. Silk, wool, and linen fabrics were being eclipsed by cotton which became the most important textile.\n\n![](industrial-revolution.i03)\n\nInnovations in carding and spinning enabled by advances in cast iron technology resulted in the creation of larger spinning mules and water frames. The machinery was housed in water-powered mills on streams. The need for more power stimulated the production of steam-powered beam engines, and rotative mill engines transmitting the power to line shafts on each floor of the mill. Surplus power capacity encouraged the construction of more sophisticated power looms working in weaving sheds. The scale of production in the mill towns round Manchester created a need for a commercial structure; for a cotton exchange and warehousing. The technology was used in woollen and worsted mills in the West Yorkshire and elsewhere.\n\n## The spinning jenny\n\nThe spinning jenny is a multi-spindle spinning frame, and was one of the key developments in the industrialisation of textile manufacturing during the early Industrial Revolution. It was invented in 1764–1765 by James Hargreaves in Stanhill, Oswaldtwistle, Lancashire in England.\n\nThe device reduced the amount of work needed to produce cloth, with a worker able to work eight or more spools at once. This grew to 120 as technology advanced. The yarn produced by the jenny was not very strong until Richard Arkwright invented the water-powered water frame. The spinning jenny helped to start the factory system of cotton manufacturing.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "industrial-revolution.i02",
-        "industrial-revolution.i03"
-      ],
+      "heading": "Newcomen pumps the mines dry",
       "read_aloud_text": null,
-      "source_ids": [
-        "industrial-revolution.s03",
-        "industrial-revolution.s04"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "As Britain dug deeper for coal and metals, its mines flooded with water. Pumps powered by horses were common, but they struggled with deep mines.\n\nThomas Newcomen was an ironmonger, or metal merchant. He worked on a new kind of engine that used steam. Steam filled a cylinder under a piston. Then a spray of cold water cooled the steam and made a vacuum. The weight of the air pushed the piston down. That motion could drive a pump. Newcomen found his first engine kept stopping, until he learned air was leaking into the cylinder.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 1712, Newcomen's atmospheric engine was erected in the Black Country. It was among the first practical machines to turn steam into useful work. Newcomen engines were used across Britain and Europe, mainly to pump water from mines. Hundreds were built during the 18th century.\n\nNewcomen's engine used a great deal of fuel. But it worked. Later, James Watt would improve this engine and roughly double its fuel efficiency. Many Newcomen engines were later converted to Watt's design.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Thomas Newcomen's atmospheric engine of 1712 pumped water out of mines across Britain and Europe.",
+              "source_ids": [
+                "industrial-revolution.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A huge wooden beam engine in a brick engine house beside a mine shaft, puffing steam",
+            "characters": [],
+            "setting": "a coal mine in the Black Country, 1712",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s03",
+            "industrial-revolution.s08"
+          ]
+        }
       ]
     },
     {
       "id": "industrial-revolution.l04",
       "title_id": "industrial-revolution",
       "index": 4,
-      "heading": "The spinning mule",
-      "body": "The spinning mule is a machine used to spin cotton and other fibres like wool. They were used extensively from the late 18th to the early 20th century in the mills of Lancashire and elsewhere. Mules were worked in pairs by a minder, with the help of two boys: the little piecer and the big or side piecer. The carriage carried up to 1,320 spindles and could be 150 feet (46 m) long, and would move forward and back a distance of 5 feet (1.5 m) four times a minute.\n\nIt was invented between 1775 and 1779 by Samuel Crompton. The self-acting (automatic) mule was patented by Richard Roberts in 1825. At its peak, there were 5,000,000 mule spindles in Lancashire alone. Modern versions are still in production and are used to spin woollen yarns from noble fibres such as cashmere, ultra-fine merino and alpaca for the knitted textile market.\n\n![](industrial-revolution.i04)\n\nThe spinning mule spins textile fibres into yarn by an intermittent process. In the draw stroke, the roving is pulled through rollers and twisted; on the return it is wrapped onto the spindle. Its rival, the throstle frame or ring frame, uses a continuous process, where the roving is drawn, twisted and wrapped in one action. The mule was the most common spinning machine from 1790 until about 1900 and was still used for fine yarns until the early 1980s. In 1890, a typical cotton mill would have over 60 mules, each with 1,320 spindles, which would operate four times a minute for 56 hours a week.\n\n![](industrial-revolution.i09)\n\n## James Watt's engine\n\nThe Watt steam engine was an invention of James Watt that was a driving force of the Industrial Revolution. According to the Encyclopædia Britannica, it was \"the first truly efficient steam engine\".\n\n## Coalbrookdale\n\nCoalbrookdale is a settlement in the Ironbridge Gorge and the Telford and Wrekin borough of Shropshire, England, of great significance in the history of iron ore smelting. It lies within the civil parish called The Gorge, and is sometimes referred to as a town.\n\nThis is where iron ore was first smelted by Abraham Darby using easily mined \"coking coal\". The coal was drawn from drift mines in the sides of the valley. As it contained far fewer impurities than normal coal, the iron it produced was of a superior quality. Along with many other industrial developments that were going on in other parts of the country, this discovery was a major factor in the growing industrialisation of Britain, which was to become known as the Industrial Revolution. Today, Coalbrookdale is home to the Ironbridge Institute, a partnership between the University of Birmingham and the Ironbridge Gorge Museum Trust offering postgraduate and professional development courses in heritage.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "industrial-revolution.i08",
-        "industrial-revolution.i04",
-        "industrial-revolution.i09"
-      ],
+      "heading": "Kay and Hargreaves speed up cloth",
       "read_aloud_text": null,
-      "source_ids": [
-        "industrial-revolution.s10",
-        "industrial-revolution.s05",
-        "industrial-revolution.s06"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In weaving, a shuttle carried the thread across the loom. A broad loom needed one weaver on each side to pass it back and forth.\n\nIn 1733, John Kay patented the flying shuttle. The weaver could send the shuttle across the loom with a quick pull. One person could now work a broad loom alone. The flying shuttle doubled a weaver's output. But it made a problem worse. Spinners now could not make thread fast enough to keep the weavers busy. Inventors began searching for a faster way to spin.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s04",
+            "industrial-revolution.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 1764 to 1765, James Hargreaves of Lancashire invented the spinning jenny. It was a frame that held several spindles. One worker could spin eight or more spools at once. As the machine improved, this grew to 120.\n\nThomas Highs of Leigh also claimed to have invented the jenny. The jenny cut the work needed to make cloth. But its yarn was not very strong. A stronger thread would need a different kind of machine. The spinning jenny helped to start the factory system of cotton making.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "John Kay's flying shuttle of 1733 doubled a weaver's output and left spinners unable to keep up.",
+              "source_ids": [
+                "industrial-revolution.s04"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A man turning a wheel on a wooden frame with a row of spinning spindles in a cottage workroom",
+            "characters": [],
+            "setting": "a weaver's cottage in Lancashire, 1765",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s05"
+          ]
+        }
       ]
     },
     {
       "id": "industrial-revolution.l05",
       "title_id": "industrial-revolution",
       "index": 5,
-      "heading": "Cheap steel",
-      "body": "The Bessemer process was the first inexpensive industrial process for the mass production of steel from molten pig iron before the development of the open hearth furnace. The key principle is removal of impurities and undesired elements, primarily excess carbon, contained in the pig iron by oxidation with air being blown through the molten iron. Oxidation of the excess carbon also raises the temperature of the iron mass and keeps it molten.\n\nAs virtually all the pig iron carbon is removed by the converter, carbon must be added at the end of the process to create steel. 0.25% carbon content is a typical value for low-carbon steel which is used in construction and other low-stress applications.\n\n![](industrial-revolution.i11)\n\nThe modern process is named after its inventor, the Englishman Henry Bessemer, who took out a patent on the process in 1856. The process was said to have been discovered independently in 1851 by the American inventor William Kelly, though the claim is controversial.\n\n![](industrial-revolution.i12)\n\nThe process using a basic refractory lining is known as the \"basic Bessemer process\" or Gilchrist–Thomas process after the English discoverers Percy Gilchrist and Sidney Gilchrist Thomas.\n\n## History\n\n## Patent\n\nIn the early to mid-1850s, the American inventor William Kelly experimented with a method similar to the Bessemer process. Wagner\n\nwrites that Kelly may have been inspired by techniques introduced by Chinese ironworkers hired by Kelly in 1854. The claim that both Kelly and Bessemer invented the same process remains controversial. When Bessemer's patent for the process was reported by Scientific American, Kelly responded by writing a letter to the magazine. In the letter, Kelly states that he had previously experimented with the process and claimed that Bessemer knew of Kelly's discovery. He wrote that \"I have reason to believe my discovery was known in England three or four years ago, as a number of English puddlers visited this place to see my new process. Several of them have since returned to England and may have spoken of my invention there.\" It is suggested Kelly's process was less developed and less successful than Bessemer's process.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "industrial-revolution.i10",
-        "industrial-revolution.i11",
-        "industrial-revolution.i12"
-      ],
+      "heading": "Arkwright builds the first mill",
       "read_aloud_text": null,
-      "source_ids": [
-        "industrial-revolution.s11"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Richard Arkwright was a businessman. He wanted a machine that could spin strong cotton thread. He hired a clockmaker, John Kay, who had built a spinning machine for Thomas Highs. Arkwright's design was partly based on that machine. In 1769, Arkwright patented the water frame.\n\nThe water frame was first powered by horses at a factory in Nottingham. But it was too big to work in a cottage. It needed a mill and a strong source of power. Run on water power, it made stronger, harder yarn than the spinning jenny.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 1771, Arkwright and his partners set up a water-powered cotton mill at Cromford, in Derbyshire. It was the world's first water-powered cotton spinning mill.\n\nArkwright started with 200 workers. He built houses nearby for them, one of the first manufacturers to do so. Most of the workers were women and children, some as young as seven. From 1772, the mill ran day and night in two 12-hour shifts. The water frame pushed cotton spinning into factories. Cromford became a model for mills across Britain.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1771, Arkwright opened the world's first water-powered cotton spinning mill at Cromford, in Derbyshire.",
+              "source_ids": [
+                "industrial-revolution.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A tall stone mill with rows of windows beside a stream and a turning waterwheel",
+            "characters": [],
+            "setting": "Cromford Mill in Derbyshire, 1771",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s07",
+            "industrial-revolution.s06"
+          ]
+        }
       ]
     },
     {
       "id": "industrial-revolution.l06",
       "title_id": "industrial-revolution",
       "index": 6,
-      "heading": "The first railway",
-      "body": "The Liverpool and Manchester Railway (L&MR) was the first inter-city railway in the world. It opened on 15 September 1830 between the Lancashire towns of Liverpool and Manchester in England. It was also the first railway to rely exclusively on locomotives driven by steam power, with no horse-drawn traffic permitted at any time; the first to be entirely double track throughout its length; the first to have a true signalling system; the first to be fully timetabled; and the first to carry mail.\n\nTrains were hauled by company steam locomotives between the two towns, though private wagons and carriages were allowed. Cable haulage of freight trains was down the steeply-graded 1.26-mile (2.03 km) Wapping Tunnel to Liverpool Docks from Edge Hill junction. The railway was primarily built to provide faster transport of raw materials, finished goods, and passengers between the Port of Liverpool and the cotton mills and factories of Manchester and surrounding towns.\n\n![](industrial-revolution.i06)\n\nDesigned and built by George Stephenson, the line was financially successful, and influenced the development of railways across Britain in the 1830s. In 1845, the railway was absorbed by its principal business partner, the Grand Junction Railway (GJR), which in turn amalgamated the following year with the London and Birmingham Railway and the Manchester and Birmingham Railway to form the London and North Western Railway.\n\n## The Luddites\n\nThe Luddites were members of a 19th-century movement of English textile workers who protested against the usage of certain types of automated machinery owing to their concerns over worker pay, labour savings, child labour, working conditions, and output quality. They often destroyed production machines in organised raids. Members of the group referred to themselves as Luddites, self-described followers of \"Ned Ludd\", a legendary weaver whose name was used as a pseudonym in threatening letters to mill owners and government officials.\n\nThe Luddite movement began in Nottingham, England, and spread to the North West and Yorkshire between 1811 and 1816. Mill and factory owners took to shooting protesters, and the Luddites were eventually suppressed by legal and military force, which included execution and penal transportation of convicted members.\n\nMore recently the term has been adopted as a reference to those who are opposed to new technologies.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "industrial-revolution.i05",
-        "industrial-revolution.i06"
-      ],
+      "heading": "Watt improves the steam engine",
       "read_aloud_text": null,
-      "source_ids": [
-        "industrial-revolution.s07",
-        "industrial-revolution.s08"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In 1763, James Watt was an instrument maker at the University of Glasgow. He was asked to repair a model Newcomen engine. He noticed how inefficient it was. In it, the cylinder was heated by steam and then cooled by cold water on every stroke. That wasted a great deal of fuel.\n\nWatt found a better way. He added a separate condenser, a second chamber where the steam was cooled. The main cylinder could now stay hot. A backer cleared Watt's debts and paid for a test engine. With that help, Watt won his patent in 1769. But it took years more to make an engine that could be sold.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s08"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 1775, Watt formed a partnership with the businessman Matthew Boulton. They began making Boulton and Watt engines. Fully developed, the engine used about 75 percent less fuel than a similar Newcomen engine.\n\nIn 1781, Watt added a sun and planet gear. It turned the engine's up and down motion into rotary motion. Now steam engines could drive mill machines, not just pumps. Factories no longer needed to be built beside rivers for water power. They could be built almost anywhere.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Boulton and Watt engines used about 75 percent less fuel than a similar Newcomen engine.",
+              "source_ids": [
+                "industrial-revolution.s08"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A large iron steam engine with a heavy flywheel turning inside a busy workshop",
+            "characters": [],
+            "setting": "the Boulton and Watt works near Birmingham, 1780s",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s08"
+          ]
+        }
       ]
     },
     {
       "id": "industrial-revolution.l07",
       "title_id": "industrial-revolution",
       "index": 7,
-      "heading": "Life in the mill",
-      "body": "A cotton mill is a building that houses spinning or weaving machinery for the production of yarn or cloth from cotton, an important product during the Industrial Revolution in the development of the factory system.\n\nAlthough some were driven by animal power, most early mills were built in rural areas at fast-flowing rivers and streams, and used water wheels for power. The development of viable steam engines by Boulton and Watt from 1781 led to the growth of larger, steam-powered mills. They were built in a concentrated way in urban mill towns, such as Manchester. Together with neighbouring Salford, it had more than 50 mills by 1802.\n\n![](industrial-revolution.i14)\n\nThe mechanisation of the spinning process in the early factories was instrumental in the growth of the machine tool industry, enabling the construction of larger cotton mills. Limited companies were developed to construct mills, and together with the business of the trading floors of the cotton exchange in Manchester, a vast commercial city developed. Mills generated employment demand, drawing workers from largely rural areas and expanding urban populations. They provided incomes for girls and women. Child labour was used in the mills, and the factory system led to organised labour. Poor conditions became the subject of exposés. In England, the Factory Acts were written to regulate them.\n\n![](industrial-revolution.i15)\n\nThe cotton mill, originally a Lancashire phenomenon, was copied in New England and New York, and later in the southern states of America. In the 20th century, North West England lost its supremacy to the United States. In the postwar years, Japan, other Asian countries and ultimately China became dominant in cotton manufacturing.\n\n## Labour conditions\n\nThe mills were notable in employing women, giving them an independent income. In Lancashire and Piedmont, South Carolina child labour is well documented.\n\n## Child labour in the United Kingdom\n\nThe Lancashire and Derbyshire mills needed a pool of cheap labour. Pauper children were boys and girls between the ages of 7 and 21, who were dependent on the Poor Law guardians. Mill owners made contracts with the guardians in London and the southern counties to supply them paupers, in batches of 50 or more, to be apprenticed. Living condition were poor in 'Prentice Houses', and the children who were paid 2d a day worked 15-hour shifts, hot bedding with children on the other shift.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "industrial-revolution.i13",
-        "industrial-revolution.i14",
-        "industrial-revolution.i15"
-      ],
+      "heading": "Crompton invents the mule",
       "read_aloud_text": null,
-      "source_ids": [
-        "industrial-revolution.s12"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "By the 1770s, spinners had two machines. The jenny made fine but weak yarn. The water frame made strong but coarser yarn.\n\nSamuel Crompton lived in Lancashire, the heart of the cotton trade. Between 1775 and 1779, he built a new machine. It joined ideas from both earlier machines. It was called the spinning mule, because a mule is a cross between a horse and a donkey. The mule could spin yarn that was both strong and fine. British mills could now make large amounts of fine muslin cloth. The extra supply pushed inventors to design better looms.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s09"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "The spinning mule spread through the cotton mills. It was the most common spinning machine from 1790 until about 1900. In 1825, Richard Roberts patented a self-acting mule, which could work on its own.\n\nAt its peak, there were five million mule spindles in Lancashire alone. In 1890, a typical cotton mill had over 60 mules. Each had 1,320 spindles. Lancashire became the centre of the world's cotton industry. Mules were still used for fine yarns until the early 1980s.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The spinning mule was the most common spinning machine from 1790 until about 1900.",
+              "source_ids": [
+                "industrial-revolution.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Long rows of spinning machines with hundreds of spindles in a vast mill hall",
+            "characters": [],
+            "setting": "a cotton mill in Lancashire, around 1830",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s09"
+          ]
+        }
       ]
     },
     {
       "id": "industrial-revolution.l08",
       "title_id": "industrial-revolution",
       "index": 8,
-      "heading": "The Factory Acts",
-      "body": "The Factory Acts were a series of acts passed by the Parliament of the United Kingdom beginning in 1802 to regulate and improve the conditions of industrial employment. The early acts concentrated on regulating the hours of work and moral welfare of young children employed in cotton mills but were effectively unenforced until the Labour of Children, etc., in Factories Act 1833 (3 & 4 Will. 4. c. 103) established a professional Factory Inspectorate. The regulation of working hours was then extended to women by an act of Parliament in 1844.\n\nThe Factories Act 1847 (10 & 11 Vict. c. 29) (known as the Ten Hour Act), together with acts in 1850 and 1853 remedying defects in the 1847 act, met a long-standing and well-organised demand by the millworkers for a ten-hour day. The Factory Acts also included regulations for ventilation, hygienic practices, and machinery guarding in an effort to improve the working circumstances for mill children. Introduction of the ten-hour day proved to have none of the dire consequences predicted by its opponents, and its apparent success effectively ended theoretical objections to the principle of factory legislation; from the 1860s onwards more industries were brought within the Factory Acts.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "industrial-revolution.i07"
-      ],
+      "heading": "The Luddites break machines",
       "read_aloud_text": null,
-      "source_ids": [
-        "industrial-revolution.s09"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The years 1810 to 1812 were hard for Britain. The war against Napoleon dragged on. Unemployment and prices were high.\n\nMany skilled textile workers were losing their trade. Some factory owners were trying to get around the usual labour practices of the time. Workers feared for their jobs and their pay. Strikes were hard to organise, because workshops were scattered across the country. So the workers began to fight back in secret. They called themselves Luddites. Their name came from Ned Ludd, a legendary weaver said to have smashed two stocking frames.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Luddites were not against machines as such. Many were skilled operators in the textile trade. They attacked manufacturers who broke with the usual labour practices.",
+              "source_ids": [
+                "industrial-revolution.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s10"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Luddite movement began in Arnold, Nottinghamshire, on 11 March 1811. It spread quickly through England over the next two years. Luddites raided mills at night and smashed machines. They sent threatening letters signed with the name of Ned Ludd.\n\nThe government struck back hard. About 12,000 troops were sent to put down the Luddites. In 1812, Parliament made machine-breaking a capital crime. Harsh punishments, including execution and transportation, soon ended the movement. The historian Eric Hobsbawm called their machine-wrecking collective bargaining by riot.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "About 12,000 government troops were used to put down the Luddite protests that began in 1811.",
+              "source_ids": [
+                "industrial-revolution.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Masked men with hammers smashing wooden machines by lantern light inside a dark workshop",
+            "characters": [],
+            "setting": "a textile workshop in Nottinghamshire, 1811",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s10"
+          ]
+        }
       ]
     },
     {
       "id": "industrial-revolution.l09",
       "title_id": "industrial-revolution",
       "index": 9,
-      "heading": "The Great Exhibition",
-      "body": "The Great Exhibition of the Works of Industry of All Nations, also known as the Great Exhibition or the Crystal Palace Exhibition (in reference to the temporary structure in which it was held), was an international exhibition that took place in Hyde Park, London, from 1 May to 15 October 1851. It was the first in a series of world's fairs, exhibitions of culture and industry that became popular in the 19th century. The event was organised by Henry Cole and Prince Albert of Saxe-Coburg and Gotha.\n\nFamous people of the time attended the Great Exhibition, including Charles Darwin, Karl Marx, C.H. Spurgeon, Michael Faraday (who assisted with the planning and judging of exhibits), Samuel Colt, John Mercer, members of the Orléanist royal family and the writers Charlotte Brontë, Charles Dickens, Lewis Carroll, George Eliot, Alfred Tennyson, and William Makepeace Thackeray. The future Arts and Crafts proponent William Morris, then a teenager, later said he refused to attend the Exhibition on the grounds of taste. Exhibits showcased include the first public flush toilets invented by George Jennings.\n\nThe opening music, under the superintendence of William Sterndale Bennett, was directed by George Thomas Smart. Organised by Howard Staunton, the first international chess tournament took place at the Exhibition. The world's first soft drink, Schweppes, was the official sponsor of the event.",
-      "reading_minutes": 2,
-      "image_ids": [],
+      "heading": "The first inter-city railway opens",
       "read_aloud_text": null,
-      "source_ids": [
-        "industrial-revolution.s13"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Manchester's cotton mills needed raw cotton from the port of Liverpool. Goods travelled slowly by canal and road. Merchants wanted a faster link.\n\nA railway was planned between the two towns. George Stephenson was hired to design and build it. In October 1829, the directors held the Rainhill trials to choose a locomotive. Engines raced along a one-mile stretch of track. Stephenson's Rocket was among them. On 28 December 1829, the Rocket crossed the boggy Chat Moss with 40 passengers. It averaged 17 miles per hour.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s11"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Liverpool and Manchester Railway opened on 15 September 1830. It was the first inter-city railway in the world. It was also the first to use only steam locomotives, with no horse-drawn traffic.\n\nThe opening day was marred by tragedy. The Member of Parliament William Huskisson was struck and killed by the Rocket. Still, the line was a financial success. It influenced the building of railways across Britain in the 1830s. Railways soon carried goods and people faster than ever before.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Liverpool and Manchester Railway, opened on 15 September 1830, was the world's first inter-city railway.",
+              "source_ids": [
+                "industrial-revolution.s11"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A steam locomotive pulling open carriages full of passengers across a flat marshy plain",
+            "characters": [],
+            "setting": "the line near Liverpool, 15 September 1830",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "industrial-revolution.l10",
+      "title_id": "industrial-revolution",
+      "index": 10,
+      "heading": "Parliament limits factory work",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Mills employed many children. Some were as young as seven. Shifts lasted twelve hours or more, and machines were dangerous.\n\nIn 1784, doctors in Manchester raised concerns about the health of children in cotton mills. In 1802, Parliament passed its first Factory Act. It aimed to protect the health and morals of apprentices in cotton mills. Later acts tried to limit children's hours. But these early laws were not enforced. There was no one to check that mill owners obeyed them.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s12",
+            "industrial-revolution.s07"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 1833, Parliament passed a new Factory Act. It created a professional Factory Inspectorate. Inspectors could now visit mills and enforce the law. In 1844, limits on working hours were extended to women.\n\nMillworkers campaigned for years for a shorter day. Lord Ashley, later the Earl of Shaftesbury, led the Ten-Hour Movement in Parliament. The Factories Act 1847 met their long-standing demand for a ten-hour day. Later Factory Acts also required fresh air, cleanliness and guards on machines.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The 1833 Factory Act created a professional Factory Inspectorate, so the law on child labour could finally be enforced.",
+              "source_ids": [
+                "industrial-revolution.s12"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Children barefoot at work beside large spinning machines in a dusty, crowded mill",
+            "characters": [],
+            "setting": "a cotton mill in Lancashire, 1830s",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "industrial-revolution.l11",
+      "title_id": "industrial-revolution",
+      "index": 11,
+      "heading": "The Crystal Palace dazzles London",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "By 1850, Britain led the world in industry. Prince Albert and Henry Cole wanted to celebrate modern industry and design. They planned a great exhibition in London. It was organised with the Royal Society of Arts. Nations from around the world were invited to send their best goods and inventions.\n\nJoseph Paxton designed a huge building to house the show. He had designed greenhouses before. His building was a vast glass house with an iron frame. It was 563 metres long and 138 metres wide. It went from planning to opening in just nine months. People called it the Crystal Palace.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s13"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "The Great Exhibition took place in Hyde Park, London, from 1 May to 15 October 1851. It was the first of a series of world's fairs. Countries from around the world sent their goods.\n\nVisitors could watch cotton being made from spinning to finished cloth. They saw electric telegraphs, microscopes and moving machines. Six million people visited. That was about a third of the population of England and Wales at the time. Most paid an entrance fee, and the show made a profit.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "About six million people visited the Great Exhibition of 1851, a third of the population of England and Wales.",
+              "source_ids": [
+                "industrial-revolution.s13"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A vast glass and iron hall filled with crowds and machines beneath tall elm trees",
+            "characters": [],
+            "setting": "the Crystal Palace in Hyde Park, London, 1851",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "industrial-revolution.l12",
+      "title_id": "industrial-revolution",
+      "index": 12,
+      "heading": "Bessemer makes steel cheap",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Steel is stronger and tougher than iron. But in the early 1800s, it was far too expensive for most uses. It was used for tools and blades, not for rails or bridges.\n\nHenry Bessemer was an English inventor. He found that blowing air through molten iron burned away impurities like carbon. This turned iron into steel quickly and cheaply. In 1856, Bessemer patented his process. The American William Kelly is said to have found the same method earlier, though that claim is disputed.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "industrial-revolution.s14"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "The Bessemer process changed steelmaking. The cost of steel fell from about £40 to £6 or £7 per long ton. Steel could now be made in much larger amounts and much faster.\n\nRailways were among the first to switch to steel. Cheap steel led to new bridges, ships and machines. Bessemer's process came after the first Industrial Revolution. It helped launch a second wave of change. The world shaped in Britain's mills and mines was spreading across the globe.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Bessemer process cut the price of steel from about £40 to £6 or £7 per long ton.",
+              "source_ids": [
+                "industrial-revolution.s14"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A huge egg-shaped steel converter tipped over, pouring sparks and molten metal in a dark works",
+            "characters": [],
+            "setting": "a steelworks in Sheffield, 1860s",
+            "image_id": null
+          },
+          "source_ids": [
+            "industrial-revolution.s14"
+          ]
+        }
       ]
     }
   ],
@@ -190,258 +596,6 @@
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i02",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i02-bc4c3ec92e.jpg",
-      "width": 1600,
-      "height": 1161,
-      "alt": "Early industrialised region at Barmen in the Wupper Valley, 1870 - painting by August von Wille",
-      "kind": "painting",
-      "author": "August von Wille †1887 (Scan: de:Benutzer:Morty)",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Barmen_(1870).jpg",
-      "credit_line": "August von Wille †1887 (Scan: de:Benutzer:Morty) · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i03",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i03-8fdd3e4c96.jpg",
-      "width": 1600,
-      "height": 1321,
-      "alt": "A model of the spinning jenny in a museum in Wuppertal. Invented by James Hargreaves in 1764, the spinning jenny was one of the innovations that started the revolution.",
-      "kind": "other",
-      "author": "Markus Schweiß",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Spinning_jenny.jpg",
-      "credit_line": "Markus Schweiß · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i04",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i04-d48c9eb0db.jpg",
-      "width": 1600,
-      "height": 1188,
-      "alt": "A Watt steam engine, invented by James Watt, who transformed the steam engine from a reciprocating motion that was used for pumping to a rotating motion suited to industrial applications;",
-      "kind": "art",
-      "author": "Nicolás Pérez",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg",
-      "credit_line": "Nicolás Pérez · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i05",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i05-2e7f93d49d.jpg",
-      "width": 1600,
-      "height": 1293,
-      "alt": "A portrait depicting the opening of the Liverpool and Manchester Railway in 1830, the first inter-city railway in the world and which spawned Railway Mania due to its success",
-      "kind": "portrait",
-      "author": "A.B. Clayton",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Opening_Liverpool_and_Manchester_Railway.jpg",
-      "credit_line": "A.B. Clayton · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "industrial-revolution.i06",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i06-964ce6ef2d.jpg",
-      "width": 1600,
-      "height": 2112,
-      "alt": "Engraving of Ned Ludd, Leader of the Luddites, 1812",
-      "kind": "painting",
-      "author": "Unknown. 195 years since publication, copyright extinguished",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Luddite.jpg",
-      "credit_line": "Unknown. 195 years since publication, copyright extinguished · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i07",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i07-3acc0febf2.png",
-      "width": 1600,
-      "height": 1096,
-      "alt": "Mules operating in a cotton mill.",
-      "kind": "painting",
-      "author": "Baines",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Baines_1835-Mule_spinning.png",
-      "credit_line": "Baines · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i08",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i08-c6f7339956.jpg",
-      "width": 1600,
-      "height": 1264,
-      "alt": "The only surviving example of a spinning mule built by the inventor Samuel Crompton, the mule produced high-quality thread with minimal labour, now on display at Bolton Museum in Greater Manchester",
-      "kind": "other",
-      "author": "Pezzab",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mule-jenny.jpg",
-      "credit_line": "Pezzab · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i09",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i09-d0d3f8e391.jpg",
-      "width": 1600,
-      "height": 1068,
-      "alt": "Cottages at Coalbrookdale with Holy Trinity Church behind. These cottages with gabled semi-dormers are along Wellington Road at Coalbrookdale next to the Foundry Master's house.",
-      "kind": "other",
-      "author": "Anji Carrier",
-      "license": "CC BY-SA",
-      "license_version": "2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Cottages_at_Coalbrookdale_with_Holy_Trinity_Church_behind._-_geograph.org.uk_-_1239753.jpg",
-      "credit_line": "Anji Carrier · CC BY-SA 2.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i10",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i10-52d7731f4c.jpg",
-      "width": 1600,
-      "height": 1085,
-      "alt": "Bessemer converter, schematic diagram",
-      "kind": "other",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Bessemer_converter.jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i11",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i11-6e4b3d8c8b.jpg",
-      "width": 1600,
-      "height": 1071,
-      "alt": "Bethlehem Steel in Bethlehem, Pennsylvania, was one of the world's largest manufacturers of steel before its 2003 closure.",
-      "kind": "photo",
-      "author": "Jschnalzer at English Wikipedia",
-      "license": "CC BY",
-      "license_version": "2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Bethlehem_Steel.jpg",
-      "credit_line": "Jschnalzer at English Wikipedia · CC BY 2.5 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i12",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i12-52acfaa961.jpg",
-      "width": 1600,
-      "height": 1200,
-      "alt": "Bessemer converter, Kelham Island Museum, Sheffield, England (2010)",
-      "kind": "other",
-      "author": "Chemical Engineer",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Bessemer_5180.JPG",
-      "credit_line": "Chemical Engineer · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i13",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i13-39b7ffa399.jpg",
-      "width": 1600,
-      "height": 1200,
-      "alt": "Spinning mills in Ancoats, Manchester, England – representation of a mill-dominated townscape",
-      "kind": "other",
-      "author": "Clem Rutter, Rochester, Kent.",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Ancoats_Redhill_Street-_4556.JPG",
-      "credit_line": "Clem Rutter, Rochester, Kent. · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i14",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i14-de2754a2dc.jpg",
-      "width": 1600,
-      "height": 1132,
-      "alt": "Some of the spinners in a cotton mill, Alabama, 1910",
-      "kind": "other",
-      "author": "Lewis Hine",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Some_of_the_spinners_in_Pell_City_Cotton_Mill,_grouped_for_me_by_the_overseer._Mr._E._A._Thompson,_Supt._of_the_Mill..._-_NARA_-_523355.jpg",
-      "credit_line": "Lewis Hine · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "industrial-revolution.i15",
-      "title_id": "industrial-revolution",
-      "url": "http://10.0.2.2:8000/media/industrial-revolution/i15-1fe2b6f6c0.jpg",
-      "width": 1600,
-      "height": 1183,
-      "alt": "A little spinner in the Mollahan Mills, Newberry, South Carolina.",
-      "kind": "photo",
-      "author": "Lewis W. Hine for the National Child Labor Committee",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Child_laborer.jpg",
-      "credit_line": "Lewis W. Hine for the National Child Labor Committee · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
     }
   ],
   "quiz": [],
@@ -459,8 +613,8 @@
     },
     {
       "id": "industrial-revolution.s02",
-      "title": "British Agricultural Revolution (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Agricultural_Revolution",
+      "title": "Abraham Darby I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Darby_I",
       "publisher": "Wikipedia",
       "role": "text",
       "license": "CC BY-SA 4.0",
@@ -468,8 +622,8 @@
     },
     {
       "id": "industrial-revolution.s03",
-      "title": "Textile manufacture during the British Industrial Revolution (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Textile_manufacture_during_the_British_Industrial_Revolution",
+      "title": "Newcomen atmospheric engine (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine",
       "publisher": "Wikipedia",
       "role": "text",
       "license": "CC BY-SA 4.0",
@@ -477,6 +631,15 @@
     },
     {
       "id": "industrial-revolution.s04",
+      "title": "Flying shuttle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Flying_shuttle",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "industrial-revolution.s05",
       "title": "Spinning jenny (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Spinning_jenny",
       "publisher": "Wikipedia",
@@ -485,7 +648,25 @@
       "confidence": null
     },
     {
-      "id": "industrial-revolution.s05",
+      "id": "industrial-revolution.s06",
+      "title": "Water frame (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Water_frame",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "industrial-revolution.s07",
+      "title": "Cromford Mill (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cromford_Mill",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "industrial-revolution.s08",
       "title": "Watt steam engine (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Watt_steam_engine",
       "publisher": "Wikipedia",
@@ -494,43 +675,7 @@
       "confidence": null
     },
     {
-      "id": "industrial-revolution.s06",
-      "title": "Coalbrookdale (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Coalbrookdale",
-      "publisher": "Wikipedia",
-      "role": "text",
-      "license": "CC BY-SA 4.0",
-      "confidence": null
-    },
-    {
-      "id": "industrial-revolution.s07",
-      "title": "Liverpool and Manchester Railway (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Liverpool_and_Manchester_Railway",
-      "publisher": "Wikipedia",
-      "role": "text",
-      "license": "CC BY-SA 4.0",
-      "confidence": null
-    },
-    {
-      "id": "industrial-revolution.s08",
-      "title": "Luddites (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Luddites",
-      "publisher": "Wikipedia",
-      "role": "text",
-      "license": "CC BY-SA 4.0",
-      "confidence": null
-    },
-    {
       "id": "industrial-revolution.s09",
-      "title": "Factory Acts (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Factory_Acts",
-      "publisher": "Wikipedia",
-      "role": "text",
-      "license": "CC BY-SA 4.0",
-      "confidence": null
-    },
-    {
-      "id": "industrial-revolution.s10",
       "title": "Spinning mule (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Spinning_mule",
       "publisher": "Wikipedia",
@@ -539,9 +684,18 @@
       "confidence": null
     },
     {
+      "id": "industrial-revolution.s10",
+      "title": "Luddite (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luddite",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
       "id": "industrial-revolution.s11",
-      "title": "Bessemer process (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Bessemer_process",
+      "title": "Liverpool and Manchester Railway (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Liverpool_and_Manchester_Railway",
       "publisher": "Wikipedia",
       "role": "text",
       "license": "CC BY-SA 4.0",
@@ -549,8 +703,8 @@
     },
     {
       "id": "industrial-revolution.s12",
-      "title": "Cotton mill (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Cotton_mill",
+      "title": "Factory Acts (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Factory_Acts",
       "publisher": "Wikipedia",
       "role": "text",
       "license": "CC BY-SA 4.0",
@@ -564,6 +718,16 @@
       "role": "text",
       "license": "CC BY-SA 4.0",
       "confidence": null
+    },
+    {
+      "id": "industrial-revolution.s14",
+      "title": "Bessemer process (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bessemer_process",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
     }
-  ]
+  ],
+  "lesson_format": 2
 }
