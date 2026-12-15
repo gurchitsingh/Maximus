@@ -35,120 +35,564 @@
       "id": "maratha-empire.l01",
       "title_id": "maratha-empire",
       "index": 1,
-      "heading": "The Maratha Empire",
-      "body": "The Maratha Empire, also referred to as the Maratha Confederacy, was an early modern polity in the Indian subcontinent. For most of its existence, it comprised the realms of the Peshwa and four major independent Maratha states under the nominal leadership of the former and nominal loyalty to the Chhatrapatis who were successors of Shivaji.\n\nThe Marathas were a Marathi-speaking warrior group from the western Deccan Plateau (present-day Maharashtra) that rose to prominence under leadership of Shivaji (17th century), who revolted against the Bijapur Sultanate and the Mughal Empire, establishing \"Hindavi Swarajya\" (lit. 'self-rule of Hindus'). The religious attitude of Emperor Aurangzeb estranged non-Muslims, and the Maratha insurgency came at a great cost for his men and treasury. The Maratha government also included warriors, administrators, and other nobles from other Marathi groups. Shivaji's monarchy, referred to as the Maratha Kingdom, expanded into a large realm in the 18th century under the leadership of Peshwa Bajirao I. Marathas from the time of Shahu I recognised the Mughal emperor as their nominal suzerain, similar to other contemporary Indian entities, though in practice, Mughal politics were largely controlled by the Marathas between 1737 and 1803.\n\nAfter Aurangzeb's death in 1707, Shivaji's grandson Shahu under the leadership of Peshwa Bajirao revived Maratha power and confided a great deal of authority to the Bhat family, who became hereditary peshwas (prime ministers). After he died in 1749, they became the effective rulers. The leading Maratha families – Scindia, Holkar, Bhonsle, and Gaekwad – extended their conquests in northern and central India and became more independent. The Marathas' rapid expansion was halted with the defeat of Panipat in 1761, at the hands of the Durrani Empire. However the Marathas managed to retake most of their lost territories ten years later under the leadership of Peshwa Madhavrao I. His death eventually marked the end of Peshwa’s effective authority over other chiefs in the empire. After he was defeated by the Holkar dynasty in 1802, the Peshwa Baji Rao II sought protection from the British East India Company, whose intervention destroyed the confederacy by 1818 after the Second and Third Anglo-Maratha Wars.\n\nThe structure of the Maratha state was that of a confederacy of four rulers under the leadership of the Peshwa at Poona (now Pune) in western India. These were the Scindia, the Gaekwad based in Baroda, the Holkar based in Indore and the Bhonsle based in Nagpur. The stable borders of the confederacy after the Battle of Bhopal in 1737 extended from modern-day Maharashtra in the south to Gwalior in the north, to Orissa in the east or about a third (2.5 millions km2) of the subcontinent.",
-      "reading_minutes": 3,
-      "image_ids": [],
+      "heading": "Shivaji seizes his first forts",
       "read_aloud_text": null,
-      "source_ids": [
-        "maratha-empire.s01"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Shivaji was born on 19 February 1630 at Shivneri fort, near Junnar. His father, Shahaji Bhonsle, was a Maratha general who served the Deccan Sultanates. His mother was Jijabai, the daughter of a Mughal-aligned noble.\n\nIn Shivaji's youth, the Deccan was split between rival powers. The Bijapur Sultanate held much of the land around Pune. The Mughal Empire pressed down from the north. Shivaji grew up on his father's lands around Pune. Shahaji himself was posted far south in Bangalore by the Bijapur ruler. He appointed an administrator, Dadoji Kondadeo, to run Pune.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 1647, the 16-year-old Shivaji captured the fort of Torna. He used treasure found there to build up his strength. Over the next years he took more forts and outposts from the Bijapur Sultanate.\n\nHis gains alarmed Bijapur. In 1657, the court sent Afzal Khan, a veteran general, to arrest him. Shivaji took refuge in the hill fort of Pratapgad. Afzal Khan had powerful cavalry but no siege equipment. Shivaji could not break the siege either. The two sides reached a stalemate. After two months, Afzal Khan proposed a private meeting outside the fort.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1647, at the age of 16, Shivaji captured the fort of Torna, his first major gain.",
+              "source_ids": [
+                "maratha-empire.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A stone hill fort perched on a steep green ridge above deep misty valleys",
+            "characters": [],
+            "setting": "the Sahyadri hills near Pune, around 1647",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s02"
+          ]
+        }
       ]
     },
     {
       "id": "maratha-empire.l02",
       "title_id": "maratha-empire",
       "index": 2,
-      "heading": "Shivaji",
-      "body": "Shivaji I (Shivaji Shahaji Bhonsale, Marathi pronunciation:; c. 19 February 1630 – 3 April 1680) was an Indian ruler and a member of the Bhonsle dynasty. Shivaji inherited a fiefdom from his father who served as a retainer for the Sultanate of Bijapur, which later formed the genesis of the Maratha Kingdom. In 1674, he was formally crowned the Chhatrapati of his realm at Raigad Fort.\n\nShivaji offered passage and his service to the Mughal emperor Aurangzeb to invade the declining Sultanate of Bijapur. After Aurangzeb's departure for the north due to a war of succession, Shivaji conquered territories ceded by Bijapur in the name of the Mughals. Following his defeat at the hands of Jai Singh I in the Battle of Purandar, Shivaji entered into vassalage with the Mughal empire, assuming the role of a Mughal chief. During this time Shivaji also wrote a series of letters apologising to Mughal emperor Aurangzeb for his actions and requested additional honors for his services. He was later conferred with the title of Raja by the emperor. He undertook military expeditions on behalf of the Mughal Empire for a brief duration.\n\nIn 1674, Shivaji was crowned as the king despite opposition from local Brahmins. Shivaji employed people of all castes and religions, including Muslims and Europeans, in his administration and armed forces. Over the course of his life, Shivaji engaged in both alliances and hostilities with the Mughal Empire, the Sultanate of Golconda, the Sultanate of Bijapur and the European colonial powers. Shivaji's military forces expanded the Maratha sphere of influence, capturing and building forts, and forming a Maratha navy.\n\n![](maratha-empire.i02)\n\nShivaji's legacy was revived by Jyotirao Phule about two centuries after his death. Later on, he came to be glorified by Indian nationalists such as Bal Gangadhar Tilak, and appropriated by Hindutva activists.\n\n## Pratapgad\n\nThe Battle of Pratapgad took place on 10 November 1659, at Pratapgad in Satara. The battle was fought between the Maratha forces led by Shivaji Maharaj and the Bijapur troops under General Afzal Khan. The Maratha emerged victorious, marking their first significant military triumph against a major regional power. In the aftermath of this victory Shivaji captured 65 elephants, 4,000 horses, 1,200 camels and 1,000,000 rupees of cash and jewellery.\n\n## The Treaty of Purandar\n\nTreaty of Purandar may refer to these treaties signed at the Purandar Fort in India:\n\nTreaty of Purandar (1776), between the Peshwa of the Maratha Empire and the British East India Company",
-      "reading_minutes": 3,
-      "image_ids": [
-        "maratha-empire.i01",
-        "maratha-empire.i02"
-      ],
+      "heading": "Shivaji defeats Afzal Khan",
       "read_aloud_text": null,
-      "source_ids": [
-        "maratha-empire.s02",
-        "maratha-empire.s03",
-        "maratha-empire.s04"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Afzal Khan's offer led to a meeting between the two leaders outside Pratapgad. Shivaji suspected that Afzal Khan would arrest or attack him. He wore armour under his clothes. He hid a metal tiger claw, the bagh nakh, on his left arm and carried a dagger. At the meeting, Afzal Khan's dagger failed to pierce Shivaji's armour. Shivaji killed him.\n\nShivaji then fired a cannon to signal his hidden troops. They attacked the Bijapur army. On 10 November 1659, the Battle of Pratapgarh was fought near the fort. It was the first major victory of Shivaji's forces against a major regional power. His small army had defeated the army of a great sultanate.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s02",
+            "maratha-empire.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The victory brought huge spoils. Shivaji captured 65 elephants, 4,000 horses and 1,200 camels. He also took about one million rupees in cash and jewels.\n\nThe win made Shivaji famous across the Deccan. His power grew. But it also drew the attention of a far greater enemy. In January 1660, the Mughal emperor Aurangzeb sent his uncle Shaista Khan against Shivaji. A huge Mughal army marched south with powerful artillery. Shaista Khan seized Pune and set up camp there.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "After Pratapgarh in 1659, Shivaji captured 65 elephants, 4,000 horses and 1,200 camels.",
+              "source_ids": [
+                "maratha-empire.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Maratha soldiers charging out of a dense forest at a camp of tents on a hillside",
+            "characters": [],
+            "setting": "below Pratapgad fort, 10 November 1659",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s03",
+            "maratha-empire.s02"
+          ]
+        }
       ]
     },
     {
       "id": "maratha-empire.l03",
       "title_id": "maratha-empire",
       "index": 3,
-      "heading": "Sambhaji",
-      "body": "Sambhaji (Sambhajiraje Shivajiraje Bhonsle, Marathi pronunciation:; 14 May 1657 – 11 March 1689), also known as Shambhuraje, ruled from 1681 to 1689 as the second king (Chhatrapati) of the Maratha Empire, a prominent state in early modern India. He was the eldest son of Shivaji, the founder of the Maratha Empire.\n\nAt the age of nine, Sambhaji was taken as a political hostage of the Mughal Empire, to guarantee his father's compliance with the treaty of Purandar. He later accompanied his father to Agra where both were placed under house arrest by the Mughal Emperor Aurangzeb; they subsequently escaped. He was later confined by his father at Panhala Fort, with some theories suggesting that it was due to his addiction to \"sensual pleasures\" or for violating a Brahmin woman. He subsequently defected to the Mughal Empire and served under Diler Khan in the Battle of Bhupalgarh against his father. He ascended the throne following his father's death, with his rule being largely shaped by the ongoing wars between the Marathas and the Mughal Empire, as well as other neighbouring powers such as the Siddi of Janjira, the Wadiyars of Mysore and the Portuguese Empire in Goa.\n\nEarly in his rule, Marathas under Sambhaji attacked and disrupted supply lines and raided into the Mughal territory, although they were unsuccessful in taking over main forts. In 1683, Sambhaji executed 24 members of influential families including top government ministers after discovering a plot to poison him. By 1685, Mughals had gradually pushed back Sambhaji's forces by taking over their strongholds. Desertions became common by the end of his reign, and he had alienated Maratha deshmukhs (land owners) by burning villages to deny supplies to the Portuguese. In 1689, he was captured by Mughal forces and executed. His brother Rajaram I succeeded him as king and continued the Mughal–Maratha Wars.\n\nSambhaji is viewed poorly by historians, who note that his personal problems—and war crimes committed by his soldiers—overshadowed his moderate military and administrative successes. Maratha soldiers under Sambhaji's command during his campaigns committed atrocities against civilians including massacres and mass rape. As a ruler, Sambhaji implemented drought relief measures and encouraged agricultural development while continuing his father's administrative systems. He was also a scholar who authored several works in Sanskrit and Hindustani, including the political treatise Budhbhushanam. His torture and death at the hands of the Mughal Empire elevated him to the status of a martyr. He remains popular in modern India among many Hindu nationalists.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "maratha-empire.i03"
-      ],
+      "heading": "Shivaji raids Pune and Surat",
       "read_aloud_text": null,
-      "source_ids": [
-        "maratha-empire.s05"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Shaista Khan's army occupied Pune, Shivaji's home ground. It was far larger and better supplied than Shivaji's forces. With about 80,000 men, Shaista Khan seized Pune and made it his base.\n\nOn the night of 5 April 1663, Shivaji led a daring raid on Shaista Khan's camp at Pune. The Mughal general was wounded and fled. Then, in 1664, Shivaji struck again. He sacked the port city of Surat, a wealthy Mughal trading centre. He wanted revenge for Shaista Khan's attacks and money for his empty treasury. He took plunder worth over ten million rupees.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The attacks on Shaista Khan and Surat enraged Aurangzeb. He sent the Rajput general Jai Singh I against Shivaji. Throughout 1665, Jai Singh's forces razed the countryside and besieged Shivaji's forts. Several of Shivaji's commanders went over to the Mughals.\n\nBy mid-1665, the fortress of Purandar was near capture. Shivaji had to make terms. On 11 June 1665, he signed the Treaty of Purandar. He gave up 23 forts and kept 12. He agreed to pay 400,000 gold hun. He became a vassal of the Mughal Empire.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "By the Treaty of Purandar in 1665, Shivaji gave up 23 forts, kept 12, and became a Mughal vassal.",
+              "source_ids": [
+                "maratha-empire.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Raiders with torches slipping over a wall into a sleeping camp of grand tents at night",
+            "characters": [],
+            "setting": "the Mughal camp at Pune, 5 April 1663",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s02"
+          ]
+        }
       ]
     },
     {
       "id": "maratha-empire.l04",
       "title_id": "maratha-empire",
       "index": 4,
-      "heading": "The Peshwas",
-      "body": "The Peshwa was the second highest office in the Maratha Empire (1674-1818), next in rank and prestige after the Chhatrapati. Initially serving as the appointed prime minister in the Maratha Kingdom, the office became hereditary when Shahu gave the seat of Peshwa to Bajirao Ballal. During the reign of Shahu, the office of Peshwas were handed more responsibilities to keep the Jagirdars and Vatandars from rebelling. After the death of Shahu I the empire had no male heir apparent; hence the duty of maintaining peace lay with the Peshwas till the heir apparent (Rajaram II) was of age. The Peshwas from the time of Balaji Rao became the supreme authority in Maratha empire and the Chhatrapati's position became nominal.\n\nAll Peshwas during the rule of Shivaji, Sambhaji and Rajaram belonged to Marathi Deshastha Brahmin community. The first Peshwa was Moropant Pingle, who was appointed as the head of the Ashta Pradhan (council of eight ministers) by Shivaji, the founder of the Maratha Kingdom. The initial Peshwas were all ministers who served as the chief executives to the king. The later Peshwas held the highest administrative office and also controlled the Maratha confederacy. Under the Bhat family, the Peshwas became the de facto hereditary administrators of the Confederacy. The Peshwa's office was most powerful under Baji Rao I (r. 1720–1740).\n\nUnder Peshwa administration and with the support of several key generals and diplomats, the Maratha Confederacy reached its zenith, ruling majority of the Indian subcontinent. The subsequent Peshwas brought in autonomy and as a result later on many states were controlled and administered by the Maratha chiefs such as Scindias, Holkars, Gaekwads and Bhonsles though they often held allegiance to the Peshwa. The Peshwas decline was initiated when Raghunath Rao (Son of the great Baji Rao I) along with his wife Anandibai blinded by greed, had his 18 year-old nephew Narayanrao assassinated.",
-      "reading_minutes": 2,
-      "image_ids": [],
+      "heading": "Shivaji escapes from Agra",
       "read_aloud_text": null,
-      "source_ids": [
-        "maratha-empire.s06"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Under the treaty, Shivaji's son Sambhaji was held as a political hostage. Shivaji hoped to avoid going to the Mughal court himself. He wrote letters to Aurangzeb asking for forgiveness and safety.\n\nIn 1666, Aurangzeb summoned Shivaji to Agra. In March 1666, Shivaji arrived at the Mughal court with Sambhaji. On 12 May 1666, Shivaji was made to stand at court among low-ranking nobles. Some were men he had already beaten in battle. He was soon placed under house arrest in Agra, far from his homeland in the Deccan. Aurangzeb's court debated whether to kill him or keep him in service.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Shivaji pretended to be ill. He began sending out large baskets of sweets, as gifts for Brahmins and the poor. On 17 August 1666, according to the popular story, he and Sambhaji hid in two baskets and escaped. The historian Stewart Gordon notes there is no contemporary evidence for this story.\n\nBy whatever means, Shivaji got away and returned home. In the years that followed, he took back several important forts near Pune, including Purandar. His power was greater than ever.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Shivaji escaped from house arrest in Agra on 17 August 1666 and returned to the Deccan.",
+              "source_ids": [
+                "maratha-empire.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Servants carrying large covered baskets on poles out through a palace gate at dusk",
+            "characters": [],
+            "setting": "a mansion in Agra, August 1666",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s02",
+            "maratha-empire.s01"
+          ]
+        }
       ]
     },
     {
       "id": "maratha-empire.l05",
       "title_id": "maratha-empire",
       "index": 5,
-      "heading": "Bajirao I",
-      "body": "Bajirao I was the 7th Peshwa of the Maratha Empire.\n\nBorn in a Brahmin family as the son of Peshwa Balaji Vishwanath, he began his military career at a young age. After the death of Balaji, he was proclaimed Peshwa and over the new two decades he led the Maratha army on an unprecedented campaign of expansion, conquering Mughal territory up till Delhi and Cuttack. He further solidified Maratha authority in the Deccan by defeating the Nizam of Hyderabad at Palkhed and liberated several kingdoms and vassals from Mughal influence. Among them was the Bundela ruler Chhatrasal, whom Bajirao rescued from a Mughal siege, gaining independence for Bundelkhand. Subsequently, Chhatrasal granted Bajirao a jagir and his daughter Mastani's hand in marriage. Bajirao asserted Maratha tax rights in Gujarat, defeating rebel Trimbak Rao Dabhade in 1731 at Dabhoi; he also engaged in a diplomatic mission to persuade Rajput courts for chauth payments. Further efforts to establish Maratha dominance saw him responsible for the Battle of Delhi (1737) which may be said to mark the pinnacle of his military career. He secured the important territory of Malwa after defeating the combined forces of Mughal-Nizam-Nawab of Awadh in Battle of Bhopal (1737). At the time of his death in 1740, the Maratha Empire had reached its greatest territorial extent yet and was amongst the largest powers of the subcontinent.\n\nBajirao's adventurous life has been picturized in Indian cinema and also featured in novels. Bajirao had two wives: Kashibai and Mastani. Bajirao's relationship with his second wife Mastani is a controversial subject; very little is known with certainty about it. She was generally referenced cryptically in books, letters or documents from that era.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "maratha-empire.i04"
-      ],
+      "heading": "Shivaji is crowned at Raigad",
       "read_aloud_text": null,
-      "source_ids": [
-        "maratha-empire.s07"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "By the 1670s, Shivaji ruled wide lands and held great wealth. But he had no formal royal title. In law, he was still a Mughal zamindar or the son of a Bijapur vassal. According to the Shivaji article, a royal title would give his rule a legal footing. It would also give Hindu Marathas a Hindu sovereign in a region ruled by Muslims.\n\nThere was a problem. Some Brahmins at his court refused to crown him. They said kingship was for those of the Kshatriya caste. Shivaji's family came from farming village headmen, so they called him a Maratha, not a Kshatriya.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Shivaji ruled large lands but was technically still a Mughal zamindar, with no legal title. A coronation would give his rule a legal footing.",
+              "source_ids": [
+                "maratha-empire.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The objection was overcome. On 6 June 1674, Shivaji was crowned king, or Chhatrapati, at Raigad Fort. Raigad had been newly built as the capital of the young Maratha kingdom.\n\nAs king, Shivaji governed with a council of eight ministers, the Ashta Pradhan. He built a chain of forts and a navy. His first sea fort was at Sindhudurg. His navy fought the Siddis of Janjira but could not drive them out. Shivaji fell ill with fever and died at Raigad around 3 to 5 April 1680. He was about 50 years old.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "On 6 June 1674, Shivaji was crowned Chhatrapati at Raigad Fort.",
+              "source_ids": [
+                "maratha-empire.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A ruler seated on a golden throne in a stone fort hall as priests and nobles look on",
+            "characters": [],
+            "setting": "Raigad Fort, 6 June 1674",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s02"
+          ]
+        }
       ]
     },
     {
       "id": "maratha-empire.l06",
       "title_id": "maratha-empire",
       "index": 6,
-      "heading": "Panipat, 1761",
-      "body": "The Third Battle of Panipat took place on 14 January 1761 between the Maratha Empire and the invading army of the Durrani Empire. The battle took place in and around the city of Panipat, approximately 97 kilometres (60 mi) north of Delhi. The Afghans were supported by three key allies in India: Najib-ud-Daula who persuaded the support of the Rohilla chiefs, elements of the declining Mughal Empire, and most prized the Oudh State under Shuja-ud-Daula. The Maratha army was led by Sadashivrao Bhau, who was third-highest authority of the Maratha Confederacy after the Chhatrapati and the Peshwa. The bulk of the Maratha army was stationed in the Deccan Plateau with the Peshwa.\n\nMilitarily, the battle pitted the artillery, musketry, and cavalry of the Marathas against the heavy cavalry, musketry (jezail) and mounted artillery (zamburak) of the Afghans and the Rohillas led by Ahmad Shah Durrani and Najib ud-Daula. The battle is considered to have been the largest and one of the most eventful fought in the 18th century, and it had perhaps the largest number of fatalities in a single day reported in a classic formation battle between two armies.\n\nThe battle lasted for several days and involved over 125,000 troops; protracted skirmishes occurred, with losses and gains on both sides. The Afghan army ultimately emerged victorious from the battle after successfully destroying several Maratha flanks. The extent of the losses on both sides is heavily disputed by historians, but it is believed that between 60,000 and 70,000 troops were killed in the fighting, while the numbers of injured and prisoners taken vary considerably. According to the single-best eyewitness chronicle—the bakhar by Shuja-ud-Daula's Diwan Kashi Raja—about 40,000 Maratha prisoners were collectively massacred on the day after the battle. British historian Grant Duff includes an interview of a survivor of these massacres in his History of the Marathas and generally corroborates this number. Shejwalkar, whose monograph Panipat 1761 is often regarded as the single-best secondary source on the battle, says that \"not less than 100,000 Marathas (soldiers and non-combatants) perished during and after the battle\".",
-      "reading_minutes": 2,
-      "image_ids": [
-        "maratha-empire.i05"
-      ],
+      "heading": "Sambhaji falls, Marathas fight on",
       "read_aloud_text": null,
-      "source_ids": [
-        "maratha-empire.s08"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Shivaji had two sons, Sambhaji and Rajaram. Sambhaji ruled as the second Chhatrapati from 1681. Aurangzeb's rebel son, Akbar, had allied with the Marathas. To break that alliance, Aurangzeb headed south in 1681. He moved his court to Aurangabad and took command of the Deccan campaign himself.\n\nThe war went on for years. In February 1689, Sambhaji and 25 of his advisers were captured by the Mughal forces of Muqarrab Khan. It happened in a skirmish at Sangameshwar. On 11 March 1689, Sambhaji was executed. The Mughals seemed close to victory.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s05",
+            "maratha-empire.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "But the Marathas did not give up. Sambhaji's half-brother Rajaram took over and continued the war. Rajaram died in 1700. His widow, Tarabai, then took control in the name of her young son, Shivaji II. She led the Maratha fight against the Mughals.\n\nAurangzeb died in 1707, after decades of war in the Deccan. The Mughals had failed to destroy the Marathas. The new emperor, Bahadur Shah I, released Shahu, Sambhaji's son, who had grown up as a Mughal captive.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "After Sambhaji's execution in 1689, Rajaram and then Tarabai kept the Maratha war against the Mughals going.",
+              "source_ids": [
+                "maratha-empire.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A queen in a green sari on horseback addressing armoured riders outside a hill fort",
+            "characters": [],
+            "setting": "a fort in the Deccan, around 1702",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s01"
+          ]
+        }
       ]
     },
     {
       "id": "maratha-empire.l07",
       "title_id": "maratha-empire",
       "index": 7,
-      "heading": "Mahadaji Shinde",
-      "body": "Mahadaji Shinde (23 December 1730 – 13 February 1794), later known as Mahadji Scindia or Madhava Rao Scindia, was a Maratha statesman and general who served as the Maharaja of Gwalior from 1768 to 1794. He was the fifth and the youngest son of Ranoji Rao Scindia, the founder of the Scindia dynasty. He is reputed for having restored the Maratha rule over North India and for modernizing his army.\n\n![](maratha-empire.i07)\n\nMahadji was instrumental in resurrecting Maratha power in North India after the Third Battle of Panipat in 1761, and he rose to become a trusted lieutenant of the Peshwa, leader of the Maratha Confederacy. Along with Madhavrao I and Nana Fadnavis, he was one of the three pillars of Maratha Resurrection. He modernized his army under adventurers like Benoît de Boigne, which allowed Maratha dominance of North India. During his reign, Gwalior became the leading state in the Maratha Confederacy and one of the foremost military powers in India. After accompanying Shah Alam II to Delhi in 1771, he restored the Mughal Empire in Delhi and became the Naib Vakil-i-Mutlaq (Deputy Regent of the Empire).\n\nMahadji Shinde fought about 50 battles in his lifetime against various opponents. He defeated the Jats of Mathura and during 1772–73 Pathan Rohillas in Rohilkhand and captured Najibabad. His role during the First Anglo-Maratha War was greatest from the Maratha side since he defeated the British in the Battle of Wadgaon which resulted in the Treaty of Wadgaon and then again in Central India, singlehandedly, which resulted in the Treaty of Salbai in 1782, where he mediated between the Peshwa and the British. Mahadaji Shinde was also a scholar of Sanskrit.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "maratha-empire.i06",
-        "maratha-empire.i07"
-      ],
+      "heading": "The Peshwas take charge",
       "read_aloud_text": null,
-      "source_ids": [
-        "maratha-empire.s09"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Once free, Shahu claimed the Maratha throne. He challenged his aunt Tarabai and her son. The Marathas split. In 1707, rival seats of government were set up. Shahu ruled from Satara and Tarabai from Kolhapur.\n\nShahu needed able ministers. In 1713, he appointed Balaji Vishwanath as Peshwa, or prime minister. Balaji came from the Bhat family. In 1719, he marched to Delhi with Sayyid Hussain Ali, the Mughal governor of the Deccan. Together they deposed the Mughal emperor, Farrukhsiyar. The Marathas were now strong enough to help decide who sat on the Mughal throne.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s01",
+            "maratha-empire.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "The new Mughal emperor granted Shahu valuable rights. The Marathas could collect taxes called chauth and sardeshmukhi from six Mughal provinces of the Deccan. They also got full possession of the lands Shivaji had held in 1680.\n\nBalaji Vishwanath died in 1720. Shahu gave the post of Peshwa to his son, Bajirao. From then on, the office became hereditary. Real power shifted from the royal house to the Peshwas. The Bhat family ruled as Peshwas from Pune. The Marathas still recognised the Mughal emperor as their overlord, but only in name.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The office of Peshwa became hereditary when Shahu gave the seat to Bajirao in 1720.",
+              "source_ids": [
+                "maratha-empire.s06"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A minister in a white robe and turban receiving a sealed document before a seated king",
+            "characters": [],
+            "setting": "the court at Satara, 1713",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s01",
+            "maratha-empire.s06"
+          ]
+        }
       ]
     },
     {
       "id": "maratha-empire.l08",
       "title_id": "maratha-empire",
       "index": 8,
-      "heading": "The end of Maratha power",
-      "body": "The Third Anglo-Maratha War (1817–1819) was the final and decisive conflict between the British East India Company and the Maratha Empire. The war left the Company in control of most of India. It began with an invasion of Maratha territory by East India Company troops, and although the British were outnumbered, the Maratha army was decimated. The troops were led by Governor General Hastings, supported by a force under General Thomas Hislop. Operations began against the Pindaris, a band of local mercenaries and Marathas from central India.\n\nPeshwa Baji Rao II's forces, supported by those of Mudhoji II Bhonsle of Nagpur and Malharrao Holkar III of Indore, rose against the East India Company. They attempted to regain the power that was taken away by the British due to the Treaty of Bassein. Pressure and diplomacy convinced the fourth major Maratha leader, Daulatrao Scindia of Gwalior, to remain neutral even though he lost control of Rajputana. British victories were swift, resulting in the breakup of the Maratha Empire and the end of Maratha power. Several minor battles were fought by the Peshwa's forces to prevent his capture.\n\nThe Peshwa was eventually captured and placed on a small estate at Bithur, near Kanpur. Most of his territory was annexed and became part of the Bombay Presidency. The Maharaja of Satara was restored as the ruler of his territory as a princely state. In 1848 this territory was also annexed by the Bombay Presidency under the doctrine of lapse policy of Lord Dalhousie. Bhonsle was defeated in the Battle of Sitabuldi and Holkar in the Battle of Mahidpur. The northern portion of Bhonsle's dominions in and around Nagpur, together with the Peshwa's territories in Bundelkhand, were annexed by British India as the Saugor and Nerbudda Territories. The defeat of the Bhonsle and Holkar also resulted in the acquisition of the Maratha kingdoms of Nagpur and Indore by the British. Along with Gwalior from Shinde and Jhansi from the Peshwa, all of these territories became princely states acknowledging British control. The British proficiency in Indian war-making was demonstrated through their rapid victories in Khadki, Sitabuldi, Mahidpur, and Satara.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "maratha-empire.i08"
-      ],
+      "heading": "Bajirao I carries the Marathas north",
       "read_aloud_text": null,
-      "source_ids": [
-        "maratha-empire.s10"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Bajirao I was born on 18 August 1700. He became Peshwa in 1720, after his father's death. Shahu appointed him despite opposition from other chieftains. Bajirao was only about 20 years old.\n\nThe Nizam of Hyderabad was the strongest of them in the Deccan. On 25 February 1728, Bajirao's army faced the Nizam at Palkhed, near Aurangabad. Bajirao won. The victory secured Maratha power in the Deccan. It freed several kingdoms and vassals from Mughal control. Bajirao now looked north.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s07"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 1737, Bajirao struck at Delhi itself. He fought a battle at Rikabganj, on the outskirts of the Mughal capital. Later that year, he defeated the combined forces of the Mughals, the Nizam and the Nawab of Awadh at Bhopal. This secured the rich land of Malwa for the Marathas.\n\nAfter Bhopal, Maratha borders stretched from Maharashtra to Gwalior in the north and Orissa in the east. That was about a third of the subcontinent. Bajirao died on 28 April 1740.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "After Bhopal in 1737, the Maratha realm covered about a third of the subcontinent.",
+              "source_ids": [
+                "maratha-empire.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Maratha cavalry with long spears galloping across dry open plains toward a distant fortified town",
+            "characters": [],
+            "setting": "the plains of Malwa, 1737",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s07",
+            "maratha-empire.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maratha-empire.l09",
+      "title_id": "maratha-empire",
+      "index": 9,
+      "heading": "Afghans crush the Marathas at Panipat",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Marathas kept pushing north. By 1758, with local allies, they drove Afghan garrisons from Lahore. Punjab came under Maratha rule. This put them in direct conflict with Ahmad Shah Durrani, ruler of the Afghan Durrani Empire.\n\nDurrani raised a large army. In India, he found three key allies. Najib-ud-Daula won the support of the Rohilla chiefs. Shuja-ud-Daula of Awadh also joined him. The Maratha army was led by Sadashivrao Bhau. With him went Vishwasrao, the son of the Peshwa. The two armies faced each other near Panipat for weeks. The Maratha camp struggled with supplies.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Maratha forces took Lahore and Punjab in 1758. That put them in direct conflict with Ahmad Shah Durrani, who raised an army in 1759.",
+              "source_ids": [
+                "maratha-empire.s08"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s08"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "On 14 January 1761, the Third Battle of Panipat was fought. The Afghan coalition defeated the Maratha army. Vishwasrao was killed in the fighting.\n\nThe losses on both sides are heavily disputed. Usual estimates say 60,000 to 70,000 men were killed in the fighting. Many more were wounded or captured. It is considered the largest battle fought in the 18th century. Maratha expansion in the north was halted. Yet ten years later, under Peshwa Madhavrao I, the Marathas retook most of their lost lands.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "At Panipat on 14 January 1761, the Afghan coalition defeated the Marathas, with 60,000 to 70,000 killed in the fighting.",
+              "source_ids": [
+                "maratha-empire.s08"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Two vast armies clashing on a flat dusty plain under a pale winter sun",
+            "characters": [],
+            "setting": "the field of Panipat, 14 January 1761",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s08",
+            "maratha-empire.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maratha-empire.l10",
+      "title_id": "maratha-empire",
+      "index": 10,
+      "heading": "Mahadji Shinde restores Maratha power",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Mahadji Shinde was born on 23 December 1730. After Panipat, he became a trusted lieutenant of the Peshwa. From 1768, he ruled as Maharaja of Gwalior. He was one of the great chiefs of the Maratha Confederacy.\n\nThe Mughal emperor Shah Alam II had spent six years in the fort at Allahabad. In 1771, the Marathas captured Delhi. Mahadji then escorted Shah Alam II back to his capital under Maratha protection. He restored the Mughal emperor in Delhi. He became the Deputy Regent of the Empire. Real power in Delhi lay with the Marathas.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s09"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Mahadji modernised his army with the help of European adventurers such as Benoît de Boigne. During the First Anglo-Maratha War, he defeated the British at the Battle of Wadgaon.\n\nIn 1782, he helped make peace through the Treaty of Salbai. He mediated between the Peshwa and the British. Under leaders like Mahadji, Maratha power was a confederacy of great houses. The Peshwa at Pune led it, together with the Scindia, Holkar, Gaekwad and Bhonsle houses. Mahadji died on 13 February 1794.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Mahadji Shinde defeated the British at Wadgaon and helped make peace through the Treaty of Salbai in 1782.",
+              "source_ids": [
+                "maratha-empire.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A general in a red turban watching soldiers drill with muskets and cannons on a parade ground",
+            "characters": [],
+            "setting": "Gwalior, around 1785",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s09",
+            "maratha-empire.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maratha-empire.l11",
+      "title_id": "maratha-empire",
+      "index": 11,
+      "heading": "Peshwa signs the Treaty of Bassein",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The great Maratha houses quarrelled among themselves. In October 1802, Yashwantrao Holkar defeated the armies of Peshwa Baji Rao II and Scindia. This was the Battle of Poona.\n\nBaji Rao II fled. He turned to the British East India Company for help. On 31 December 1802, he signed the Treaty of Bassein. A force of about 6,000 Company troops would be stationed with him. He could not make treaties or declare war without consulting the Company. He also had to give up his claims over Surat and Baroda.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s12",
+            "maratha-empire.s11"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "On 13 May 1803, Baji Rao II was restored as Peshwa under Company protection. He had become a British client ruler.\n\nMany Maratha chiefs refused to accept the treaty. This led to the Second Anglo-Maratha War. The Scindia and Bhonsle chiefs fought the British. Arthur Wellesley led British forces in the Deccan. He attacked the nearest Maratha fort on 8 August 1803. The Marathas were defeated. Lands around Delhi and in Gujarat came under direct Company rule. The Bhonsle chief gave up the province of Cuttack in Odisha.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Treaty of Bassein in 1802 made Peshwa Baji Rao II a client of the British East India Company.",
+              "source_ids": [
+                "maratha-empire.s11"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Officials in British red coats and Maratha nobles in turbans seated at a table signing papers",
+            "characters": [],
+            "setting": "the coast at Bassein, 31 December 1802",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s11",
+            "maratha-empire.s12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maratha-empire.l12",
+      "title_id": "maratha-empire",
+      "index": 12,
+      "heading": "The British end Peshwa rule",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "By 1817, tension with the British was high again. The Gaekwad of Baroda sent an envoy, Gangadhar Shastri, to Pune about a revenue dispute. He was under British protection. He was murdered, and the Peshwa's minister Trimbak Dengle was suspected.\n\nThe British used the crisis to force the Treaty of Poona on 13 June 1817. It took land from the Peshwa. Later that year, Baji Rao II rose against the British. Mudhoji II Bhonsle of Nagpur and Malharrao Holkar supported him. The Third Anglo-Maratha War had begun.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The envoy Gangadhar Shastri was under British protection when he was murdered. Suspicion fell on the Peshwa's minister, and the British used it to force a new treaty.",
+              "source_ids": [
+                "maratha-empire.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "maratha-empire.s10"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The British won quick victories. Their troops beat the Peshwa's army at Khadki near Pune. The Bhonsle chief was defeated at Sitabuldi, and Holkar's army was beaten too.\n\nOn 3 June 1818, Baji Rao II surrendered. The British sent him to live on a pension at Bithur, near Kanpur. His lands were annexed. The Maratha Confederacy came to an end. A few Maratha states, such as Gwalior and Baroda, survived as princely states under British rule. British power in India now had no major rival.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Peshwa Baji Rao II surrendered on 3 June 1818, and the Maratha Confederacy came to an end.",
+              "source_ids": [
+                "maratha-empire.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A tired ruler in a plain robe riding out of a fort gate between rows of British soldiers",
+            "characters": [],
+            "setting": "a fort in the Deccan, June 1818",
+            "image_id": null
+          },
+          "source_ids": [
+            "maratha-empire.s10",
+            "maratha-empire.s01"
+          ]
+        }
       ]
     }
   ],
@@ -170,132 +614,6 @@
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.35
-    },
-    {
-      "id": "maratha-empire.i02",
-      "title_id": "maratha-empire",
-      "url": "http://10.0.2.2:8000/media/maratha-empire/i02-ace7d5c232.jpg",
-      "width": 1600,
-      "height": 657,
-      "alt": "Pratapgad fort",
-      "kind": "other",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Pratapgad_(2).jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "maratha-empire.i03",
-      "title_id": "maratha-empire",
-      "url": "http://10.0.2.2:8000/media/maratha-empire/i03-057482e438.png",
-      "width": 1600,
-      "height": 2463,
-      "alt": "A portrait of Sambhaji, son of Shivaji, and the second Maratha ruler.",
-      "kind": "portrait",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Sambhaji_painting_late_17th_century.png",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "maratha-empire.i04",
-      "title_id": "maratha-empire",
-      "url": "http://10.0.2.2:8000/media/maratha-empire/i04-bf2f37977f.jpg",
-      "width": 1600,
-      "height": 2337,
-      "alt": "Portrait of Bajirao I, 18th-19th century",
-      "kind": "portrait",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Bajirao_I_painting.jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "maratha-empire.i05",
-      "title_id": "maratha-empire",
-      "url": "http://10.0.2.2:8000/media/maratha-empire/i05-15131fdc51.jpg",
-      "width": 1600,
-      "height": 1250,
-      "alt": "A circa 1770date QS:P,+1770-00-00T00:00:00Z/9,P1480,Q5727902 Faizabad style drawing of the Third battle of Panipat which took place on 13 January 1761.",
-      "kind": "other",
-      "author": "AnonymousUnknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Third_battle_of_Panipat_13_January_1761.jpg",
-      "credit_line": "AnonymousUnknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "maratha-empire.i06",
-      "title_id": "maratha-empire",
-      "url": "http://10.0.2.2:8000/media/maratha-empire/i06-7737547a81.jpg",
-      "width": 1600,
-      "height": 1895,
-      "alt": "Mahadaji Shinde restored the Maratha domination of northern India",
-      "kind": "other",
-      "author": "James Wales",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mahadaji_Sindhia.jpg",
-      "credit_line": "James Wales · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "maratha-empire.i07",
-      "title_id": "maratha-empire",
-      "url": "http://10.0.2.2:8000/media/maratha-empire/i07-3a64e28bd0.png",
-      "width": 1600,
-      "height": 561,
-      "alt": "Handwriting of Mahadaji Shinde",
-      "kind": "other",
-      "author": "SKAG123",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mahadaji_Shinde_Handwriting.png",
-      "credit_line": "SKAG123 · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "maratha-empire.i08",
-      "title_id": "maratha-empire",
-      "url": "http://10.0.2.2:8000/media/maratha-empire/i08-09a64bed05.jpg",
-      "width": 1600,
-      "height": 1072,
-      "alt": "Abstract: Color lithograph; battle scene [Battle of Nagpore] (by Denis Dighton after Capt. R. Woolf);",
-      "kind": "painting",
-      "author": "Robert Woolf",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Last_Charge_of_the_6th_Regment_of_Bengal_and_the_6th_Regiment_of_Madras_Light_Cavalry_on_the_16th_December_1817_(cropped).jpg",
-      "credit_line": "Robert Woolf · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
     }
   ],
   "quiz": [],
@@ -324,15 +642,6 @@
       "id": "maratha-empire.s03",
       "title": "Battle of Pratapgarh (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Pratapgarh",
-      "publisher": "Wikipedia",
-      "role": "text",
-      "license": "CC BY-SA 4.0",
-      "confidence": null
-    },
-    {
-      "id": "maratha-empire.s04",
-      "title": "Treaty of Purandar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Treaty_of_Purandar",
       "publisher": "Wikipedia",
       "role": "text",
       "license": "CC BY-SA 4.0",
@@ -391,6 +700,25 @@
       "role": "text",
       "license": "CC BY-SA 4.0",
       "confidence": null
+    },
+    {
+      "id": "maratha-empire.s11",
+      "title": "Treaty of Bassein (1802) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Bassein_(1802)",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "maratha-empire.s12",
+      "title": "Second Anglo-Maratha War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Anglo-Maratha_War",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
     }
-  ]
+  ],
+  "lesson_format": 2
 }

@@ -37,163 +37,547 @@
       "id": "ancient-greece.l01",
       "title_id": "ancient-greece",
       "index": 1,
-      "heading": "The Minoans",
-      "body": "The Minoan civilization was a Bronze Age culture centered on the island of Crete. Known for its monumental architecture and Minoan art, it is often regarded as the first civilization in Europe. They traded extensively, exporting agricultural products and luxury crafts in exchange for raw metals which were difficult to obtain on Crete. Through traders and artisans, their cultural influence reached beyond Crete to the Aegean and eastern Mediterranean. Today, the ruins of the Minoan palaces at Knossos and Phaistos have become popular tourist attractions.\n\nThe Minoan civilization developed from the local Neolithic culture around 3100 BC, with complex urban settlements beginning around 2000 BC. After c. 1450 BC, they came under the cultural and perhaps political domination of the mainland Mycenaean Greeks, forming a hybrid culture which lasted until around 1100 BC. Largely forgotten after the Late Bronze Age collapse, the Minoan civilization was rediscovered in the early twentieth century through archaeological excavation.\n\nThe Minoans developed two writing systems known as Cretan hieroglyphs and Linear A. Because neither script has been fully deciphered, the identity of the Minoan language is unknown. Based on what is known, the language is regarded as unlikely to belong to a well-attested language family such as Indo-European or Afroasiatic. After 1450 BC, a modified version of Linear A known as Linear B was used to write Mycenaean Greek, which had become the language of administration on Crete. Linear B was deciphered in 1952.\n\nLittle is known about the structure of Minoan society, and it is unclear whether there was ever a unified Minoan state. Religious practices included worship at peak sanctuaries and sacred caves, but nothing is certain regarding their pantheon. The Minoans constructed enormous labyrinthine buildings which their initial excavators labeled Minoan palaces. Subsequent research has shown that they served a variety of religious and economic purposes rather than being royal residences, though their exact role in Minoan society is a matter of continuing debate, as is the political structure of Minoan society. Minoan art included elaborately decorated pottery, seals, figurines, and colorful frescoes.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "ancient-greece.i01"
-      ],
+      "heading": "Minoan palaces rise on Crete",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s01"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Minoans were a Bronze Age people on the island of Crete. Their culture grew out of the local late Stone Age culture around 3100 BC. Complex towns began around 2000 BC. Populations grew fast at sites such as Knossos, Phaistos and Malia, and large building projects began. The modern name comes from Minos. Classical Greeks believed this mythical king once ruled Knossos.\n\nCrete had few raw metals. So the Minoans traded farm goods and fine crafts for metal. Their traders carried Minoan art and ideas across the Aegean and the eastern Mediterranean. Many people regard this culture as the first civilization in Europe.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "Minoan traders unloading painted jars from a small ship beside a sunny stone harbour on Crete",
+            "characters": [],
+            "setting": "harbour on Crete, around 2000 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "ancient-greece.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Minoans built huge buildings with many rooms, like mazes. The first diggers called them palaces. Later research showed they served religious and economic purposes, not only royal homes. Their exact role is still debated.\n\nThe Minoans wrote in two scripts, Cretan hieroglyphs and Linear A. Neither script has been fully read, so their language is unknown. After about 1450 BC, mainland Mycenaean Greeks came to dominate Crete. A changed script, Linear B, was then used to write Greek there.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Linear B was deciphered in 1952. It showed that Greek had become the language of government on Crete after 1450 BC.",
+              "source_ids": [
+                "ancient-greece.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s01"
+          ]
+        }
       ]
     },
     {
       "id": "ancient-greece.l02",
       "title_id": "ancient-greece",
       "index": 2,
-      "heading": "The Mycenaeans",
-      "body": "Mycenaean Greece, also called Mycenaean civilization, was the last phase of the Bronze Age in ancient Greece, spanning the period from approximately 1750 to 1050 BC. It represents the first advanced and distinctively Greek civilization in mainland Greece with its palatial states, urban organization, works of art, and writing system. The Mycenaeans were mainland Greek peoples who were likely stimulated by their contact with insular Minoan Crete and other Mediterranean cultures to develop a more sophisticated sociopolitical culture of their own. The most prominent site was Mycenae, after which the culture of this era is named. Other centers of power that emerged included Pylos, Tiryns, and Midea in the Peloponnese, Orchomenos, Thebes, and Athens in Central Greece, and Iolcos in Thessaly. Mycenaean settlements also appeared in Epirus, Macedonia, on islands in the Aegean Sea, on the south-west coast of Asia Minor, and on Cyprus, while Mycenaean-influenced settlements appeared in the Levant and Italy.\n\nThe Mycenaean Greeks introduced several innovations in the fields of engineering, architecture and military infrastructure, while trade over vast areas of the Mediterranean was essential for the Mycenaean economy. Their syllabic script, Linear B, offers the first written records of the Greek language, and their religion already included several deities also to be found in the Olympic pantheon. Mycenaean Greece was dominated by a warrior elite society and consisted of a network of palace-centered states that developed rigid hierarchical, political, social, and economic systems. At the head of this society was the king, known as a wanax.\n\nMycenaean Greece perished with the collapse of Bronze Age culture in the eastern Mediterranean, to be followed by the Greek Dark Ages, a recordless transitional period leading to Archaic Greece where significant shifts occurred from palace-centralized to decentralized forms of socio-economic organization (including the extensive use of iron). Various theories have been proposed for the end of this civilization, among them the Dorian invasion or activities connected to the \"Sea Peoples\". Additional theories such as natural disasters and climatic changes have also been suggested. The Mycenaean period became the historical setting of much ancient Greek literature and mythology, including the Trojan Epic Cycle.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "ancient-greece.i02"
-      ],
+      "heading": "Mycenae's palace world collapses",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s02"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "On the Greek mainland, a new power grew from about 1750 BC. Historians call it Mycenaean Greece, after its main site, Mycenae. It was the first advanced civilization in mainland Greece that was clearly Greek. Contact with Minoan Crete likely pushed it to grow.\n\nOther centres of power grew at Pylos, Tiryns, Thebes and Athens. Palace-centred states ruled the land. Each had strict ranks, with a king called a wanax at the top. A warrior elite held power. Mycenaean settlements also spread to Aegean islands and Cyprus. Long-distance trade across the Mediterranean kept the economy alive. Their script, Linear B, gives the first written records of Greek.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "A Mycenaean king in a bronze-trimmed robe at the gate of a thick-walled stone citadel",
+            "characters": [],
+            "setting": "hilltop citadel of Mycenae, about 1300 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "ancient-greece.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Around 1100 to 1050 BC, the Mycenaean world fell. It collapsed with the wider Bronze Age culture of the eastern Mediterranean. No single cause is agreed. Theories include a Dorian invasion, the Sea Peoples, natural disasters and changes in climate.\n\nThe Greek Dark Ages followed. This period left almost no written records. Power moved from palaces to smaller, scattered communities. Iron came into wide use. The Mycenaean age lived on in memory. It became the setting for much Greek myth, including the stories of Troy.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "When the palaces fell, writing in Greece disappeared for centuries. Later Greeks knew their heroic past mainly through myths and epic stories.",
+              "source_ids": [
+                "ancient-greece.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s02"
+          ]
+        }
       ]
     },
     {
       "id": "ancient-greece.l03",
       "title_id": "ancient-greece",
       "index": 3,
-      "heading": "The Archaic age",
-      "body": "Archaic Greece was the period in Greek history lasting from c. 800 BC to the second Persian invasion of Greece in 480 BC, following the Greek Dark Ages and succeeded by the Classical period. In the archaic period, the Greeks settled across the Mediterranean Sea and the Black Sea: by the end of the period, they were part of a trade network that spanned the entire Mediterranean.\n\nThe archaic period began with a massive increase in the Greek population and significant changes that rendered the Greek world at the end of the 8th century entirely unrecognizable from its beginning. According to Anthony Snodgrass, the archaic period was bounded by two revolutions in the Greek world. It began with a \"structural revolution\" that \"drew the political map of the Greek world\" and established the poleis, the distinctively Greek city-states, and it ended with the intellectual revolution of the Classical period.\n\n![](ancient-greece.i04)\n\nThe archaic period saw developments in Greek politics, economics, international relations, warfare and culture. It laid the groundwork for the Classical period, both politically and culturally. It was in the archaic period that the Greek alphabet developed, the earliest surviving Greek literature was composed, monumental sculpture and red-figure pottery began in Greece and the hoplite became the core of Greek armies.\n\nIn Athens, the earliest institutions of democracy were implemented under Solon, and the reforms of Cleisthenes at the end of the archaic period brought in Athenian democracy as it was during the Classical period. In Sparta, many of the institutions credited to the reforms of Lycurgus were introduced during the archaic period, the region of Messenia was brought under Spartan control, helotage was introduced and the Peloponnesian League was founded and made Sparta a dominant power in Greece.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "ancient-greece.i03",
-        "ancient-greece.i04"
-      ],
+      "heading": "Greek city-states spread overseas",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s03"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "After the Dark Ages, the Greek world changed fast. Around 800 BC the population grew sharply. This began what historians call the Archaic period. By the end of the 8th century BC, Greece looked entirely different from before.\n\nThe historian Anthony Snodgrass called this change a structural revolution. It drew the political map of the Greek world. Out of it came the poleis, the Greek city-states. Each polis was a city with its own lands, laws and citizens. The period ended with another change, which Snodgrass called an intellectual revolution. That second revolution opened the Classical period. Between the two, the Greeks moved out across the seas.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "A small Greek walled town on a hill above the sea with olive groves below",
+            "characters": [],
+            "setting": "Greek coast around 750 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "ancient-greece.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In the Archaic period, Greeks settled all around the Mediterranean and the Black Sea. By its end they belonged to a trade network that covered the whole Mediterranean.\n\nThe age brought lasting new things. The Greek alphabet developed. The earliest surviving Greek literature was written. Large stone sculpture and red-figure pottery began. The hoplite, a heavily armed foot soldier, became the core of Greek armies. In Sparta, the region of Messenia was conquered and its people forced into labour as helots. The Peloponnesian League made Sparta a leading power.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Archaic period lasted from about 800 BC to the Persian invasion of 480 BC. It laid the ground for Classical Greece.",
+              "source_ids": [
+                "ancient-greece.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s03"
+          ]
+        }
       ]
     },
     {
       "id": "ancient-greece.l04",
       "title_id": "ancient-greece",
       "index": 4,
-      "heading": "Democracy in Athens",
-      "body": "Athenian democracy developed around the 6th century BC in the Greek city-state (known as a polis) of Athens. It comprised the city of Athens and the surrounding territory of Attica, and supported ideals of liberty, equality, and security. Athens practiced a political system of legislation and executive bills. Participation was open to free, adult male citizens (i.e., not minors, metics, women or slaves). Adult male citizens probably constituted no more than 30 percent of the total adult population.\n\n![](ancient-greece.i06)\n\nSolon (in 594 BC), Cleisthenes (in 508–07 BC), and Ephialtes (in 462 BC) contributed to the development of Athenian democracy. Cleisthenes broke up the unlimited power of the nobility by organizing citizens into ten groups based on where they lived, rather than by their wealth. The longest-lasting democratic leader was Pericles, who led Athens from 461 to 429 BC. After his death, Athenian democracy was twice briefly interrupted by oligarchic revolutions in 411 and 404 BC. These occurred during the Peloponnesian War (431–404 BC) fought between Athens and Sparta.\n\nAlthough Athens is the most familiar of the democratic city-states in ancient Greece, it was not the only one, nor was it the first; multiple other city-states adopted similar democratic constitutions before Athens. By the late 4th century BC, as many as half of the over one thousand existing Greek cities might have been democracies.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "ancient-greece.i05",
-        "ancient-greece.i06"
-      ],
+      "heading": "Cleisthenes reshapes Athens' government",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s04"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Athens was a city-state that included the land of Attica around it. Rich noble families held most of the power there. In 594 BC, a leader named Solon put in place the earliest democratic institutions in Athens.\n\nPower still rested heavily with the nobles. Citizens were grouped in ways that favoured old families and wealth. Only free adult men could ever take part in politics. Women, foreigners living in Athens, and slaves were left out.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Adult male citizens probably made up no more than 30 percent of the adult population. So even in a democracy, most adults in Attica had no vote.",
+              "source_ids": [
+                "ancient-greece.s04"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s04"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 508 to 507 BC, Cleisthenes changed the system. He organised citizens into ten groups based on where they lived, not on their wealth. This broke up the unlimited power of the nobles.\n\nEphialtes added further reforms in 462 BC. Pericles then led Athens from 461 to 429 BC, longer than any other democratic leader. Athens was not the first Greek democracy. Other cities had democratic constitutions before it. By the late 4th century BC, up to half of over a thousand Greek cities may have been democracies.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Cleisthenes' ten groups were based on where citizens lived, not on wealth. This ended the nobles' unlimited power in Athens.",
+              "source_ids": [
+                "ancient-greece.s04"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s04"
+          ]
+        }
       ]
     },
     {
       "id": "ancient-greece.l05",
       "title_id": "ancient-greece",
       "index": 5,
-      "heading": "Greeks against Persia",
-      "body": "The Greco-Persian Wars, also called the Persian Wars, were a series of armed conflicts involving various Greek city-states and the Achaemenid Empire from 499 BC to 449 BC. The precipitating collision between the fractious political world of ancient Greece and the enormous empire of ancient Persia had begun when the Persian king Cyrus the Great conquered the Greek-inhabited region of Ionia in 547 BC. As they struggled to exert authority over the independent-minded Ionian cities, the Persians appointed Greek tyrants to rule each of them, though this would prove to be the source of much trouble for the Greeks and the Persians alike.\n\nIn 499 BC, the Greek tyrant Aristagoras of Miletus embarked on what would ultimately be a failed expedition to conquer Naxos with Persian support. Anticipating his dismissal, Aristagoras incited Greek city-states in Asia Minor to join him in deposing their Persian rulers, sparking the Ionian Revolt. Despite initially lacking support from mainland Greece, Aristagoras secured alliances with Athens and Eretria that helped him capture and raze Sardis in 498 BC. In response to the loss of his regional capital city, the Persian king Darius the Great vowed to exact revenge against the Athenians and the Eretrians. Both sides then effectively stalemated until 495 BC, but in 494 BC, the Persian army consolidated and launched a major assault at the heart of the Ionion Revolt in Miletus; Ionia suffered a decisive defeat in the Battle of Lade, which enabled the collapse of the rebellion over the course of the following year.\n\nSeeking to protect the Achaemenid Empire from being threatened by further uprisings in Asia Minor, Darius embarked on a scheme to conquer the mainland Greeks themselves—both to prevent their political and military interference in Asia Minor and to fulfill his earlier vow to specifically punish Athens and Eretria for their role in the destruction of Sardis. In 492 BC, the first Persian invasion of Greece began under the command of Mardonius, who successfully re-subjugated Thrace and Macedon before several mishaps forced an early end to the rest of the campaign. In 490 BC, another Persian force was sent to Greece—this time across the Aegean Sea—under the command of Datis and Artaphernes, who successfully subjugated the Cyclades before razing Eretria. Before they could reach Athens itself, however, the Persians were defeated by the Athenians and the Plataeans in the Battle of Marathon.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "ancient-greece.i07"
-      ],
+      "heading": "Ionia rises against Persia",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s05"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In 547 BC, the Persian king Cyrus the Great conquered Ionia. This was a region of Greek cities on the coast of Asia Minor. The Ionian cities were independent-minded and hard to control. So the Persians picked a Greek tyrant to rule each one.\n\nIn 499 BC, Aristagoras, the tyrant of Miletus, tried to conquer the island of Naxos. He had Persian support, but the expedition failed.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Aristagoras expected to be dismissed after the failure at Naxos. He then urged the Greek cities of Asia Minor to throw out their Persian rulers. The tyrant system Persia had set up turned into a source of trouble for both sides.",
+              "source_ids": [
+                "ancient-greece.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Ionian Revolt began. Aristagoras won help from two mainland cities, Athens and Eretria. Together they captured and burned Sardis in 498 BC. It was a regional capital of the Persian king, Darius the Great.\n\nDarius vowed revenge on Athens and Eretria. For a few years neither side could win. Then in 494 BC, the Persian army attacked Miletus, the heart of the revolt. The Ionian fleet suffered a decisive defeat at the Battle of Lade. Over the next year the rebellion collapsed.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "By helping burn Sardis, Athens made Darius its enemy. He vowed to punish Athens and Eretria, which led to the Persian invasions of Greece.",
+              "source_ids": [
+                "ancient-greece.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Greek soldiers with round shields marching past burning reed roofs of a Persian-held city",
+            "characters": [],
+            "setting": "Sardis in Asia Minor, 498 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "ancient-greece.s05"
+          ]
+        }
       ]
     },
     {
       "id": "ancient-greece.l06",
       "title_id": "ancient-greece",
       "index": 6,
-      "heading": "Greeks against Persia (continued)",
-      "body": "Upon the death of Darius in 486 BC, his son Xerxes I took the throne and the responsibility for continuing the Achaemenid Empire's stalled conquest of Greece. In 480 BC, Xerxes initiated and personally led the second Persian invasion of Greece with one of the largest armies ever assembled in the ancient world. His victory over the Greek alliance in the Battle of Thermopylae allowed the Persian army to raze an evacuated Athens and occupy most of the Greek mainland. Subsequently seeking to destroy the combined Greek fleet, the Persians suffered a severe defeat in the Battle of Salamis. The following year, the confederated Greek forces initiated a joint offensive that decisively routed the Persian army in the Battle of Plataea, which granted independence to Attica and Boeotia.\n\nThe Greeks followed up on their success at Plataea by destroying the rest of the Persian fleet in the Battle of Mycale before expelling Persian garrisons from Sestos in 479 BC and from Byzantium in 478 BC. These consecutive losses would force Persian troops to eventually withdraw from Europe, allowing Macedonia and the Ionian city-states to again assert their independence. Tensions between Sparta and other Greek city-states, especially amidst the suspicion that the Spartan general Pausanias had conspired with Xerxes as well as due to Sparta's lack of interest in aiding the Greeks of Asia Minor, prompted the anti-Persian alliance to fall to Athenian hegemony under the Delian League. For the next three decades, the Wars of the Delian League focused on removing the Persian army from Greek territory in both Asia Minor and Cyprus. In 466 BC, the League achieved a double victory in the Battle of the Eurymedon, which completely liberated Ionia. By 460 BC, the Athenians led the League to militarily intervene in support of the Egyptian pharaoh Inaros II, who was rebelling against Artaxerxes I (the king since his father's assassination in 465 BC). Although the Greek–Egyptian alliance saw initial tactical success, the Persian army was able to secure a strategic advantage from Memphis and inflicted a disastrous defeat on the League, which was forced to suspend any further campaigns against the Achaemenid Empire, while Inaros was captured and executed by crucifixion in Susa. A Greek fleet was sent to Cyprus in 451 BC, but achieved little, drawing the Greco-Persian Wars to a quiet end shortly thereafter. Some contemporary and later Greek and Roman sources suggest that the conflict was formally resolved when Athens and the Achaemenid Empire signed the purported Peace of Callias.",
-      "reading_minutes": 3,
-      "image_ids": [],
+      "heading": "Athenians win at Marathon",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s05"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "After the revolt, Darius wanted to stop the mainland Greeks from meddling in Asia Minor. He also wanted to punish Athens and Eretria for Sardis. So he planned to conquer mainland Greece.\n\nIn 492 BC, the first Persian invasion began under the general Mardonius. He brought Thrace and Macedon back under Persian rule. Then several mishaps forced the rest of the campaign to end early. Darius did not give up. Revolts in Asia Minor had threatened his empire, and he blamed the mainland Greeks for joining them. He prepared a second force that would cross the Aegean Sea by ship.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 490 BC, a Persian fleet sailed across the Aegean. Its commanders were Datis and Artaphernes. They conquered the Cyclades islands and then destroyed Eretria. Athens was next.\n\nThe Persians then turned toward Athens. At Marathon, the Athenians and their allies from Plataea defeated them. The Persians never reached Athens itself. Eretria had fallen, but Athens had survived. The campaign across the sea had failed. Darius died in 486 BC before he could launch another invasion. The task passed to his son, Xerxes.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "At Marathon in 490 BC, Athenians and Plataeans defeated the Persian force before it could reach Athens.",
+              "source_ids": [
+                "ancient-greece.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Greek hoplites with round bronze shields charging across a flat coastal plain toward beached ships",
+            "characters": [],
+            "setting": "plain of Marathon by the sea, 490 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "ancient-greece.s05"
+          ]
+        }
       ]
     },
     {
       "id": "ancient-greece.l07",
       "title_id": "ancient-greece",
       "index": 7,
-      "heading": "The Classical age",
-      "body": "Classical Greece was a period of around 200 years (the 5th and 4th centuries BC) in Ancient Greece, marked by much of the eastern Aegean and northern regions of Greek culture (such as Ionia and Macedonia) gaining increased autonomy from the Persian Empire; the peak flourishing of democratic Athens; the First and Second Peloponnesian Wars; the Spartan and then Theban hegemonies; and the expansion of Macedonia under Philip II. Much of the early defining mathematics, science, artistic thought (architecture, sculpture), theatre, literature, philosophy, and politics of Western civilization derive from this period of Greek history, which had a powerful influence on the later Roman Empire. Part of the broader era of classical antiquity, the classical Greek era ended after Philip II's unification of most of the Greek world against the common enemy of the Persian Empire, which was conquered within 13 years during the wars of Alexander the Great, Philip's son.\n\nIn the context of the art, architecture, and culture of ancient Greece, the Classical period corresponds to most of the 5th and 4th centuries BC (the most common dates being the fall of the last Athenian tyrant in 510 BC to the death of Alexander the Great in 323 BC). The Classical period in this sense follows the Greek Dark Ages and Archaic period and is in turn succeeded by the Hellenistic period.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "ancient-greece.i08"
-      ],
+      "heading": "Xerxes burns Athens, loses at Salamis",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s06"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In 480 BC, Xerxes led the second Persian invasion of Greece in person. His army was one of the largest ever gathered in the ancient world. Many Greek cities joined an alliance against him.\n\nThe Spartans judged the threat very grave. They sent their own king, Leonidas, with his personal guard of 300 men. Troops from allied cities joined them at the narrow pass of Thermopylae. When scouts warned that the Persians were going around them, Leonidas sent most of the army away. He stayed to guard the rear with perhaps 2,000 men. At sea, the allied fleet held off the Persian navy for three days.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "A Spartan king and a few hoplites with red cloaks holding a narrow rocky pass by the sea",
+            "characters": [],
+            "setting": "the pass of Thermopylae, 480 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "ancient-greece.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Xerxes won at Thermopylae. His army then burned Athens, which had been emptied of its people. Persia occupied most of the Greek mainland.\n\nThen the Persians tried to destroy the Greek fleet. At the Battle of Salamis, the Persian navy suffered a severe defeat. The next year, in 479 BC, the united Greek armies routed the Persians at Plataea. This victory freed Attica and Boeotia. The Greeks also destroyed the rest of the Persian fleet at Mycale. These losses forced Persian troops to leave Europe in the end.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Salamis and Plataea turned the war. After them, Persia never again invaded mainland Greece.",
+              "source_ids": [
+                "ancient-greece.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s05"
+          ]
+        }
       ]
     },
     {
       "id": "ancient-greece.l08",
       "title_id": "ancient-greece",
       "index": 8,
-      "heading": "Athens against Sparta",
-      "body": "The Peloponnesian War was fought in the Eastern Mediterranean between the Athenian-led Delian League and the Spartan-led Peloponnesian League from 431 to 404 BC for hegemony over Ancient Greece. Initially inconclusive, the intervention of the Persian Empire in support of Sparta in 413 BC allowed the Spartan coalition to decisively defeat Athens, beginning a period of Spartan hegemony over Greece.\n\nThe war consists of four related conflicts which have traditionally been combined into one. The opening phase, called the Ten Years' War or the Archidamian War, began in 431 BC when the Spartan king Archidamus II invaded Attica with his army. After successive Spartan invasions of Attica and Athenian raiding of the Peloponnese, Athens gained the upper hand at Sphacteria in 425 BC, but suffered a major defeat by Thebes at Delium in 424 BC. Both sides also faced rebellions within their respective alliances. With both city-states exhausted from years of fighting, the Peace of Nicias was signed in 421 BC. The second phase, the Argive War (419–416 BC), was a proxy war between Sparta and its Peloponnesian rivals, led by Argos and supported by Athens. The Argive alliance was defeated at Mantinea in 418 BC, restoring Spartan control over the Peloponnese. The third phase, the Sicilian Expedition, saw Athens attempt to conquer the Spartan-allied Syracuse. Fought between 415 and 413 BC, the expedition ended in defeat for Athens and the destruction of most of its navy.\n\nAfter the expedition's failure, Sparta, now allied to the Persian Empire, broke the peace in 413 BC and began the final phase of the war, called the Decelean War or Ionian War. While Persia captured the Athenian cities in Asia Minor; Sparta, led by Lysander, built a Persian-financed fleet to break Athens's naval superiority. Sparta won the decisive battle of Aegospotami in 405 BC, which broke the power of the Delian League. Athens fell the following year and the Delian League was dissolved, ending the war. The Delian League's democracies were replaced with Spartan-style oligarchies, most notably the Thirty Tyrants in Athens. Spartan hegemony was short-lived after the victory. A decade later Athens regained its independence in the Corinthian War, and Sparta's power continued to fall in the years to come.\n\nThe war changed the ancient Greek world. Athens lost its Aegean empire and its maritime dominance, while Sparta became established as the leading power of Greece. The destruction of whole cities and large swathes of countryside made poverty widespread in the Peloponnese, while Athens was economically devastated and never regained its pre-war prosperity. The war also created subtler changes in Greek society. While Ancient Greek warfare had once been limited and formalised, with religious and cultural taboos preventing large-scale fighting, the conflict between the democratic Athenian alliance and the oligarchical Spartan alliance transformed it into total war between competing political ideologies, making civil war between those factions a common occurrence in the Greek world. The divisions and destruction caused by the war helped lead to foreign domination of the region and the end of the golden age of Greece.",
-      "reading_minutes": 3,
-      "image_ids": [],
+      "heading": "Athens leads the Delian League",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s07"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "After the victories, the Greeks drove Persian garrisons out of Sestos in 479 BC and Byzantium in 478 BC. But the Greek alliance soon began to split apart. Sparta showed little interest in helping the Greeks of Asia Minor.\n\nThere was also suspicion that the Spartan general Pausanias had plotted with Xerxes. These tensions changed who led the alliance against Persia. The anti-Persian league passed to Athenian leadership. It became known as the Delian League. For about three decades it fought to drive Persian forces from Asia Minor and Cyprus. Macedonia and the Ionian cities could again assert their independence.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 466 BC, the League won a double victory at the Eurymedon. It freed all of Ionia from Persian rule. The wars with Persia then came to a quiet end soon after 451 BC.\n\nThe 5th century BC was the peak of democratic Athens under Pericles. Much of the early mathematics, science, theatre, philosophy and politics of the Western world comes from this Classical period. It shaped the later Roman Empire too. Athens grew into a sea power with an empire in the Aegean. Its growing power stirred rivalry with Sparta.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Much of Western science, theatre, philosophy and politics traces back to Classical Greece.",
+              "source_ids": [
+                "ancient-greece.s06"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Busy Athenian market square with citizens in tunics debating below a temple on a rocky hill",
+            "characters": [],
+            "setting": "Athens with the Acropolis, about 440 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "ancient-greece.s05",
+            "ancient-greece.s06",
+            "ancient-greece.s07"
+          ]
+        }
       ]
     },
     {
       "id": "ancient-greece.l09",
       "title_id": "ancient-greece",
       "index": 9,
-      "heading": "Alexander the Great",
-      "body": "Alexander III of Macedon, most commonly known as Alexander the Great, was king of the ancient Greek kingdom of Macedon from 336 BC until his death. He spent most of his reign conducting a lengthy military campaign throughout Asia and Egypt, and by the age of 30, he had created one of the largest empires in history, stretching from Greece to Egypt and northwestern India. He was undefeated in battle and is widely considered to be one of history's greatest and most successful military commanders.\n\nAlexander was born in Pella, Macedon, to King Philip II and his fifth wife, Olympias. He was tutored by the philosopher and polymath Aristotle until the age of 16. Alexander ascended the throne at the age of 20 after his father was assassinated. Shortly afterward, he launched a campaign in the Balkans and reasserted control over Thrace and parts of Illyria before capturing and destroying the city of Thebes. Alexander then assumed leadership of the League of Corinth, created by his father.\n\nAlexander launched a pan-Hellenic invasion of the Achaemenid Persian Empire in 334 BC, and with it began a series of campaigns which lasted for ten years. Following his conquest of Asia Minor and a series of decisive battles, particularly at Issus and Gaugamela, he diminished the power of the Achaemenid Empire, subsequently overthrowing its ruler Darius III and conquering the entire empire. After the fall of Persia, the Macedonian Empire held a vast swath of territory between the Adriatic Sea and the Indus River. Alexander endeavored to reach the \"ends of the world and the Great Outer Sea\" and invaded India in 326 BC, achieving an important victory over Porus, an Indian king of present-day Punjab, at the Battle of the Hydaspes. Facing mutiny from his troops, he was eventually forced to turn back at the Beas River, and later died in 323 BC in Babylon, Mesopotamia, the city which he had planned to make the capital of his empire, while on his return to Greece.\n\nIn the years following Alexander's death, a series of civil wars broke out across the Macedonian Empire, eventually leading to its disintegration at the hands of the Diadochi and beginning the Hellenistic period. Through his conquests, Alexander built a legacy that includes cultural diffusion and syncretism, which gave rise to Greco-Buddhism and Hellenistic Judaism. He founded more than twenty cities, the most prominent being Alexandria in Egypt. Alexander's establishment of Greek colonies and the spreading of Greek culture led to Hellenistic civilization became a major force in the ancient world, influencing regions as far east as the Indian subcontinent. The Hellenistic period developed through the Roman Empire into modern Western culture; the Greek language became the region's lingua franca and was the predominant language of the Byzantine Empire until its collapse in 1453 AD. Alexander became a legendary hero similar to Achilles, and his military achievements and successes in battle made him the touchstone against which later Greek and non-Greek military leaders would judge themselves. His tactics remain a significant subject of study in military academies worldwide. Legends of Alexander's exploits were coalesced into the 3rd century Alexander Romance which, in the premodern period, went through over one hundred recensions, translations, and derivations and was translated into almost every European vernacular and every language of the Islamic world.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "ancient-greece.i09"
-      ],
+      "heading": "Sparta invades Attica, Athens suffers",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s08"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "By 431 BC, Greece was split into two great alliances. Athens led the Delian League. Sparta led the Peloponnesian League. Each fought for hegemony, meaning the leading power, over Greece.\n\nSparta was strong on land. Athens was strong at sea, with a large navy. The Athenian general Pericles advised his people to avoid open battle with Sparta's better-trained foot soldiers. Athens would rely on its fleet instead. Both sides also struggled with rebellions inside their own alliances. The long rivalry finally turned into open war. It would last 27 years, from 431 to 404 BC, and change the Greek world.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s07"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 431 BC, the Spartan king Archidamus II invaded Attica, the land around Athens. This began the first phase, called the Archidamian War. Sparta invaded Attica again and again. Athens raided the coasts of the Peloponnese.\n\nIn 430 BC, a plague broke out in crowded Athens. It killed over 30,000 citizens, sailors and soldiers, including Pericles and his sons. Athens later won at Sphacteria in 425 BC, but lost to Thebes at Delium in 424 BC. Both sides were worn out. They signed the Peace of Nicias in 421 BC.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The plague of 430 BC killed Pericles and over 30,000 Athenians. It was a major cause of Athens' final defeat.",
+              "source_ids": [
+                "ancient-greece.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Worried Athenians in plain tunics behind tall city walls watching smoke rise from burning farms",
+            "characters": [],
+            "setting": "walls of Athens overlooking Attica, 431 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "ancient-greece.s07"
+          ]
+        }
       ]
     },
     {
       "id": "ancient-greece.l10",
       "title_id": "ancient-greece",
       "index": 10,
-      "heading": "The Hellenistic world",
-      "body": "In classical antiquity, the Hellenistic period covers the time in Greek, Eastern Mediterranean and West Asian history following Classical Greece, between the death of Alexander the Great in 323 BC and the death of Cleopatra VII in 30 BC, in which all these regions were under the influence of Greek leadership, culture, and language as a result of Alexander's conquests.\n\nAfter the military campaigns of Alexander the Great, the subsequent conquest of the Achaemenid Empire in 330 BC, its disintegration shortly thereafter in the Partition of Babylon and subsequent Wars of the Diadochi, Greek kingdoms were established throughout West Asia (Seleucid Empire, Kingdom of Pergamon), Northeast Africa (Ptolemaic Kingdom) and South Asia (Greco–Bactrian Kingdom, Indo-Greek Kingdom). This resulted in an influx of Greek colonists and the export of Greek culture and language to these new realms, a breadth spanning as far as modern-day India. These new Greek kingdoms were also influenced by regional indigenous cultures, adopting local practices which were deemed beneficial, necessary, or convenient. Hellenistic culture thus represents a fusion of the ancient Greek world with that of the Western Asian, Northeastern African, and Southwestern Asian worlds. The consequence of this mixture gave rise to an Attic-Ionic based Greek dialect, known as Koine Greek, which became the lingua franca throughout the ancient world.\n\nDuring the Hellenistic period, Greek cultural influence reached its peak in the Mediterranean and beyond. Prosperity and progress in the arts, literature, theatre, architecture, music, mathematics, philosophy, and science characterize the era. The Hellenistic period saw the rise of New Comedy, Alexandrian poetry, translation efforts such as the Septuagint, and the philosophies of Stoicism, Epicureanism, and Pyrrhonism. In science, the works of the mathematician Euclid and the polymath Archimedes are exemplary. Sculpture during this period was characterized by intense emotion and dynamic movement, as seen in sculptural works like the Dying Gaul and the Venus de Milo. A form of Hellenistic architecture arose which especially emphasized the building of grand monuments and ornate decorations, as exemplified by structures such as the Pergamon Altar. The religious sphere of Greek religion expanded through syncretic facets to include new gods such as the Greco–Egyptian Serapis, eastern deities such as Attis and Cybele, and a syncretism between Hellenistic culture and Buddhism in Bactria and Northwest India.\n\nThe Hellenistic period was followed by the ascendancy of the Roman Empire in the Mediterranean, the Battle of Actium in 31 BC, and the Roman conquest of Ptolemaic Egypt the following year, which eliminated the last major Hellenistic kingdom. Its name stems from the Ancient Greek word Hellas (Ἑλλάς, Hellás), which was gradually recognized as the name for Greece, from which the modern historiographical term Hellenistic was derived. The term \"Hellenistic\" is to be distinguished from \"Hellenic\" in that the latter refers to Greece itself, while the former encompasses all the ancient territories of the period that had come under significant Greek influence, particularly the Hellenized Ancient Near East, after the conquests of Alexander the Great.\n\nScholars and historians are divided as to which event signals the end of the Hellenistic era. There is a wide chronological range of proposed dates that have included the final conquest of the Greek heartlands by the expansionist Roman Republic in 146 BC following the Achaean War, the final defeat of the Ptolemaic Kingdom at the Battle of Actium in 31 BC, the end of the reign of the Roman emperor Hadrian in AD 138, and the move by the emperor Constantine the Great of the capital of the Roman Empire to Constantinople in AD 330. Though this scope of suggested dates demonstrates a range of academic opinion, a generally accepted date by most of scholarship has been that of 31/30 BC.",
-      "reading_minutes": 4,
-      "image_ids": [
-        "ancient-greece.i10"
-      ],
+      "heading": "Athens surrenders to Sparta",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s09"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The peace did not last. In the third phase of the war, from 415 to 413 BC, Athens sent a great expedition to Sicily. It tried to conquer Syracuse, an ally of Sparta. The expedition ended in defeat. Most of the Athenian navy was destroyed.\n\nSparta then made an alliance with the Persian Empire. In 413 BC, Sparta broke the peace and the final phase of the war began. Persia took the Athenian cities in Asia Minor.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Persia, the old enemy of all Greeks, now paid for Sparta's fleet. With Persian money, Sparta could finally challenge Athens at sea, where Athens had always been strongest.",
+              "source_ids": [
+                "ancient-greece.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s07"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Spartan commander Lysander built a fleet with Persian money. In 405 BC, Sparta won the decisive sea battle of Aegospotami. It broke the power of the Delian League. Athens fell the next year, in 404 BC, and the war ended.\n\nSparta replaced the League's democracies with small ruling groups. In Athens these rulers were the Thirty Tyrants. Athens lost its empire and never regained its pre-war wealth. Fighting between factions became common across Greece. The destruction helped bring foreign rule and ended the golden age of Greece.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The war turned Greek warfare into total war between rival political systems. Its damage helped lead to foreign domination of Greece.",
+              "source_ids": [
+                "ancient-greece.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s07"
+          ]
+        }
       ]
     },
     {
       "id": "ancient-greece.l11",
       "title_id": "ancient-greece",
       "index": 11,
-      "heading": "Rome takes Greece",
-      "body": "The Battle of Corinth of 146 BC, also known as the Battle of Leucapetra or the Battle of Lefkopetra, was a decisive engagement fought between the Roman Republic and the Greek city-state of Corinth and its allies in the Achaean League. The battle marked the end of the Achaean War and the beginning of the period of Roman domination in Greek history, and is also notable for the complete destruction of Corinth by the Romans in its aftermath.\n\nThe Romans had moved swiftly since the war's beginning a few weeks earlier; they had destroyed the main Achaean force at Scarpheia, conquered Boeotia and then proceeded to Corinth itself. Despite the Roman successes, the Achaeans refused to surrender and gathered a final army for the defense of the League's capital of Corinth, where they engaged the Romans in battle. In a few hours of fighting, the Achaeans were soundly routed, with their troops killed, captured, or put to flight. After a few days' waiting, the Romans entered the city, and, on the orders of Mummius, set it on fire, killed all the men and enslaved all the women and children, after which the rest of Greece was subjugated by Rome.",
-      "reading_minutes": 1,
-      "image_ids": [
-        "ancient-greece.i11"
-      ],
+      "heading": "Alexander conquers the Persian Empire",
       "read_aloud_text": null,
-      "source_ids": [
-        "ancient-greece.s10"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In the 4th century BC, Macedon grew strong under King Philip II. He united most of the Greek world against Persia. His son Alexander was born in Pella, Macedon. The philosopher Aristotle taught him until the age of 16.\n\nIn 336 BC, Philip was assassinated. Alexander became king at the age of 20. He soon put down revolts in the Balkans. He captured and destroyed the city of Thebes. Then he took over the League of Corinth, the Greek alliance his father had created.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Alexander became king at 20 after his father was assassinated. By the age of 30 he had built one of the largest empires in history.",
+              "source_ids": [
+                "ancient-greece.s08"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s08",
+            "ancient-greece.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 334 BC, Alexander invaded the Persian Empire. He won decisive battles at Issus and Gaugamela. He overthrew the Persian king Darius III and conquered the whole empire.\n\nHe then pushed into India. In 326 BC he defeated King Porus at the Battle of the Hydaspes. His troops threatened mutiny, so he turned back at the Beas River. His empire stretched from Greece to Egypt and northwestern India. He founded more than twenty cities, the greatest being Alexandria in Egypt. After Persia fell, his empire held land from the Adriatic Sea to the Indus River. He died in 323 BC in Babylon, the city he planned to make his capital.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "A young Macedonian king on horseback with his cavalry crossing a wide river toward war elephants",
+            "characters": [],
+            "setting": "banks of the Hydaspes River, 326 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "ancient-greece.s08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancient-greece.l12",
+      "title_id": "ancient-greece",
+      "index": 12,
+      "heading": "Rome burns Corinth",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "After Alexander died, his generals fought a series of wars. His empire broke into Greek kingdoms in Egypt, West Asia and South Asia. This began the Hellenistic period. Greek language and culture spread as far as India. Koine Greek became a common language across the ancient world.\n\nMeanwhile Rome grew in the west. In 146 BC, Rome fought the Achaean War against Corinth and its allies in the Achaean League. Within weeks the Romans destroyed the main Achaean army and conquered Boeotia. The Achaeans refused to surrender. They gathered a last army to defend Corinth, the League's capital. Rome sent the consul Lucius Mummius to end the revolt.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "ancient-greece.s09",
+            "ancient-greece.s10"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Romans met the Achaeans outside Corinth in 146 BC. After a few hours of fighting, the Achaean army was routed. Its soldiers were killed, captured or fled.\n\nA few days later, the Romans entered the city. On the orders of Mummius, they set Corinth on fire. They killed all the men and enslaved the women and children. Rome then subjugated the rest of Greece. Greek culture lived on in the Hellenistic kingdoms. The last of them, Ptolemaic Egypt, fell to Rome in 30 BC.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The destruction of Corinth in 146 BC began the period of Roman rule in Greek history.",
+              "source_ids": [
+                "ancient-greece.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Roman soldiers in red tunics marching through a burning Greek city with tall stone columns",
+            "characters": [],
+            "setting": "Corinth in 146 BC",
+            "image_id": null
+          },
+          "source_ids": [
+            "ancient-greece.s10",
+            "ancient-greece.s09"
+          ]
+        }
       ]
     }
   ],
@@ -215,189 +599,850 @@
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.5
-    },
-    {
-      "id": "ancient-greece.i02",
-      "title_id": "ancient-greece",
-      "url": "http://10.0.2.2:8000/media/ancient-greece/i02-3d82a5262e.png",
-      "width": 1600,
-      "height": 1404,
-      "alt": "Map of Mycenaean Greece in c. 1400 – c. 1100 BC, showing palaces, main cities, and other settlements. Not shown are the palatial centers of Agios Vasileios, Menelaion, and Midea.",
-      "kind": "map",
-      "author": "User:Alexikoua, User:Panthera tigris tigris, TL User:Reedside",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mycenaean_World_en.png",
-      "credit_line": "User:Alexikoua, User:Panthera tigris tigris, TL User:Reedside · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "ancient-greece.i03",
-      "title_id": "ancient-greece",
-      "url": "http://10.0.2.2:8000/media/ancient-greece/i03-06622627fa.jpg",
-      "width": 1600,
-      "height": 1200,
-      "alt": "The Temple of Concordia, Valle dei Templi, Magna Graecia, in present-day Italy",
-      "kind": "other",
-      "author": "Evan Erickson",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Agrigento-Tempio_della_Concordia01.JPG",
-      "credit_line": "Evan Erickson · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "ancient-greece.i04",
-      "title_id": "ancient-greece",
-      "url": "http://10.0.2.2:8000/media/ancient-greece/i04-410aa68136.png",
-      "width": 1600,
-      "height": 908,
-      "alt": "Greek territories and colonies in the Archaic period",
-      "kind": "map",
-      "author": "Dipa1965",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Greek_Colonization_Archaic_Period.svg",
-      "credit_line": "Dipa1965 · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "ancient-greece.i05",
-      "title_id": "ancient-greece",
-      "url": "http://10.0.2.2:8000/media/ancient-greece/i05-867d9a2dda.png",
-      "width": 1600,
-      "height": 1275,
-      "alt": "19th-century painting by Philipp Foltz: Pericles delivers funeral oration before the Assembly.",
-      "kind": "painting",
-      "author": "Philipp Foltz",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Discurso_funebre_pericles.PNG",
-      "credit_line": "Philipp Foltz · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "ancient-greece.i06",
-      "title_id": "ancient-greece",
-      "url": "http://10.0.2.2:8000/media/ancient-greece/i06-287b67bc9d.jpg",
-      "width": 1600,
-      "height": 2133,
-      "alt": "Relief, about 336 BC, depicting personified Demos being crowned by Democracy. Ancient Agora Museum.",
-      "kind": "art",
-      "author": "Jerónimo Roure Pérez",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Demos_embodiment_being_crowned_by_Democracy._Ancient_Agora_Museum_in_Athens.jpg",
-      "credit_line": "Jerónimo Roure Pérez · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "ancient-greece.i07",
-      "title_id": "ancient-greece",
-      "url": "http://10.0.2.2:8000/media/ancient-greece/i07-52e11ccc42.jpg",
-      "width": 1600,
-      "height": 1584,
-      "alt": "Greek hoplite and Persian warrior fighting each other. Depiction in ancient kylix. 5th c. B.C. National Archaeological Museum of Athens.",
-      "kind": "other",
-      "author": "Unknown",
-      "license": "CC0",
-      "license_version": null,
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Greek-Persian_duel_1.jpg",
-      "credit_line": "Unknown · CC0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "ancient-greece.i08",
-      "title_id": "ancient-greece",
-      "url": "http://10.0.2.2:8000/media/ancient-greece/i08-806708e821.jpg",
-      "width": 1600,
-      "height": 900,
-      "alt": "The Acropolis and Parthenon, in Athens, a temple to Athena",
-      "kind": "other",
-      "author": "Nikos Kitsakis",
-      "license": "CC BY",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Acropolis_of_Athens_as_seen_from_the_Pnyx_in_October_2025.jpg",
-      "credit_line": "Nikos Kitsakis · CC BY 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "ancient-greece.i09",
-      "title_id": "ancient-greece",
-      "url": "http://10.0.2.2:8000/media/ancient-greece/i09-3d75a57f33.jpg",
-      "width": 1600,
-      "height": 2133,
-      "alt": "Detail from the Alexander Mosaic (created c. 120–100 BC)",
-      "kind": "art",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "ancient-greece.i10",
-      "title_id": "ancient-greece",
-      "url": "http://10.0.2.2:8000/media/ancient-greece/i10-602d390462.jpg",
-      "width": 1600,
-      "height": 2424,
-      "alt": "The Winged Victory of Samothrace (The Winged Nike) is considered one of the greatest masterpieces of Hellenistic art.",
-      "kind": "other",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Nike_of_Samothrake_Louvre_Ma2369_n4.jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "ancient-greece.i11",
-      "title_id": "ancient-greece",
-      "url": "http://10.0.2.2:8000/media/ancient-greece/i11-6487c70540.jpg",
-      "width": 1600,
-      "height": 1097,
-      "alt": "The Sack of Corinth",
-      "kind": "other",
-      "author": "Sailko",
-      "license": "CC BY",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Tony_robert-fleury,_l%27ultimo_giorno_di_corinto,_ante_1870.JPG",
-      "credit_line": "Sailko · CC BY 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "ancient-greece.q001",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l01",
+      "prompt": "In what year was the Linear B script deciphered?",
+      "options": [
+        "1936",
+        "1945",
+        "1968",
+        "1952"
+      ],
+      "correct_index": 3,
+      "explanation": "Scholars deciphered the Linear B script in 1952.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Linear B was deciphered in 1952."
+    },
+    {
+      "id": "ancient-greece.q002",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l01",
+      "prompt": "On which island did Minoan civilization develop?",
+      "options": [
+        "Crete",
+        "Sicily",
+        "Cyprus",
+        "Rhodes"
+      ],
+      "correct_index": 0,
+      "explanation": "The Minoans were a Bronze Age people located on the island of Crete.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Minoans were a Bronze Age people on the island of Crete."
+    },
+    {
+      "id": "ancient-greece.q003",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l01",
+      "prompt": "From which mythical figure does the modern name 'Minoan' derive?",
+      "options": [
+        "Minos",
+        "Perseus",
+        "Agamemnon",
+        "Theseus"
+      ],
+      "correct_index": 0,
+      "explanation": "The name Minoan comes from Minos, a mythical king Classical Greeks believed had ruled Knossos.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The modern name comes from Minos. Classical Greeks believed this mythical king once ruled Knossos."
+    },
+    {
+      "id": "ancient-greece.q004",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l02",
+      "prompt": "What title was held by the king at the top of a Mycenaean palace-centred state?",
+      "options": [
+        "Archon",
+        "Wanax",
+        "Basileus",
+        "Tyrannos"
+      ],
+      "correct_index": 1,
+      "explanation": "Each Mycenaean palace state was ruled by a king holding the title wanax.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Palace-centred states ruled the land. Each had strict ranks, with a king called a wanax at the top."
+    },
+    {
+      "id": "ancient-greece.q005",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l02",
+      "prompt": "Which writing system provides the earliest surviving written records of the Greek language?",
+      "options": [
+        "Linear B",
+        "Phoenician alphabet",
+        "Cretan hieroglyphs",
+        "Linear A"
+      ],
+      "correct_index": 0,
+      "explanation": "Linear B provides the earliest written records of Greek.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Their script, Linear B, gives the first written records of Greek."
+    },
+    {
+      "id": "ancient-greece.q006",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l03",
+      "prompt": "Which event marked the end of the Greek Archaic period?",
+      "options": [
+        "The rise of Philip II of Macedon",
+        "The Peloponnesian War in 431 BC",
+        "The decipherment of Linear B",
+        "The Persian invasion of 480 BC"
+      ],
+      "correct_index": 3,
+      "explanation": "The Archaic period concluded with the Persian invasion in 480 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Archaic period lasted from about 800 BC to the Persian invasion of 480 BC."
+    },
+    {
+      "id": "ancient-greece.q007",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l03",
+      "prompt": "What was the heavily armed foot soldier of the Greek Archaic period called?",
+      "options": [
+        "Hoplite",
+        "Tyrant",
+        "Wanax",
+        "Helot"
+      ],
+      "correct_index": 0,
+      "explanation": "The hoplite was a heavily armed foot soldier that formed the core of Greek armies.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The hoplite, a heavily armed foot soldier, became the core of Greek armies."
+    },
+    {
+      "id": "ancient-greece.q008",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l03",
+      "prompt": "What was a Greek polis?",
+      "options": [
+        "A military fortress on the coast",
+        "A religious council of noble elders",
+        "A royal estate",
+        "A city-state with its own lands, laws and citizens"
+      ],
+      "correct_index": 3,
+      "explanation": "A polis was an independent Greek city-state possessing its own territory, laws, and citizen body.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Out of it came the poleis, the Greek city-states. Each polis was a city with its own lands, laws and citizens."
+    },
+    {
+      "id": "ancient-greece.q009",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l04",
+      "prompt": "Which Athenian leader introduced early democratic institutions in 594 BC?",
+      "options": [
+        "Pericles",
+        "Solon",
+        "Cleisthenes",
+        "Ephialtes"
+      ],
+      "correct_index": 1,
+      "explanation": "Solon instituted the earliest democratic institutions in Athens in 594 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 594 BC, a leader named Solon put in place the earliest democratic institutions in Athens."
+    },
+    {
+      "id": "ancient-greece.q010",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l04",
+      "prompt": "Who led Athens from 461 to 429 BC, serving longer than any other democratic leader?",
+      "options": [
+        "Pericles",
+        "Pausanias",
+        "Cleisthenes",
+        "Solon"
+      ],
+      "correct_index": 0,
+      "explanation": "Pericles led democratic Athens for thirty-two years between 461 and 429 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Pericles then led Athens from 461 to 429 BC, longer than any other democratic leader."
+    },
+    {
+      "id": "ancient-greece.q011",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l05",
+      "prompt": "Which Persian ruler conquered the Greek region of Ionia in 547 BC?",
+      "options": [
+        "Xerxes",
+        "Cyrus the Great",
+        "Darius the Great",
+        "Darius III"
+      ],
+      "correct_index": 1,
+      "explanation": "Cyrus the Great conquered the Ionian cities along the coast of Asia Minor in 547 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 547 BC, the Persian king Cyrus the Great conquered Ionia."
+    },
+    {
+      "id": "ancient-greece.q012",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l05",
+      "prompt": "What office did Aristagoras hold in 499 BC before instigating the Ionian Revolt?",
+      "options": [
+        "King of Sparta",
+        "Tyrant of Miletus",
+        "General of Athens",
+        "Satrap of Sardis"
+      ],
+      "correct_index": 1,
+      "explanation": "Aristagoras served as the tyrant of Miletus when he launched the campaign against Naxos.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 499 BC, Aristagoras, the tyrant of Miletus, tried to conquer the island of Naxos."
+    },
+    {
+      "id": "ancient-greece.q013",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l05",
+      "prompt": "At which naval battle was the Ionian fleet decisively defeated in 494 BC?",
+      "options": [
+        "Battle of Eurymedon",
+        "Battle of Salamis",
+        "Battle of Aegospotami",
+        "Battle of Lade"
+      ],
+      "correct_index": 3,
+      "explanation": "The Persian fleet routed the Ionian navy at the Battle of Lade in 494 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Ionian fleet suffered a decisive defeat at the Battle of Lade."
+    },
+    {
+      "id": "ancient-greece.q014",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l06",
+      "prompt": "Where did Athenian and Plataean forces defeat the Persian expedition in 490 BC?",
+      "options": [
+        "Plataea",
+        "Marathon",
+        "Salamis",
+        "Thermopylae"
+      ],
+      "correct_index": 1,
+      "explanation": "The Athenians and Plataeans defeated Persian forces at Marathon in 490 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "At Marathon, the Athenians and their allies from Plataea defeated them."
+    },
+    {
+      "id": "ancient-greece.q015",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l06",
+      "prompt": "Who succeeded Darius the Great as Persian king after his death in 486 BC?",
+      "options": [
+        "Mardonius",
+        "Artaxerxes",
+        "Xerxes",
+        "Cyrus"
+      ],
+      "correct_index": 2,
+      "explanation": "Darius's son Xerxes inherited the Persian throne and the plan to invade Greece.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Darius died in 486 BC before he could launch another invasion. The task passed to his son, Xerxes."
+    },
+    {
+      "id": "ancient-greece.q016",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l07",
+      "prompt": "Which Spartan king led the Greek force at the pass of Thermopylae in 480 BC?",
+      "options": [
+        "Archidamus II",
+        "Lysander",
+        "Leonidas",
+        "Pausanias"
+      ],
+      "correct_index": 2,
+      "explanation": "King Leonidas led the Spartan detachment at Thermopylae with his guard of 300 soldiers.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "They sent their own king, Leonidas, with his personal guard of 300 men."
+    },
+    {
+      "id": "ancient-greece.q017",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l07",
+      "prompt": "At which naval engagement in 480 BC did the Greek fleet inflict a crushing defeat on Persia?",
+      "options": [
+        "Battle of Mycale",
+        "Battle of Aegospotami",
+        "Battle of Lade",
+        "Battle of Salamis"
+      ],
+      "correct_index": 3,
+      "explanation": "The Persian navy suffered a severe defeat at the Battle of Salamis in 480 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "At the Battle of Salamis, the Persian navy suffered a severe defeat."
+    },
+    {
+      "id": "ancient-greece.q018",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l07",
+      "prompt": "What fate befell Athens after Xerxes' army broke through Thermopylae?",
+      "options": [
+        "It was occupied without damage",
+        "It was preserved by allied hoplites",
+        "It was completely burned by the Persians",
+        "It surrendered and joined Persia"
+      ],
+      "correct_index": 2,
+      "explanation": "After breaking through Thermopylae, Xerxes' forces burned the evacuated city of Athens.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "His army then burned Athens, which had been emptied of its people."
+    },
+    {
+      "id": "ancient-greece.q019",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l08",
+      "prompt": "What was the name of the anti-Persian alliance formed under Athenian leadership?",
+      "options": [
+        "Achaean League",
+        "Peloponnesian League",
+        "League of Corinth",
+        "Delian League"
+      ],
+      "correct_index": 3,
+      "explanation": "The Athenian-led confederacy formed to oppose Persia was called the Delian League.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The anti-Persian league passed to Athenian leadership. It became known as the Delian League."
+    },
+    {
+      "id": "ancient-greece.q020",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l08",
+      "prompt": "At which battle did the Delian League win a double victory in 466 BC?",
+      "options": [
+        "Battle of Sphacteria",
+        "Battle of the Eurymedon",
+        "Battle of Salamis",
+        "Battle of Plataea"
+      ],
+      "correct_index": 1,
+      "explanation": "The Delian League won a decisive double victory at the Eurymedon in 466 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 466 BC, the League won a double victory at the Eurymedon. It freed all of Ionia from Persian rule."
+    },
+    {
+      "id": "ancient-greece.q021",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l09",
+      "prompt": "Which Spartan king led the initial invasion of Attica in 431 BC?",
+      "options": [
+        "Lysander",
+        "Pausanias",
+        "Archidamus II",
+        "Leonidas"
+      ],
+      "correct_index": 2,
+      "explanation": "Archidamus II led the Spartan invasion of Attica, initiating the Archidamian War.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 431 BC, the Spartan king Archidamus II invaded Attica, the land around Athens."
+    },
+    {
+      "id": "ancient-greece.q022",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l09",
+      "prompt": "What catastrophe struck Athens in 430 BC, taking the life of Pericles?",
+      "options": [
+        "A massive earthquake",
+        "A deadly plague",
+        "A famine caused by drought",
+        "A siege by Syracuse"
+      ],
+      "correct_index": 1,
+      "explanation": "A devastating plague struck crowded Athens in 430 BC, killing Pericles and over 30,000 people.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 430 BC, a plague broke out in crowded Athens. It killed over 30,000 citizens, sailors and soldiers, including Pericles and his sons."
+    },
+    {
+      "id": "ancient-greece.q023",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l09",
+      "prompt": "Where was Athens defeated by Thebes in 424 BC during the Archidamian War?",
+      "options": [
+        "Salamis",
+        "Syracuse",
+        "Delium",
+        "Sphacteria"
+      ],
+      "correct_index": 2,
+      "explanation": "The Athenians suffered a defeat at the hands of Theban forces at Delium in 424 BC.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Athens later won at Sphacteria in 425 BC, but lost to Thebes at Delium in 424 BC."
+    },
+    {
+      "id": "ancient-greece.q024",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l10",
+      "prompt": "Which Spartan commander defeated the Athenian fleet at Aegospotami in 405 BC?",
+      "options": [
+        "Leonidas",
+        "Lysander",
+        "Pausanias",
+        "Archidamus II"
+      ],
+      "correct_index": 1,
+      "explanation": "Spartan commander Lysander secured the decisive naval victory at Aegospotami in 405 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Spartan commander Lysander built a fleet with Persian money. In 405 BC, Sparta won the decisive sea battle of Aegospotami."
+    },
+    {
+      "id": "ancient-greece.q025",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l10",
+      "prompt": "In what year did Athens surrender, bringing an end to the Peloponnesian War?",
+      "options": [
+        "404 BC",
+        "413 BC",
+        "336 BC",
+        "405 BC"
+      ],
+      "correct_index": 0,
+      "explanation": "Athens surrendered to Sparta in 404 BC, concluding the Peloponnesian War.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Athens fell the next year, in 404 BC, and the war ended."
+    },
+    {
+      "id": "ancient-greece.q026",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l11",
+      "prompt": "Which famous philosopher served as the tutor to Alexander the Great until age 16?",
+      "options": [
+        "Socrates",
+        "Aristotle",
+        "Epicurus",
+        "Plato"
+      ],
+      "correct_index": 1,
+      "explanation": "Aristotle tutored Alexander until he reached the age of sixteen.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The philosopher Aristotle taught him until the age of 16."
+    },
+    {
+      "id": "ancient-greece.q027",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l11",
+      "prompt": "Which two battles were decisive victories won by Alexander against the Persian king?",
+      "options": [
+        "Delium and Aegospotami",
+        "Thermopylae and Plataea",
+        "Issus and Gaugamela",
+        "Marathon and Salamis"
+      ],
+      "correct_index": 2,
+      "explanation": "Alexander scored decisive triumphs over Persian forces at Issus and Gaugamela.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 334 BC, Alexander invaded the Persian Empire. He won decisive battles at Issus and Gaugamela."
+    },
+    {
+      "id": "ancient-greece.q028",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l11",
+      "prompt": "Which Greek city did Alexander destroy after his father's death to suppress rebellion?",
+      "options": [
+        "Sparta",
+        "Corinth",
+        "Athens",
+        "Thebes"
+      ],
+      "correct_index": 3,
+      "explanation": "Alexander captured and destroyed Thebes before proceeding with his father's Persian campaign.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He captured and destroyed the city of Thebes. Then he took over the League of Corinth, the Greek alliance his father had created."
+    },
+    {
+      "id": "ancient-greece.q029",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l12",
+      "prompt": "In what year did Rome fight the Achaean War and destroy Corinth?",
+      "options": [
+        "146 BC",
+        "404 BC",
+        "323 BC",
+        "30 BC"
+      ],
+      "correct_index": 0,
+      "explanation": "The Roman Republic waged the Achaean War and destroyed Corinth in 146 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 146 BC, Rome fought the Achaean War against Corinth and its allies in the Achaean League."
+    },
+    {
+      "id": "ancient-greece.q030",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l12",
+      "prompt": "Which was the last Hellenistic kingdom to fall to Rome, collapsing in 30 BC?",
+      "options": [
+        "Pergamon",
+        "Seleucid Syria",
+        "Macedon",
+        "Ptolemaic Egypt"
+      ],
+      "correct_index": 3,
+      "explanation": "Ptolemaic Egypt was the final Hellenistic kingdom to fall under Roman control in 30 BC.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The last of them, Ptolemaic Egypt, fell to Rome in 30 BC."
+    },
+    {
+      "id": "ancient-greece.q031",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l01",
+      "prompt": "Which of the following was a Minoan site where population grew rapidly around 2000 BC?",
+      "options": [
+        "Phaistos",
+        "Thebes",
+        "Delium",
+        "Sardis"
+      ],
+      "correct_index": 0,
+      "explanation": "Minoan population grew rapidly at sites including Knossos, Phaistos, and Malia around 2000 BC.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Populations grew fast at sites such as Knossos, Phaistos and Malia, and large building projects began."
+    },
+    {
+      "id": "ancient-greece.q032",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l01",
+      "prompt": "Which two writing scripts were used by the Minoans?",
+      "options": [
+        "Phoenician and Greek",
+        "Cretan hieroglyphs and Linear A",
+        "Aramaic and Linear B",
+        "Coptic and Linear B"
+      ],
+      "correct_index": 1,
+      "explanation": "The Minoans wrote using Cretan hieroglyphs and Linear A, neither of which has been fully read.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The Minoans wrote in two scripts, Cretan hieroglyphs and Linear A."
+    },
+    {
+      "id": "ancient-greece.q033",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l01",
+      "prompt": "Why did the Minoans trade farm goods and fine crafts across the Mediterranean?",
+      "options": [
+        "To acquire raw metals lacking on Crete",
+        "To obtain timber for shipbuilding",
+        "To purchase grain during shortages",
+        "To import foreign pottery styles"
+      ],
+      "correct_index": 0,
+      "explanation": "Because Crete had few raw metals, the Minoans traded farm produce and crafts to obtain metal.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Crete had few raw metals. So the Minoans traded farm goods and fine crafts for metal."
+    },
+    {
+      "id": "ancient-greece.q034",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l01",
+      "prompt": "What change occurred on Crete after mainland Mycenaeans gained dominance around 1450 BC?",
+      "options": [
+        "Metal trade was replaced by farming",
+        "Linear B was used to write Greek",
+        "Cretan hieroglyphs became widespread",
+        "Towns were abandoned for caves"
+      ],
+      "correct_index": 1,
+      "explanation": "After Mycenaean dominance began around 1450 BC, Linear B was used on Crete to write Greek.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "After about 1450 BC, mainland Mycenaean Greeks came to dominate Crete. A changed script, Linear B, was then used to write Greek there."
+    },
+    {
+      "id": "ancient-greece.q035",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l02",
+      "prompt": "How did later Greeks maintain knowledge of their Mycenaean past after writing disappeared?",
+      "options": [
+        "Through stone inscriptions",
+        "Through preserved royal archives",
+        "Through foreign trade contracts",
+        "Through myths and epic stories"
+      ],
+      "correct_index": 3,
+      "explanation": "Later Greeks remembered their heroic past mainly through myths and epic tales after writing vanished.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "When the palaces fell, writing in Greece disappeared for centuries. Later Greeks knew their heroic past mainly through myths and epic stories."
+    },
+    {
+      "id": "ancient-greece.q036",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l03",
+      "prompt": "Where did Greeks establish settlements during the Archaic expansion?",
+      "options": [
+        "Around the Baltic and North Seas",
+        "Across the Atlantic coast of Africa",
+        "Along the Red Sea and Persian Gulf",
+        "Around the Mediterranean and Black Sea"
+      ],
+      "correct_index": 3,
+      "explanation": "Greeks settled widely around the Mediterranean and Black Sea during the Archaic period.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "In the Archaic period, Greeks settled all around the Mediterranean and the Black Sea."
+    },
+    {
+      "id": "ancient-greece.q037",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l03",
+      "prompt": "What status was forced upon the conquered people of Messenia by Sparta?",
+      "options": [
+        "Independent magistrates",
+        "Helots forced into labour",
+        "Allied citizens",
+        "Mercenary hoplites"
+      ],
+      "correct_index": 1,
+      "explanation": "Sparta conquered Messenia and forced its population into forced labour as helots.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "In Sparta, the region of Messenia was conquered and its people forced into labour as helots."
+    },
+    {
+      "id": "ancient-greece.q038",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l03",
+      "prompt": "Which organisation helped establish Sparta as a leading Greek power in the Archaic age?",
+      "options": [
+        "The League of Corinth",
+        "The Peloponnesian League",
+        "The Achaean League",
+        "The Delian League"
+      ],
+      "correct_index": 1,
+      "explanation": "The Peloponnesian League established Sparta as a preeminent Greek power.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The Peloponnesian League made Sparta a leading power."
+    },
+    {
+      "id": "ancient-greece.q039",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l05",
+      "prompt": "Which two mainland Greek cities sent military support to the Ionian Revolt?",
+      "options": [
+        "Argos and Megara",
+        "Athens and Eretria",
+        "Thebes and Plataea",
+        "Sparta and Corinth"
+      ],
+      "correct_index": 1,
+      "explanation": "Athens and Eretria provided forces to assist Aristagoras in the Ionian rebellion.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Aristagoras won help from two mainland cities, Athens and Eretria. Together they captured and burned Sardis in 498 BC."
+    },
+    {
+      "id": "ancient-greece.q040",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l07",
+      "prompt": "In what year did allied Greek forces defeat the Persian land army at Plataea?",
+      "options": [
+        "466 BC",
+        "490 BC",
+        "480 BC",
+        "479 BC"
+      ],
+      "correct_index": 3,
+      "explanation": "The united Greek armies routed the Persian forces at Plataea in 479 BC.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The next year, in 479 BC, the united Greek armies routed the Persians at Plataea."
+    },
+    {
+      "id": "ancient-greece.q041",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l09",
+      "prompt": "How many years did the Peloponnesian War last?",
+      "options": [
+        "35 years",
+        "10 years",
+        "27 years",
+        "17 years"
+      ],
+      "correct_index": 2,
+      "explanation": "The Peloponnesian War spanned 27 years between 431 and 404 BC.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "It would last 27 years, from 431 to 404 BC, and change the Greek world."
+    },
+    {
+      "id": "ancient-greece.q042",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l11",
+      "prompt": "Whom did Alexander defeat at the Battle of the Hydaspes in 326 BC?",
+      "options": [
+        "Philip II",
+        "Darius III",
+        "Archidamus II",
+        "King Porus"
+      ],
+      "correct_index": 3,
+      "explanation": "Alexander defeated King Porus at the Battle of the Hydaspes in 326 BC.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "In 326 BC he defeated King Porus at the Battle of the Hydaspes."
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
@@ -491,5 +1536,6 @@
       "license": "CC BY-SA 4.0",
       "confidence": null
     }
-  ]
+  ],
+  "lesson_format": 2
 }
