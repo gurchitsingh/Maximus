@@ -25,3 +25,4 @@ Resume from the first title below that is not `done`.
 |---|---|---|---|
 | 1 | ancient-greece | done | Review docs/review/ancient-greece.md risky claims. 9 key blocks have no quiz question. |
 | 2 | ancient-egypt | done | Review docs/review/ancient-egypt.md risky claims. Unification date: Wikipedia c. 3150 BC vs Britannica c. 2900 BC. |
+| 3 | ancient-india | done | Review docs/review/ancient-india.md risky claims. Maurya end: 185 BCE (lead) vs 180 BCE (body). Scope stays Maurya to Gupta; owner research on the Indus Valley was not used. |
