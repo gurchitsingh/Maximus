@@ -35,100 +35,518 @@
       "id": "rajput-history.l01",
       "title_id": "rajput-history",
       "index": 1,
-      "heading": "Who the Rajputs were",
-      "body": "Rājpūt, also called Thākur, is a large multi-component cluster of castes, kin bodies, and local groups, sharing social status and ideology of genealogical descent originating from the northern part of the Indian subcontinent. However, the derivation from rājaputra is misleading because although many Rajputs belonged to some ruling clans, the majority of the Rajput community were common agricultural laborers whose main source of income was farming. The term Rajput covers various patrilineal clans historically associated with warriorhood: several clans claim Rajput status, although not all claims are universally accepted. According to modern scholars, almost all Rajput clans originated from peasant or pastoral communities.\n\nOver time, the Rajputs emerged as a social class comprising people from a variety of ethnic and geographical backgrounds. From the 12th to 16th centuries, the membership of this class became largely hereditary, although new claims to Rajput status continued to be made in later centuries. Several Rajput-ruled kingdoms played a significant role in many regions of central and northern India from the seventh century onwards.\n\n![](rajput-history.i02)\n\nThe Rajput population and the former Rajput states are found in northern, western, central and eastern India, as well as southern and eastern Pakistan. These areas include Rajasthan, Delhi, Haryana, Gujarat, Eastern Punjab, Western Punjab, Uttar Pradesh, West Bengal, Himachal Pradesh, Jammu, Uttarakhand, Bihar, Madhya Pradesh, Sindh and Azad Kashmir.\n\n![](rajput-history.i03)\n\nIn terms of religious affiliation, in 1988 it was estimated that out of a total Rajput population of roughly 38 million in the Indian subcontinent, the majority, 30 million (79%) were Hindus, nearly 8 million (19.9%) were followers of Islam (mostly concentrated in Pakistan) while slightly less than 200,000 (0.5%) were Sikhs.\n\n## Rajputana\n\nRājputana, meaning Land of the Rajputs, was a historical region in the Indian subcontinent that included mainly the entire present-day Indian state of Rajasthan, parts of the neighboring states of Madhya Pradesh and Gujarat, and adjoining areas of Sindh in modern-day southern Pakistan. The region was known for its distinctive socio political structure, characterised by numerous Rajput kingdoms and principalities that maintained a strong warrior ethos and a deeply rooted tradition of honour, kinship, and martial governance.\n\nThe main settlements to the west of the Aravalli Hills came to be known as Rajputana, early in the Medieval Period. The name was later adopted by East India Company as the Rajputana Agency for its dependencies in the region of the present-day Indian state of Rājasthān. The Rajputana Agency included 26 Rajput and 2 Jat princely states and two chiefships. This official term remained until its replacement by \"Rajasthan\" in the constitution of 1949.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "rajput-history.i01",
-        "rajput-history.i02",
-        "rajput-history.i03"
-      ],
+      "heading": "Rajput kingdoms rise in the north",
       "read_aloud_text": null,
-      "source_ids": [
-        "rajput-history.s01",
-        "rajput-history.s02"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "After the Gupta Empire, northern India broke into many smaller states. Large landowners, called thakurs, came to dominate politics and war. Some came from pastoral tribes. Others descended from Central Asian invaders. In time, they came to be known as Rajputs.\n\nThe name Rajput is often explained as rajaputra, meaning son of a king. But historians say this is misleading. Most Rajputs were farmers. Modern scholars see almost all Rajput clans as having peasant or pastoral origins. Families who gained land and power later claimed the high status of Kshatriyas, the warrior caste.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "From the seventh century, several Rajput-ruled kingdoms played a major role in central and northern India. One of the most famous was the Kingdom of Mewar. Its capital was the great hill fort of Chittor.\n\nRajput clans built forts on rocky hills across the dry lands of the northwest. Bards composed songs and chronicles about their rulers. Some told how four clans were born from a sacred fire on Mount Abu. Historians see this as a later legend. The region would later be called Rajputana, the land of the Rajputs.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Modern scholars see almost all Rajput clans as having peasant or pastoral origins, not as one ancient warrior race.",
+              "source_ids": [
+                "rajput-history.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A stone hill fort with high walls on a rocky ridge above dry scrubland at sunset",
+            "characters": [],
+            "setting": "the Aravalli hills in Rajasthan",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s01",
+            "rajput-history.s05"
+          ]
+        }
       ]
     },
     {
       "id": "rajput-history.l02",
       "title_id": "rajput-history",
       "index": 2,
-      "heading": "Prithviraj Chauhan",
-      "body": "Prithviraja III (IAST: Pṛthvī-rāja; c. 1166 – 1192), popularly known as Prithviraj Chauhan or Rai Pithora, was a king from the Chauhan (Chahamana) dynasty who ruled the territory of Sapadalaksha, with his capital at Ajmer in present-day Rajasthan in north-western India. Ascending the throne as a minor in 1177 CE, Prithviraj inherited a kingdom which stretched from Thanesar in the north to Jahazpur (Mewar) in the south, which he aimed to expand by military actions against neighbouring kingdoms, most notably defeating the Chandelas.\n\nPrithviraj led a coalition of several Rajput kings and defeated the Ghurid army led by Muhammad of Ghor near Taraori in 1191 However, in 1192, Muhammad returned with an army of Turkish mounted archers and defeated the Rajput army on the same battlefield. Prithviraj was captured and summarily executed, although his minor son Govindaraja was reinstated by Muhammad as his puppet ruler in Ajmer. His defeat at Tarain is seen as a landmark event in the Islamic conquest of India, and has been described in several semi-legendary accounts, most notably the Prithviraj Raso.\n\n## The battles of Tarain\n\nBattle of Tarain may refer to any of the following battles fought at Tarain (modern Taraori in Haryana, India):\n\nFirst Battle of Tarain (14 January 1191), in which the Chahamana king Prithviraj Chauhan defeated Sultan Muhammad Ghori\n\nSecond Battle of Tarain (8 March 1192), in which Muhammad Ghori defeated the Chahamana king Prithviraj Chauhan helped by jay chand\n\nThird Battle of Tarain (31 January 1216), in which the Mamluk king Iltutmish of the Delhi Sultanate defeated and captured the former Ghurid general Taj al-Din Yildiz also known as Yaldauj",
-      "reading_minutes": 2,
-      "image_ids": [
-        "rajput-history.i04"
-      ],
+      "heading": "Prithviraj Chauhan wins at Tarain",
       "read_aloud_text": null,
-      "source_ids": [
-        "rajput-history.s03",
-        "rajput-history.s04"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Prithviraj Chauhan was born around 1166. He was a king of the Chauhan dynasty. His capital was Ajmer, in what is now Rajasthan. He became king as a boy, around 1177.\n\nTo the northwest, a new power was rising. Muhammad of Ghor led the Ghurid armies from what is now Afghanistan. Sometime before January 1191, his army captured the fort of Tabarhindah, today's Bathinda. The fort had probably been under Chauhan control. Prithviraj gathered a confederacy of Rajput kings to meet the threat.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s03",
+            "rajput-history.s11"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Early in 1191, the two armies met near Tarain, modern Taraori in Haryana. This was the First Battle of Tarain. The Rajput confederacy led by Prithviraj defeated the Ghurid army. The Ghurid army was routed and retreated to Ghazni. It left a garrison to hold Tabarhindah.\n\nThe victory made Prithviraj famous. Later poets told his story in the Prithviraj Raso. But that poem is semi-legendary, and many of its tales cannot be trusted as history. Muhammad of Ghor did not give up. He went home to raise a new army, and he would return the next year.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In early 1191, at the First Battle of Tarain, Prithviraj Chauhan's Rajput confederacy defeated the Ghurid army.",
+              "source_ids": [
+                "rajput-history.s11"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Rajput cavalry and war elephants charging across a flat plain toward lines of mounted archers",
+            "characters": [],
+            "setting": "the plain of Tarain, early 1191",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s11",
+            "rajput-history.s03"
+          ]
+        }
       ]
     },
     {
       "id": "rajput-history.l03",
       "title_id": "rajput-history",
       "index": 3,
-      "heading": "Mewar",
-      "body": "The Kingdom of Mewar, later known as Udaipur State, was an independent Hindu kingdom that existed in the Mewar region of Rajputana in the Indian subcontinent and later became a dominant state in medieval India. The kingdom was initially founded and ruled by the Guhila dynasty, followed by its cadet branch, the Sisodia Dynasty.\n\nThe earliest kingdom was centered around the south-central part of Rajasthan, state of India. It was bordered by the Aravali Range to the northwest, Ajmer to the north, Gujarat, Vagad and Malwa regions to the south and the Hadoti region to the east.\n\nMewar rose to prominence in the reign of Bappa Rawal (7th century) known for his involvement in thwarting Arab incursions in India. Over time, it became vassal to Imperial Pratihara, Paramaras and then to Chahamanas. In the early 10th century, Mewar emerged as an independent state, actively battling neighboring powers and confronting the expansion of Delhi Sultanate until the fall of its capital Chittorgarh in 1303 against the latter, leading to the annihilation of Guhila Dynasty.\n\nThe Sisodia dynasty, a junior branch of Guhilas, re-occupied Mewar in 1326, ushering in a golden age characterized by military prowess and territorial expansion. Under the reigns of Maharana Kumbha and his grandson Maharana Sanga, Mewar achieved victories against Islamic States of Malwa, Gujarat, and Delhi particularly in Mewar-Malwa conflicts and Mewar- Delhi conflicts. It also successfully fought off and vassalized neighboring Hindu kingdoms. At its zenith under Rana Sanga, it controlled large parts of Northern India. After Rana Sanga's death, the kingdom declined rapidly. Nonetheless, it continued to resist Mughal expansion, most notably under Maharana Pratap, later it became a tributary state with a significant degree of autonomy. The decline of Mughal Empire saw sovereign leaders like Raj Singh and his successors led rebellions culminating in de facto independence for Mewar, notably Rathore Rebellion and Rajput-Mughal war (1708–1710). Eventually, falling under Maratha Empire's influence and accepting British suzerainty in 1818, Mewar remained a princely state until it joined the Union of India in 1947.\n\nMewar's legacy includes its prolonged resistance against Islamic invasion and traditions like Jauhar (self-immolation) witnessed during the time of defeats. While primarily a Hindu state, the kingdom also patronized Jainism and Buddhism. Among Mewar's UNESCO World Heritage Sites are Kumbhalgarh and Chittorgarh, described variously as the jewels of Rajput architect in India. Udaipur, also known as the city of lakes and one of the largest cities of the North India was also founded by the Rana of Mewar, Udai Singh II.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "rajput-history.i05"
-      ],
+      "heading": "The Ghurids return to Tarain",
       "read_aloud_text": null,
-      "source_ids": [
-        "rajput-history.s05"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In 1192, Muhammad of Ghor marched back to Tarain. This time he came better prepared. His army relied on swift Turkish mounted archers. The chronicler Minhaj-i-Siraj claimed he brought 120,000 armoured men. Modern historians see such figures as exaggerated.\n\nPrithviraj again led a large Rajput army. It had elephants, horses and many foot soldiers. The two armies met on the same field as the year before. The Ghurid horsemen used a clever plan. They staged a pretend retreat to wear down the Chauhan elephants, horses and infantry. Then they turned and struck again.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s04",
+            "rajput-history.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The tactic worked. The Ghurid army won the Second Battle of Tarain. Prithviraj fled but was captured near Sursuti. Persian chroniclers say he was executed soon after. The Prithviraj Raso tells a legend instead. In it, the blinded king kills Muhammad of Ghor with an arrow at Ghazni. Historians treat this as fiction.\n\nMuhammad of Ghor placed Prithviraj's young son, Govindaraja, on the throne at Ajmer as his vassal. Within a few years, Ghurid generals took Delhi. Their rule there led to the founding of the Delhi Sultanate.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Prithviraj's defeat at Tarain in 1192 is seen as a landmark event in the Islamic conquest of India.",
+              "source_ids": [
+                "rajput-history.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Mounted archers wheeling away from an advancing army as dust rises across the plain",
+            "characters": [],
+            "setting": "the plain of Tarain, 1192",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s04",
+            "rajput-history.s03"
+          ]
+        }
       ]
     },
     {
       "id": "rajput-history.l04",
       "title_id": "rajput-history",
       "index": 4,
-      "heading": "Rana Sanga",
-      "body": "Sangram Singh I, most commonly known as Rana Sanga, was the Maharana of Mewar from 24 May 1509 until his death in 1528. A member of the Sisodia dynasty, he controlled parts of present-day Rajasthan, Gujarat, Madhya Pradesh, Haryana, Sindh, and Uttar Pradesh from his capital at Chittorgarh.\n\nDuring his military career, Sanga was successful against several neighbouring sultanates. After the 1519 Battle of Gagron against the Malwa Sultanate, he captured much of eastern Malwa. He humbled the Sultan of Gujarat several times. Sanga also had the Khanzadas of Mewat as vassals, helping them extend their sway over modern-day Haryana. Among his victories were those against the Lodi dynasty of Delhi at Khatoli, Dholpur, and Ranthambore, enabling Sanga to capture much of the Lodi domain in southern Malwa and western Uttar Pradesh.\n\n![](rajput-history.i07)\n\nAt its zenith in 1521, Sanga's empire stretched from Mandu (the capital of Malwa Sultanate) in the south to Peela Khal (Pilya Khal, a small rivulet near Bayana and Agra) in the northeast, to the Indus River in the west and north-west. Nearly all the Rajput chiefs owed allegiance to him. Sanga also marched against the invading forces of Babur, who founded the Mughal Empire. Despite initial success against Mughal-Afghan forces at the Battle of Bayana, he experienced a significant defeat at Khanwa (primarily due to Babur's use of gunpowder, unknown in northern India at the time).\n\n![](rajput-history.i08)\n\nSanga is considered the greatest ruler of his time. Said to have won 18 battles against the sultans of Delhi, Malwa and Gujarat, he is renowned for his heroism and leadership. Sanga received more than 80 wounds in battle; he lost an eye and an arm, and one of his legs was crippled. He is considered the last independent Hindu sovereign of northern India to control extensive territory. His reign was admired by Babur, the first Mughal emperor who described him as the \"greatest Indian ruler\" of that time; Babur also accused him of sending an invitation to invade India, a claim that has not been widely accepted. Mughal historian Abd al-Qadir Badayuni called Sanga the bravest of all Rajputs with Prithviraj Chauhan, also known as Rai Pithaura.\n\n## Khanwa\n\nThe Battle of Khanwa was fought at Khanwa in modern-day Rajasthan on 16 March 1527, between the Mughal Empire, led by Babur, and the Kingdom of Mewar, led by Rana Sanga for supremacy of Northern India. The battle ended in a Mughal victory and was a major event in medieval Indian history. The Kingdom of Mewar under the rule of Rana Sanga, had turned into one of the strongest powers in northern India. The battle was among the most decisive battles in the Mughal conquest of northern India. It was one of the first battles in Northern India where gunpowder was used. The battle resulted in heavy casualties for both Timurids and Rajputs.\n\n## Maharana Pratap\n\nPratap Singh I (18 May 1540 – 19 January 1597), popularly known as Maharana Pratap, was king of the Kingdom of Mewar, in north-western India in the present-day state of Rajasthan, from 1572 until his death in 1597. He is notable for leading the Rajput resistance against the expansionist policy of the Mughal Emperor Akbar including the battle of Haldighati.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "rajput-history.i06",
-        "rajput-history.i07",
-        "rajput-history.i08"
-      ],
+      "heading": "Alauddin Khalji takes Chittor",
       "read_aloud_text": null,
-      "source_ids": [
-        "rajput-history.s06",
-        "rajput-history.s07",
-        "rajput-history.s08"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "More than a century later, the Delhi Sultanate was ruled by Alauddin Khalji. He was a powerful and ambitious sultan. In Mewar, the Guhila king Ratnasimha held the great fort of Chittor.\n\nIn 1303, Alauddin marched against Chittor. The fort stood on a high hill and was hard to take. Amir Khusrau, a poet at Alauddin's court, briefly described the siege.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The famous story that Alauddin attacked Chittor to win Queen Padmini comes from later legends based on the poem Padmavat. She does not appear in the earliest records of the conquest. Historians treat the story as legend.",
+              "source_ids": [
+                "rajput-history.s12"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s12",
+            "rajput-history.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "After an eight-month siege, Chittor fell to Alauddin in 1303. Ratnasimha's rule ended, and with him the main Guhila line. Alauddin ordered a massacre. Amir Khusrau put the dead at 30,000, a figure some historians call exaggerated.\n\nRajasthani tradition links the fall to jauhar. Jauhar was a mass self-immolation by women to avoid capture when defeat seemed certain. The men then marched out to fight to the death, called saka. Bardic poems made Rani Padmini the heroine of this jauhar.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The story of the 1303 jauhar at Chittor rests mainly on Rajasthani tradition and the poem Padmavat.",
+              "source_ids": [
+                "rajput-history.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A massive fort on a long flat-topped hill, ringed by the tents of a besieging army",
+            "characters": [],
+            "setting": "Chittor fort in Mewar, 1303",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s12",
+            "rajput-history.s10",
+            "rajput-history.s05"
+          ]
+        }
       ]
     },
     {
       "id": "rajput-history.l05",
       "title_id": "rajput-history",
       "index": 5,
-      "heading": "Haldighati",
-      "body": "The battle of Haldighati was fought on 18 June 1576 between the Mewar forces led by Maharana Pratap, and the Mughal forces led by Man Singh I of Amber. The Mughals emerged victorious after inflicting significant casualties on Mewari forces, though they failed to capture Pratap, who reluctantly retreated persuaded by his fellow commanders.\n\n![](rajput-history.i10)\n\nThe siege of Chittorgarh in 1568 had led to the loss of the fertile eastern belt of Mewar to the Mughals. However, the rest of the wooded and hilly kingdom was still under the control of the Sisodias. Akbar was intent on securing a stable route to Gujarat through Mewar; when Pratap Singh was crowned king (Rana) in 1572, Akbar sent a number of envoys entreating the Rana to become a vassal like many other Rajput leaders in the region. However, Pratap refused to enter into a treaty, which led to the battle.\n\n![](rajput-history.i08)\n\nThe site of the battle was a narrow mountain pass at Haldighati near Gogunda in Rajasthan. Sources differ on the strength of the respective armies but probably the Mughals outnumbered the Mewar forces by a factor of four to one. Despite initial successes by the Mewaris, the tide slowly turned against them and Pratap found himself wounded and the day lost. A few of his men under Jhala Man Singh covered his retreat in a rearguard action. The Mewar troops were not chased in their retreat by Man Singh for which he was banished from the Mughal court for some time by Akbar.\n\nDespite the reverse at Haldighati, Pratap continued his resistance against the Mughals through guerrilla warfare, and by the time of his death had regained much of his ancestral kingdom.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "rajput-history.i09",
-        "rajput-history.i10",
-        "rajput-history.i08"
-      ],
+      "heading": "The Sisodias rebuild Mewar",
       "read_aloud_text": null,
-      "source_ids": [
-        "rajput-history.s09"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "After 1303, Mewar was under the control of the Delhi Sultanate. But the Rajputs of the region did not give up.\n\nOne member of the old royal family, Ajay Singh, survived the disaster of 1303. He raised a young relative, Hammir. In 1326, Hammir and the Sisodias took Mewar back. They were a junior branch of the Guhila family. Their return began a golden age of military strength and expansion. The Sisodias would rule Mewar for more than six centuries. Their most famous early ruler was Rana Kumbha. He became the 48th Rana of Mewar in 1433, after Rana Mokal Singh.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s05",
+            "rajput-history.s14"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Rana Kumbha fought the sultans of Malwa and Gujarat many times. After one victory, he laid siege to Mandu and captured the Sultan of Malwa. The sultan was later freed.\n\nKumbha was also a great builder. He built the mighty fort of Kumbhalgarh. In Chittor, he raised a tall tower called the Vijay Stambha, or Tower of Victory. It was probably completed between 1458 and 1468. Even the Sultan of Gujarat could not take Chittor or Kumbhalgarh from him. Kumbha ruled until 1468.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Rana Kumbha raised the Vijay Stambha, the Tower of Victory, at Chittor and built the fort of Kumbhalgarh.",
+              "source_ids": [
+                "rajput-history.s14"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A tall nine-storey stone tower covered in carvings rising above the walls of a hill fort",
+            "characters": [],
+            "setting": "Chittor fort in Mewar, around 1460",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s14"
+          ]
+        }
       ]
     },
     {
       "id": "rajput-history.l06",
       "title_id": "rajput-history",
       "index": 6,
-      "heading": "Jauhar",
-      "body": "Jauhar, sometimes spelled Jowhar or Juhar, was a practice of mass self-immolation by Rajput kshatriya women and girls in the Indian subcontinent to avoid capture, sex slavery, enslavement, and rape when facing certain defeat during a war. Some reports of jauhar mention women committing self-immolation along with their children to avoid rape by the invading armies. This practice was historically observed in the northwest regions of India, with the most famous jauhars in recorded history occurring during wars between Hindu Rajput kingdoms in Rajasthan and the opposing Muslim armies. Jauhar was only performed during war, usually when defeat was imminent. It involved Hindu Rajput women committing suicide with their children and valuables in a massive fire, in order to avoid capture and abuse in the face of inescapable military defeat. At the same time or shortly thereafter, the men would ritualistically march to the battlefield expecting certain death, which in the regional tradition is called saka. This practice was intended to show that those committing it valued honor higher than own lives.\n\nJauhar in the Hindu kingdoms has been documented by Muslim historians of the Delhi Sultanate and the Mughal Empire. Among the most often cited examples of jauhar is the mass suicide committed in 1303 CE by the women of Chittorgarh fort in Rajasthan, when faced with the invading army of the Khilji dynasty of the Delhi Sultanate. The jauhar phenomenon was also observed in other parts of India, such as in the Kampili kingdom of northern Karnataka when it fell in 1327 to Delhi Sultanate armies.\n\nThere is an annual celebration of heroism called the Jauhar Mela in Chittorgarh where the local people commemorate their ancestors.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "rajput-history.i11"
-      ],
+      "heading": "Rana Sanga unites the Rajputs",
       "read_aloud_text": null,
-      "source_ids": [
-        "rajput-history.s10"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Sangram Singh, known as Rana Sanga, was born on 12 April 1482. He became Maharana of Mewar on 24 May 1509. Around Mewar were the powerful sultanates of Malwa, Gujarat and Delhi.\n\nSanga was a fierce warrior. He fought many battles against these sultans. He is said to have received more than 80 wounds in his lifetime. He lost an eye in battle. In 1519, he defeated the Malwa Sultanate at the Battle of Gagron. He also beat the Lodi sultans of Delhi at Khatoli.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Sanga is considered one of the greatest rulers of his time. By 1521, his realm reached from Mandu in the south to near Agra in the northeast. In the west, it reached towards the Indus River.\n\nNearly all the Rajput chiefs of the region owed him allegiance. But a new enemy was about to arrive. In 1526, Babur, a ruler from Central Asia, defeated the Delhi Sultan at the First Battle of Panipat. He founded the Mughal Empire.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "By 1521, Rana Sanga's realm stretched from Mandu to near Agra and towards the Indus.",
+              "source_ids": [
+                "rajput-history.s06"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A one-eyed warrior king in armour on horseback leading Rajput chiefs past a fortress gate",
+            "characters": [],
+            "setting": "Chittor fort in Mewar, around 1520",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rajput-history.l07",
+      "title_id": "rajput-history",
+      "index": 7,
+      "heading": "Babur defeats Sanga at Khanwa",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "After Panipat, Babur ruled Delhi and Agra. Rana Sanga gathered a large army of Rajput allies to challenge him. Babur's soldiers were worried by the size of Sanga's forces.\n\nBabur prepared his army as he had at Panipat. He lined up carts along his front, with gaps between them for guns and cannons.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "To raise his men's spirits, Babur gave up wine and broke his drinking cups. He also gave the battle a religious colour. Both moves were meant to rally his army.",
+              "source_ids": [
+                "rajput-history.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s07",
+            "rajput-history.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "On 16 March 1527, the armies met at Khanwa, in modern Rajasthan. It was one of the first battles in northern India where gunpowder was used. During the fighting, Sanga was hit by a bullet and fell unconscious. His army was thrown into confusion.\n\nBabur won. Khanwa was one of the decisive battles in the Mughal conquest of northern India. Sanga escaped. He prepared for another war against Babur. But he died on 30 January 1528. He was poisoned by nobles who did not want more conflict.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Khanwa in 1527 was one of the decisive battles in the Mughal conquest of northern India.",
+              "source_ids": [
+                "rajput-history.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Lines of wooden carts chained together with cannons firing through the gaps at charging horsemen",
+            "characters": [],
+            "setting": "the battlefield of Khanwa, 16 March 1527",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s07",
+            "rajput-history.s06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rajput-history.l08",
+      "title_id": "rajput-history",
+      "index": 8,
+      "heading": "Akbar besieges Chittor",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "After Sanga's death, Mewar was weak and divided. His son Vikramaditya was young and unpopular. In 1535, Bahadur Shah of Gujarat took advantage of the unrest. He besieged and sacked Chittor.\n\nSanga's last son, Udai Singh II, survived. He later ruled Mewar and founded the city of Udaipur. In 1567, the Mughal emperor Akbar marched on Chittor. On Akbar's advance, Udai Singh moved to the hills of his kingdom. His war councils advised it. He left the fort under the command of Jaimal Rathore.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s05",
+            "rajput-history.s13"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The siege lasted over four months. The fighting swung back and forth, and the Mughals suffered heavy losses. Then Jaimal was killed, and the deadlock broke. On 23 February 1568, Chittor fell.\n\nAs in 1303, the fall of the fort was linked to jauhar and saka. After taking the fort, Akbar ordered a general massacre. Mewar lost Chittor and its fertile eastern lands. Many Rajput rulers now accepted Mughal rule. But the Sisodias of Mewar kept fighting.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Chittor fell to Akbar on 23 February 1568, after a siege of over four months.",
+              "source_ids": [
+                "rajput-history.s13"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Mughal soldiers dragging heavy cannons up a slope toward a towering fortress wall",
+            "characters": [],
+            "setting": "below Chittor fort, winter 1567",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s13",
+            "rajput-history.s10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rajput-history.l09",
+      "title_id": "rajput-history",
+      "index": 9,
+      "heading": "Maharana Pratap refuses Akbar",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Pratap Singh, known as Maharana Pratap, was the son of Udai Singh II. He was born in 1540. In 1572, he was crowned Rana of Mewar. Akbar now held Chittor and eastern Mewar. He wanted a stable route to Gujarat through the rest of Mewar.\n\nMany Rajput rulers had already joined the Mughals. Some served as Akbar's generals. Some Rajput families married their daughters into the Mughal family. The Sisodias of Mewar did not. They had not accepted Mughal rule.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s08",
+            "rajput-history.s09"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Akbar sent several envoys to Pratap. He asked him to become a vassal, like many other Rajput leaders. Pratap refused each time.\n\nAkbar also wanted Mewar's wooded hills under his control. They guarded his lines of communication with Gujarat. War became certain. Akbar chose a Rajput, Man Singh I of Amber, to lead a Mughal army against Pratap. Rajputs would fight on both sides of the coming battle. Pratap's army included Afghans under Hakim Khan Sur, and Bhil archers from the hills.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Akbar sent several envoys asking Maharana Pratap to become a Mughal vassal, and Pratap refused.",
+              "source_ids": [
+                "rajput-history.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A young Rajput king in a turban turning away from envoys who bow and offer a scroll",
+            "characters": [],
+            "setting": "the court of Mewar at Gogunda, around 1573",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s09",
+            "rajput-history.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rajput-history.l10",
+      "title_id": "rajput-history",
+      "index": 10,
+      "heading": "Maharana Pratap fights at Haldighati",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Man Singh's army marched into the hills of Mewar. Sources differ on the size of the armies. But the Mughals probably outnumbered the Mewar forces by about four to one.\n\nPratap had moved his base from the rock fortress of Kumbhalgarh to the town of Gogunda. He chose to fight in a narrow mountain pass at Haldighati, near Gogunda. Its rocks, when crushed, made bright yellow sand like turmeric, or haldi. Pratap's front line of about 800 men was led by Hakim Khan Sur and his Afghans. With him rode Ramdas Rathore, the son of Jaimal, who had defended Chittor.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s09"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The battle of Haldighati was fought on 18 June 1576. After hard fighting, the Mughals won. Pratap was wounded but escaped. The Mughals did not capture him.\n\nPratap moved deeper into the Aravalli hills. He kept fighting as a guerrilla leader. He recovered much of his kingdom over the years. He died in 1597. His son Amar Singh carried on the struggle. In 1614, the Mughals finally broke through, and Mewar made peace with them. Maharana Pratap is remembered as a symbol of Rajput resistance.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "At Haldighati on 18 June 1576, the Mughals won, but Maharana Pratap escaped and kept fighting.",
+              "source_ids": [
+                "rajput-history.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Rajput horsemen and Mughal cavalry clashing in a narrow pass between rocky yellow hills",
+            "characters": [],
+            "setting": "the pass of Haldighati, 18 June 1576",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s09",
+            "rajput-history.s08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rajput-history.l11",
+      "title_id": "rajput-history",
+      "index": 11,
+      "heading": "Rajputana becomes Rajasthan",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In the 18th century, Mughal power declined. Mewar fell under the influence of the Maratha Empire. Dynastic quarrels and long struggles against the Mughals and Marathas weakened the Rajput states.\n\nIn 1818, Mewar accepted British suzerainty. Other Rajput states did the same. They became princely states, with their own rulers under British protection. The British grouped them into the Rajputana Agency. It included 26 Rajput states and 2 Jat states, as well as two chiefships. The largest states were Jodhpur, Jaisalmer, Bikaner, Jaipur and Udaipur. Udaipur was the old Kingdom of Mewar.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "rajput-history.s05",
+            "rajput-history.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The princely states kept their rulers for over a century. When India became independent in 1947, Mewar joined the Union of India. The other Rajput states joined too.\n\nThe old states were then merged into one new state. In the constitution of 1949, the name Rajputana was replaced by Rajasthan. The old forts of Chittor, Kumbhalgarh and many more still stand in Rajasthan today. Kumbhalgarh and Chittorgarh are UNESCO World Heritage Sites. Each year, a Jauhar Mela is held at Chittor to remember the jauhars of Chittor.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In the constitution of 1949, Rajputana was replaced by the new state of Rajasthan.",
+              "source_ids": [
+                "rajput-history.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A palace of white towers and balconies on the shore of a calm lake surrounded by hills",
+            "characters": [],
+            "setting": "Udaipur in Rajasthan, 19th century",
+            "image_id": null
+          },
+          "source_ids": [
+            "rajput-history.s02",
+            "rajput-history.s05"
+          ]
+        }
       ]
     }
   ],
@@ -150,189 +568,730 @@
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.5
-    },
-    {
-      "id": "rajput-history.i02",
-      "title_id": "rajput-history",
-      "url": "http://10.0.2.2:8000/media/rajput-history/i02-e6a8e04368.jpg",
-      "width": 1600,
-      "height": 1330,
-      "alt": "The map of the Rajputana Agency in 1909 from the Imperial Gazetteer. Legend: princely states are in yellow",
-      "kind": "map",
-      "author": "The original uploader was Tom Radulovich at English Wikipedia.",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Rajputana_1909.jpg",
-      "credit_line": "The original uploader was Tom Radulovich at English Wikipedia. · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "rajput-history.i03",
-      "title_id": "rajput-history",
-      "url": "http://10.0.2.2:8000/media/rajput-history/i03-4afd649742.png",
-      "width": 1600,
-      "height": 1457,
-      "alt": "Districts of the present-day state of Rajasthan",
-      "kind": "map",
-      "author": "No machine-readable author provided. Miljoshi assumed (based on copyright claims).",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Map_rajasthan_dist_all_shaded.png",
-      "credit_line": "No machine-readable author provided. Miljoshi assumed (based on copyright claims). · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "rajput-history.i04",
-      "title_id": "rajput-history",
-      "url": "http://10.0.2.2:8000/media/rajput-history/i04-69a7776643.jpg",
-      "width": 1600,
-      "height": 2282,
-      "alt": "Posthumous painting depicting Prithviraj Chauhan seated on a terrace leaning against a bolster from Kota",
-      "kind": "painting",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Posthumous_painting_depicting_Prithviraj_Chauhan_from_Kota_(colour).jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "rajput-history.i05",
-      "title_id": "rajput-history",
-      "url": "http://10.0.2.2:8000/media/rajput-history/i05-d34bed940e.png",
-      "width": 1600,
-      "height": 1494,
-      "alt": "The map is sourced per Joseph E. Schwartzberg's A Historical Atlas of South Asia: please see the map online in (1978) A Historical atlas of South Asia, Chicago: University of Chicago Press, p.",
-      "kind": "map",
-      "author": "Borders by Rawn3012 using GIMP",
-      "license": "CC BY",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Map_of_Sisodiya_dynasty_at_its_apex.png",
-      "credit_line": "Borders by Rawn3012 using GIMP · CC BY 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "rajput-history.i06",
-      "title_id": "rajput-history",
-      "url": "http://10.0.2.2:8000/media/rajput-history/i06-484ed84499.jpg",
-      "width": 1600,
-      "height": 2557,
-      "alt": "Painting of Rana Sanga in the Udaipur Museum",
-      "kind": "painting",
-      "author": "Aristocratic 536",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Photo_of_Rana_Sanga_from_Udaipur_Museum_(From_my_Camera).jpg",
-      "credit_line": "Aristocratic 536 · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "rajput-history.i07",
-      "title_id": "rajput-history",
-      "url": "http://10.0.2.2:8000/media/rajput-history/i07-00456ea504.jpg",
-      "width": 1600,
-      "height": 2677,
-      "alt": "Description Babur's army in battle against the army of Rana Sanga at Kanvaha (Kanusa) in which bombards and field guns were used.",
-      "kind": "other",
-      "author": "\"Mirza 'Abd al-Rahim, Khan-i khanan (Mirza 'Abd al-Rahim, Khan-i khanan)\"",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Babur%E2%80%99s_army_in_battle_against_the_army_of_Rana_Sanga_at.jpg",
-      "credit_line": "\"Mirza 'Abd al-Rahim, Khan-i khanan (Mirza 'Abd al-Rahim, Khan-i khanan)\" · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "rajput-history.i08",
-      "title_id": "rajput-history",
-      "url": "http://10.0.2.2:8000/media/rajput-history/i08-966272d2c2.jpg",
-      "width": 1600,
-      "height": 1481,
-      "alt": "Location within South Asia",
-      "kind": "other",
-      "author": "DEMIS Mapserver, पाटलिपुत्र (talk)",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:South_Asia_non_political,_with_rivers.jpg",
-      "credit_line": "DEMIS Mapserver, पाटलिपुत्र (talk) · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "rajput-history.i09",
-      "title_id": "rajput-history",
-      "url": "http://10.0.2.2:8000/media/rajput-history/i09-9c499dc800.jpg",
-      "width": 1600,
-      "height": 1069,
-      "alt": "Chokha of Devgarh: Battle of Haldighati, painted 1822. Collection of Gursharan and Elvira Sidhu",
-      "kind": "other",
-      "author": "Chokha",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Chokha,_Battle_of_Haldighati,_painted_1822.jpg",
-      "credit_line": "Chokha · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "rajput-history.i10",
-      "title_id": "rajput-history",
-      "url": "http://10.0.2.2:8000/media/rajput-history/i10-d33c0eb056.png",
-      "width": 1600,
-      "height": 1340,
-      "alt": "Relief map of Rajasthan. Elevation data from STRM3, river data from GSHHG",
-      "kind": "map",
-      "author": "User:Milenioscuro",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:India_Rajasthan_relief_map.svg",
-      "credit_line": "User:Milenioscuro · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "rajput-history.i11",
-      "title_id": "rajput-history",
-      "url": "http://10.0.2.2:8000/media/rajput-history/i11-cbd3497d0d.jpg",
-      "width": 1600,
-      "height": 2119,
-      "alt": "The Rajput ceremony of Jauhar, 1567, as depicted by Ambrose Dudley in Hutchinsons History of the Nations, c. 1910",
-      "kind": "portrait",
-      "author": "Ambrose Dudley",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Rajput_ceremony_of_Jauhar_(holocaust),_1567.jpg",
-      "credit_line": "Ambrose Dudley · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "rajput-history.q001",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l01",
+      "prompt": "What does the word rajaputra mean?",
+      "options": [
+        "Son of a king",
+        "Land of forts",
+        "Warrior of fire",
+        "Servant of the king"
+      ],
+      "correct_index": 0,
+      "explanation": "The name Rajput is often explained as rajaputra, meaning son of a king.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "rajaputra, meaning son of a king"
+    },
+    {
+      "id": "rajput-history.q002",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l01",
+      "prompt": "What origins do modern scholars see for almost all Rajput clans?",
+      "options": [
+        "Royal descent from ancient kings",
+        "Peasant or pastoral origins",
+        "Greek settlers",
+        "Priestly families"
+      ],
+      "correct_index": 1,
+      "explanation": "Modern scholars see almost all Rajput clans as having peasant or pastoral origins, not as one ancient warrior race.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "peasant or pastoral origins"
+    },
+    {
+      "id": "rajput-history.q003",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l02",
+      "prompt": "Which fort did the Ghurid army capture sometime before January 1191?",
+      "options": [
+        "Chittor",
+        "Kumbhalgarh",
+        "Tabarhindah, today's Bathinda",
+        "Ranthambore"
+      ],
+      "correct_index": 2,
+      "explanation": "Sometime before January 1191, his army captured the fort of Tabarhindah, today's Bathinda.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "captured the fort of Tabarhindah, today's Bathinda"
+    },
+    {
+      "id": "rajput-history.q004",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l02",
+      "prompt": "Who won the First Battle of Tarain in 1191?",
+      "options": [
+        "The Ghurid army",
+        "The Mughal army",
+        "The Delhi Sultanate",
+        "Prithviraj Chauhan's Rajput confederacy"
+      ],
+      "correct_index": 3,
+      "explanation": "In early 1191, at the First Battle of Tarain, Prithviraj Chauhan's Rajput confederacy defeated the Ghurid army.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Prithviraj Chauhan's Rajput confederacy defeated the Ghurid army"
+    },
+    {
+      "id": "rajput-history.q005",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l03",
+      "prompt": "What tactic did the Ghurid horsemen use at Tarain in 1192?",
+      "options": [
+        "A pretend retreat",
+        "A night raid",
+        "A siege with cannons",
+        "An attack by river"
+      ],
+      "correct_index": 0,
+      "explanation": "They staged a pretend retreat to wear down the Chauhan elephants, horses and infantry.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "They staged a pretend retreat"
+    },
+    {
+      "id": "rajput-history.q006",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l03",
+      "prompt": "How do historians treat the Raso's story that Prithviraj killed Muhammad of Ghor with an arrow?",
+      "options": [
+        "As proven fact",
+        "As fiction",
+        "As a Persian record",
+        "As an eyewitness report"
+      ],
+      "correct_index": 1,
+      "explanation": "Historians treat this as fiction.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Historians treat this as fiction"
+    },
+    {
+      "id": "rajput-history.q007",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l04",
+      "prompt": "According to the lesson, where does the story of Queen Padmini come from?",
+      "options": [
+        "Amir Khusrau's chronicle",
+        "Royal records of Mewar",
+        "Later legends based on the poem Padmavat",
+        "A Mughal court history"
+      ],
+      "correct_index": 2,
+      "explanation": "The famous story that Alauddin attacked Chittor to win Queen Padmini comes from later legends based on the poem Padmavat.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "comes from later legends based on the poem Padmavat"
+    },
+    {
+      "id": "rajput-history.q008",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l04",
+      "prompt": "How long did Alauddin's siege of Chittor last?",
+      "options": [
+        "Eight days",
+        "Two years",
+        "Four years",
+        "Eight months"
+      ],
+      "correct_index": 3,
+      "explanation": "After an eight-month siege, Chittor fell to Alauddin in 1303.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "After an eight-month siege"
+    },
+    {
+      "id": "rajput-history.q009",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l05",
+      "prompt": "In what year did Hammir and the Sisodias take Mewar back?",
+      "options": [
+        "1326",
+        "1303",
+        "1433",
+        "1568"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1326, Hammir and the Sisodias took Mewar back.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1326, Hammir and the Sisodias took Mewar back"
+    },
+    {
+      "id": "rajput-history.q010",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l05",
+      "prompt": "What did Rana Kumbha raise at Chittor?",
+      "options": [
+        "A great step well",
+        "The Vijay Stambha, the Tower of Victory",
+        "A palace on a lake",
+        "A Mughal-style garden"
+      ],
+      "correct_index": 1,
+      "explanation": "In Chittor, he raised a tall tower called the Vijay Stambha, or Tower of Victory.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the Vijay Stambha, or Tower of Victory"
+    },
+    {
+      "id": "rajput-history.q011",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l06",
+      "prompt": "How many wounds is Rana Sanga said to have received?",
+      "options": [
+        "About 10",
+        "More than 300",
+        "More than 80",
+        "None"
+      ],
+      "correct_index": 2,
+      "explanation": "He is said to have received more than 80 wounds in his lifetime.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "received more than 80 wounds"
+    },
+    {
+      "id": "rajput-history.q012",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l06",
+      "prompt": "By 1521, Rana Sanga's realm reached from Mandu to near which city?",
+      "options": [
+        "Lahore",
+        "Kabul",
+        "Dhaka",
+        "Agra"
+      ],
+      "correct_index": 3,
+      "explanation": "By 1521, Rana Sanga's realm stretched from Mandu to near Agra and towards the Indus.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "from Mandu to near Agra"
+    },
+    {
+      "id": "rajput-history.q013",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l07",
+      "prompt": "When was the Battle of Khanwa fought?",
+      "options": [
+        "16 March 1527",
+        "18 June 1576",
+        "23 February 1568",
+        "24 May 1509"
+      ],
+      "correct_index": 0,
+      "explanation": "On 16 March 1527, the armies met at Khanwa, in modern Rajasthan.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 16 March 1527, the armies met at Khanwa"
+    },
+    {
+      "id": "rajput-history.q014",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l07",
+      "prompt": "According to the lesson, what did Babur give up before Khanwa?",
+      "options": [
+        "Meat",
+        "Wine",
+        "His crown",
+        "His cannons"
+      ],
+      "correct_index": 1,
+      "explanation": "To raise his men's spirits, Babur gave up wine and broke his drinking cups.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Babur gave up wine and broke his drinking cups"
+    },
+    {
+      "id": "rajput-history.q015",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l08",
+      "prompt": "Who commanded Chittor for Udai Singh II in 1567?",
+      "options": [
+        "Hakim Khan Sur",
+        "Man Singh I",
+        "Jaimal Rathore",
+        "Amar Singh"
+      ],
+      "correct_index": 2,
+      "explanation": "He left the fort under the command of Jaimal Rathore.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "under the command of Jaimal Rathore"
+    },
+    {
+      "id": "rajput-history.q016",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l08",
+      "prompt": "When did Chittor fall to Akbar?",
+      "options": [
+        "16 March 1527",
+        "18 June 1576",
+        "1303",
+        "23 February 1568"
+      ],
+      "correct_index": 3,
+      "explanation": "On 23 February 1568, Chittor fell.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 23 February 1568, Chittor fell"
+    },
+    {
+      "id": "rajput-history.q017",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l09",
+      "prompt": "In what year was Maharana Pratap crowned Rana of Mewar?",
+      "options": [
+        "1572",
+        "1540",
+        "1568",
+        "1597"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1572, he was crowned Rana of Mewar.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1572, he was crowned Rana of Mewar"
+    },
+    {
+      "id": "rajput-history.q018",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l09",
+      "prompt": "What did Akbar's envoys ask Maharana Pratap to do?",
+      "options": [
+        "Give up Chittor",
+        "Become a Mughal vassal",
+        "Convert his faith",
+        "Leave Mewar"
+      ],
+      "correct_index": 1,
+      "explanation": "Akbar sent several envoys asking Maharana Pratap to become a Mughal vassal, and Pratap refused.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "to become a Mughal vassal"
+    },
+    {
+      "id": "rajput-history.q019",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l10",
+      "prompt": "When was the battle of Haldighati fought?",
+      "options": [
+        "16 March 1527",
+        "23 February 1568",
+        "18 June 1576",
+        "12 April 1482"
+      ],
+      "correct_index": 2,
+      "explanation": "The battle of Haldighati was fought on 18 June 1576.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "fought on 18 June 1576"
+    },
+    {
+      "id": "rajput-history.q020",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l10",
+      "prompt": "Where does the name Haldighati come from?",
+      "options": [
+        "A king called Haldi",
+        "A river of gold",
+        "A Mughal word for pass",
+        "Yellow sand like turmeric, or haldi"
+      ],
+      "correct_index": 3,
+      "explanation": "Its rocks, when crushed, made bright yellow sand like turmeric, or haldi.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "bright yellow sand like turmeric, or haldi"
+    },
+    {
+      "id": "rajput-history.q021",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l11",
+      "prompt": "In what year did Mewar accept British suzerainty?",
+      "options": [
+        "1818",
+        "1757",
+        "1857",
+        "1947"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1818, Mewar accepted British suzerainty.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1818, Mewar accepted British suzerainty"
+    },
+    {
+      "id": "rajput-history.q022",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l11",
+      "prompt": "What did the British call their grouping of Rajput states?",
+      "options": [
+        "The Mewar Union",
+        "The Rajputana Agency",
+        "The Bombay Presidency",
+        "The Doab Agency"
+      ],
+      "correct_index": 1,
+      "explanation": "The British grouped them into the Rajputana Agency.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "into the Rajputana Agency"
+    },
+    {
+      "id": "rajput-history.q023",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l11",
+      "prompt": "In the constitution of 1949, what replaced the name Rajputana?",
+      "options": [
+        "Mewar",
+        "Marwar",
+        "Rajasthan",
+        "Malwa"
+      ],
+      "correct_index": 2,
+      "explanation": "In the constitution of 1949, the name Rajputana was replaced by Rajasthan.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Rajputana was replaced by Rajasthan"
+    },
+    {
+      "id": "rajput-history.q024",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l11",
+      "prompt": "Which two forts are UNESCO World Heritage Sites?",
+      "options": [
+        "Agra and Lahore",
+        "Raigad and Torna",
+        "Tarain and Ajmer",
+        "Kumbhalgarh and Chittorgarh"
+      ],
+      "correct_index": 3,
+      "explanation": "Kumbhalgarh and Chittorgarh are UNESCO World Heritage Sites.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Kumbhalgarh and Chittorgarh are UNESCO World Heritage Sites"
+    },
+    {
+      "id": "rajput-history.q025",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l01",
+      "prompt": "Where does a bardic legend say four clans were born from a sacred fire?",
+      "options": [
+        "Mount Abu",
+        "Chittor",
+        "Ajmer",
+        "Haldighati"
+      ],
+      "correct_index": 0,
+      "explanation": "Some told how four clans were born from a sacred fire on Mount Abu.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "born from a sacred fire on Mount Abu"
+    },
+    {
+      "id": "rajput-history.q026",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l01",
+      "prompt": "Who came to dominate politics and war in northern India after the Gupta Empire?",
+      "options": [
+        "Mughal governors",
+        "Large landowners, called thakurs",
+        "British officers",
+        "Afghan traders"
+      ],
+      "correct_index": 1,
+      "explanation": "Large landowners, called thakurs, came to dominate politics and war.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Large landowners, called thakurs"
+    },
+    {
+      "id": "rajput-history.q027",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l02",
+      "prompt": "How does the lesson describe the Prithviraj Raso?",
+      "options": [
+        "As an official court record",
+        "As a Persian chronicle",
+        "As semi-legendary",
+        "As a modern history"
+      ],
+      "correct_index": 2,
+      "explanation": "But that poem is semi-legendary, and many of its tales cannot be trusted as history.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "that poem is semi-legendary"
+    },
+    {
+      "id": "rajput-history.q028",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l03",
+      "prompt": "Prithviraj's defeat at Tarain in 1192 is seen as a landmark in what?",
+      "options": [
+        "The rise of the Marathas",
+        "British rule in India",
+        "The fall of Mewar",
+        "The Islamic conquest of India"
+      ],
+      "correct_index": 3,
+      "explanation": "Prithviraj's defeat at Tarain in 1192 is seen as a landmark event in the Islamic conquest of India.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "a landmark event in the Islamic conquest of India"
+    },
+    {
+      "id": "rajput-history.q029",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l04",
+      "prompt": "What does the story of the 1303 jauhar at Chittor mainly rest on?",
+      "options": [
+        "Rajasthani tradition and the poem Padmavat",
+        "Amir Khusrau's eyewitness account",
+        "Mughal tax records",
+        "British reports"
+      ],
+      "correct_index": 0,
+      "explanation": "The story of the 1303 jauhar at Chittor rests mainly on Rajasthani tradition and the poem Padmavat.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "rests mainly on Rajasthani tradition and the poem Padmavat"
+    },
+    {
+      "id": "rajput-history.q030",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l05",
+      "prompt": "Until what year did Rana Kumbha rule?",
+      "options": [
+        "1326",
+        "1468",
+        "1433",
+        "1509"
+      ],
+      "correct_index": 1,
+      "explanation": "Kumbha ruled until 1468.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Kumbha ruled until 1468"
+    },
+    {
+      "id": "rajput-history.q031",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l06",
+      "prompt": "When did Sanga become Maharana of Mewar?",
+      "options": [
+        "12 April 1482",
+        "16 March 1527",
+        "24 May 1509",
+        "30 January 1528"
+      ],
+      "correct_index": 2,
+      "explanation": "He became Maharana of Mewar on 24 May 1509.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "He became Maharana of Mewar on 24 May 1509"
+    },
+    {
+      "id": "rajput-history.q032",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l07",
+      "prompt": "What made Khanwa one of the first battles of its kind in northern India?",
+      "options": [
+        "Elephants were used",
+        "It was fought at night",
+        "It was fought at sea",
+        "Gunpowder was used"
+      ],
+      "correct_index": 3,
+      "explanation": "It was one of the first battles in northern India where gunpowder was used.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "where gunpowder was used"
+    },
+    {
+      "id": "rajput-history.q033",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l08",
+      "prompt": "Who besieged and sacked Chittor in 1535?",
+      "options": [
+        "Bahadur Shah of Gujarat",
+        "Akbar",
+        "Alauddin Khalji",
+        "Babur"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1535, Bahadur Shah of Gujarat took advantage of the unrest.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Bahadur Shah of Gujarat took advantage of the unrest"
+    },
+    {
+      "id": "rajput-history.q034",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l09",
+      "prompt": "Which archers fought in Maharana Pratap's army?",
+      "options": [
+        "Mughal archers",
+        "Bhil archers from the hills",
+        "Afghan horse archers",
+        "Portuguese musketeers"
+      ],
+      "correct_index": 1,
+      "explanation": "Pratap's army included Afghans under Hakim Khan Sur, and Bhil archers from the hills.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Bhil archers from the hills"
+    },
+    {
+      "id": "rajput-history.q035",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l10",
+      "prompt": "Who carried on the struggle after Maharana Pratap died in 1597?",
+      "options": [
+        "Udai Singh II",
+        "Man Singh I",
+        "His son Amar Singh",
+        "Jaimal Rathore"
+      ],
+      "correct_index": 2,
+      "explanation": "His son Amar Singh carried on the struggle.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "His son Amar Singh carried on the struggle"
+    },
+    {
+      "id": "rajput-history.q036",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l11",
+      "prompt": "When did Mewar join the Union of India?",
+      "options": [
+        "In 1818",
+        "In 1857",
+        "In 1568",
+        "When India became independent in 1947"
+      ],
+      "correct_index": 3,
+      "explanation": "When India became independent in 1947, Mewar joined the Union of India.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "When India became independent in 1947, Mewar joined the Union of India"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
@@ -365,8 +1324,8 @@
     },
     {
       "id": "rajput-history.s04",
-      "title": "Battle of Tarain (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Tarain",
+      "title": "Second Battle of Tarain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Tarain",
       "publisher": "Wikipedia",
       "role": "text",
       "license": "CC BY-SA 4.0",
@@ -425,6 +1384,43 @@
       "role": "text",
       "license": "CC BY-SA 4.0",
       "confidence": null
+    },
+    {
+      "id": "rajput-history.s11",
+      "title": "First Battle of Tarain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Tarain",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "rajput-history.s12",
+      "title": "Siege of Chittorgarh (1303) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1303)",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "rajput-history.s13",
+      "title": "Siege of Chittorgarh (1567 to 1568) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1567%E2%80%931568)",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "rajput-history.s14",
+      "title": "Rana Kumbha (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rana_Kumbha",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
     }
-  ]
+  ],
+  "lesson_format": 2
 }
