@@ -34,119 +34,548 @@
       "id": "mongol-empire.l01",
       "title_id": "mongol-empire",
       "index": 1,
-      "heading": "The largest land empire",
-      "body": "The Mongol Empire was the largest contiguous empire in history. Originating in present-day Mongolia in East Asia, the medieval empire at its height stretched from the Sea of Japan to Eastern Europe, extending northward into Siberia and east and southward into the Indian subcontinent, mounting invasions of Southeast Asia, and conquering the Iranian plateau; and reaching westward as far as the Levant and the Carpathian Mountains.\n\nThe empire emerged from the unification of several nomadic tribes in the Mongol heartland under the leadership of Temüjin, known by the title of Genghis Khan (c. 1162–1227), whom a council proclaimed as the ruler of all Mongols in 1206. The empire grew rapidly under his rule and that of his descendants, who sent out invading armies in every direction. The vast transcontinental empire connected the East with the West, and the Pacific to the Mediterranean, in an enforced Pax Mongolica, allowing the exchange of trade, technologies, commodities, and ideologies across Eurasia.\n\nThe empire began to split due to wars over succession, as the grandchildren of Genghis Khan disputed whether the royal line should follow from his son and initial heir Ögedei, or from one of his other sons, such as Tolui, Chagatai, or Jochi. The Toluids prevailed after a bloody purge of the Ögedeid and Chagatayid factions, but disputes continued among the descendants of Tolui. The conflict over whether the empire would adopt a sedentary, cosmopolitan lifestyle, or continue its nomadic, steppe-based way of life was a major factor in the breakup.\n\nAfter Möngke Khan died in 1259, rival kurultai councils simultaneously elected different successors, the brothers Ariq Böke and Kublai Khan, who fought each other in the Toluid Civil War (1260–1264) and dealt with challenges from the descendants of other sons of Genghis. Kublai successfully took power, but war ensued as he sought unsuccessfully to regain control of the Chagatayid and Ögedeid families. By Kublai's death in 1294, the empire had fractured into four separate khanates or empires, each pursuing its own objectives: the Golden Horde khanate in the northwest, the Chagatai Khanate in Central Asia, the Ilkhanate in Iran, and the Yuan dynasty in China, based in modern-day Beijing. In 1304, during the reign of Temür, the three western khanates accepted the suzerainty of the Yuan dynasty.\n\nThe Ilkhanate was the first to fall, which disintegrated between 1335 and 1353. Next, the Yuan dynasty lost control of the Tibetan Plateau and China proper in 1354 and 1368, respectively, and collapsed after its capital Dadu was taken over by Ming forces. The Genghisid rulers of the Yuan then retreated north and continued to rule the Mongolian Plateau. The regime is thereafter known as the Northern Yuan, surviving as a rump state until the conquest by the Qing dynasty in the 1630s. The Golden Horde had broken into competing khanates by the end of the 15th century, and its rule on Eastern Europe is traditionally considered to have ended in 1480 with the Great Stand on the Ugra River by the Grand Duchy of Moscow, while the Chagatai Khanate lasted until 1687, or, in the Yarkent Khanate's case, until 1705.",
-      "reading_minutes": 3,
-      "image_ids": [],
+      "heading": "Temüjin rises on the steppe",
       "read_aloud_text": null,
-      "source_ids": [
-        "mongol-empire.s01"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Temüjin was born between 1155 and 1167 on the Mongolian steppe. He was the eldest child of Yesugei, a chieftain of the Borjigin clan, and his wife Hö'elün. Yesugei arranged for him to marry Börte, the daughter of another chieftain. When Temüjin was eight, his father died. Their tribe abandoned the family, and they were left in near poverty.\n\nThe steppe was home to many rival nomadic tribes. Temüjin's strong personality drew his first followers. He made alliances with two powerful steppe leaders, Jamukha and Toghrul. With their help, he won back his new wife, Börte, who had been kidnapped by raiders. His fame began to grow.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "A Mongol boy and his mother beside a small felt tent on an empty grassy plain",
+            "characters": [],
+            "setting": "Mongolian steppe, around 1170",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "As Temüjin grew stronger, his friendship with Jamukha turned into open war. Around 1187, Temüjin was badly defeated. He came back in 1196 and quickly gained power.\n\nToghrul came to see Temüjin as a threat. In 1203 he launched a surprise attack on him. Temüjin regrouped and overpowered Toghrul. He then defeated the Naiman tribe and executed Jamukha. Now no rival was left. Temüjin was the only ruler on the Mongolian steppe. He had spent most of his life uniting the Mongol tribes.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "After defeating Toghrul, the Naiman and Jamukha, Temüjin was left as the sole ruler of the Mongolian steppe.",
+              "source_ids": [
+                "mongol-empire.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s02"
+          ]
+        }
       ]
     },
     {
       "id": "mongol-empire.l02",
       "title_id": "mongol-empire",
       "index": 2,
-      "heading": "Genghis Khan",
-      "body": "Genghis Khan (born Temüjin; c. 1162 – 18 or 25 August 1227), also known as Chinggis Khan, was the founder and first khan of the Mongol Empire. After spending most of his life uniting the Mongol tribes, he launched a series of military campaigns, conquering large parts of China and Central Asia.\n\nGenghis Khan was born Temüjin between 1155 and 1167 as the eldest child of Yesugei, a Mongol chieftain of the Borjigin clan, and his wife Hö'elün. When Temüjin was eight, his father died and his family was abandoned by its tribe. Reduced to near-poverty, Temüjin killed his older half-brother Behter to secure his familial position. His charismatic personality helped to attract his first followers and to form alliances with two prominent steppe leaders named Jamukha and Toghrul; they worked together to retrieve Temüjin's newlywed wife Börte, who had been kidnapped by raiders. As his reputation grew, his relationship with Jamukha deteriorated into open warfare. Temüjin was badly defeated in c. 1187, and may have spent the following years as a subject of the Jin dynasty; upon reemerging in 1196, he swiftly began gaining power. Toghrul came to view Temüjin as a threat and launched a surprise attack on him in 1203. Temüjin regrouped and overpowered Toghrul. After defeating the Naiman tribe and executing Jamukha, he was left as the sole ruler on the Mongolian steppe.\n\nTemüjin formally adopted the title \"Genghis Khan\", the meaning of which is uncertain, at an assembly in 1206. Carrying out reforms designed to ensure long-term stability, he transformed the Mongols' tribal structure into an integrated meritocracy dedicated to the service of the ruling family. After thwarting a coup attempt from a powerful shaman, Genghis began to consolidate his power. In 1209, he led a large-scale raid against the neighbouring Western Xia, who agreed to Mongol terms the following year. He then launched a campaign against the Jin dynasty, which lasted for four years and ended in 1215 with the capture of the Jin capital Zhongdu. His general Jebe annexed the Central Asian state of Qara Khitai in 1218. The following year, Genghis invaded the Khwarazmian Empire following the execution of his envoys; the campaign toppled the Khwarazmian state and devastated the regions of Transoxiana and Khorasan, while Jebe and his colleague Subutai led an expedition that reached Georgia and Kievan Rus'. In 1227, Genghis died while subduing the rebellious Western Xia. Following a two-year interregnum, his third son and heir Ögedei acceded to the throne in 1229.\n\nGenghis Khan remains a controversial figure. He was generous and intensely loyal to his followers, but ruthless towards his enemies. He welcomed advice from diverse sources in his quest for world domination, for which he believed the shamanic supreme deity Tengri had destined him. The Mongol army under Genghis killed millions of people, yet his conquests also facilitated unprecedented commercial and cultural exchange over a vast geographical area. He is remembered as a backward, savage tyrant in Russia and the Arab world while Western scholarship since the 1990s has begun to reassess the previous view of him as a barbarian warlord. He was posthumously deified in Mongolia; modern Mongolians recognise him as the founding father of their nation.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "mongol-empire.i01"
-      ],
+      "heading": "Temüjin becomes Genghis Khan",
       "read_aloud_text": null,
-      "source_ids": [
-        "mongol-empire.s02"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "By 1206, the Mongol tribes followed one man. The empire began with the unification of several nomadic tribes in the Mongol heartland. Their leader was Temüjin.\n\nIn 1206, an assembly of Mongols met. It proclaimed Temüjin ruler of all the Mongols. He took the title Genghis Khan. Its meaning is uncertain. The empire grew quickly under him and his descendants. They sent invading armies in every direction. At its height, it reached north into Siberia and west to the Carpathian Mountains.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Mongol Empire became the largest contiguous empire in history. It stretched from the Sea of Japan to Eastern Europe.",
+              "source_ids": [
+                "mongol-empire.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s02",
+            "mongol-empire.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Genghis Khan carried out reforms meant to bring long-term stability. He turned the old tribal system into a meritocracy. Men rose by ability and served the ruling family. He also announced a new code of law called the Yassa.\n\nHe survived a coup attempt by a powerful shaman. Then he made his power secure. Over time the empire built a fast mail system with relay stations. Scholars call it the Yam. Genghis believed the sky god Tengri had destined him to rule the world. He was generous and loyal to his followers but ruthless to his enemies. He welcomed advice from many different sources.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "A Mongol leader in a fur-trimmed robe raised up by chiefs before rows of horsemen",
+            "characters": [],
+            "setting": "assembly on the Mongolian steppe, 1206",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s02",
+            "mongol-empire.s01"
+          ]
+        }
       ]
     },
     {
       "id": "mongol-empire.l03",
       "title_id": "mongol-empire",
       "index": 3,
-      "heading": "The Mongols in Europe",
-      "body": "From the 1220s to the 1240s, the Mongols conquered the Turkic states of Volga Bulgaria, Cumania and Iranic state of Alania, and various principalities in Eastern Europe. Following this, they began their invasion into Central Europe by launching a two-pronged invasion of then-fragmented Poland, culminating in the Battle of Legnica (April 9, 1241), and the Kingdom of Hungary, culminating in the Battle of Mohi (April 11, 1241). Invasions were also launched into the Caucasus against the Kingdom of Georgia, the Chechens, the Ingush, and Circassia though they failed to fully subjugate the latter. More invasions were launched in Southeast Europe against Bulgaria, Croatia, and the Latin Empire. The operations were planned by General Subutai (1175–1248) and commanded by Batu Khan (c. 1207–1255) and Kadan (d. c. 1261), two grandsons of Genghis Khan. Their conquests integrated much of Eastern European territory into the empire of the Golden Horde. Warring European princes realized they had to cooperate in the face of a Mongol invasion, so local wars and conflicts were suspended in parts of central Europe, only to be resumed after the Mongols had withdrawn. After the initial invasions, subsequent raids and punitive expeditions continued into the late 13th century.\n\nMelik, one of the princes from the Ögedei family who participated in the expedition, invaded the Transylvania region of the Hungarian kingdom, called Sasutsi in sources.",
-      "reading_minutes": 2,
-      "image_ids": [],
+      "heading": "Genghis Khan breaks the Jin",
       "read_aloud_text": null,
-      "source_ids": [
-        "mongol-empire.s03"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "South of the steppe lay rich, settled kingdoms. To the southwest was the Western Xia. To the southeast was the Jin dynasty, which ruled northern China. Both had walled cities, farmland and great wealth. The Mongols had already beaten other steppe peoples, such as the Naiman.\n\nIn 1209, Genghis Khan led a large raid against the Western Xia. The next year, in 1210, the Western Xia agreed to Mongol terms. Now Genghis turned to a bigger target, the Jin. The Jin ruled a large population from their capital, Zhongdu. Taking such a state would test the Mongol armies as never before.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Genghis launched a campaign against the Jin dynasty. It lasted four years. In 1215 it ended with the capture of the Jin capital, Zhongdu.\n\nThe Mongols kept pushing outward. In 1218, the Mongol general Jebe annexed Qara Khitai, a large state in Central Asia. Mongol lands now reached far to the west. They bordered a powerful Muslim state, the Khwarazmian Empire. Trade between the two powers was soon planned. Genghis told his merchants to buy fine textiles and steel from Central and Western Asia.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1215, after a four-year campaign, the Mongols captured Zhongdu, the capital of the Jin dynasty.",
+              "source_ids": [
+                "mongol-empire.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Mongol horse archers riding toward the high earthen walls of a Chinese city with gate towers",
+            "characters": [],
+            "setting": "outside Zhongdu in northern China, 1215",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s02"
+          ]
+        }
       ]
     },
     {
       "id": "mongol-empire.l04",
       "title_id": "mongol-empire",
       "index": 4,
-      "heading": "The fall of Baghdad",
-      "body": "The Siege of Baghdad, also known as the Sack of Baghdad, took place in early 1258. A large army commanded by Hulegu, a prince of the Mongol Empire, attacked the historic capital of the Abbasid Caliphate after a series of provocations from its ruler, caliph al-Musta'sim. Within a few weeks, Baghdad fell and was sacked by the Mongol army—al-Musta'sim was killed alongside hundreds of thousands of his subjects. The city's fall has traditionally been seen as marking the end of the Islamic Golden Age; in reality, its ramifications are uncertain.\n\nAfter the accession of his brother Möngke Khan to the Mongol throne in 1251, Hulegu, a grandson of Genghis Khan, was dispatched westwards to Persia to secure the region. His massive army of over 138,000 men took years to reach the region but then quickly attacked and overpowered the Nizari Ismaili Assassins in 1256. The Mongols had expected al-Musta'sim to provide reinforcements for their army—the Caliph's failure to do so, combined with his arrogance in negotiations, convinced Hulegu to overthrow him in late 1257. Invading Mesopotamia from all sides, the Mongol army soon approached Baghdad, routing a sortie on 17 January 1258 by flooding their opponents' camp. They then invested Baghdad, which was left with around 30,000 troops.\n\nThe assault began at the end of January. Mongol siege engines breached Baghdad's fortifications within a couple of days, and Hulegu's highly-trained troops controlled the eastern wall by 4 February. The increasingly desperate al-Musta'sim frantically tried to negotiate, but Hulegu was intent on total victory, even killing soldiers who attempted to surrender. The Caliph eventually surrendered the city on 10 February, and the Mongols began looting three days later. The total number of people who died is unknown, as it was increased by subsequent epidemics; Hulegu later claimed a likely-exaggerated total of over two million. After calling an amnesty for the pillaging on 20 February, Hulegu executed the caliph. In contrast to the exaggerations of later Muslim historians, Baghdad prospered under Hulegu's Ilkhanate, although it did decline in comparison to the new capital, Tabriz.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "mongol-empire.i02"
-      ],
+      "heading": "Genghis Khan invades Khwarazm",
       "read_aloud_text": null,
-      "source_ids": [
-        "mongol-empire.s04"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Khwarazmian Empire ruled large lands in Central Asia and Iran. Its ruler was Muhammad II. Merchants on both sides were eager to trade. In 1218, a Mongol caravan of 450 merchants set off for Khwarazm with a large quantity of goods.\n\nThen Genghis sent envoys, and they were executed too. In 1219, Genghis invaded the Khwarazmian Empire. In autumn 1219 his army besieged the border town of Otrar. The siege dragged on for five months. Otrar fell in February 1220.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Inalchuq, governor of the border town of Otrar, massacred the merchants as spies and seized their goods. Muhammad II had grown suspicious of Genghis's intentions.",
+              "source_ids": [
+                "mongol-empire.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The campaign toppled the Khwarazmian state. It devastated the regions of Transoxiana and Khorasan. Meanwhile the generals Jebe and Subutai led an expedition farther west. It reached Georgia and Kievan Rus'.\n\nIn 1227, Genghis Khan died while crushing a revolt by the Western Xia. After two years without a ruler, his third son Ögedei took the throne in 1229. Genghis remains a controversial figure. His armies killed millions of people. Yet his conquests also opened trade and contact across a vast area. Modern Mongolians see him as the founding father of their nation.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Khwarazmian campaign of 1219 toppled the Khwarazmian state and devastated Transoxiana and Khorasan.",
+              "source_ids": [
+                "mongol-empire.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s02"
+          ]
+        }
       ]
     },
     {
       "id": "mongol-empire.l05",
       "title_id": "mongol-empire",
       "index": 5,
-      "heading": "The Mongols are stopped",
-      "body": "The Battle of Ain Jalut, also spelled Ayn Jalut, was fought between the Bahri Mamluks of Egypt and the Ilkhanate on 3 September 1260 near the spring of Ain Jalut in southeastern Galilee in the Jezreel Valley. It marks the first major halt to Mongolian advances and paused their expansion into Arabia and Europe.\n\nContinuing the westward expansion of the Ilkhanate, the armies of Hulegu Khan captured and sacked Baghdad in 1258, along with the Ayyubid capital of Damascus sometime later. Hulegu sent envoys to Cairo demanding Qutuz surrender Egypt, to which Qutuz responded by killing the envoys and displaying their heads on the Bab Zuweila gate of Cairo. Shortly after this, Möngke Khan was slain in battle against the Southern Song. Hulegu returned to Mongolia with the bulk of his army to attend the kurultai in accordance with Mongol customs, leaving approximately 10,000 troops west of the Euphrates under the command of Kitbuqa.\n\nLearning of these developments, Qutuz quickly advanced his army from Cairo towards Palestine. Kitbuqa sacked Sidon, before turning his army south toward Ain Jalut to meet Qutuz' forces. Using hit-and-run tactics and a feigned retreat by Mamluk general Baibars, combined with a final flanking maneuver by Qutuz, the Mamluks forced the Mongol army to retreat toward Bisan, after which the Mamluks led a final counterattack, which resulted in the deaths of many Mongols, including Kitbuqa himself.\n\nThe battle has been cited as the first time the Mongols were permanently prevented from expanding their influence; it also marked the first of two defeats the Mongols would face in their attempts to invade Egypt and the Levant, the other being the Battle of Marj al-Saffar in 1303.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "mongol-empire.i03"
-      ],
+      "heading": "Mongols win at Legnica and Mohi",
       "read_aloud_text": null,
-      "source_ids": [
-        "mongol-empire.s05"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "From the 1220s to the 1240s, the Mongols moved into Eastern Europe. They conquered Volga Bulgaria, Cumania and Alania. They also took many principalities of Eastern Europe.\n\nNext they planned to strike Central Europe. King Béla IV of Hungary had already received a letter from Batu Khan. The general Subutai drew up the plan. Two grandsons of Genghis Khan, Batu Khan and Kadan, would command. The army would split into two prongs. One would attack Poland, which was then divided. The other would attack the Kingdom of Hungary. At the time, many of Europe's princes were busy with local wars.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "On 9 April 1241, the Mongols won the Battle of Legnica. They beat an alliance of Polish forces led by Henry II. Two days later, on 11 April, they crushed King Béla IV of Hungary. This was the Battle of Mohi, by the Sajó river. European princes saw they had to cooperate and paused some local wars.\n\nThen the Mongols withdrew. The most common reason given is the death of the Great Khan Ögedei on 11 December 1241. Most of the army went back to Mongolia so the princes could help elect a new khan. Much of Eastern Europe became part of the Golden Horde.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Mongols withdrew from Central Europe after the Great Khan Ögedei died in December 1241.",
+              "source_ids": [
+                "mongol-empire.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Mongol riders with bows and lances crossing a river toward knights in heavy armour",
+            "characters": [],
+            "setting": "plain by the Sajó River in Hungary, April 1241",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s03"
+          ]
+        }
       ]
     },
     {
       "id": "mongol-empire.l06",
       "title_id": "mongol-empire",
       "index": 6,
-      "heading": "Kublai Khan",
-      "body": "Kublai Khan (23 September 1215 – 18 February 1294), also known by his temple name as the Emperor Shizu of Yuan and his regnal name Setsen Khan, was the founder and first emperor of the Mongol-led Yuan dynasty of China. He proclaimed the dynastic name \"Great Yuan\" in 1271, and ruled Yuan China until his death in 1294.\n\nKublai was the second son of Tolui by his chief wife Sorghaghtani Beki, and a grandson of Genghis Khan. He was almost 12 when Genghis Khan died in 1227. He had succeeded his older brother Möngke as Khagan in 1260, but had to defeat his younger brother Ariq Böke in the Toluid Civil War lasting until 1264. This episode marked the beginning of the division of the Mongol Empire. Kublai's real power was limited to the Yuan Empire, even though as Khagan he still influenced the Ilkhanate and, to a significantly lesser degree, the Golden Horde.\n\nIn 1271, Kublai established the Yuan dynasty and formally claimed orthodox succession from prior Chinese dynasties. The Yuan dynasty came to rule over most of present-day China, Mongolia, Korea, southern Siberia, and other adjacent areas. He also amassed influence in the Middle East and Europe as Khagan. By 1279, the Yuan conquest of the Song dynasty was completed and Kublai became the first non-Han emperor to rule all of China proper. As emperor, he ordered invasions of Japan, Vietnam, Burma, and Java.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "mongol-empire.i04"
-      ],
+      "heading": "Hulegu sacks Baghdad",
       "read_aloud_text": null,
-      "source_ids": [
-        "mongol-empire.s06"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In 1251, Möngke became Great Khan. He sent his brother Hulegu, a grandson of Genghis Khan, west to Persia. Hulegu's huge army took years to arrive. Then in 1256 it overpowered the Nizari Ismailis, known as the Assassins. Their stronghold of Alamut surrendered in December.\n\nNext lay Baghdad, the capital of the Abbasid Caliphate. Its ruler was the caliph al-Musta'sim. Hulegu decided to overthrow him in late 1257. The emir of Mosul gave the Mongols supplies, and their army headed south along the Tigris.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The Mongols had expected the caliph to send soldiers to help their army. He did not. Together with his conduct in talks, this convinced Hulegu to overthrow him.",
+              "source_ids": [
+                "mongol-empire.s04"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s04"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Mongols attacked Baghdad from all sides. On 17 January 1258, they routed a force from the city by flooding its camp. The city was left with about 30,000 troops. The assault began at the end of January. Siege engines broke the walls within days.\n\nThe caliph surrendered on 10 February. The Mongols began looting three days later. Hulegu then executed the caliph. The number of dead is unknown. Hulegu's own claim of over two million is likely exaggerated. Later, Baghdad recovered and prospered under Hulegu's Ilkhanate.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Baghdad, capital of the Abbasid Caliphate, fell to Hulegu's army in February 1258, and the caliph was executed.",
+              "source_ids": [
+                "mongol-empire.s04"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Mongol siege engines hurling stones at tall brick walls by a wide river under a winter sky",
+            "characters": [],
+            "setting": "walls of Baghdad by the Tigris, January 1258",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s04"
+          ]
+        }
       ]
     },
     {
       "id": "mongol-empire.l07",
       "title_id": "mongol-empire",
       "index": 7,
-      "heading": "Mongols rule China",
-      "body": "The Yuan dynasty, officially the Great Yuan, was a Mongol-led imperial dynasty of China and a successor state to the Mongol Empire after its division. It was established by Kublai (Emperor Shizu or Setsen Khan), the fifth khagan-emperor of the Mongol Empire from the Borjigin clan, and lasted from 1271 to 1368 CE. In Chinese history, the Yuan dynasty followed the Song dynasty and preceded the Ming dynasty.\n\nAlthough Genghis Khan's enthronement as khagan in 1206 was described in Chinese as the Han-style title of emperor and the Mongol Empire had ruled territories including modern-day northern China for decades, it was not until 1271 that Kublai Khan officially proclaimed the dynasty in the traditional Han style, and the conquest was not complete until 1279 when the Southern Song dynasty was defeated in the Battle of Yamen. His realm was, by this point, isolated from the other Mongol-led khanates and controlled most of modern-day China and its surrounding areas, including modern-day Mongolia. It was the first dynasty founded by a non-Han ethnicity that ruled all of China proper. In 1368, following the defeat of the Yuan forces by the Ming dynasty, the Genghisid rulers retreated to the Mongolian Plateau and continued to rule until 1635 when they surrendered to the Later Jin dynasty (which later evolved into the Qing dynasty); this rump state is known in Chinese history as the Northern Yuan.\n\nAfter the division of the Mongol Empire, the Yuan dynasty was the khanate ruled by the successors of Möngke. In official Chinese histories, the Yuan dynasty bore the Mandate of Heaven. The dynasty was established by Kublai Khan, yet he placed his grandfather Genghis Khan on the imperial records as the official founder of the dynasty and accorded him the temple name Taizu. In the edict titled Proclamation of the Dynastic Name issued in 1271, Kublai announced the name of the new dynasty as Great Yuan and claimed the succession of former Chinese dynasties from the Three Sovereigns and Five Emperors to the Tang dynasty. Some of the Yuan emperors mastered the Chinese language, while others only used their native Mongolian language, written with the ʼPhags-pa script.\n\nKublai, as a khagan (great khan) of the Mongol Empire from 1260, had claimed supremacy over the other successor Mongol khanates: the Chagatai, the Golden Horde, and the Ilkhanate, before proclaiming as the emperor of China in 1271. As such, the Yuan was also sometimes referred to as the Empire of the Great Khan. However, even though the claim of supremacy by the Yuan emperors was recognized by the western khans in 1304, their subservience was nominal and each continued its own separate development.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "mongol-empire.i05"
-      ],
+      "heading": "Mamluks win at Ain Jalut",
       "read_aloud_text": null,
-      "source_ids": [
-        "mongol-empire.s07"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "After Baghdad, Hulegu's armies also took Damascus, the Ayyubid capital. He sent envoys to Cairo, demanding that Qutuz, the Mamluk ruler of Egypt, surrender. Qutuz killed the envoys and displayed their heads on a city gate.\n\nThen news arrived that Möngke Khan had died fighting the Southern Song in China. By Mongol custom, Hulegu went back toward Mongolia with most of his army. A new khan had to be elected. He left only about 10,000 troops west of the Euphrates. Their commander was Kitbuqa.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "When Hulegu left for Mongolia, only about 10,000 Mongol troops stayed west of the Euphrates under Kitbuqa.",
+              "source_ids": [
+                "mongol-empire.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Learning of these events, Qutuz quickly led his army from Cairo toward Palestine. Kitbuqa sacked Sidon, then turned south to meet him. On 3 September 1260, the two sides met near the spring of Ain Jalut in Galilee.\n\nThe Mamluk general Baibars used hit-and-run attacks and a pretend retreat. Then Qutuz struck the Mongol flank. The Mongols fell back toward Bisan. A final Mamluk attack killed many of them, including Kitbuqa. Ain Jalut marked the first major halt to Mongol advances. The battle was fought in the Jezreel Valley. It stopped their push into Arabia and Europe. The Mongols lost to the Mamluks again in 1303.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "Mamluk cavalry in mail and bright turbans charging Mongol horse archers in a green valley",
+            "characters": [],
+            "setting": "the Jezreel Valley near Ain Jalut, 1260",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s05"
+          ]
+        }
       ]
     },
     {
       "id": "mongol-empire.l08",
       "title_id": "mongol-empire",
       "index": 8,
-      "heading": "The storms that saved Japan",
-      "body": "Major military efforts were taken by Kublai Khan of the Yuan dynasty in 1274 and 1281 to conquer the Japanese archipelago after the submission of the Korean kingdom of Goryeo to vassaldom. Ultimately a failure, the invasion attempts are of macro-historical importance because they set a limit on Mongol expansion and rank as nation-defining events in the history of Japan. The invasions are referred to in many works of fiction and gave rise to the belief of kamikaze (神風 \"divine wind\"), first used to describe the typhoons that destroyed the Mongol invasion fleets in the 13th century. The term was later adopted in the 20th century to describe Japanese pilots who deliberately crashed their aircraft into enemy warships during the last years of World War II.\n\n![](mongol-empire.i07)\n\nThe invasions were one of the earliest cases of gunpowder warfare outside of China. One of the most notable technological innovations during the war was the use of explosive, hand-thrown bombs.\n\n## The Mongol peace\n\nThe Pax Mongolica (Latin for 'Mongol Peace'), less often known as Pax Tatarica ('Tatar Peace'), is a historiographical term modeled after the original phrase Pax Romana which describes the stabilizing effects of the conquests of the Mongol Empire on the social, cultural and economic life of the inhabitants of the vast Eurasian territory that the Mongols conquered in the 13th and 14th centuries. The term is used to describe the eased communication and commerce that the unified administration helped to create and the period of relative peace that followed the Mongols' vast and violent conquests.\n\n![](mongol-empire.i08)\n\nThe conquests of Genghis Khan (r. 1206–1227) and his successors spanned from Southeast Asia to Eastern Europe. The Silk Road, connecting trade centres across Asia and Europe, came under the sole rule of the Mongol Empire. It was commonly said that \"a maiden bearing a nugget of gold on her head could wander safely throughout the realm\". Despite the political fragmentation of the Mongol Empire into four khanates (Yuan dynasty, Golden Horde, Chagatai Khanate, and Ilkhanate), nearly a century of conquest and civil war was followed by relative stability in the early 14th century. The end of the Pax Mongolica was marked by the disintegration of the khanates and the outbreak of the Black Death in Asia which spread along trade routes to much of the world in the mid-14th century.\n\nDuring this time, Mongol elements including the ʼPhags-pa script made numerous appearances in Western art.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "mongol-empire.i06",
-        "mongol-empire.i07",
-        "mongol-empire.i08"
-      ],
+      "heading": "Kublai wins the Toluid Civil War",
       "read_aloud_text": null,
-      "source_ids": [
-        "mongol-empire.s08",
-        "mongol-empire.s09"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Kublai was a grandson of Genghis Khan. He was the second son of Tolui and his chief wife, Sorghaghtani Beki. He was born in 1215 and was almost 12 when Genghis died.\n\nWhen his older brother Möngke died in 1259, the empire had no agreed heir. Rival assemblies met at the same time. One elected Kublai as Great Khan. The other elected his younger brother, Ariq Böke. Genghis's grandchildren were already split over which line should rule. They also disagreed over whether to settle down or keep the nomadic life of the steppe. In 1258, Möngke had put Kublai in command of the Eastern Army in China. Kublai relied heavily on Chinese advisers.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s06",
+            "mongol-empire.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Kublai and Ariq Böke fought the Toluid Civil War from 1260 to 1264. Kublai won. Ariq Böke surrendered to him at Xanadu on 21 August 1264. But he never regained control of the other branches of the family.\n\nThis war marked the beginning of the Mongol Empire's division. Kublai's real power was limited to China and its neighbours. As Great Khan, he still had some influence over the Ilkhanate. He had much less over the Golden Horde. By his death in 1294, the empire had broken into four parts. These were the Golden Horde, the Chagatai Khanate, the Ilkhanate and the Yuan dynasty.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "By 1294, the Mongol Empire had split into four separate khanates, each with its own goals.",
+              "source_ids": [
+                "mongol-empire.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Two Mongol princes in silk robes facing each other across a tent, each backed by armed guards",
+            "characters": [],
+            "setting": "royal camp on the steppe, 1260",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s06",
+            "mongol-empire.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mongol-empire.l09",
+      "title_id": "mongol-empire",
+      "index": 9,
+      "heading": "Kublai founds the Yuan dynasty",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "The Mongols had ruled northern China for decades. Genghis's own title had even been written in Chinese as emperor. But no Mongol ruler had yet founded a dynasty in the traditional Chinese style. In the south, the Song dynasty still ruled.\n\nIn 1271, Kublai issued a proclamation. He named a new dynasty, the Great Yuan. He claimed to follow in the line of earlier Chinese dynasties. He named his grandfather Genghis Khan its official founder, with the temple name Taizu. Meanwhile his armies pressed the Song. In 1273 the great Song city of Xiangyang fell. Kublai's siege engineers had built a new kind of trebuchet for that battle.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s07",
+            "mongol-empire.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "In 1279, the Yuan defeated the Southern Song at the Battle of Yamen. Kublai became the first non-Han emperor to rule all of China proper. His dynasty ruled most of present-day China, Mongolia and Korea, and nearby lands. Its capital was Dadu, also called Khanbaliq, in modern Beijing.\n\nAs emperor, Kublai ordered invasions of Japan, Vietnam, Burma and Java. Some Yuan emperors learned Chinese. Others used only Mongolian, written in the 'Phags-pa script. Kublai ruled until his death in 1294. The Yuan dynasty lasted until 1368.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1279, Kublai became the first non-Han emperor to rule all of China proper.",
+              "source_ids": [
+                "mongol-empire.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "An emperor in yellow and blue silk robes seated on a dais as officials bow before him",
+            "characters": [],
+            "setting": "imperial palace at Dadu, around 1280",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s07",
+            "mongol-empire.s06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mongol-empire.l10",
+      "title_id": "mongol-empire",
+      "index": 10,
+      "heading": "Typhoons wreck the fleets to Japan",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Korean kingdom of Goryeo had submitted to the Mongols. Kublai now looked across the sea to Japan. He sent envoys demanding an answer from Japan. In 1269, a mission of 70 Koreans and Mongols arrived at Tsushima Island.\n\nJapan did not submit to the khagan's demands. So Kublai prepared fleets to invade. In 1274 he launched the first attempt. In 1281 he sent a second, larger force. His plan for the second fleet was to attack Tsushima and Iki islands first. Then the fleet would land at Hakata Bay. Old sources say the second army had over 140,000 men.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s08"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Both invasions failed. Typhoons destroyed the Mongol fleets. The Japanese called these storms kamikaze, meaning divine wind. Centuries later, in World War II, the word was used for Japanese suicide pilots.\n\nThe invasions were among the earliest uses of gunpowder in war outside China. Soldiers threw explosive bombs by hand. The failure set a limit on Mongol expansion. In Japan, these events are still seen as shaping the nation. The two invasions are named after Japanese eras, Bun'ei and Kōan. Historians doubt the figure of 140,000. Some think the real army was nearer 14,000.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Typhoons destroyed the Mongol fleets in 1274 and 1281, and the Japanese called them kamikaze, or divine wind.",
+              "source_ids": [
+                "mongol-empire.s08"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Wooden war junks tossed and breaking apart on huge waves beneath a dark storm sky",
+            "characters": [],
+            "setting": "Hakata Bay off Japan, 1281",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mongol-empire.l11",
+      "title_id": "mongol-empire",
+      "index": 11,
+      "heading": "Pax Mongolica opens the Silk Road",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Mongol conquests had been vast and violent. Nearly a century of conquest and civil war followed the rise of Genghis Khan. By the early 14th century, the four khanates had settled into relative stability. The empire had connected the East with the West, from the Pacific to the Mediterranean.\n\nIn 1304, the three western khanates accepted the Yuan emperor as their overlord. Their loyalty was only in name. Each went its own way. But the whole Silk Road, linking trade centres across Asia and Europe, was now under Mongol rule. The term Pax Mongolica was modelled on the older phrase Pax Romana.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s09",
+            "mongol-empire.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Historians call this time the Pax Mongolica, or Mongol Peace. Under a shared rule, travel and trade became easier across Eurasia. It was said that a girl carrying gold on her head could travel the realm safely.\n\nEuropean merchants such as Marco Polo made their way to China. They used well-kept roads linking Anatolia to China. Goods, technologies and ideas moved between East and West. Mongol elites formed trade partnerships with merchants from Central Asia, Western Asia and Europe. Even the Mongol 'Phags-pa script appeared in Western art.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Pax Mongolica eased trade and travel across Eurasia, letting merchants like Marco Polo reach China.",
+              "source_ids": [
+                "mongol-empire.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A merchant caravan of camels and horses resting at a roadside inn on a wide desert road",
+            "characters": [],
+            "setting": "Silk Road in Central Asia, around 1300",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mongol-empire.l12",
+      "title_id": "mongol-empire",
+      "index": 12,
+      "heading": "Ming armies drive out the Yuan",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In the 14th century, the khanates began to fall apart. The Ilkhanate in Iran was the first. It broke up between 1335 and 1353.\n\nAt the same time, the Black Death broke out in Asia. It spread along the trade routes the Mongols had opened. In the mid 14th century it reached much of the world. The end of the Pax Mongolica came with these two blows. In China, the Yuan lost control of the Tibetan Plateau in 1354. In 1351, the Red Turban Rebellion began. It grew into a nationwide uprising against Yuan rule.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Pax Mongolica ended as the khanates broke up and the Black Death spread along trade routes.",
+              "source_ids": [
+                "mongol-empire.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "mongol-empire.s01",
+            "mongol-empire.s09"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The rebellion produced a new leader, Zhu Yuanzhang. He founded the Ming dynasty. In 1368, Ming forces approached Dadu. The last Yuan emperor, Toghon Temür, fled north. The Yuan dynasty had lasted 97 years, from 1271. Its Mongol rulers retreated north to the Mongolian Plateau. There they ruled a smaller state known as the Northern Yuan until 1635.\n\nThe other khanates also faded. The Golden Horde split into rival khanates by the end of the 15th century. Its rule in Eastern Europe is said to have ended in 1480, at the Great Stand on the Ugra River. The Chagatai Khanate lasted until 1687.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "Soldiers in Ming armour with red banners marching through a city gate as Mongol riders flee north",
+            "characters": [],
+            "setting": "gates of Dadu, 1368",
+            "image_id": null
+          },
+          "source_ids": [
+            "mongol-empire.s07",
+            "mongol-empire.s01"
+          ]
+        }
       ]
     }
   ],
@@ -168,135 +597,850 @@
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.35
-    },
-    {
-      "id": "mongol-empire.i02",
-      "title_id": "mongol-empire",
-      "url": "http://10.0.2.2:8000/media/mongol-empire/i02-0bd8b4dcd6.jpg",
-      "width": 1600,
-      "height": 1201,
-      "alt": "Mongols besieging Baghdad in 1258",
-      "kind": "other",
-      "author": "Sayf al-vâhidî et al.",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Bagdad1258.jpg",
-      "credit_line": "Sayf al-vâhidî et al. · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "mongol-empire.i03",
-      "title_id": "mongol-empire",
-      "url": "http://10.0.2.2:8000/media/mongol-empire/i03-186e969b37.png",
-      "width": 1600,
-      "height": 2119,
-      "alt": "A map of the campaign leading to the Battle of Ain Jalut — in 1260 CE.",
-      "kind": "map",
-      "author": "MapMaster",
-      "license": "CC BY",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Campaign_of_the_Battle_of_Ain_Jalut_1260.svg",
-      "credit_line": "MapMaster · CC BY 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "mongol-empire.i04",
-      "title_id": "mongol-empire",
-      "url": "http://10.0.2.2:8000/media/mongol-empire/i04-61d2882c63.jpg",
-      "width": 1600,
-      "height": 1996,
-      "alt": "Kublai Khan, Genghis Khan's grandson and founder of the Yuan dynasty",
-      "kind": "portrait",
-      "author": "Araniko",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumKhubilaiPortrait.jpg",
-      "credit_line": "Araniko · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "mongol-empire.i05",
-      "title_id": "mongol-empire",
-      "url": "http://10.0.2.2:8000/media/mongol-empire/i05-713b320dd4.png",
-      "width": 1600,
-      "height": 1683,
-      "alt": "Based on Encyclopedia of Mongolia and the Mongol Empire (2004) by Christopher P. Atwood",
-      "kind": "other",
-      "author": "Cattette",
-      "license": "CC BY",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Yuan_Dynasty_revised.png",
-      "credit_line": "Cattette · CC BY 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "mongol-empire.i06",
-      "title_id": "mongol-empire",
-      "url": "http://10.0.2.2:8000/media/mongol-empire/i06-546d66523f.png",
-      "width": 1600,
-      "height": 1600,
-      "alt": "Mitsuuroko is a kind of Japanese family crest \"scale\". It is a design that stacks three equilateral triangles into pyramid shapes. Japanese clans Ogata clan, Hojo clan, etc. used it.",
-      "kind": "other",
-      "author": "Mukai",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Japanese_Crest_mitu_Uroko.svg",
-      "credit_line": "Mukai · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "mongol-empire.i07",
-      "title_id": "mongol-empire",
-      "url": "http://10.0.2.2:8000/media/mongol-empire/i07-2c48299459.png",
-      "width": 1600,
-      "height": 1600,
-      "alt": "Dakigyoyo is a type of Japanese family crest, \"Kyouhamon\". It is believed to be a stylized harness of apricot leaves.",
-      "kind": "other",
-      "author": "user:Mukai",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Japanese_Crest_daki_Gyouyou.svg",
-      "credit_line": "user:Mukai · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "mongol-empire.i08",
-      "title_id": "mongol-empire",
-      "url": "http://10.0.2.2:8000/media/mongol-empire/i08-b0e0a8118a.jpg",
-      "width": 1600,
-      "height": 1156,
-      "alt": "Detail of the Catalan Atlas depicting Marco Polo travelling to the East during the Pax Mongolica",
-      "kind": "other",
-      "author": "Abraham Cresques, Atlas catalan",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Caravane_Marco_Polo.jpg",
-      "credit_line": "Abraham Cresques, Atlas catalan · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "mongol-empire.q001",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "prompt": "Who was the father of Temüjin?",
+      "options": [
+        "Toghrul",
+        "Subutai",
+        "Jamukha",
+        "Yesugei"
+      ],
+      "correct_index": 3,
+      "explanation": "Temüjin was the eldest child of Yesugei, a chieftain of the Borjigin clan.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He was the eldest child of Yesugei, a chieftain of the Borjigin clan, and his wife Hö'elün."
+    },
+    {
+      "id": "mongol-empire.q002",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "prompt": "Whom did Yesugei arrange for Temüjin to marry?",
+      "options": [
+        "Börte",
+        "Chabi",
+        "Hö'elün",
+        "Sorghaghtani Beki"
+      ],
+      "correct_index": 0,
+      "explanation": "Yesugei arranged for Temüjin to marry Börte, the daughter of another chieftain.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Yesugei arranged for him to marry Börte, the daughter of another chieftain."
+    },
+    {
+      "id": "mongol-empire.q003",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "prompt": "Which two steppe leaders did Temüjin ally with to rescue his kidnapped wife Börte?",
+      "options": [
+        "Batu and Subutai",
+        "Jebe and Kadan",
+        "Ariq Böke and Möngke",
+        "Jamukha and Toghrul"
+      ],
+      "correct_index": 3,
+      "explanation": "Temüjin won back Börte with help from his alliances with Jamukha and Toghrul.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He made alliances with two powerful steppe leaders, Jamukha and Toghrul."
+    },
+    {
+      "id": "mongol-empire.q004",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l02",
+      "prompt": "What title did Temüjin take when proclaimed ruler of all Mongols in 1206?",
+      "options": [
+        "Ilkhan",
+        "Genghis Khan",
+        "Great Taizu",
+        "Caliph"
+      ],
+      "correct_index": 1,
+      "explanation": "Temüjin was proclaimed ruler of all Mongols and took the title Genghis Khan.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He took the title Genghis Khan."
+    },
+    {
+      "id": "mongol-empire.q005",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l02",
+      "prompt": "What was the name of the new legal code announced by Genghis Khan?",
+      "options": [
+        "The Sharia",
+        "The Yam",
+        "The Pax",
+        "The Yassa"
+      ],
+      "correct_index": 3,
+      "explanation": "Genghis Khan introduced a new legal code known as the Yassa.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He also announced a new code of law called the Yassa."
+    },
+    {
+      "id": "mongol-empire.q006",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l03",
+      "prompt": "What was the capital of the Jin dynasty captured by the Mongols in 1215?",
+      "options": [
+        "Samarkand",
+        "Xiangyang",
+        "Zhongdu",
+        "Dadu"
+      ],
+      "correct_index": 2,
+      "explanation": "The Mongols captured the Jin capital of Zhongdu in 1215.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1215 it ended with the capture of the Jin capital, Zhongdu."
+    },
+    {
+      "id": "mongol-empire.q007",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l03",
+      "prompt": "Which kingdom agreed to Mongol terms in 1210 after a Mongol raid?",
+      "options": [
+        "The Western Xia",
+        "The Song dynasty",
+        "Goryeo",
+        "The Abbasid Caliphate"
+      ],
+      "correct_index": 0,
+      "explanation": "The Western Xia agreed to Mongol terms in 1210.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The next year, in 1210, the Western Xia agreed to Mongol terms."
+    },
+    {
+      "id": "mongol-empire.q008",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l03",
+      "prompt": "Which Mongol general annexed the Central Asian state of Qara Khitai in 1218?",
+      "options": [
+        "Kadan",
+        "Jebe",
+        "Kitbuqa",
+        "Subutai"
+      ],
+      "correct_index": 1,
+      "explanation": "The Mongol general Jebe annexed Qara Khitai in 1218.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1218, the Mongol general Jebe annexed Qara Khitai, a large state in Central Asia."
+    },
+    {
+      "id": "mongol-empire.q009",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l04",
+      "prompt": "Who was the ruler of the Khwarazmian Empire when the Mongols invaded?",
+      "options": [
+        "Qutuz",
+        "al-Musta'sim",
+        "Muhammad II",
+        "Inalchuq"
+      ],
+      "correct_index": 2,
+      "explanation": "The ruler of the Khwarazmian Empire was Muhammad II.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Its ruler was Muhammad II."
+    },
+    {
+      "id": "mongol-empire.q010",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l04",
+      "prompt": "Which son of Genghis Khan took the throne as ruler in 1229?",
+      "options": [
+        "Ögedei",
+        "Chagatai",
+        "Jochi",
+        "Tolui"
+      ],
+      "correct_index": 0,
+      "explanation": "Genghis Khan's third son, Ögedei, took the throne in 1229.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "After two years without a ruler, his third son Ögedei took the throne in 1229."
+    },
+    {
+      "id": "mongol-empire.q011",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l05",
+      "prompt": "Who led the alliance of Polish forces defeated by the Mongols at Legnica in 1241?",
+      "options": [
+        "Ögedei",
+        "Henry II",
+        "Kadan",
+        "Béla IV"
+      ],
+      "correct_index": 1,
+      "explanation": "At the Battle of Legnica, the Mongols defeated Polish forces led by Henry II.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "They beat an alliance of Polish forces led by Henry II."
+    },
+    {
+      "id": "mongol-empire.q012",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l05",
+      "prompt": "Near which river was the 1241 Battle of Mohi fought?",
+      "options": [
+        "The Tigris river",
+        "The Danube river",
+        "The Volga river",
+        "The Sajó river"
+      ],
+      "correct_index": 3,
+      "explanation": "The Battle of Mohi was fought by the Sajó river.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "This was the Battle of Mohi, by the Sajó river."
+    },
+    {
+      "id": "mongol-empire.q013",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l05",
+      "prompt": "Which Great Khan's death in December 1241 led to the Mongol withdrawal from Central Europe?",
+      "options": [
+        "Ögedei",
+        "Möngke",
+        "Kublai",
+        "Genghis Khan"
+      ],
+      "correct_index": 0,
+      "explanation": "The death of Great Khan Ögedei in December 1241 caused the army to withdraw.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The most common reason given is the death of the Great Khan Ögedei on 11 December 1241."
+    },
+    {
+      "id": "mongol-empire.q014",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l06",
+      "prompt": "Who commanded the Mongol army that captured Baghdad in February 1258?",
+      "options": [
+        "Batu",
+        "Kublai",
+        "Hulegu",
+        "Möngke"
+      ],
+      "correct_index": 2,
+      "explanation": "Baghdad fell to Hulegu's army in February 1258.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Baghdad, capital of the Abbasid Caliphate, fell to Hulegu's army in February 1258, and the caliph was executed."
+    },
+    {
+      "id": "mongol-empire.q015",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l06",
+      "prompt": "Baghdad served as the capital of which state when besieged by the Mongols in 1258?",
+      "options": [
+        "The Mamluk Sultanate",
+        "The Abbasid Caliphate",
+        "The Ilkhanate",
+        "The Khwarazmian Empire"
+      ],
+      "correct_index": 1,
+      "explanation": "Baghdad was the capital of the Abbasid Caliphate.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Next lay Baghdad, the capital of the Abbasid Caliphate."
+    },
+    {
+      "id": "mongol-empire.q016",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l07",
+      "prompt": "Which commander remained in charge of Mongol forces west of the Euphrates when Hulegu departed?",
+      "options": [
+        "Subutai",
+        "Kadan",
+        "Kitbuqa",
+        "Jebe"
+      ],
+      "correct_index": 2,
+      "explanation": "Kitbuqa was left in command of approximately 10,000 troops west of the Euphrates.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "When Hulegu left for Mongolia, only about 10,000 Mongol troops stayed west of the Euphrates under Kitbuqa."
+    },
+    {
+      "id": "mongol-empire.q017",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l07",
+      "prompt": "In what region is the spring of Ain Jalut, where the battle took place in 1260, located?",
+      "options": [
+        "Galilee",
+        "Transoxiana",
+        "Khorasan",
+        "Siberia"
+      ],
+      "correct_index": 0,
+      "explanation": "The Battle of Ain Jalut occurred near the spring of Ain Jalut in Galilee.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 3 September 1260, the two sides met near the spring of Ain Jalut in Galilee."
+    },
+    {
+      "id": "mongol-empire.q018",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l07",
+      "prompt": "Who was the Mamluk ruler of Egypt who confronted the Mongols at Ain Jalut?",
+      "options": [
+        "Baibars",
+        "Qutuz",
+        "Kitbuqa",
+        "al-Musta'sim"
+      ],
+      "correct_index": 1,
+      "explanation": "Qutuz was the Mamluk ruler of Egypt who rejected Hulegu's demand and fought at Ain Jalut.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He sent envoys to Cairo, demanding that Qutuz, the Mamluk ruler of Egypt, surrender."
+    },
+    {
+      "id": "mongol-empire.q019",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l08",
+      "prompt": "Who was Kublai's younger brother and rival claimant during the Toluid Civil War?",
+      "options": [
+        "Batu",
+        "Möngke",
+        "Ariq Böke",
+        "Hulegu"
+      ],
+      "correct_index": 2,
+      "explanation": "Ariq Böke was Kublai's younger brother who was elected Great Khan by a rival assembly.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The other elected his younger brother, Ariq Böke."
+    },
+    {
+      "id": "mongol-empire.q020",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l08",
+      "prompt": "Where did Ariq Böke surrender to Kublai on 21 August 1264?",
+      "options": [
+        "Xanadu",
+        "Dadu",
+        "Samarkand",
+        "Karakorum"
+      ],
+      "correct_index": 0,
+      "explanation": "Ariq Böke surrendered to Kublai at Xanadu on 21 August 1264.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Ariq Böke surrendered to him at Xanadu on 21 August 1264."
+    },
+    {
+      "id": "mongol-empire.q021",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l09",
+      "prompt": "What dynastic name did Kublai proclaim in 1271?",
+      "options": [
+        "The Northern Yuan",
+        "The Great Song",
+        "The Great Yuan",
+        "The Great Jin"
+      ],
+      "correct_index": 2,
+      "explanation": "In 1271, Kublai proclaimed a new dynasty called the Great Yuan.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He named a new dynasty, the Great Yuan."
+    },
+    {
+      "id": "mongol-empire.q022",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l09",
+      "prompt": "What was the capital of the Yuan dynasty under Kublai?",
+      "options": [
+        "Zhongdu",
+        "Xanadu",
+        "Xiangyang",
+        "Dadu"
+      ],
+      "correct_index": 3,
+      "explanation": "The Yuan capital was Dadu, also known as Khanbaliq, located in modern Beijing.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Its capital was Dadu, also called Khanbaliq, in modern Beijing."
+    },
+    {
+      "id": "mongol-empire.q023",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l09",
+      "prompt": "What temple name did Kublai bestow upon Genghis Khan as official founder of the Yuan?",
+      "options": [
+        "Taizu",
+        "Renzong",
+        "Shizu",
+        "Gaozu"
+      ],
+      "correct_index": 0,
+      "explanation": "Kublai named Genghis Khan the official founder with the temple name Taizu.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He named his grandfather Genghis Khan its official founder, with the temple name Taizu."
+    },
+    {
+      "id": "mongol-empire.q024",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l10",
+      "prompt": "In which two years did Kublai launch invasions of Japan that were wrecked by typhoons?",
+      "options": [
+        "1274 and 1281",
+        "1271 and 1279",
+        "1285 and 1294",
+        "1260 and 1264"
+      ],
+      "correct_index": 0,
+      "explanation": "Kublai launched invasion fleets against Japan in 1274 and 1281.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Typhoons destroyed the Mongol fleets in 1274 and 1281, and the Japanese called them kamikaze, or divine wind."
+    },
+    {
+      "id": "mongol-empire.q025",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l10",
+      "prompt": "What Japanese term meaning 'divine wind' referred to the typhoons that wrecked Mongol fleets?",
+      "options": [
+        "Bun'ei",
+        "Kōan",
+        "Tsunami",
+        "Kamikaze"
+      ],
+      "correct_index": 3,
+      "explanation": "The Japanese called the storms kamikaze, which translates to 'divine wind'.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Japanese called these storms kamikaze, meaning divine wind."
+    },
+    {
+      "id": "mongol-empire.q026",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l11",
+      "prompt": "On which older phrase was the term Pax Mongolica modelled?",
+      "options": [
+        "Pax Sinica",
+        "Pax Britannica",
+        "Pax Romana",
+        "Pax Islamica"
+      ],
+      "correct_index": 2,
+      "explanation": "The term Pax Mongolica was modelled on the older phrase Pax Romana.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The term Pax Mongolica was modelled on the older phrase Pax Romana."
+    },
+    {
+      "id": "mongol-empire.q027",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l11",
+      "prompt": "Which European merchant famously made his way to China during the Pax Mongolica?",
+      "options": [
+        "Marco Polo",
+        "Christopher Columbus",
+        "Ferdinand Magellan",
+        "Vasco da Gama"
+      ],
+      "correct_index": 0,
+      "explanation": "Marco Polo was among the European merchants who made their way to China.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "European merchants such as Marco Polo made their way to China."
+    },
+    {
+      "id": "mongol-empire.q028",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l11",
+      "prompt": "Which Mongol script appeared in Western art during the Pax Mongolica?",
+      "options": [
+        "The Uighur script",
+        "The Sogdian script",
+        "The 'Phags-pa script",
+        "The Jurchen script"
+      ],
+      "correct_index": 2,
+      "explanation": "The 'Phags-pa script appeared in Western art during the period of exchange.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Even the Mongol 'Phags-pa script appeared in Western art."
+    },
+    {
+      "id": "mongol-empire.q029",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l12",
+      "prompt": "Who founded the Ming dynasty after emerging as the leader of the rebellion?",
+      "options": [
+        "Jebe",
+        "Toghon Temür",
+        "Zhu Yuanzhang",
+        "Ariq Böke"
+      ],
+      "correct_index": 2,
+      "explanation": "Zhu Yuanzhang led the rebellion and founded the Ming dynasty.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The rebellion produced a new leader, Zhu Yuanzhang. He founded the Ming dynasty."
+    },
+    {
+      "id": "mongol-empire.q030",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l12",
+      "prompt": "What was the name of the rebellion against Yuan rule that began in 1351?",
+      "options": [
+        "The Taiping Rebellion",
+        "The Yellow Turban Rebellion",
+        "The Red Turban Rebellion",
+        "The Boxer Rebellion"
+      ],
+      "correct_index": 2,
+      "explanation": "The Red Turban Rebellion began in 1351 and grew into a nationwide uprising.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1351, the Red Turban Rebellion began. It grew into a nationwide uprising against Yuan rule."
+    },
+    {
+      "id": "mongol-empire.q031",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "prompt": "How old was Temüjin when his father Yesugei died?",
+      "options": [
+        "Eight",
+        "Fifteen",
+        "Twelve",
+        "Eighteen"
+      ],
+      "correct_index": 0,
+      "explanation": "Temüjin was eight years old when his father died.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "When Temüjin was eight, his father died."
+    },
+    {
+      "id": "mongol-empire.q032",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "prompt": "Around what year was Temüjin badly defeated by Jamukha?",
+      "options": [
+        "1196",
+        "1167",
+        "1203",
+        "1187"
+      ],
+      "correct_index": 3,
+      "explanation": "Temüjin was badly defeated by Jamukha around 1187.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Around 1187, Temüjin was badly defeated."
+    },
+    {
+      "id": "mongol-empire.q033",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "prompt": "In what year did Toghrul launch a surprise attack against Temüjin?",
+      "options": [
+        "1209",
+        "1203",
+        "1206",
+        "1196"
+      ],
+      "correct_index": 1,
+      "explanation": "Toghrul launched a surprise attack on Temüjin in 1203.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "In 1203 he launched a surprise attack on him."
+    },
+    {
+      "id": "mongol-empire.q034",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "prompt": "Which tribe did Temüjin defeat shortly before executing his former ally Jamukha?",
+      "options": [
+        "The Naiman tribe",
+        "The Tangut tribe",
+        "The Merkit tribe",
+        "The Jurchen tribe"
+      ],
+      "correct_index": 0,
+      "explanation": "Temüjin defeated the Naiman tribe and executed Jamukha to eliminate his rivals.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "He then defeated the Naiman tribe and executed Jamukha."
+    },
+    {
+      "id": "mongol-empire.q035",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l02",
+      "prompt": "Genghis Khan secured his internal power after surviving a coup attempt led by whom?",
+      "options": [
+        "A Mamluk assassin",
+        "A rebel general from Qara Khitai",
+        "A rival Jin ambassador",
+        "A powerful shaman"
+      ],
+      "correct_index": 3,
+      "explanation": "Genghis Khan survived and secured his power after a coup attempt by a shaman.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "He survived a coup attempt by a powerful shaman."
+    },
+    {
+      "id": "mongol-empire.q036",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l03",
+      "prompt": "How many years did the campaign against the Jin dynasty leading up to 1215 last?",
+      "options": [
+        "Two years",
+        "Six years",
+        "Four years",
+        "Eight years"
+      ],
+      "correct_index": 2,
+      "explanation": "The campaign against the Jin dynasty lasted four years, ending in 1215.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Genghis launched a campaign against the Jin dynasty. It lasted four years."
+    },
+    {
+      "id": "mongol-empire.q037",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l03",
+      "prompt": "In what year did Genghis Khan lead a large raid against the Western Xia?",
+      "options": [
+        "1209",
+        "1215",
+        "1206",
+        "1218"
+      ],
+      "correct_index": 0,
+      "explanation": "Genghis Khan led a large raid against the Western Xia in 1209.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "In 1209, Genghis Khan led a large raid against the Western Xia."
+    },
+    {
+      "id": "mongol-empire.q038",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l03",
+      "prompt": "What specific goods did Genghis Khan instruct his merchants to purchase from Central and Western Asia?",
+      "options": [
+        "Porcelain and tea",
+        "Fine textiles and steel",
+        "Gold jewelry and timber",
+        "Spices and jade"
+      ],
+      "correct_index": 1,
+      "explanation": "Genghis told merchants to purchase fine textiles and steel from Central and Western Asia.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Genghis told his merchants to buy fine textiles and steel from Central and Western Asia."
+    },
+    {
+      "id": "mongol-empire.q039",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l05",
+      "prompt": "Which Mongol general drew up the invasion plan for the attack into Central Europe?",
+      "options": [
+        "Kitbuqa",
+        "Jebe",
+        "Baibars",
+        "Subutai"
+      ],
+      "correct_index": 3,
+      "explanation": "General Subutai drew up the plan for the Mongol campaign into Central Europe.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "The general Subutai drew up the plan."
+    },
+    {
+      "id": "mongol-empire.q040",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l07",
+      "prompt": "In which valley was the Battle of Ain Jalut fought?",
+      "options": [
+        "The Bekaa Valley",
+        "The Fergana Valley",
+        "The Jezreel Valley",
+        "The Jordan Valley"
+      ],
+      "correct_index": 2,
+      "explanation": "The Battle of Ain Jalut was fought in the Jezreel Valley.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The battle was fought in the Jezreel Valley."
+    },
+    {
+      "id": "mongol-empire.q041",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l09",
+      "prompt": "Which script was used by Yuan emperors who wrote only in Mongolian?",
+      "options": [
+        "The 'Phags-pa script",
+        "The Arabic script",
+        "The Latin script",
+        "The Cyrillic script"
+      ],
+      "correct_index": 0,
+      "explanation": "Some Yuan emperors wrote only in Mongolian using the 'Phags-pa script.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Others used only Mongolian, written in the 'Phags-pa script."
+    },
+    {
+      "id": "mongol-empire.q042",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l11",
+      "prompt": "In what year did the three western khanates accept the Yuan emperor as their overlord?",
+      "options": [
+        "1279",
+        "1304",
+        "1351",
+        "1294"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1304, the three western khanates accepted the Yuan emperor as their overlord.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "In 1304, the three western khanates accepted the Yuan emperor as their overlord."
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
@@ -329,7 +1473,7 @@
     },
     {
       "id": "mongol-empire.s04",
-      "title": "Siege of Baghdad (Wikipedia)",
+      "title": "Siege of Baghdad (1258) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad",
       "publisher": "Wikipedia",
       "role": "text",
@@ -381,5 +1525,6 @@
       "license": "CC BY-SA 4.0",
       "confidence": null
     }
-  ]
+  ],
+  "lesson_format": 2
 }
