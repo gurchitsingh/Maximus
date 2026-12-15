@@ -1,8 +1,7 @@
 # Black Death and the Great Plagues: lesson rewrite for review
 
-Title id `black-death`, 12 lessons, status draft. Format: docs/LESSON_FORMAT_RULES.md.
-Total words: 2415.
-
+Title id `black-death`, 12 lessons, status draft. Format: docs/LESSON_FORMAT_RULES.md. Branch content/rewrite-b (second pass on the content/rewrite draft).
+Total words: 2386. Quiz: 36 mini questions, 12 final questions, every Key point quoted by a question.
 
 ## Sources
 
@@ -23,23 +22,23 @@ Total words: 2415.
 
 ## 1. Plague breaks out at Caffa
 
-### Page 1 (before_and_cause), 122 words, sources s01, s10
+### Page 1 (before_and_cause), 112 words, sources s01, s10
 
-The Black Death was caused by a bacterium called Yersinia pestis. It most likely spread through fleas living on black rats. In 2022, researchers pointed to its earliest known victims. They lay in two cemeteries near Lake Issyk-Kul, in what is now Kyrgyzstan. The burials date from 1338 and 1339.
+The Black Death was caused by a bacterium called Yersinia pestis. In 2022, researchers pointed to its earliest known victims. They lay in two cemeteries near Lake Issyk-Kul, in what is now Kyrgyzstan. The burials date from 1338 and 1339.
 
 From Central Asia, the disease moved west along trade routes. Caffa was a Genoese trading port in Crimea, on the Black Sea. It sat at the end of these routes. Tension had grown between the Italians there and the Mongols of the Golden Horde.
 
 > **Behind the story** (28 words, sources s10): The siege of Caffa began after the Sack of Tana. A Venetian nobleman had murdered a Mongol official. The Italians then refused to hand him over for judgement.
 
-### Page 2 (event_and_result), 108 words, sources s10, s01
+### Page 2 (event_and_result), 103 words, sources s10, s01
 
-In 1347, the Golden Horde army of Jani Beg besieged Caffa. Plague broke out among the besieging troops. According to one account by an Italian notary, Gabriele de' Mussi, the Mongols threw infected corpses over the city walls. The siege is believed to be one of the earliest cases of biological warfare.
+In the mid-1340s, the Golden Horde army of Jani Beg besieged Caffa. Plague broke out among the besieging troops. According to one account by an Italian notary, Gabriele de' Mussi, the Mongols threw infected corpses over the city walls. He was not at the siege himself.
 
-Historians question whether this really started the pandemic. But from Crimea, the plague spread on Genoese ships. It reached Constantinople, Sicily and the whole Mediterranean. It went on to North Africa, West Asia and the rest of Europe.
+Historians question whether this attack really started the pandemic in Europe. But from Crimea, the plague spread on Genoese ships. It reached Constantinople, Sicily and the whole Mediterranean. It went on to North Africa, West Asia and the rest of Europe.
 
-> **Key point** (18 words, sources s10): One account says Mongol besiegers threw plague corpses into Caffa, one of the earliest cases of biological warfare.
+> **Key point** (16 words, sources s10): The siege of Caffa is believed to be one of the earliest cases of biological warfare.
 
-*Image brief:* A walled port town on a dark sea coast, with a large army camped on the hills outside. Setting: Caffa in Crimea, 1347.
+*Image brief:* A walled port town on a dark sea coast, with a large army camped on the hills outside Setting: Caffa in Crimea, 1347.
 
 ## 2. Genoese galleys carry plague to Italy
 
@@ -49,69 +48,69 @@ Italy was one of Europe's richest and busiest trading regions. Its ships linked 
 
 In October 1347, twelve Genoese galleys arrived in Sicily. They carried the plague. From there the disease moved quickly by sea. It reached Genoa and Venice in January 1348. A few weeks later, an outbreak at Pisa opened the way into northern Italy. The plague was most likely carried by fleas living on black rats aboard the ships.
 
-### Page 2 (event_and_result), 108 words, sources s13, s01
+### Page 2 (event_and_result), 96 words, sources s13, s01
 
-The plague moved from Pisa across central Italy. It reached Lucca in February 1348, Florence in March, and Siena in April and May. The writer Giovanni Boccaccio famously described the Black Death in Florence. Italy's outbreak is among the best documented in Europe.
+The plague moved from Pisa across central Italy. It reached Lucca in February 1348, Florence in March, and Siena in April and May. The Florentine writer Giovanni Boccaccio famously described the Black Death in his Decameron. Italy's outbreak is among the best documented in Europe.
 
-From Italy, the plague swept across the whole continent. It killed up to 50 million people. That was 30 to 60 percent of Europe's population. About a third of the Middle East's people also died. The name Black Death was not used at the time in any European language.
+From Italy, the plague swept across the whole continent. About a third of the Middle East's people also died. The name Black Death was not used at the time in any European language.
 
-> **Key point** (16 words, sources s01): The Black Death killed up to 50 million people, 30 to 60 percent of Europe's population.
+> **Key point** (18 words, sources s01): Estimates say the Black Death killed up to 50 million people, and 30 to 60 percent of Europeans.
 
-*Image brief:* Wooden galleys with tall masts entering a sunny harbour as people watch from the stone quay. Setting: the port of Messina in Sicily, October 1347.
+*Image brief:* Wooden galleys with tall masts entering a sunny harbour as people watch from the stone quay Setting: the port of Messina in Sicily, October 1347.
 
 ## 3. The plague crosses to England
 
-### Page 1 (before_and_cause), 95 words, sources s03
+### Page 1 (before_and_cause), 98 words, sources s03
 
-In 1348, plague crossed the Channel from France. According to the chronicle of the grey friars at King's Lynn, it arrived by ship from Gascony. In June 1348, the first known case in England was a seaman. He arrived at Weymouth, in Dorset, on a ship from Gascony.
+In 1348, plague crossed the Channel from France. According to the chronicle of the grey friars at King's Lynn, it arrived by ship from Gascony. In June 1348, the first known case in England was a seaman who landed at Weymouth, in Dorset. Gascony was then ruled by the English king.
 
 The plague spread quickly. Bristol and then London were hit by the autumn of 1348. London was ideal for the disease. Its streets were narrow and full of sewage. Houses were overcrowded and poorly aired. By the summer of 1349, the plague had covered the whole country.
 
-### Page 2 (event_and_result), 94 words, sources s03
+### Page 2 (event_and_result), 88 words, sources s03
 
-The death toll in England was enormous. Early 20th-century historians gave low estimates. These have since been revised upwards. Today a figure of 40 to 60 percent of the population is widely accepted.
+The death toll in England was enormous. Early 20th-century historians gave low estimates. These have since been revised upwards.
 
-The plague returned again and again. In 1361 and 1362, a second outbreak killed about a fifth of England's people. Whole villages were emptied. With so many dead, there were far fewer workers to farm the land. This shortage would soon change English society.
+The plague returned again and again. In 1361 and 1362, a second outbreak killed about a fifth of England's people. Children were hit especially hard in that outbreak. Whole villages were emptied. With so many dead, there were far fewer workers to farm the land. This shortage would soon change English society.
 
-> **Key point** (17 words, sources s03): Between 40 and 60 percent of England's population died in the first wave of the Black Death.
+> **Key point** (17 words, sources s03): Today historians widely accept that 40 to 60 percent of England's population died in the first wave.
 
-*Image brief:* A small sailing ship moored at a stone harbour as a sick sailor is helped ashore. Setting: the harbour at Weymouth in Dorset, June 1348.
+*Image brief:* A small sailing ship moored at a stone harbour as a sick sailor is helped ashore Setting: the harbour at Weymouth in Dorset, June 1348.
 
 ## 4. Mobs blame the Jews
 
-### Page 1 (before_and_cause), 95 words, sources s11
+### Page 1 (before_and_cause), 94 words, sources s11
 
 No one in the 14th century knew that a bacterium caused plague. Frightened people looked for someone to blame. Jews were often made scapegoats.
 
-False accusations spread that Jews had caused the disease by poisoning wells. Some Jews were forced to confess under torture. Pope Clement VI tried to protect Jewish communities. In 1348 he issued two papal bulls, on 6 July and 26 September. But the Church's influence was limited. Many of these efforts to protect Jews failed.
+False accusations spread that Jews had caused the disease by poisoning wells. Many communities were attacked. Some Jews were forced to confess under torture. Pope Clement VI tried to protect Jewish communities. He pointed out that Jews were dying of the plague too. In 1348 he issued two papal bulls, on 6 July and 26 September. But the Church's influence was limited. Many of these efforts to protect Jews failed.
 
-> **Key point** (16 words, sources s11): Jews were falsely accused of causing the plague by poisoning wells, and many communities were attacked.
-
-### Page 2 (event_and_result), 97 words, sources s11
+### Page 2 (event_and_result), 98 words, sources s11
 
 From 1348 to 1351, mobs attacked Jews in many towns. Violence struck Toulon, Barcelona, Erfurt, Basel, Frankfurt and Strasbourg. In April 1348 in Toulon, the Jewish quarter was sacked and forty Jews were murdered.
 
-On 14 February 1349, around 2,000 Jews were burnt alive in Strasbourg. The plague had not even reached the city yet. In 1349, massacres spread across Europe. Jews were killed in Erfurt, Zürich, Basel, Aragon, Fulda and Flanders. Many hundreds of Jewish communities were destroyed in this period. Very few Jewish sources survive from the time. So many figures come from later accounts.
+In 1349, massacres spread across Europe. Jews were killed in Erfurt, Zürich, Basel, Aragon, Fulda and Flanders. Sources give different counts, but hundreds of Jewish communities were destroyed. Very few Jewish sources survive from the time. So many figures come from later accounts.
 
-*Image brief:* A pope in white robes seated on a throne, handing a sealed scroll to a kneeling messenger. Setting: the papal palace at Avignon, 1348.
+> **Key point** (21 words, sources s11): On 14 February 1349, around 2,000 Jews were reportedly burnt alive in Strasbourg. The plague had not yet reached the city.
+
+*Image brief:* A pope in white robes seated on a throne, handing a sealed scroll to a kneeling messenger Setting: the papal palace at Avignon, 1348.
 
 ## 5. Flagellants march through Europe
 
 ### Page 1 (situation_and_drive), 96 words, sources s14, s01
 
-In the 14th century, a movement called Flagellantism became popular in Western Christianity. Other outbreaks of it had come before, in 1296 and in 1333 and 1334. Flagellants beat themselves in public processions to repent of sins. Its followers whipped their own bodies in public. They did this as penance for sins, in response to war, famine and plague.
+In the 14th century, a movement called Flagellantism became popular in Western Christianity. Other outbreaks of it had come before, in 1296 and in 1333 and 1334. Its followers whipped their own bodies in public processions. They did this as penance for sins, in response to war, famine and plague.
 
-The practice peaked during the Black Death. In 1349, flagellant groups arose on their own across Northern and Central Europe, including England. They marched from town to town in processions. Crowds gathered to watch them beat themselves.
+The practice peaked during the Black Death. In 1349, flagellant groups arose on their own across Northern and Central Europe, including England. They marched from town to town in processions. Crowds gathered to watch them beat themselves. Many believed the plague was a punishment for sin.
 
-### Page 2 (deeds_and_result), 110 words, sources s14, s12
+### Page 2 (deeds_and_result), 101 words, sources s14, s12
 
 On 20 October 1349, Pope Clement VI condemned the flagellants in a bull. He told Church leaders to suppress them.
 
-Fear of death also shaped art. The Danse Macabre, or Dance of Death, was an art form of the late Middle Ages. It showed death leading people of every rank in a dance. Painted versions later appeared across Europe, such as canvases by Bernt Notke in Lübeck. It reminded viewers that everyone dies, rich or poor. The earliest recorded scheme was a lost mural in Paris. It was painted at Holy Innocents' Cemetery in 1424 and 1425.
+Fear of death also shaped art. The Danse Macabre, or Dance of Death, was an art form of the late Middle Ages. It showed death leading people of every rank in a dance. Painted versions later appeared across Europe, such as canvases by Bernt Notke in Lübeck. The earliest recorded scheme was a lost mural in Paris. It was painted at Holy Innocents' Cemetery in 1424 and 1425.
 
 > **Key point** (13 words, sources s12): The Danse Macabre reminded people that death comes to everyone, rich or poor.
 
-*Image brief:* A procession of barefoot penitents in white robes whipping their backs as townspeople stare. Setting: a town square in Germany, 1349.
+*Image brief:* A procession of barefoot penitents in white robes whipping their backs as townspeople stare Setting: a town square in Germany, 1349.
 
 ## 6. England tries to freeze wages
 
@@ -119,17 +118,19 @@ Fear of death also shaped art. The Danse Macabre, or Dance of Death, was an art 
 
 One of the most immediate effects of the Black Death in England was a shortage of farm labour. With so many dead, there were fewer hands to plough, sow and harvest. Wages rose in response. Hired labourers who survived could earn more than before.
 
-The landowning classes saw rising wages as a sign of social upheaval and insubordination. They reacted with force. In 1349, King Edward III passed the Ordinance of Labourers. It fixed wages at the levels they had been before the plague. Workers were not allowed to demand more.
-
-### Page 2 (event_and_result), 86 words, sources s03, s04
-
-In 1351, Parliament followed with the Statute of Labourers. It made the wage limits law. The statute reinforced the ordinance of 1349. Yet the wage limits did not end the shortage of workers.
-
-Wages kept rising, and landowners kept resisting. This caused deep resentment among the lower classes. Some people were still serfs. They had to work on their lords' lands for part of each year. In the south-east of England, serfdom was rare.
+The landowning classes saw rising wages as a sign of social upheaval and insubordination. They reacted with force. In 1349, King Edward III passed the Ordinance of Labourers. Workers were not allowed to demand more.
 
 > **Key point** (12 words, sources s03): In 1349, Edward III's Ordinance of Labourers fixed wages at pre-plague levels.
 
-*Image brief:* A royal official reading a notice to a crowd of farm workers holding scythes and rakes. Setting: a village green in England, 1349.
+### Page 2 (event_and_result), 114 words, sources s03, s04
+
+In 1351, Parliament followed with the Statute of Labourers. It made the wage limits law and reinforced the ordinance of 1349. Workers who refused to serve at the old rates could be jailed or put in the stocks. Labourers were also stopped from leaving their towns to look for better pay.
+
+Yet the wage limits did not end the shortage of workers. Wages kept rising, and landowners kept resisting. This caused deep resentment among the lower classes. Some people were still serfs. They had to work on their lords' lands for part of each year.
+
+> **Key point** (19 words, sources s04): The Statute of Labourers of 1351 made the wage limits law. Breaking it could mean jail or the stocks.
+
+*Image brief:* A royal official reading a notice to a crowd of farm workers holding scythes and rakes Setting: a village green in England, 1349.
 
 ## 7. Ragusa begins quarantine
 
@@ -139,15 +140,15 @@ The plague kept coming back. Trading cities faced a hard problem. Ships brought 
 
 Ragusa was a small trading republic on the coast of Dalmatia. Today it is the city of Dubrovnik in Croatia. In 1377 it made a new rule. Newcomers had to spend 30 days in a restricted place before entering. At first, they waited on nearby islands. Officials watched to see whether symptoms of the Black Death appeared.
 
-### Page 2 (deeds_and_result), 100 words, sources s05
+### Page 2 (deeds_and_result), 93 words, sources s05
 
-This thirty-day isolation was called a trentino. Later the period grew to forty days. The word quarantine comes from quaranta, meaning forty. It was used in the Venetian language in the 14th and 15th centuries.
+This thirty-day isolation was called a trentino. Later the period grew to forty days. In 1448, the Venetian Senate made the waiting period forty days.
 
 Isolation of the sick became a key tool against plague. Other cities built on the idea. In 1403, Venice founded the first lazaret, a plague hospital, on a small island next to the city. Genoa followed in 1467. In 1476, Marseille turned its old leper hospital into a plague hospital.
 
-> **Key point** (15 words, sources s05): The word quarantine comes from quaranta, meaning forty, after Ragusa's 1377 rule of isolating newcomers.
+> **Key point** (18 words, sources s05): The word quarantine comes from the Venetian quarantena, meaning forty days, after Ragusa's 1377 rule of isolating newcomers.
 
-*Image brief:* Travellers and sailors waiting in a small stone shelter on a rocky island facing a walled city. Setting: an island near Ragusa, 1377.
+*Image brief:* Travellers and sailors waiting in a small stone shelter on a rocky island facing a walled city Setting: an island near Ragusa, 1377.
 
 ## 8. English peasants revolt
 
@@ -157,15 +158,15 @@ Wage laws had angered workers for thirty years. Then came new taxes. In 1377, Pa
 
 That same year, Edward III died. His grandson, Richard II, became king at only ten years old. War with France was costly, and the Crown risked defaulting on its debts. In 1381, a royal official, John Bampton, tried to collect unpaid poll taxes at Brentwood in Essex. It ended in a violent clash. The revolt quickly spread across the south-east. The radical priest John Ball inspired the rebels of Kent, led by Wat Tyler.
 
-### Page 2 (event_and_result), 120 words, sources s04, s03
+### Page 2 (event_and_result), 116 words, sources s04, s03
 
 On 13 June 1381, the rebels entered London. Many townsfolk joined them. They attacked the prisons and destroyed the Savoy Palace. They seized the Tower of London and killed the Lord Chancellor, Simon Sudbury, and the Treasurer, Robert Hales. The next day, the young king met them at Mile End. He agreed to most of their demands, including the end of serfdom.
 
-On 15 June, Richard met the rebel leader Wat Tyler at Smithfield. In a scuffle, the royal party attacked Tyler, and he was killed. The revolt was crushed. Modern academics are less certain of its long-term effect on English society.
+On 15 June, Richard met the rebel leader Wat Tyler at Smithfield. In a scuffle, the royal party attacked Tyler, and he was killed. Modern academics are less certain of its long-term effect on English society.
 
 > **Key point** (18 words, sources s04): In 1381, the young Richard II promised the rebels an end to serfdom, but the revolt was crushed.
 
-*Image brief:* A boy king on horseback facing a large crowd of rebels armed with bows and staffs. Setting: Smithfield outside London, 15 June 1381.
+*Image brief:* A boy king on horseback facing a large crowd of rebels armed with bows and staffs Setting: Smithfield outside London, 15 June 1381.
 
 ## 9. London suffers the Great Plague
 
@@ -175,15 +176,15 @@ Plague returned to Europe many times over the next three centuries. In 1665, it 
 
 By this time, some cities hired plague doctors. They treated infected patients, especially the poor, who could not pay. The first mention of the famous plague doctor dates from a 1619 outbreak in Paris. Their later costume, with a waxed coat and a leather beak, became an icon. As plague spread through London in 1665, the rich fled. King Charles II and his court left for Salisbury, and later Oxford.
 
-### Page 2 (event_and_result), 108 words, sources s07
+### Page 2 (event_and_result), 106 words, sources s07
 
-The Great Plague of London killed an estimated 100,000 people in 18 months. That was almost a quarter of the city. It was the last major outbreak of bubonic plague in England.
+Each week, London published Bills of Mortality listing the dead. The bodies were buried in large plague pits. It was the last major outbreak of bubonic plague in England.
 
 The disease also struck elsewhere. In the village of Eyam in Derbyshire, plague reportedly arrived in a parcel of cloth from London. The villagers chose to quarantine themselves. This stopped the disease spreading to nearby areas. But about a third of the villagers died over fourteen months. Many London records were lost in the Great Fire of 1666.
 
-> **Key point** (18 words, sources s07): The Great Plague of London killed about 100,000 people, almost a quarter of the city, in 18 months.
+> **Key point** (19 words, sources s07): The Great Plague of London killed an estimated 100,000 people, almost a quarter of the city, in 18 months.
 
-*Image brief:* Villagers leaving food and coins at a boundary stone on a hillside above a small stone village. Setting: the edge of Eyam village in Derbyshire, 1665.
+*Image brief:* Villagers leaving food and coins at a boundary stone on a hillside above a small stone village Setting: the edge of Eyam village in Derbyshire, 1665.
 
 ## 10. Plague returns to Marseille
 
@@ -193,15 +194,15 @@ By the 18th century, plague had grown rare in Western Europe. Marseille had a st
 
 In May 1720, the merchant ship Grand-Saint-Antoine arrived from the Levant. It had sailed from Sidon in Lebanon and called at plague-ridden Cyprus. The port of Livorno had already refused it entry. A passenger and several crew had already died. Port officials placed the ship in quarantine. But powerful merchants wanted its silk and cotton for a great fair at Beaucaire. They pressured the authorities to lift the quarantine. The plague escaped into the city.
 
-### Page 2 (event_and_result), 102 words, sources s08
+### Page 2 (event_and_result), 98 words, sources s08
 
-The plague killed about 50,000 of Marseille's 90,000 people within two years. That was more than half the city. Another 50,000 died in the towns and provinces to the north. Marseille had first met plague with the Black Death, in the autumn of 1347.
+Volunteers and prisoners were sent to remove the corpses from the streets. Another 50,000 died in the towns and provinces to the north. Marseille had first met plague with the Black Death, in the autumn of 1347.
 
 To contain the disease, a plague wall was built across the countryside. It was called the mur de la peste. It was the last major outbreak of bubonic plague in Western Europe. Marseille's population did not recover to its 1720 level until 1765.
 
-> **Key point** (15 words, sources s08): The 1720 plague killed about 50,000 of Marseille's 90,000 people, more than half the city.
+> **Key point** (18 words, sources s08): Sources differ on the toll. Estimates for Marseille range from 30,000 to 50,000 dead out of 90,000 people.
 
-*Image brief:* Workers building a long dry-stone wall across rugged hills under a hot summer sky. Setting: the countryside of Provence, 1720.
+*Image brief:* Workers building a long dry-stone wall across rugged hills under a hot summer sky Setting: the countryside of Provence, 1720.
 
 ## 11. A third pandemic spreads from Yunnan
 
@@ -211,15 +212,15 @@ Plague did not vanish from the world. It survived in wild animals in certain reg
 
 In 1855, a new plague pandemic began in Yunnan. It was the third great plague pandemic in history. It spread from Yunnan along China's southeast coast. Some historians link its spread to troops returning from wars against Muslim rebels. Others point to the growing opium trade. It appeared in the Pearl River delta, including the city of Canton. The disease reached Hong Kong in 1894. From there it travelled along shipping routes.
 
-### Page 2 (event_and_result), 95 words, sources s09
+### Page 2 (event_and_result), 96 words, sources s09
 
-The third pandemic spread to every inhabited continent. It caused at least 15 million deaths. About ten to twelve million of them were in British India. The British colonial government there pressed the researcher Waldemar Haffkine to develop a plague vaccine.
+The third pandemic spread to every inhabited continent. About ten to twelve million of the deaths were in British India. The Bombay Presidency was struck from 1896. The British colonial government there pressed the researcher Waldemar Haffkine to develop a plague vaccine.
 
 The pandemic lasted for decades. According to the World Health Organization, it was considered active until 1960. In that year, deaths worldwide fell below 200 a year. During this pandemic, scientists at last found the germ behind plague.
 
 > **Key point** (16 words, sources s09): The third plague pandemic began in Yunnan in 1855 and caused at least 15 million deaths.
 
-*Image brief:* Steamships crowding a busy harbour lined with tall buildings and green hills behind. Setting: Hong Kong harbour, 1894.
+*Image brief:* Steamships crowding a busy harbour lined with tall buildings and green hills behind Setting: Hong Kong harbour, 1894.
 
 ## 12. Yersin identifies the plague germ
 
@@ -229,27 +230,33 @@ For centuries, no one knew what caused plague. In 1894, an epidemic struck Hong 
 
 Two bacteriologists worked on the problem at the same time. Alexandre Yersin was a Swiss-French scientist from the Pasteur Institute. Kitasato Shibasaburō was a Japanese bacteriologist who used the methods of Robert Koch. Each worked independently in Hong Kong. The plague would go on to reach Kobe and Calcutta. Both scientists isolated a bacterium during the Hong Kong outbreak. Yersin linked plague with a rod-shaped germ, called a bacillus. He named it in honour of the Pasteur Institute.
 
-### Page 2 (deeds_and_result), 95 words, sources s02, s01
+### Page 2 (deeds_and_result), 93 words, sources s02, s01
 
 The germ was first named Pasteurella pestis. In 1944, it was renamed Yersinia pestis, after Yersin. It caused both the Plague of Justinian and the Black Death. These were two of the deadliest pandemics in recorded history.
 
-Modern science later confirmed the link. Ancient DNA from medieval graves shows Yersinia pestis was present in Black Death victims. No other epidemic germ has been found in the remains tested. The great medieval pandemic finally had a name and a cause.
+Modern science later confirmed the link. No other epidemic germ has been found in the remains tested. The great medieval pandemic finally had a name and a cause. Today plague can be treated with antibiotics, but it still survives in wild animals.
 
-> **Key point** (16 words, sources s02): In 1894, in Hong Kong, Alexandre Yersin linked plague to a bacillus later named Yersinia pestis.
+> **Key point** (14 words, sources s02): Ancient DNA from medieval graves shows Yersinia pestis was present in Black Death victims.
 
-*Image brief:* A scientist in a white coat looking into a brass microscope in a simple hut laboratory. Setting: a field laboratory in Hong Kong, 1894.
+*Image brief:* A scientist in a white coat looking into a brass microscope in a simple hut laboratory Setting: a field laboratory in Hong Kong, 1894.
+
+## Changes in this pass (content/rewrite-b)
+
+- Death tolls are now worded as estimates, with ranges where the source gives them: Europe "up to 50 million, 30 to 60 percent", England "40 to 60 percent", London "an estimated 100,000", Marseille "Sources differ ... 30,000 to 50,000 dead out of 90,000" (the Marseille article gives 50,000 in its text and 30,000 to 40,000 in its infobox), Strasbourg "around 2,000 ... reportedly".
+- L1 p2: the siege year is now "the mid-1340s". The Siege of Caffa article gives both 1346 and 1347. Added that de' Mussi was not at the siege.
+- Cards that repeated a body sentence were rewritten in L1, L2, L3, L4, L5, L6, L7, L9, L10, L11 and L12. L4's well-poisoning card moved into the body, and the Strasbourg massacre became the L4 p2 Key point.
+- L5 p1 no longer says the same thing three times about flagellants.
+- L6 p2: added the Statute of Labourers penalties (jail, the stocks) and the limit on moving away, from the statute's text.
+- L7: "quaranta" is now the Venetian "quarantena, meaning forty days", as in the Quarantine article. Venice set forty days in 1448.
+- Quiz: 6 new mini questions, 3 rewritten (Caffa year, quarantine word, Marseille toll) and 11 re-pointed quotes, so every Key point is asked about.
 
 ## Risky claims to check
 
-- L1 Caffa story: from one account (de' Mussi); hedged. s10 also says the Mongol siege; owner research says Britannica states corpses were catapulted.
-- L2 p1 "People had no idea what caused the illness or how to stop it": framing. Check or cut.
-- L3 p1 "England traded closely with France across the Channel": framing. Weymouth seaman from Gascony: s03.
-- L4: well-poisoning accusation is in live s11. Toulon forty Jews: research file from s11. Clement VI bulls: live s11.
-- L5 p1 "Many people saw the plague as a punishment from God" and p2 "The Church grew alarmed": framing; owner research cites Britannica for divine punishment belief. Check.
-- L6 p2 "Workers who broke the rules could be punished" and "The anger would build for thirty years": inferred. Check or cut.
-- L7 p2 "Over the following centuries, port cities used similar rules" and modern quarantine lines: general. Check or cut.
-- L8 p1 "In 1381, collectors came to enforce a new poll tax": inferred from s04. Check.
-- L9 p1 plague doctors in Paris 1619 come from s06 citing Tibayrenc; beaked costume is 17th century.
-- L10 p1 "Its cargo was valuable, and the disease soon escaped into the city": framing; s08 detail on cargo not quoted. Check or cut.
-- L11 p1 steamships and railways line is framing; reached Hong Kong 1894 from s02. "Most were in India": research says 10 to 12 million in British India. Check.
-- L12 p2 antibiotics and modern wild reservoirs: general knowledge, not in checked lines. Check or cut.
+- Grounding WARNs: most facts come from the live Wikipedia articles, longer than the stored v1 excerpts. The validator cannot confirm them.
+- 14 pages are 88 to 98 words, under the 100 to 120 target but inside the hard limit. I did not pad them with unsourced lines.
+- L1 Caffa corpse story: from one account, hedged.
+- L3 p1 "Gascony was then ruled by the English king" and L3 p2 "Children were hit especially hard" in 1361: general history, not checked against a fetched page.
+- L4 p1 Clement VI noting that Jews also died of plague: from the bulls as usually summarised, not checked word for word.
+- L4 p2 Strasbourg figure: the Strasbourg massacre article carries maintenance tags. Hundreds of destroyed communities: the Persecution article gives several different counts (60 major and 150 minor, 510).
+- L5 p1 "Many believed the plague was a punishment for sin": the earlier research cites Britannica for this belief.
+- L12 p2 antibiotics and wild animal reservoirs: general knowledge.
