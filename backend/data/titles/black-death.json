@@ -31,113 +31,547 @@
       "id": "black-death.l01",
       "title_id": "black-death",
       "index": 1,
-      "heading": "The Black Death",
-      "body": "The Black Death was a plague pandemic that occurred in Europe from 1346 to 1353. It was one of the most fatal pandemics in human history, leading to the death of up to 50 million people, around 30% to 60% of the European population and approximately 33% of the Middle Eastern population. The disease was caused by the bacterium Yersinia pestis, which is primarily spread by flea bites, though it may also spread through contact with infected tissues or fluids and, in pneumonic cases, through respiratory droplets.\n\nThe Black Death had far-reaching population, economic, and cultural effects. It has been tentatively considered as the second plague pandemic, despite each of these outbreaks being separated by around 500–600 years.\n\nThe Black Death was the second great natural disaster to strike Europe during the late Middle Ages (the first one being the Great Famine of 1315–1317). There were further outbreaks throughout the Late Middle Ages. Due to the crisis of the late Middle Ages, the European population did not regain its 14th century level until the 16th century. Outbreaks of the plague recurred around the world until the early 19th century.\n\n## The siege of Caffa\n\nThe siege of Caffa was a 14th-century military encounter when Jani Beg of the Golden Horde besieged the city of Caffa (modern-day Feodosia), between two periods in the 1340s. The city of Caffa, a Genoese colony, was a vital trading hub located in Crimea. The city was then part of Gazaria, a group of seven ports located in Crimea and belonging to the maritime empire of the Republic of Genoa. The event is historically significant primarily because it is believed to be one of the earliest instances of biological warfare.\n\n![](black-death.i09)\n\nThe siege of Caffa was characterized by intense military tactics from both sides. After several years of siege, the armies of the Horde were forced to withdraw. The siege is famous for a story recounted by Italian notary Gabriel de Mussis, which attributed the subsequent spread of the Black Death to plague-infested corpses having been launched over the walls at the end of the siege.\n\n## Siege\n\nThe Mongols under Jani Beg besieged Caffa in 1343 and the Venetian territory of Tana, the cause of which was a brawl between Italians and Muslims in Tana. The siege of Caffa lasted until February 1344, when it was lifted after an Italian relief force killed 15,000 Mongol troops and destroyed their siege machines.\n\nJani Beg renewed the siege in 1345 and cut off any supplies to the city, leading to miserable conditions within Caffa. The siege was a prolonged and grueling affair, lasting several months. The Mongol army, renowned for their military prowess and tactics, faced a formidable challenge in Caffa's strong fortifications. The city's defenses were well-maintained, and the Genoese defenders were determined to hold their ground.\n\nThe Mongols employed various siege tactics, including direct assaults, bombardments, and attempts to breach the walls with siege engines. However, the Genoese, bolstered by their strategic fortifications and the ability to receive supplies by sea, managed to hold off the Mongol attacks. The stalemate continued for months, with both sides suffering significant casualties and struggling to maintain their positions.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "black-death.i02",
-        "black-death.i09"
-      ],
+      "heading": "Plague breaks out at Caffa",
       "read_aloud_text": null,
-      "source_ids": [
-        "black-death.s01",
-        "black-death.s10"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Black Death was caused by a bacterium called Yersinia pestis. It most likely spread through fleas living on black rats. In 2022, researchers pointed to its earliest known victims. They lay in two cemeteries near Lake Issyk-Kul, in what is now Kyrgyzstan. The burials date from 1338 and 1339.\n\nFrom Central Asia, the disease moved west along trade routes. Caffa was a Genoese trading port in Crimea, on the Black Sea. It sat at the end of these routes. Tension had grown between the Italians there and the Mongols of the Golden Horde.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The siege of Caffa began after the Sack of Tana. A Venetian nobleman had murdered a Mongol official. The Italians then refused to hand him over for judgement.",
+              "source_ids": [
+                "black-death.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s01",
+            "black-death.s10"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 1347, the Golden Horde army of Jani Beg besieged Caffa. Plague broke out among the besieging troops. According to one account by an Italian notary, Gabriele de' Mussi, the Mongols threw infected corpses over the city walls. The siege is believed to be one of the earliest cases of biological warfare.\n\nHistorians question whether this really started the pandemic. But from Crimea, the plague spread on Genoese ships. It reached Constantinople, Sicily and the whole Mediterranean. It went on to North Africa, West Asia and the rest of Europe.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "One account says Mongol besiegers threw plague corpses into Caffa, one of the earliest cases of biological warfare.",
+              "source_ids": [
+                "black-death.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A walled port town on a dark sea coast, with a large army camped on the hills outside",
+            "characters": [],
+            "setting": "Caffa in Crimea, 1347",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s10",
+            "black-death.s01"
+          ]
+        }
       ]
     },
     {
       "id": "black-death.l02",
       "title_id": "black-death",
       "index": 2,
-      "heading": "The germ behind plague",
-      "body": "Yersinia pestis (Y. pestis; formerly Pasteurella pestis) is a gram-negative, non-motile, coccobacillus bacterium without spores. It is related to pathogens Yersinia enterocolitica and Yersinia pseudotuberculosis, from which it evolved. Yersinia pestis is responsible for the disease plague, which caused the Plague of Justinian and the Black Death, two of the deadliest pandemics in recorded history. Plague takes three main forms: pneumonic, septicemic, and bubonic. Y. pestis is a facultative anaerobic parasitic bacterium that can infect humans primarily via its host, the oriental rat flea (Xenopsylla cheopis), but also through aerosols and airborne droplets for its pneumonic form. As a parasite of its host, the rat flea, which is also a parasite of rats, Y. pestis is a hyperparasite.\n\nY. pestis was discovered in 1894 by Alexandre Yersin, a Swiss/French physician and bacteriologist from the Pasteur Institute, during an epidemic of the plague in Hong Kong. Yersin was a member of the Pasteur school of thought. Kitasato Shibasaburō, a Japanese bacteriologist who practised Koch's methodology, was also engaged at the time in finding the causative agent of the plague. However, Yersin actually linked plague with a bacillus, initially named Pasteurella pestis; it was renamed Yersinia pestis in 1944.\n\nBetween one thousand and two thousand cases of the plague are still reported to the World Health Organization every year. With proper antibiotic treatment, the prognosis for victims is much better than before antibiotics were developed. Cases in Asia increased five- to sixfold during the time of the Vietnam War, possibly due to the disruption of ecosystems and closer proximity between people and animals. The plague is now most commonly found in the Democratic Republic of the Congo, Madagascar, and Peru. The plague also has a detrimental effect on non-human mammals; in the United States, these include the black-tailed prairie dog and the endangered black-footed ferret.",
-      "reading_minutes": 2,
-      "image_ids": [],
+      "heading": "Genoese galleys carry plague to Italy",
       "read_aloud_text": null,
-      "source_ids": [
-        "black-death.s02"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Italy was one of Europe's richest and busiest trading regions. Its ships linked the Black Sea, the Mediterranean and the ports of Western Europe. Its cities were crowded with people. Genoa and Venice ran trading posts as far away as the Black Sea.\n\nIn October 1347, twelve Genoese galleys arrived in Sicily. They carried the plague. From there the disease moved quickly by sea. It reached Genoa and Venice in January 1348. A few weeks later, an outbreak at Pisa opened the way into northern Italy. The plague was most likely carried by fleas living on black rats aboard the ships.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s01",
+            "black-death.s13"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The plague moved from Pisa across central Italy. It reached Lucca in February 1348, Florence in March, and Siena in April and May. The writer Giovanni Boccaccio famously described the Black Death in Florence. Italy's outbreak is among the best documented in Europe.\n\nFrom Italy, the plague swept across the whole continent. It killed up to 50 million people. That was 30 to 60 percent of Europe's population. About a third of the Middle East's people also died. The name Black Death was not used at the time in any European language.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Black Death killed up to 50 million people, 30 to 60 percent of Europe's population.",
+              "source_ids": [
+                "black-death.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Wooden galleys with tall masts entering a sunny harbour as people watch from the stone quay",
+            "characters": [],
+            "setting": "the port of Messina in Sicily, October 1347",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s13",
+            "black-death.s01"
+          ]
+        }
       ]
     },
     {
       "id": "black-death.l03",
       "title_id": "black-death",
       "index": 3,
-      "heading": "Plague in England",
-      "body": "The Black Death was a bubonic plague pandemic, which reached England in June 1348. It was the first and most severe manifestation of the second pandemic, caused by Yersinia pestis bacteria. The term Black Death was not used until the late 17th century.\n\nOriginating in Asia, it spread west along the trade routes across Europe and arrived on the British Isles from the English province of Gascony. The plague was spread by flea-infected rats, as well as individuals who had been infected on the continent. Rats were the reservoir hosts of the Y. pestis bacteria and the Oriental rat flea was the primary vector.\n\nThe first-known case in England was a seaman who arrived at Weymouth, Dorset, from Gascony in June 1348. By autumn, the plague had reached London, and by summer 1349 it covered the entire country, before dying down by December. Low estimates of mortality in the early 20th century have been revised upwards due to re-examination of data and new information, and a figure of 40–60% of the population is widely accepted.\n\nThe most immediate consequence was a halt to the campaigns of the Hundred Years' War. In the long term, the decrease in population caused a shortage of labour, with subsequent rise in wages, resisted by the landowners, which caused deep resentment among the lower classes. The Peasants' Revolt of 1381 was largely a result of this resentment, and even though the rebellion was suppressed, in the long term serfdom was ended in England. The Black Death also affected artistic and cultural efforts, and may have helped advance the use of the vernacular.\n\nIn 1361–1362 the plague returned to England, this time causing the death of around 20% of the population. After this the plague continued to return intermittently throughout the 14th and 15th centuries, in local or national outbreaks. From this point its effect became less severe, and one of the last outbreaks of the plague in England was the Great Plague of London in 1665–1666.\n\n## The Peasants' Revolt\n\nThe Peasants' Revolt, also named Wat Tyler's Rebellion or the Great Uprising, was a major uprising across large parts of England in 1381. The revolt had various causes, including the socio-economic and political tensions generated by the Black Death in the 1340s, the high taxes resulting from the conflict with France during the Hundred Years' War, and instability within the local leadership of London. The revolt heavily influenced the course of the Hundred Years' War by deterring later Parliaments from raising additional taxes to pay for military campaigns in France.\n\nInterpretations of the revolt by academics have shifted over the years. It was once seen as a defining moment in English history, in particular causing a promise by King Richard II to abolish serfdom, and a suspicion of Lollardy, but modern academics are less certain of its impact on subsequent social and economic history.\n\nThe revolt has been widely used in socialist literature, including by the author William Morris, and remains a potent symbol for the political left, informing the arguments surrounding the introduction of the Community Charge in the United Kingdom during the 1980s.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "black-death.i03"
-      ],
+      "heading": "The plague crosses to England",
       "read_aloud_text": null,
-      "source_ids": [
-        "black-death.s03",
-        "black-death.s04"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In 1348, plague crossed the Channel from France. According to the chronicle of the grey friars at King's Lynn, it arrived by ship from Gascony. In June 1348, the first known case in England was a seaman. He arrived at Weymouth, in Dorset, on a ship from Gascony.\n\nThe plague spread quickly. Bristol and then London were hit by the autumn of 1348. London was ideal for the disease. Its streets were narrow and full of sewage. Houses were overcrowded and poorly aired. By the summer of 1349, the plague had covered the whole country.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The death toll in England was enormous. Early 20th-century historians gave low estimates. These have since been revised upwards. Today a figure of 40 to 60 percent of the population is widely accepted.\n\nThe plague returned again and again. In 1361 and 1362, a second outbreak killed about a fifth of England's people. Whole villages were emptied. With so many dead, there were far fewer workers to farm the land. This shortage would soon change English society.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Between 40 and 60 percent of England's population died in the first wave of the Black Death.",
+              "source_ids": [
+                "black-death.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A small sailing ship moored at a stone harbour as a sick sailor is helped ashore",
+            "characters": [],
+            "setting": "the harbour at Weymouth in Dorset, June 1348",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s03"
+          ]
+        }
       ]
     },
     {
       "id": "black-death.l04",
       "title_id": "black-death",
       "index": 4,
-      "heading": "Blaming the Jews",
-      "body": "The persecution of Jews during the Black Death consisted of a series of violent mass attacks and massacres. Jewish communities were often blamed for outbreaks of the Black Death in Europe. From 1348 to 1351, acts of violence were committed in Toulon, Barcelona, Erfurt, Basel, Frankfurt, Strasbourg and elsewhere. The persecutions led to a large migration of Jews to Jagiellonian Poland and the Grand Duchy of Lithuania. There are very few Jewish sources on Jewish massacres during the Plague.\n\n![](black-death.i11)\n\n## Persecutions and massacres\n\nThe first massacre directly related to the plague took place in April 1348 in Toulon, where the Jewish quarter was sacked, and forty Jews were murdered in their homes. Shortly afterward, violence broke out in Barcelona and other Catalan cities. Other pogroms took place in France during the height of the Black Death in April and May 1348. In 1349, massacres and persecutions spread across Europe, including the Erfurt massacre, the Zürich massacre, the Basel massacre, and massacres in Aragon, Fulda and Flanders. Around 2,000 Jews were burnt alive on 14 February 1349 in the \"Valentine's Day\" Strasbourg massacre, where the plague had not yet affected the city. While the ashes smouldered, Christian residents of Strasbourg sifted through and collected the valuable possessions of Jews that were not burnt by the fires. The following September, 330 Jews were burned alive in the Kyburg Castle, east of Zürich. Many hundreds of Jewish communities were destroyed in this period. Within the 510 Jewish communities destroyed in this period, some members killed themselves to avoid the persecutions. In the spring of 1349, the Jewish community in Frankfurt am Main was annihilated. That was followed by the destruction of Jewish communities in Mainz and Cologne. The 3,000-strong Jewish population of Mainz initially defended themselves and managed to hold off the Christian attackers. However, the Christians managed to overwhelm the Jewish ghetto in the end and killed all of its Jews.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "black-death.i10",
-        "black-death.i11"
-      ],
+      "heading": "Mobs blame the Jews",
       "read_aloud_text": null,
-      "source_ids": [
-        "black-death.s11"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "No one in the 14th century knew that a bacterium caused plague. Frightened people looked for someone to blame. Jews were often made scapegoats.\n\nFalse accusations spread that Jews had caused the disease by poisoning wells. Some Jews were forced to confess under torture. Pope Clement VI tried to protect Jewish communities. In 1348 he issued two papal bulls, on 6 July and 26 September. But the Church's influence was limited. Many of these efforts to protect Jews failed.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Jews were falsely accused of causing the plague by poisoning wells, and many communities were attacked.",
+              "source_ids": [
+                "black-death.s11"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s11"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "From 1348 to 1351, mobs attacked Jews in many towns. Violence struck Toulon, Barcelona, Erfurt, Basel, Frankfurt and Strasbourg. In April 1348 in Toulon, the Jewish quarter was sacked and forty Jews were murdered.\n\nOn 14 February 1349, around 2,000 Jews were burnt alive in Strasbourg. The plague had not even reached the city yet. In 1349, massacres spread across Europe. Jews were killed in Erfurt, Zürich, Basel, Aragon, Fulda and Flanders. Many hundreds of Jewish communities were destroyed in this period. Very few Jewish sources survive from the time. So many figures come from later accounts.",
+          "blocks": [],
+          "names": [],
+          "image": {
+            "scene_brief": "A pope in white robes seated on a throne, handing a sealed scroll to a kneeling messenger",
+            "characters": [],
+            "setting": "the papal palace at Avignon, 1348",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s11"
+          ]
+        }
       ]
     },
     {
       "id": "black-death.l05",
       "title_id": "black-death",
       "index": 5,
-      "heading": "The dance of death",
-      "body": "The Danse macabre, also called the Dance of Death, is an artistic genre of allegory from the Late Middle Ages on the universality of death.\n\nThe Danse macabre consists of the dead, or a personification of death, summoning representatives from all walks of life to dance along to the grave, typically with a pope, emperor, king, child, and labourer. It was produced as memento mori, to remind people of the fragility of their lives and the vanity of earthly glory. Its origins are postulated from illustrated sermon texts; the earliest recorded visual scheme (apart from 14th century Triumph of Death paintings) was a now-lost mural at Holy Innocents' Cemetery in Paris dating from 1424 to 1425. In 1874 the French composer Camille Saint-Saëns wrote Danse macabre, Op. 40, a haunting symphonic \"poem\" for orchestra. It premiered 24 January 1875.\n\n## Background\n\nReligion is an important contextual factor around the Dance of Death tradition and its effect on the population, with new eschatology concepts in the fourteenth century being critical for the development of the Dance of Death. Early examples of Dance of Death artwork were present in religious contexts such as murals on Christian church walls. These served to remind people about the inevitability of death and urge moral reflection in order to cope with this reality. In his 1998 study on medieval religious practices, historian Francis Rapp wrote thatChristians were moved by the sight of the Infant Jesus playing on his mother's knee; their hearts were touched by the Pietà; and patron saints reassured them by their presence. But, all the while, the danse macabre urged them not to forget the end of all earthly things.It is generally agreed upon by scholars that Dance of Death depictions do show realistic dancing based on the quality of gestures seen in artwork and familiarity with steps found in texts. The paintings include body positions that seem to indicate movement, particular gestures, and specific orders and dynamics between the characters, while texts use relevant dance vocabulary.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "black-death.i12"
-      ],
+      "heading": "Flagellants march through Europe",
       "read_aloud_text": null,
-      "source_ids": [
-        "black-death.s12"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In the 14th century, a movement called Flagellantism became popular in Western Christianity. Other outbreaks of it had come before, in 1296 and in 1333 and 1334. Flagellants beat themselves in public processions to repent of sins. Its followers whipped their own bodies in public. They did this as penance for sins, in response to war, famine and plague.\n\nThe practice peaked during the Black Death. In 1349, flagellant groups arose on their own across Northern and Central Europe, including England. They marched from town to town in processions. Crowds gathered to watch them beat themselves.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s14",
+            "black-death.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "On 20 October 1349, Pope Clement VI condemned the flagellants in a bull. He told Church leaders to suppress them.\n\nFear of death also shaped art. The Danse Macabre, or Dance of Death, was an art form of the late Middle Ages. It showed death leading people of every rank in a dance. Painted versions later appeared across Europe, such as canvases by Bernt Notke in Lübeck. It reminded viewers that everyone dies, rich or poor. The earliest recorded scheme was a lost mural in Paris. It was painted at Holy Innocents' Cemetery in 1424 and 1425.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Danse Macabre reminded people that death comes to everyone, rich or poor.",
+              "source_ids": [
+                "black-death.s12"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A procession of barefoot penitents in white robes whipping their backs as townspeople stare",
+            "characters": [],
+            "setting": "a town square in Germany, 1349",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s14",
+            "black-death.s12"
+          ]
+        }
       ]
     },
     {
       "id": "black-death.l06",
       "title_id": "black-death",
       "index": 6,
-      "heading": "Inventing quarantine",
-      "body": "A quarantine is a restriction on the movement of people, animals, and goods which is intended to prevent the spread of disease or pests. It is often used in connection to disease and illness, preventing the movement of those who may have been exposed to a communicable disease, yet do not have a confirmed medical diagnosis. It is distinct from medical isolation, in which those confirmed to be infected with a communicable disease are separated, or isolated, from the healthy population.\n\nThe concept of quarantine is known to have been practiced around the world throughout history. Notable quarantines in modern history include the village of Eyam in 1665 during the bubonic plague outbreak in England; East Samoa during the 1918 flu pandemic; the Diphtheria outbreak during the 1925 serum run to Nome, the 1972 Yugoslav smallpox outbreak, the 2002–2004 SARS outbreak, the 2013–2016 Western African Ebola epidemic, and extensive quarantines throughout the world during the COVID-19 pandemic.\n\nEthical and practical considerations must be contemplated in the application of quarantine to people. Practice differs from country to country, as different countries vest the authority to quarantine their citizens and other persons under a variety of scenarios at different levels of government, with wide variation in quarantine enforcement mechanisms.\n\n![](black-death.i05)\n\nIn some countries, quarantine is just one of many measures governed by legislation relating to the broader concept of biosecurity. For example, Australian biosecurity is mostly governed by the single overarching Biosecurity Act 2015. However, that is not the only Australian law focusing on quarantine; Section 107 of the Constitution preserves states' broad residual legislative powers, including public health powers, and Section 51(ix) gives the Commonwealth power to legislate with respect to quarantine—that power is generally concurrent rather than exclusive. As a result, both the Commonwealth and the states can enact quarantine laws, with Commonwealth law prevailing in cases of inconsistency.\n\n## Plague doctors\n\nA plague doctor was a type of physician who treated victims of plague during epidemics in 17th-century Europe. These physicians were hired by the affected cities to treat infected patients regardless of income, especially the poor, who could not afford to pay.\n\nPlague doctors had a mixed reputation, with some citizens seeing their presence as a warning to leave the area or that death was near. Some plague doctors were said to charge patients and their families additional fees for special treatments or false cures. In many cases, these doctors were not experienced or trained physicians or surgeons; instead they were volunteers, second-rate doctors, or young doctors just starting a career. Plague doctors rarely cured patients, instead serving to record death tolls and the number of infected people for demographic purposes.\n\nIn France and the Netherlands, plague doctors often lacked medical training and were referred to as \"empirics\". Plague doctors were known as municipal or \"community plague doctors\", whereas \"general practitioners\" were separate doctors and both might be in the same city or town simultaneously.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "black-death.i04",
-        "black-death.i05"
-      ],
+      "heading": "England tries to freeze wages",
       "read_aloud_text": null,
-      "source_ids": [
-        "black-death.s05",
-        "black-death.s06"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "One of the most immediate effects of the Black Death in England was a shortage of farm labour. With so many dead, there were fewer hands to plough, sow and harvest. Wages rose in response. Hired labourers who survived could earn more than before.\n\nThe landowning classes saw rising wages as a sign of social upheaval and insubordination. They reacted with force. In 1349, King Edward III passed the Ordinance of Labourers. It fixed wages at the levels they had been before the plague. Workers were not allowed to demand more.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 1351, Parliament followed with the Statute of Labourers. It made the wage limits law. The statute reinforced the ordinance of 1349. Yet the wage limits did not end the shortage of workers.\n\nWages kept rising, and landowners kept resisting. This caused deep resentment among the lower classes. Some people were still serfs. They had to work on their lords' lands for part of each year. In the south-east of England, serfdom was rare.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1349, Edward III's Ordinance of Labourers fixed wages at pre-plague levels.",
+              "source_ids": [
+                "black-death.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A royal official reading a notice to a crowd of farm workers holding scythes and rakes",
+            "characters": [],
+            "setting": "a village green in England, 1349",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s03",
+            "black-death.s04"
+          ]
+        }
       ]
     },
     {
       "id": "black-death.l07",
       "title_id": "black-death",
       "index": 7,
-      "heading": "London, 1665",
-      "body": "The Great Plague of London, lasting from 1665 to 1666, was the most recent major epidemic of the bubonic plague to occur in England. It happened within the centuries-long Second Pandemic, a period of intermittent bubonic plague epidemics that originated in Central Asia in 1331 (the first year of the Black Death), and included related diseases such as pneumonic plague and septicemic plague, which lasted until 1750.\n\nThe Great Plague killed an estimated 100,000 people—almost a quarter of London's population—in 18 months. The plague was caused by the Yersinia pestis bacterium, which is usually transmitted to a human by the bite of a flea or louse.\n\n![](black-death.i07)\n\nThe 1665–66 epidemic was on a much smaller scale than the earlier Black Death pandemic. It became known afterwards as the \"great\" plague mainly because it was the last widespread outbreak of bubonic plague in England during the 400-year Second Pandemic.\n\n## Marseille, 1720\n\nThe Great Plague of Marseille, also known as the Plague of Provence, was the last major outbreak of bubonic plague in Western Europe. Arriving in Marseille, France, in 1720, the disease killed over 100,000 people: 50,000 in the city during the next two years, out of a total population of 90,000 (more than 50% of the city's population) and another 50,000 to the north in surrounding provinces and towns.\n\n![](black-death.i08)\n\nWhile economic activity took only a few years to recover, as trade expanded to the West Indies and Latin America, it was not until 1765 that the population returned to its pre-1720 level.\n\n## The third pandemic\n\nThe third plague pandemic was a major plague pandemic that began in Yunnan, China, in 1855. Its name refers to its status as the third of at least three known major episodes of bubonic plague. This pandemic caused by the spread of the bacterium Yersinia pestis spread to all inhabited continents, and ultimately led to at least 15 million deaths worldwide, including 10~12 million in British Raj India and 2.2 million in China. It is estimated to have had one of the highest death tolls among pandemics in human history, though the third plague pandemic killed fewer people than the second plague pandemic (and possibly the first).\n\nAccording to the World Health Organization, the pandemic was considered active until 1960, when worldwide casualties dropped below 200 per year. Plague deaths have continued at a lower level ever since, as plague persists in enzootic reservoirs across Asia, Africa, South America, and the western United States.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "black-death.i06",
-        "black-death.i07",
-        "black-death.i08"
-      ],
+      "heading": "Ragusa begins quarantine",
       "read_aloud_text": null,
-      "source_ids": [
-        "black-death.s07",
-        "black-death.s08",
-        "black-death.s09"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "The plague kept coming back. Trading cities faced a hard problem. Ships brought food and wealth. But they could also bring disease. In the first years of the Black Death, in 1348, Venice appointed three guardians of public health.\n\nRagusa was a small trading republic on the coast of Dalmatia. Today it is the city of Dubrovnik in Croatia. In 1377 it made a new rule. Newcomers had to spend 30 days in a restricted place before entering. At first, they waited on nearby islands. Officials watched to see whether symptoms of the Black Death appeared.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "This thirty-day isolation was called a trentino. Later the period grew to forty days. The word quarantine comes from quaranta, meaning forty. It was used in the Venetian language in the 14th and 15th centuries.\n\nIsolation of the sick became a key tool against plague. Other cities built on the idea. In 1403, Venice founded the first lazaret, a plague hospital, on a small island next to the city. Genoa followed in 1467. In 1476, Marseille turned its old leper hospital into a plague hospital.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The word quarantine comes from quaranta, meaning forty, after Ragusa's 1377 rule of isolating newcomers.",
+              "source_ids": [
+                "black-death.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Travellers and sailors waiting in a small stone shelter on a rocky island facing a walled city",
+            "characters": [],
+            "setting": "an island near Ragusa, 1377",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "black-death.l08",
+      "title_id": "black-death",
+      "index": 8,
+      "heading": "English peasants revolt",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Wage laws had angered workers for thirty years. Then came new taxes. In 1377, Parliament introduced a poll tax of four pence on every person over 14. More poll taxes followed.\n\nThat same year, Edward III died. His grandson, Richard II, became king at only ten years old. War with France was costly, and the Crown risked defaulting on its debts. In 1381, a royal official, John Bampton, tried to collect unpaid poll taxes at Brentwood in Essex. It ended in a violent clash. The revolt quickly spread across the south-east. The radical priest John Ball inspired the rebels of Kent, led by Wat Tyler.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s04",
+            "black-death.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "On 13 June 1381, the rebels entered London. Many townsfolk joined them. They attacked the prisons and destroyed the Savoy Palace. They seized the Tower of London and killed the Lord Chancellor, Simon Sudbury, and the Treasurer, Robert Hales. The next day, the young king met them at Mile End. He agreed to most of their demands, including the end of serfdom.\n\nOn 15 June, Richard met the rebel leader Wat Tyler at Smithfield. In a scuffle, the royal party attacked Tyler, and he was killed. The revolt was crushed. Modern academics are less certain of its long-term effect on English society.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1381, the young Richard II promised the rebels an end to serfdom, but the revolt was crushed.",
+              "source_ids": [
+                "black-death.s04"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A boy king on horseback facing a large crowd of rebels armed with bows and staffs",
+            "characters": [],
+            "setting": "Smithfield outside London, 15 June 1381",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s04",
+            "black-death.s03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "black-death.l09",
+      "title_id": "black-death",
+      "index": 9,
+      "heading": "London suffers the Great Plague",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Plague returned to Europe many times over the next three centuries. In 1665, it struck London again. The city was crowded, with narrow, dirty streets.\n\nBy this time, some cities hired plague doctors. They treated infected patients, especially the poor, who could not pay. The first mention of the famous plague doctor dates from a 1619 outbreak in Paris. Their later costume, with a waxed coat and a leather beak, became an icon. As plague spread through London in 1665, the rich fled. King Charles II and his court left for Salisbury, and later Oxford.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s07",
+            "black-death.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Great Plague of London killed an estimated 100,000 people in 18 months. That was almost a quarter of the city. It was the last major outbreak of bubonic plague in England.\n\nThe disease also struck elsewhere. In the village of Eyam in Derbyshire, plague reportedly arrived in a parcel of cloth from London. The villagers chose to quarantine themselves. This stopped the disease spreading to nearby areas. But about a third of the villagers died over fourteen months. Many London records were lost in the Great Fire of 1666.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Great Plague of London killed about 100,000 people, almost a quarter of the city, in 18 months.",
+              "source_ids": [
+                "black-death.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Villagers leaving food and coins at a boundary stone on a hillside above a small stone village",
+            "characters": [],
+            "setting": "the edge of Eyam village in Derbyshire, 1665",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "black-death.l10",
+      "title_id": "black-death",
+      "index": 10,
+      "heading": "Plague returns to Marseille",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "By the 18th century, plague had grown rare in Western Europe. Marseille had a strict quarantine system, with a lazaret on islands outside the harbour.\n\nIn May 1720, the merchant ship Grand-Saint-Antoine arrived from the Levant. It had sailed from Sidon in Lebanon and called at plague-ridden Cyprus. The port of Livorno had already refused it entry. A passenger and several crew had already died. Port officials placed the ship in quarantine. But powerful merchants wanted its silk and cotton for a great fair at Beaucaire. They pressured the authorities to lift the quarantine. The plague escaped into the city.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s08"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The plague killed about 50,000 of Marseille's 90,000 people within two years. That was more than half the city. Another 50,000 died in the towns and provinces to the north. Marseille had first met plague with the Black Death, in the autumn of 1347.\n\nTo contain the disease, a plague wall was built across the countryside. It was called the mur de la peste. It was the last major outbreak of bubonic plague in Western Europe. Marseille's population did not recover to its 1720 level until 1765.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The 1720 plague killed about 50,000 of Marseille's 90,000 people, more than half the city.",
+              "source_ids": [
+                "black-death.s08"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Workers building a long dry-stone wall across rugged hills under a hot summer sky",
+            "characters": [],
+            "setting": "the countryside of Provence, 1720",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "black-death.l11",
+      "title_id": "black-death",
+      "index": 11,
+      "heading": "A third pandemic spreads from Yunnan",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Plague did not vanish from the world. It survived in wild animals in certain regions. Western Yunnan, in southern China, is one of these natural reservoirs.\n\nIn 1855, a new plague pandemic began in Yunnan. It was the third great plague pandemic in history. It spread from Yunnan along China's southeast coast. Some historians link its spread to troops returning from wars against Muslim rebels. Others point to the growing opium trade. It appeared in the Pearl River delta, including the city of Canton. The disease reached Hong Kong in 1894. From there it travelled along shipping routes.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s09"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The third pandemic spread to every inhabited continent. It caused at least 15 million deaths. About ten to twelve million of them were in British India. The British colonial government there pressed the researcher Waldemar Haffkine to develop a plague vaccine.\n\nThe pandemic lasted for decades. According to the World Health Organization, it was considered active until 1960. In that year, deaths worldwide fell below 200 a year. During this pandemic, scientists at last found the germ behind plague.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The third plague pandemic began in Yunnan in 1855 and caused at least 15 million deaths.",
+              "source_ids": [
+                "black-death.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Steamships crowding a busy harbour lined with tall buildings and green hills behind",
+            "characters": [],
+            "setting": "Hong Kong harbour, 1894",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "black-death.l12",
+      "title_id": "black-death",
+      "index": 12,
+      "heading": "Yersin identifies the plague germ",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "For centuries, no one knew what caused plague. In 1894, an epidemic struck Hong Kong. Scientists came to study it.\n\nTwo bacteriologists worked on the problem at the same time. Alexandre Yersin was a Swiss-French scientist from the Pasteur Institute. Kitasato Shibasaburō was a Japanese bacteriologist who used the methods of Robert Koch. Each worked independently in Hong Kong. The plague would go on to reach Kobe and Calcutta. Both scientists isolated a bacterium during the Hong Kong outbreak. Yersin linked plague with a rod-shaped germ, called a bacillus. He named it in honour of the Pasteur Institute.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "black-death.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "The germ was first named Pasteurella pestis. In 1944, it was renamed Yersinia pestis, after Yersin. It caused both the Plague of Justinian and the Black Death. These were two of the deadliest pandemics in recorded history.\n\nModern science later confirmed the link. Ancient DNA from medieval graves shows Yersinia pestis was present in Black Death victims. No other epidemic germ has been found in the remains tested. The great medieval pandemic finally had a name and a cause.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In 1894, in Hong Kong, Alexandre Yersin linked plague to a bacillus later named Yersinia pestis.",
+              "source_ids": [
+                "black-death.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A scientist in a white coat looking into a brass microscope in a simple hut laboratory",
+            "characters": [],
+            "setting": "a field laboratory in Hong Kong, 1894",
+            "image_id": null
+          },
+          "source_ids": [
+            "black-death.s02",
+            "black-death.s01"
+          ]
+        }
       ]
     }
   ],
@@ -159,207 +593,850 @@
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i02",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i02-72a5c8d055.png",
-      "width": 1600,
-      "height": 1397,
-      "alt": "The spread of the Black Death in Europe, North Africa, and West Asia (1346–1353)",
-      "kind": "map",
-      "author": "Flappiefh",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:1346-1353_spread_of_the_Black_Death_in_Europe_map.svg",
-      "credit_line": "Flappiefh · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i03",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i03-a58d8b7930.jpg",
-      "width": 1600,
-      "height": 1543,
-      "alt": "Richard II meeting with the rebels of the Peasants' Revolt of 1381.",
-      "kind": "other",
-      "author": "Jean Froissart",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Jean_Froissart,_Chroniques,_154v,_12148_btv1b8438605hf336,_crop.jpg",
-      "credit_line": "Jean Froissart · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i04",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i04-971605f77c.jpg",
-      "width": 1600,
-      "height": 1062,
-      "alt": "A quarantine was imposed on parts of East Birmingham Hospital after a 1978 smallpox outbreak.",
-      "kind": "other",
-      "author": "Dr Graham Beards",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Wards_32-33_EBH,_1978.jpg",
-      "credit_line": "Dr Graham Beards · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i05",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i05-db9fe4ecb1.png",
-      "width": 1600,
-      "height": 2204,
-      "alt": "Satirical Copper engraving of a plague doctor of 17th-century Rome, by Paulus Fürst, 1656.",
-      "kind": "painting",
-      "author": "I. Columbina, ad vivum delineavit. Paulus Fürst Excud〈i〉t.",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Paul_F%C3%BCrst,_Der_Doctor_Schnabel_von_Rom_(Holl%C3%A4nder_version).png",
-      "credit_line": "I. Columbina, ad vivum delineavit. Paulus Fürst Excud〈i〉t. · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i06",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i06-c7c0181ba5.jpg",
-      "width": 1600,
-      "height": 2227,
-      "alt": "The Great Plague of London, in 1665, killed up to 100,000 people.",
-      "kind": "other",
-      "author": "unknwn",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Great_plague_of_london-1665.jpg",
-      "credit_line": "unknwn · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i07",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i07-c9444a655b.png",
-      "width": 1600,
-      "height": 1043,
-      "alt": "Scène de la peste de 1720 à la Tourette (Marseille), featuring Nicolas Roze, painted by Michel Serre",
-      "kind": "other",
-      "author": "Michel Serre",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Chevalier_Roze_%C3%A0_la_Tourette_-_1720.PNG",
-      "credit_line": "Michel Serre · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i08",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i08-b08184817a.jpg",
-      "width": 1600,
-      "height": 1148,
-      "alt": "Contemporary painting of Marseille during the Great Plague",
-      "kind": "painting",
-      "author": "Michel Serre",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Michel_Serre-Peste-Cours_Belsunce.jpg",
-      "credit_line": "Michel Serre · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i09",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i09-6aa23406ca.jpg",
-      "width": 1600,
-      "height": 1052,
-      "alt": "Genoese fortress in Theodosia (Feodosia, Crimea)",
-      "kind": "other",
-      "author": "Qypchak",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:THEODOSIA_01.jpg",
-      "credit_line": "Qypchak · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i10",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i10-af1fadf81e.jpg",
-      "width": 1600,
-      "height": 1087,
-      "alt": "Jews being burned at the stake in 1349. Miniature from a 14th-century manuscript Antiquitates Flandriae by Gilles Li Muisis",
-      "kind": "art",
-      "author": "Pierart dou Tielt (fl. 1340-1360)",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Doutielt1.jpg",
-      "credit_line": "Pierart dou Tielt (fl. 1340-1360) · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i11",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i11-27a0b3cdbf.jpg",
-      "width": 1600,
-      "height": 1078,
-      "alt": "Map of anti-Jewish persecutions in Europe around the time of the Black Death",
-      "kind": "map",
-      "author": "Unknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Black_death.jpg",
-      "credit_line": "Unknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "black-death.i12",
-      "title_id": "black-death",
-      "url": "http://10.0.2.2:8000/media/black-death/i12-9b430ebd3f.jpg",
-      "width": 1600,
-      "height": 1365,
-      "alt": "Inspired by the Black Death, The Dance of Death, or Danse Macabre, an allegory on the universality of death, was a common painting motif in the late medieval period.",
-      "kind": "painting",
-      "author": "Michael Wolgemut",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_Dance_of_Death_(CCLXIIIIv).jpg",
-      "credit_line": "Michael Wolgemut · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "black-death.q001",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l01",
+      "prompt": "What bacterium was responsible for causing the Black Death?",
+      "options": [
+        "Yersinia pestis",
+        "Bacillus anthracis",
+        "Vibrio cholerae",
+        "Mycobacterium leprae"
+      ],
+      "correct_index": 0,
+      "explanation": "The Black Death was caused by the bacterium Yersinia pestis.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Black Death was caused by a bacterium called Yersinia pestis."
+    },
+    {
+      "id": "black-death.q002",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l01",
+      "prompt": "In what year did the Golden Horde army besiege the Genoese trading port of Caffa?",
+      "options": [
+        "1347",
+        "1338",
+        "1362",
+        "1351"
+      ],
+      "correct_index": 0,
+      "explanation": "The Golden Horde army besieged Caffa in 1347.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1347, the Golden Horde army of Jani Beg besieged Caffa."
+    },
+    {
+      "id": "black-death.q003",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l01",
+      "prompt": "Who led the Golden Horde army that besieged Caffa in 1347?",
+      "options": [
+        "Simon Sudbury",
+        "Jani Beg",
+        "Gabriele de' Mussi",
+        "John Bampton"
+      ],
+      "correct_index": 1,
+      "explanation": "Jani Beg led the Golden Horde army during the siege of Caffa.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1347, the Golden Horde army of Jani Beg besieged Caffa."
+    },
+    {
+      "id": "black-death.q004",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l02",
+      "prompt": "What percentage of Europe's population is estimated to have died from the Black Death?",
+      "options": [
+        "10 to 20 percent",
+        "20 to 30 percent",
+        "70 to 80 percent",
+        "30 to 60 percent"
+      ],
+      "correct_index": 3,
+      "explanation": "The Black Death killed between 30 and 60 percent of Europe's population.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "That was 30 to 60 percent of Europe's population."
+    },
+    {
+      "id": "black-death.q005",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l02",
+      "prompt": "How many Genoese galleys arrived in Sicily carrying the plague in October 1347?",
+      "options": [
+        "Forty",
+        "Twenty",
+        "Twelve",
+        "Three"
+      ],
+      "correct_index": 2,
+      "explanation": "Twelve Genoese galleys brought the plague to Sicily in October 1347.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In October 1347, twelve Genoese galleys arrived in Sicily."
+    },
+    {
+      "id": "black-death.q006",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l03",
+      "prompt": "Where did the first known Black Death case in England arrive in June 1348?",
+      "options": [
+        "Bristol",
+        "King's Lynn",
+        "London",
+        "Weymouth"
+      ],
+      "correct_index": 3,
+      "explanation": "The first known case in England was a seaman who arrived at Weymouth, Dorset.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In June 1348, the first known case in England was a seaman. He arrived at Weymouth, in Dorset, on a ship from Gascony."
+    },
+    {
+      "id": "black-death.q007",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l03",
+      "prompt": "What percentage of England's population is widely accepted to have died in the first wave?",
+      "options": [
+        "10 to 20 percent",
+        "20 to 30 percent",
+        "30 to 40 percent",
+        "40 to 60 percent"
+      ],
+      "correct_index": 3,
+      "explanation": "Between 40 and 60 percent of England's population died in the first wave of the plague.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Today a figure of 40 to 60 percent of the population is widely accepted."
+    },
+    {
+      "id": "black-death.q008",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l03",
+      "prompt": "How much of England's population was killed in the second outbreak in 1361 and 1362?",
+      "options": [
+        "About a third",
+        "About a tenth",
+        "About half",
+        "About a fifth"
+      ],
+      "correct_index": 3,
+      "explanation": "The second outbreak in 1361 and 1362 killed about a fifth of England's people.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1361 and 1362, a second outbreak killed about a fifth of England's people."
+    },
+    {
+      "id": "black-death.q009",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l04",
+      "prompt": "What false accusation was made against Jews during the Black Death?",
+      "options": [
+        "Fleeing quarantine zones",
+        "Stealing church supplies",
+        "Smuggling infected cloth",
+        "Poisoning wells"
+      ],
+      "correct_index": 3,
+      "explanation": "Jews were falsely accused of spreading the plague by poisoning wells.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "False accusations spread that Jews had caused the disease by poisoning wells."
+    },
+    {
+      "id": "black-death.q010",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l04",
+      "prompt": "Which pope issued papal bulls in 1348 attempting to protect Jewish communities?",
+      "options": [
+        "Pope Innocent III",
+        "Pope Gregory XI",
+        "Pope Urban VI",
+        "Pope Clement VI"
+      ],
+      "correct_index": 3,
+      "explanation": "Pope Clement VI issued two papal bulls in 1348 to protect Jewish communities.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Pope Clement VI tried to protect Jewish communities. In 1348 he issued two papal bulls, on 6 July and 26 September."
+    },
+    {
+      "id": "black-death.q011",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l05",
+      "prompt": "What did flagellants do in public processions during the Black Death?",
+      "options": [
+        "Burned contaminated merchant shipments",
+        "Enforced strict isolation on incoming travelers",
+        "Distributed free medicine to the urban poor",
+        "Beat themselves to repent of sins"
+      ],
+      "correct_index": 3,
+      "explanation": "Flagellants whipped themselves publicly in processions to repent of sins.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Flagellants beat themselves in public processions to repent of sins."
+    },
+    {
+      "id": "black-death.q012",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l05",
+      "prompt": "In what year did Pope Clement VI issue a bull condemning the flagellants?",
+      "options": [
+        "1338",
+        "1377",
+        "1347",
+        "1349"
+      ],
+      "correct_index": 3,
+      "explanation": "Pope Clement VI condemned the flagellants in a bull issued in 1349.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 20 October 1349, Pope Clement VI condemned the flagellants in a bull."
+    },
+    {
+      "id": "black-death.q013",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l05",
+      "prompt": "What artistic motif from the late Middle Ages depicted death leading people of every rank?",
+      "options": [
+        "The Mur de la Peste",
+        "The Trentino",
+        "The Grand Fair",
+        "The Danse Macabre"
+      ],
+      "correct_index": 3,
+      "explanation": "The Danse Macabre showed death leading individuals of all social ranks in a dance.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Danse Macabre, or Dance of Death, was an art form of the late Middle Ages. It showed death leading people of every rank in a dance."
+    },
+    {
+      "id": "black-death.q014",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l06",
+      "prompt": "Which English monarch enacted the Ordinance of Labourers in 1349?",
+      "options": [
+        "King Charles II",
+        "King Edward III",
+        "King Henry VIII",
+        "King Richard II"
+      ],
+      "correct_index": 1,
+      "explanation": "King Edward III issued the Ordinance of Labourers in 1349.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1349, King Edward III passed the Ordinance of Labourers."
+    },
+    {
+      "id": "black-death.q015",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l06",
+      "prompt": "What did King Edward III's Ordinance of Labourers do to wages?",
+      "options": [
+        "It required payment in silver coin only",
+        "It fixed wages at pre-plague levels",
+        "It doubled wages for agricultural workers",
+        "It allowed landowners to withhold all pay"
+      ],
+      "correct_index": 1,
+      "explanation": "The Ordinance of Labourers fixed wages at pre-plague levels.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It fixed wages at the levels they had been before the plague."
+    },
+    {
+      "id": "black-death.q016",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l07",
+      "prompt": "What does the Venetian word 'quaranta', from which 'quarantine' originates, mean?",
+      "options": [
+        "Hospital",
+        "Isolation",
+        "Thirty",
+        "Forty"
+      ],
+      "correct_index": 3,
+      "explanation": "The term quarantine comes from quaranta, meaning forty.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The word quarantine comes from quaranta, meaning forty."
+    },
+    {
+      "id": "black-death.q017",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l07",
+      "prompt": "Which republic introduced a mandatory 30-day isolation period for newcomers in 1377?",
+      "options": [
+        "Pisa",
+        "Ragusa",
+        "Venice",
+        "Genoa"
+      ],
+      "correct_index": 1,
+      "explanation": "Ragusa mandated a 30-day isolation for newcomers in 1377.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1377 it made a new rule. Newcomers had to spend 30 days in a restricted place before entering."
+    },
+    {
+      "id": "black-death.q018",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l07",
+      "prompt": "Which city established the first lazaret (plague hospital) in 1403?",
+      "options": [
+        "Genoa",
+        "Ragusa",
+        "Venice",
+        "Marseille"
+      ],
+      "correct_index": 2,
+      "explanation": "Venice founded the first lazaret on an island near the city in 1403.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1403, Venice founded the first lazaret, a plague hospital, on a small island next to the city."
+    },
+    {
+      "id": "black-death.q019",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l08",
+      "prompt": "How old was Richard II when he became king of England in 1377?",
+      "options": [
+        "Eighteen years old",
+        "Ten years old",
+        "Fourteen years old",
+        "Twenty-one years old"
+      ],
+      "correct_index": 1,
+      "explanation": "Richard II became king at ten years old following Edward III's death in 1377.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "That same year, Edward III died. His grandson, Richard II, became king at only ten years old."
+    },
+    {
+      "id": "black-death.q020",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l08",
+      "prompt": "Who led the rebels of Kent during the English Peasants' Revolt of 1381?",
+      "options": [
+        "Wat Tyler",
+        "Simon Sudbury",
+        "John Bampton",
+        "Robert Hales"
+      ],
+      "correct_index": 0,
+      "explanation": "Wat Tyler led the rebels of Kent during the 1381 revolt.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The radical priest John Ball inspired the rebels of Kent, led by Wat Tyler."
+    },
+    {
+      "id": "black-death.q021",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l09",
+      "prompt": "In what year did the Great Plague strike London?",
+      "options": [
+        "1619",
+        "1665",
+        "1720",
+        "1666"
+      ],
+      "correct_index": 1,
+      "explanation": "The Great Plague struck London in 1665.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1665, it struck London again."
+    },
+    {
+      "id": "black-death.q022",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l09",
+      "prompt": "How many people in London are estimated to have died within 18 months during the 1665 plague?",
+      "options": [
+        "An estimated 100,000",
+        "About 10,000",
+        "Over 500,000",
+        "About 50,000"
+      ],
+      "correct_index": 0,
+      "explanation": "An estimated 100,000 people died in 18 months during London's Great Plague.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Great Plague of London killed an estimated 100,000 people in 18 months."
+    },
+    {
+      "id": "black-death.q023",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l09",
+      "prompt": "What proportion of the population of Eyam died during their voluntary fourteen-month quarantine?",
+      "options": [
+        "Nearly everyone",
+        "About a fifth",
+        "About a third",
+        "About a tenth"
+      ],
+      "correct_index": 2,
+      "explanation": "About a third of the villagers of Eyam died during their fourteen-month isolation.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "But about a third of the villagers died over fourteen months."
+    },
+    {
+      "id": "black-death.q024",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l10",
+      "prompt": "In what year did the Grand-Saint-Antoine arrive in Marseille carrying the plague?",
+      "options": [
+        "1855",
+        "1720",
+        "1665",
+        "1765"
+      ],
+      "correct_index": 1,
+      "explanation": "The Grand-Saint-Antoine arrived in Marseille in May 1720.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In May 1720, the merchant ship Grand-Saint-Antoine arrived from the Levant."
+    },
+    {
+      "id": "black-death.q025",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l10",
+      "prompt": "How many of Marseille's 90,000 people died within two years during the 1720 outbreak?",
+      "options": [
+        "About 10,000",
+        "About 25,000",
+        "About 50,000",
+        "About 80,000"
+      ],
+      "correct_index": 2,
+      "explanation": "About 50,000 of Marseille's 90,000 residents died within two years.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The plague killed about 50,000 of Marseille's 90,000 people within two years."
+    },
+    {
+      "id": "black-death.q026",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l11",
+      "prompt": "In which region of southern China did the third plague pandemic begin in 1855?",
+      "options": [
+        "Hong Kong",
+        "Canton",
+        "Yunnan",
+        "Sichuan"
+      ],
+      "correct_index": 2,
+      "explanation": "The third plague pandemic began in Yunnan in 1855.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1855, a new plague pandemic began in Yunnan."
+    },
+    {
+      "id": "black-death.q027",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l11",
+      "prompt": "At least how many deaths were caused worldwide by the third plague pandemic?",
+      "options": [
+        "15 million",
+        "50 million",
+        "5 million",
+        "10 million"
+      ],
+      "correct_index": 0,
+      "explanation": "The third plague pandemic caused at least 15 million deaths.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "It caused at least 15 million deaths."
+    },
+    {
+      "id": "black-death.q028",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l11",
+      "prompt": "How many of the third pandemic's 15 million deaths occurred in British India?",
+      "options": [
+        "About two to three million",
+        "About five to six million",
+        "Over fourteen million",
+        "About ten to twelve million"
+      ],
+      "correct_index": 3,
+      "explanation": "About ten to twelve million deaths during the third pandemic occurred in British India.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "About ten to twelve million of them were in British India."
+    },
+    {
+      "id": "black-death.q029",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l12",
+      "prompt": "Which Swiss-French scientist from the Pasteur Institute isolated the plague bacterium in 1894?",
+      "options": [
+        "Waldemar Haffkine",
+        "Kitasato Shibasaburō",
+        "Robert Koch",
+        "Alexandre Yersin"
+      ],
+      "correct_index": 3,
+      "explanation": "Alexandre Yersin was the Swiss-French scientist who isolated the plague bacterium.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Alexandre Yersin was a Swiss-French scientist from the Pasteur Institute."
+    },
+    {
+      "id": "black-death.q030",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l12",
+      "prompt": "In what year was the plague bacterium renamed Yersinia pestis?",
+      "options": [
+        "1960",
+        "1894",
+        "1944",
+        "1920"
+      ],
+      "correct_index": 2,
+      "explanation": "The bacterium was renamed Yersinia pestis in 1944.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1944, it was renamed Yersinia pestis, after Yersin."
+    },
+    {
+      "id": "black-death.q031",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l01",
+      "prompt": "Where were the earliest known Black Death burials from 1338 and 1339 identified in 2022?",
+      "options": [
+        "In two cemeteries near Lake Issyk-Kul in Kyrgyzstan",
+        "In the rural hills surrounding Yunnan",
+        "On an island in the Venetian lagoon",
+        "Outside the port of Sidon in Lebanon"
+      ],
+      "correct_index": 0,
+      "explanation": "Burials from 1338 and 1339 were identified near Lake Issyk-Kul in Kyrgyzstan.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "They lay in two cemeteries near Lake Issyk-Kul, in what is now Kyrgyzstan."
+    },
+    {
+      "id": "black-death.q032",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l01",
+      "prompt": "Which Italian notary wrote an account describing Mongols hurling infected corpses over Caffa's walls?",
+      "options": [
+        "Gabriele de' Mussi",
+        "Giovanni Boccaccio",
+        "Bernt Notke",
+        "Alexandre Yersin"
+      ],
+      "correct_index": 0,
+      "explanation": "Gabriele de' Mussi recorded that Mongols threw infected corpses over the city walls.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "According to one account by an Italian notary, Gabriele de' Mussi, the Mongols threw infected corpses over the city walls."
+    },
+    {
+      "id": "black-death.q033",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l02",
+      "prompt": "In what order did the plague spread across central Italy from Pisa in early 1348?",
+      "options": [
+        "Lucca in February, Florence in March, and Siena in April and May",
+        "Florence in February, Siena in March, and Lucca in April",
+        "Lucca in February, Siena in March, and Florence in April and May",
+        "Siena in February, Lucca in March, and Florence in May"
+      ],
+      "correct_index": 0,
+      "explanation": "The plague reached Lucca in February 1348, Florence in March, and Siena in April and May.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "It reached Lucca in February 1348, Florence in March, and Siena in April and May."
+    },
+    {
+      "id": "black-death.q034",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l03",
+      "prompt": "Which chronicle recorded that the plague reached England aboard a ship from Gascony?",
+      "options": [
+        "The chronicle of the grey friars at King's Lynn",
+        "The municipal register of Bristol",
+        "The notary record of Gabriele de' Mussi",
+        "The parish roll of Weymouth"
+      ],
+      "correct_index": 0,
+      "explanation": "The chronicle of the grey friars at King's Lynn recorded the arrival from Gascony.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "According to the chronicle of the grey friars at King's Lynn, it arrived by ship from Gascony."
+    },
+    {
+      "id": "black-death.q035",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l03",
+      "prompt": "From which region in France did the ship bringing the plague to Weymouth sail?",
+      "options": [
+        "Gascony",
+        "Normandy",
+        "Provence",
+        "Brittany"
+      ],
+      "correct_index": 0,
+      "explanation": "The infected ship that landed at Weymouth arrived from Gascony.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "He arrived at Weymouth, in Dorset, on a ship from Gascony."
+    },
+    {
+      "id": "black-death.q036",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l03",
+      "prompt": "What living conditions in London made it ideal for the spread of the plague in 1348?",
+      "options": [
+        "Extensive wooden docks bordering swampy riverbanks along the Thames",
+        "High stone perimeter walls that prevented any fresh air circulation",
+        "Stagnant drainage canals running directly beneath marketplace stalls",
+        "Narrow sewage-filled streets and overcrowded, poorly aired houses"
+      ],
+      "correct_index": 3,
+      "explanation": "Narrow streets filled with sewage alongside overcrowded, poorly aired homes fostered disease spread.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "London was ideal for the disease. Its streets were narrow and full of sewage. Houses were overcrowded and poorly aired."
+    },
+    {
+      "id": "black-death.q037",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l04",
+      "prompt": "Why do many casualty figures for the 1348 to 1351 anti-Jewish massacres rely on later accounts?",
+      "options": [
+        "All contemporary papal documents were deliberately concealed",
+        "City council archives were routinely destroyed every decade",
+        "Medieval notaries were legally barred from logging civil unrest",
+        "Very few Jewish sources survive from that time period"
+      ],
+      "correct_index": 3,
+      "explanation": "Very few Jewish sources survive from the time, leaving later accounts as the main sources.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Very few Jewish sources survive from the time. So many figures come from later accounts."
+    },
+    {
+      "id": "black-death.q038",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l05",
+      "prompt": "In which earlier years had outbreaks of Flagellantism occurred prior to the Black Death?",
+      "options": [
+        "In 1250 and in 1280 and 1281",
+        "In 1296 and in 1333 and 1334",
+        "In 1300 and in 1310 and 1311",
+        "In 1315 and in 1321 and 1322"
+      ],
+      "correct_index": 1,
+      "explanation": "Flagellantism had broken out earlier in 1296 and in 1333 and 1334.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Other outbreaks of it had come before, in 1296 and in 1333 and 1334."
+    },
+    {
+      "id": "black-death.q039",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l05",
+      "prompt": "Which artist produced famous Danse Macabre canvases located in Lübeck?",
+      "options": [
+        "Alexandre Yersin",
+        "Robert Koch",
+        "Bernt Notke",
+        "Giovanni Boccaccio"
+      ],
+      "correct_index": 2,
+      "explanation": "Bernt Notke painted Danse Macabre canvases in Lübeck.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Painted versions later appeared across Europe, such as canvases by Bernt Notke in Lübeck."
+    },
+    {
+      "id": "black-death.q040",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l07",
+      "prompt": "What public administrative measure did Venice implement in 1348 to counter the Black Death?",
+      "options": [
+        "Banning all Genoese trading galleys indefinitely",
+        "Demolishing houses inhabited by plague victims",
+        "Constructing a perimeter plague wall across the mainland",
+        "Appointing three guardians of public health"
+      ],
+      "correct_index": 3,
+      "explanation": "In 1348, Venice appointed three guardians of public health.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "In the first years of the Black Death, in 1348, Venice appointed three guardians of public health."
+    },
+    {
+      "id": "black-death.q041",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l09",
+      "prompt": "Where and when does the earliest recorded mention of the famous plague doctor originate?",
+      "options": [
+        "A 1665 outbreak in London",
+        "A 1619 outbreak in Paris",
+        "A 1720 outbreak in Marseille",
+        "A 1348 outbreak in Venice"
+      ],
+      "correct_index": 1,
+      "explanation": "The earliest mention of the plague doctor dates to a 1619 outbreak in Paris.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "The first mention of the famous plague doctor dates from a 1619 outbreak in Paris."
+    },
+    {
+      "id": "black-death.q042",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l11",
+      "prompt": "Which researcher was urged by the British colonial government in India to develop a vaccine?",
+      "options": [
+        "Waldemar Haffkine",
+        "Kitasato Shibasaburō",
+        "Robert Koch",
+        "Alexandre Yersin"
+      ],
+      "correct_index": 0,
+      "explanation": "British colonial authorities pressed Waldemar Haffkine to develop a plague vaccine.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The British colonial government there pressed the researcher Waldemar Haffkine to develop a plague vaccine."
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
@@ -470,6 +1547,25 @@
       "role": "text",
       "license": "CC BY-SA 4.0",
       "confidence": null
+    },
+    {
+      "id": "black-death.s13",
+      "title": "Black Death in Italy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Black_Death_in_Italy",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
+    },
+    {
+      "id": "black-death.s14",
+      "title": "Flagellant (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Flagellant",
+      "publisher": "Wikipedia",
+      "role": "text",
+      "license": "CC BY-SA 4.0",
+      "confidence": null
     }
-  ]
+  ],
+  "lesson_format": 2
 }
