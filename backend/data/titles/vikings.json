@@ -32,100 +32,438 @@
       "id": "vikings.l01",
       "title_id": "vikings",
       "index": 1,
-      "heading": "The Viking Age",
-      "body": "The Viking Age (about 800–1050 CE) was the period during the Middle Ages when Norsemen, referred to as Vikings, undertook large-scale raiding, colonising, conquest, and trading throughout Europe and reached North America. The Viking Age applies not only to their homeland of Scandinavia but also to any place significantly settled by these Norsemen, or Scandinavians during the period. Although few of the Scandinavians of the Viking Age were Vikings in the sense of being engaged in piracy, they are often referred to as Vikings as well as Norsemen.\n\nVoyaging by sea from their homelands in Denmark, Norway, and Sweden, the Norse people settled in the British Isles, Ireland, the Faroe Islands, Iceland, Greenland, Normandy, and the Baltic coast and along the Dnieper and Volga trade routes in eastern Europe, where they were also known as Varangians. They also briefly settled in Newfoundland, becoming the first Europeans to reach North America. The Norse-Gaels, Normans, Rus' people, Faroese, and Icelanders emerged from these Norse colonies. The Vikings founded several kingdoms and earldoms in Europe: the Kingdom of the Isles (Suðreyjar), Orkney (Norðreyjar), York (Jórvík) and the Danelaw (Danalǫg), Dublin (Dyflin), Normandy, and Kievan Rus' (Garðaríki). In the 11th century the Norse homelands were unified into larger kingdoms during the Viking Age, and the short-lived North Sea Empire included large swathes of Scandinavia and Britain. In 1021, the Vikings achieved the feat of reaching North America—the date of which was not determined until a millennium later.\n\nSeveral factors drove this expansion. The Vikings were drawn by the growth of wealthy towns and monasteries overseas and weak kingdoms. They may also have been pushed to leave their homeland by overpopulation, lack of good farmland, and political strife arising from the unification of Norway. The aggressive expansion of the Carolingian Empire and forced conversion of the neighbouring Saxons to Christianity may also have been a factor. This period of raiding, colonising and trade was also fueled by innovations in sailing that gave the Vikings the ability to sail over longer periods to farther destinations.\n\nInformation about the Viking Age is drawn largely from primary sources written by those the Vikings encountered, as well as archaeology, supplemented with secondary sources such as the Icelandic Sagas.\n\n## The raid on Lindisfarne\n\nThe Sacking of Lindisfarne was a Viking raid in AD 793, targeting the monastery on Lindisfarne, an island off the northeastern coast of England. The attack was carried out by Norse seafarers and is often considered the beginning of the Viking Age. The monastery, founded in 635 AD by Saint Aidan, was a major centre of Christian learning in Northumbria. The Viking raiders plundered its wealth, killed or enslaved monks, and desecrated sacred relics. The event sent shockwaves through Christian Europe, with contemporaries interpreting it as divine punishment.\n\nFollowing the raid, Viking incursions into the British Isles increased in frequency and scale. The attack on Lindisfarne foreshadowed later Norse settlements in England and the eventual establishment of the Danelaw. The monastery was later rebuilt, but its vulnerability led to shifts in defensive strategies across Anglo-Saxon England.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "vikings.i02"
-      ],
+      "heading": "Raiders strike Lindisfarne, 793 CE",
       "read_aloud_text": null,
-      "source_ids": [
-        "vikings.s01",
-        "vikings.s02"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Viking Age ran from about 800 to 1050 CE. In these years Norsemen from Denmark, Norway and Sweden raided, traded and settled across Europe. Few of them were pirates, but the name Vikings stuck to all of them.\n\nSeveral things drew them overseas. Wealthy towns and monasteries lay across the sea, and many kingdoms there were weak. Overpopulation, a lack of good farmland and political strife in Norway may also have pushed them out. Better sailing let them travel farther.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Most written records of the Viking Age came from the people the Vikings met. Historians join these accounts with archaeology. Icelandic sagas are a secondary source that adds to the picture.",
+              "source_ids": [
+                "vikings.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s01"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In 793 CE Norse seafarers raided the monastery on Lindisfarne. The island lies off the northeast coast of England. Saint Aidan founded the monastery in 635 CE, and it was a major centre of Christian learning in Northumbria.\n\nThe raiders plundered its wealth, killed or enslaved monks and desecrated sacred relics. People across Christian Europe were shocked. Those living at the time saw the raid as divine punishment. After it, Viking attacks on the British Isles grew in number and scale. The monastery was later rebuilt.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The raid on Lindisfarne in 793 CE is often considered the beginning of the Viking Age.",
+              "source_ids": [
+                "vikings.s02"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Lindisfarne",
+              "tag": "Island monastery off northeast England",
+              "source_ids": [
+                "vikings.s02"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "vikings.s02"
+          ]
+        }
       ]
     },
     {
       "id": "vikings.l02",
       "title_id": "vikings",
       "index": 2,
-      "heading": "Longships",
-      "body": "Longships were long clinker-built warships propelled by oars, and later also by sail, used by the Norse and surrounding Germanic tribes from at least the 4th century AD and throughout the Viking Age, being part of the Nordic ship building tradition. As the name suggests, they were long slender ships, intended for speed, with the ability to carry a large crew of warriors. They are sometimes called \"dragonships\" due to a tradition of the fore and aft ends being decorated with a raised dragonhead and tail respectively, with the sail making up the \"wing\" of the dragon. The largest types were thus called \"dragons\" (dreki), while smaller types had names such as karve (karfi), snekke (snekkja), and skeid (skeið). In modern times, the term drakkar exist for longships, originally a French borrowing from Swedish drakar (plural of drake).\n\n![](vikings.i04)\n\nArchaeological finds have been made of longships from the 9th, 10th and 11th centuries in Denmark, Norway and Germany, with motifs on Gotlandic picture stones dating to the 8th century or earlier. It is thought that the Norse specifically invented the design for Viking usage, which included raiding and warfare, exploration and commerce. The longship is a rather distinctly Norse (Scandinavian) construction, with bronze age petroglyphs in Sweden indicating a long tradition of building long animal-headed naval ships in Scandinavia. Equivalent clinker-built naval ships by the Wends (a South Baltic Slavic people) were much smaller and shorter in comparison.\n\nThe principles leading to the longship's design evolved over a long period of time. A big technological advancement came around 300 AD, when clinker-building was invented, as seen in the Danish Nydam boat and Swedish Björke boat, both from around 320 AD, with their features being subsequently adopted in the ships of other cultures, including those of the Anglo-Saxons, as seen in the 7th century Sutton Hoo ship. They continued to influence naval engineering for centuries, and the character and appearance of these ships have been reflected in Scandinavian boat building traditions to the present day. The particular skills and methods employed in making longships are still used worldwide, often with modern adaptations. They were all made out of wood, with cloth sails (woven wool), and had various details and carvings on the hull.\n\n![](vikings.i05)\n\n## Raiders spread out\n\nViking expansion was the historical movement, beginning in the 8th century, which led Vikings to sail most of the North Atlantic, reaching south as far as North Africa and east as far as Russia, and through the Mediterranean as far as Constantinople and the Middle East, acting as looters, traders, colonists and mercenaries. To the west, Vikings under Leif Erikson (the heir to Erik the Red) reached North America and set up a short-lived settlement in present-day L'Anse aux Meadows, Newfoundland, Canada. Longer lasting and more established Norse settlements were formed in Greenland, Iceland, the Faroe Islands, Russia, Ukraine, Britain, Ireland, Normandy and Sicily.\n\nBy the 11th century expansion largely ceased, but many areas were left with populations of Viking descent, integrated into other local populations in various ways. Some Viking descendents formed ruling dynasties or elites, while elsewhere they settled down as farmers.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "vikings.i03",
-        "vikings.i04",
-        "vikings.i05"
-      ],
+      "heading": "Longships open the seas",
       "read_aloud_text": null,
-      "source_ids": [
-        "vikings.s03",
-        "vikings.s04"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The longship was the Vikings' key tool. It was a long, slender warship driven by oars and later also by sail. It was built for speed and could carry a large crew of warriors. Every part was made of wood, and the sails were woven wool.\n\nThe design grew over a long time. Clinker building was invented around 300 CE. The Danish Nydam boat and the Swedish Björke boat both date to around 320 CE. Bronze Age carvings in Sweden show that people in Scandinavia built long, animal-headed ships for ages. Some called them dragonships because of the carved dragon head at the front.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Longships from the 9th, 10th and 11th centuries have been found in Denmark, Norway and Germany.",
+              "source_ids": [
+                "vikings.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "From the 8th century Vikings sailed most of the North Atlantic. They went south as far as North Africa and east as far as Russia. Through the Mediterranean they reached Constantinople and the Middle East. They acted as looters, traders, colonists and mercenaries.\n\nLonger lasting settlements formed in Greenland, Iceland, the Faroe Islands, Russia, Ukraine, Britain, Ireland, Normandy and Sicily. Vikings under Leif Erikson also set up a short-lived settlement at L'Anse aux Meadows in Newfoundland. By the 11th century the expansion largely ended. Many areas kept populations of Viking descent. Some descendants formed ruling dynasties, while others settled as farmers.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s04"
+          ]
+        }
       ]
     },
     {
       "id": "vikings.l03",
       "title_id": "vikings",
       "index": 3,
-      "heading": "The Danelaw",
-      "body": "The Danelaw was the part of England between the late ninth century and the Norman Conquest under Anglo-Saxon rule in which Danish laws applied. The Danelaw originated in the conquest and occupation of large parts of eastern and northern England by Danish Vikings in the late ninth century. The term applies to the areas in which English kings allowed the Danes to keep their own laws following the early tenth-century Anglo-Saxon conquest of Danish-ruled eastern and northern England in return for the Danish settlers' loyalty to the English crown. \"Danelaw\" is first recorded in the early 11th century as Dena lage.\n\nThe Danelaw originated from the invasion of the Great Heathen Army into England in 865, but the term was not used to describe a geographic area until the 11th century. With the increase in population and productivity in Scandinavia, Viking warriors, having sought treasure and glory in the nearby British Isles, \"proceeded to plough and support themselves\", in the words of the Anglo-Saxon Chronicle for 876.\n\nDanelaw can describe the set of legal terms and definitions created in the treaties between Alfred the Great, the king of Wessex, and Guthrum, the Danish warlord, written following Guthrum's defeat at the Battle of Edington in 878, starting with the Treaty of Wedmore.\n\nBetween the aftermath of the Treaty of Wedmore and Guthrum's death in 890, the Treaty of Alfred and Guthrum was formalised, defining the boundaries of their kingdoms, with provisions for peaceful relations between the Danes and the Anglo-Saxons, including allowing the self-governance of the Danes in exchange of loyalty to England. The language spoken in England was affected by this clash of cultures, with the emergence of Anglo-Norse dialects.\n\nThe Danelaw approximately covered Yorkshire, the central and eastern Midlands, and the East of England.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "vikings.i06"
-      ],
+      "heading": "Rurik settles in Novgorod, 862 CE",
       "read_aloud_text": null,
-      "source_ids": [
-        "vikings.s05"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The Varangians were Viking warriors, traders and settlers, mostly from present-day Sweden. From the 8th and 9th centuries they settled in lands that are now Belarus, Russia and Ukraine. The Norse sagas called this region Gardariki. They took part in trade, piracy and mercenary service along its rivers.\n\nTwo great trade routes ran through these lands. The Volga route linked the Baltic to the Caspian Sea. The Dnieper route led to the Black Sea and Constantinople. Together they connected medieval Europe with the Abbasid Caliphate and the Byzantine Empire. The Varangians controlled both routes.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Most of the silver coinage in the West came from the East along these routes.",
+              "source_ids": [
+                "vikings.s06"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "A chronicle from the 12th century told what happened next. It said a group of Varangians called the Rus' settled in Novgorod in 862 CE under Rurik. The chronicle was written down centuries after the events. Before Rurik, the Rus' might have ruled an earlier polity. That polity is only a hypothesis.\n\nIn 882 CE Rurik's relative Oleg conquered Kiev. He founded the state of Kievan Rus'. Rurik's descendants ruled it afterwards. The Varangians also founded the principalities of Polotsk and Turov. Kievan Rus' was one of several kingdoms the Vikings founded in Europe. The Rus' people emerged from these Norse colonies.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Rurik",
+              "tag": "Varangian leader at Novgorod in 862 CE",
+              "source_ids": [
+                "vikings.s06"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "vikings.s06"
+          ]
+        }
       ]
     },
     {
       "id": "vikings.l04",
       "title_id": "vikings",
       "index": 4,
-      "heading": "The Varangians",
-      "body": "The Varangians were Viking warriors, traders and settlers, mostly from present-day Sweden, who settled in the territories of present-day Belarus, Russia and Ukraine from the 8th and 9th centuries and established the state of Kievan Rus' as well as the principalities of Polotsk and Turov. They also formed the Byzantine Varangian Guard.\n\nAccording to the 12th-century Primary Chronicle, a group of Varangians known as the Rus' settled in Novgorod in 862 under the leadership of Rurik. Before Rurik, the Rus' might have ruled an earlier hypothetical polity known as the Rus' Khaganate. Rurik's relative Oleg conquered Kiev in 882 and established the state of Kievan Rus', which was later ruled by Rurik's descendants.\n\n![](vikings.i08)\n\nEngaging in trade, piracy, and mercenary service, Varangians roamed the river systems and portages of Gardariki, as the areas north of the Black Sea were known in the Norse sagas. They controlled the Volga trade route (between the Varangians and the Muslims), connecting the Baltic to the Caspian Sea and the Dnieper and Dniester trade route (between Varangians and the Greeks) leading to the Black Sea and Constantinople. Those were the main important trade links at that time, connecting Medieval Europe with the Abbasid Caliphate and the Byzantine Empire. Most of the silver coinage in the West came from the East via those routes.\n\nAttracted by the riches of Constantinople, the Varangian Rus' began the Rus'-Byzantine Wars, some of which resulted in advantageous trade treaties. At least from the early 10th century, many Varangians served as mercenaries in the Byzantine Army, constituting the elite Varangian Guard (the bodyguards of Byzantine emperors). Eventually most of them, in Byzantium and in Eastern Europe, were converted from Norse paganism to Orthodox Christianity, culminating in the Christianization of Kievan Rus' in 988. Coinciding with the general decline of the Viking Age, the influx of Scandinavians to Rus' stopped and Varangians gradually assimilated into Slavic culture by the late 11th century.\n\n## Leif Erikson\n\nLeif Erikson, also known as Leif the Lucky (c. 970s – c. 1018 to 1025), was a Norse explorer who is thought to have been the first European to set foot on continental America, approximately half a millennium before Christopher Columbus. According to the sagas of Icelanders, he established a Norse settlement at Vinland, which is usually interpreted as being coastal North America. There is ongoing speculation that the settlement made by Leif and his crew corresponds to the remains of a Norse settlement found in Newfoundland, Canada, called L'Anse aux Meadows, which was occupied approximately 1,000 years ago.\n\nLeif's place of birth is unknown, although it is assumed to have been in Iceland. His father, Erik the Red, founded the first Norse settlement in Greenland, where Leif was later raised. Following his voyage to Vinland and the subsequent death of his father, Leif became chief of the Greenland settlement. He had two known sons: Thorgils, born in the Hebrides; and Thorkell, who succeeded him as Greenland's chieftain.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "vikings.i07",
-        "vikings.i08"
-      ],
+      "heading": "Alfred defeats Guthrum, 878 CE",
       "read_aloud_text": null,
-      "source_ids": [
-        "vikings.s06",
-        "vikings.s07"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "In 865 CE a Viking force known as the Great Heathen Army invaded England. Danish Vikings then conquered and occupied large parts of eastern and northern England in the late ninth century. These warriors had first sailed to the British Isles in search of treasure and glory. Scandinavia was growing in population and productivity at the time.\n\nMany of the Danes later changed their way of life. The word Danelaw was not used for a place until the 11th century. The Anglo-Saxon Chronicle for 876 CE said they proceeded to plough and support themselves.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Danelaw grew out of the invasion of the Great Heathen Army in 865 CE.",
+              "source_ids": [
+                "vikings.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Alfred the Great was king of Wessex. In 878 CE he defeated the Danish warlord Guthrum at the Battle of Edington. The Treaty of Wedmore followed. Later the Treaty of Alfred and Guthrum was formalised. It set the boundaries of their kingdoms and laid down terms for peace between Danes and Anglo-Saxons. Guthrum died in 890 CE. Danish laws applied in the Danelaw.\n\nThe Danelaw covered roughly Yorkshire, the central and eastern Midlands and the East of England. The clash of cultures also changed the language. Anglo-Norse dialects emerged.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The treaty let the Danes govern themselves in exchange for loyalty to England.",
+              "source_ids": [
+                "vikings.s05"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Guthrum",
+              "tag": "Danish warlord beaten at Edington",
+              "source_ids": [
+                "vikings.s05"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "vikings.s05"
+          ]
+        }
       ]
     },
     {
       "id": "vikings.l05",
       "title_id": "vikings",
       "index": 5,
-      "heading": "A Viking camp in Canada",
-      "body": "L'Anse aux Meadows is an archaeological site, first excavated in the 1960s, of a Norse settlement dating to approximately 1000 CE. The site is located near St. Anthony on the northernmost tip of the island of Newfoundland in the Canadian province of Newfoundland and Labrador.\n\n![](vikings.i10)\n\nWith carbon dating estimates between 990 and 1050 CE (mean date 1014) and tree-ring dating of 1021, L'Anse aux Meadows is the only undisputed site of pre-Columbian trans-oceanic contact of Europeans with the Americas outside of Greenland. It is notable as evidence of the Norse presence in North America and for its possible connection with the accounts of Leif Erikson in the Saga of the Greenlanders and the Saga of Erik the Red, which were written down in the 13th century. Archaeological evidence suggests the settlement served as a base camp for Norse exploration of North America, including regions to the south.\n\nSpanning 8,000 hectares (31 sq mi) of land and sea, the site contains the remains of eight buildings constructed of sod over a wood frame, with over 800 Norse objects unearthed, including bronze, bone, and stone artifacts, and evidence of iron production. The site was designated a National Historic Site of Canada in 1968 and a World Heritage Site by UNESCO in 1978, and is managed by Parks Canada.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "vikings.i09",
-        "vikings.i10"
-      ],
+      "heading": "Rollo wins Normandy, 911 CE",
       "read_aloud_text": null,
-      "source_ids": [
-        "vikings.s08"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Rollo was a Viking war leader. He rose among the Norsemen who held a permanent foothold on Frankish soil in the valley of the lower Seine. He was a prominent figure among the Vikings who besieged Paris in 885 CE.\n\nIn 911 CE Rollo led the siege of Chartres. It ended badly for him. Norwegian and Icelandic historians usually identify him with Hrólfr the Walker. The failure still set off talks with the Frankish king, Charles the Simple, who ruled West Francia.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Dudo of St Quentin recorded Rollo's life. Historians have debated whether his account is accurate. Rollo's origin and life are heavily disputed.",
+              "source_ids": [
+                "vikings.s09"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Rollo",
+              "tag": "Viking who became first ruler of Normandy",
+              "source_ids": [
+                "vikings.s09"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "vikings.s09"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The talks produced the Treaty of Saint-Clair-sur-Epte. Charles granted Rollo lands between the river Epte and the sea. In return Rollo agreed to end his brigandage, swear loyalty to Charles and convert to Christianity. He also pledged to defend the Seine estuary from other Viking raiders.\n\nRollo first appears in a charter of 918 CE as the leader of Viking settlers. He ruled the region of Normandy until at least 928 CE. His son William Longsword succeeded him. The children of Rollo's followers mixed with the local people and became known as the Normans.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "As Count of Rouen, Rollo became the first ruler of Normandy.",
+              "source_ids": [
+                "vikings.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s09"
+          ]
+        }
       ]
     },
     {
       "id": "vikings.l06",
       "title_id": "vikings",
       "index": 6,
-      "heading": "Rollo and Normandy",
-      "body": "Rollo was a Viking who, as Count of Rouen, became the first ruler of Normandy, a region in today's northern France. He emerged as a war leader among the Norsemen who had secured a permanent foothold on Frankish soil in the valley of the lower Seine. He was a prominent figure among the Vikings who besieged Paris in 885 and led the ill-fated Siege of Chartres in 911. The latter was nonetheless the catalyst for the consequential Treaty of Saint-Clair-sur-Epte, which saw Charles the Simple, king of West Francia, grant Rollo lands between the river Epte and the sea in exchange for Rollo agreeing to end his brigandage, swear allegiance to Charles, convert to Christianity, and pledge to defend the Seine estuary from other Viking raiders.\n\n![](vikings.i12)\n\nRollo's life was recorded by Dudo of St. Quentin. Historians such as W. Vogel, Alexander Bugge, and Henri Prentout have debated whether Dudo's account is historically accurate, and Rollo's origin and life are heavily disputed. Rollo is usually identified with Hrólfr \"the Walker\" in Norwegian and Icelandic historiography.\n\nRollo is first recorded in a charter of 918 as the leader of a group of Viking settlers, and he reigned over the region of Normandy until at least 928. He was succeeded as ruler of the new Duchy of Normandy by his son William Longsword. The offspring of Rollo and his followers, through their intermingling with the local Frankish and Gallo-Roman population, became known as the \"Normans\". After the Norman conquest of England and of southern Italy and Sicily over the following two centuries, their descendants came to rule England, much of Ireland, Sicily and Antioch from the 11th to 13th centuries, leaving behind an enduring legacy in the histories of Europe and the Near East.\n\n![](vikings.i13)\n\n## Stamford Bridge\n\nThe Battle of Stamford Bridge took place at the village of Stamford Bridge, East Riding of Yorkshire, in England, on 25 September 1066, between an English army under King Harold Godwinson and an invading Norwegian force led by King Harald Hardrada and the English king's brother Tostig Godwinson. After a bloody battle, both Hardrada and Tostig, along with most of the Norwegians, were killed. Although Harold Godwinson repelled the Norwegian invaders, his army was defeated by the Normans at Hastings less than three weeks later.\n\nThe battle has traditionally been presented as marking the end of the Viking Age, although major Scandinavian campaigns in Britain and Ireland occurred in the following decades, such as those of King Sweyn Estridsen of Denmark in 1069–1070 and King Magnus Barefoot of Norway in 1098 and 1102–1103.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "vikings.i11",
-        "vikings.i12",
-        "vikings.i13"
-      ],
+      "heading": "Varangians reach Constantinople, 988 CE",
       "read_aloud_text": null,
-      "source_ids": [
-        "vikings.s09",
-        "vikings.s10"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Constantinople held great riches, and the Varangian Rus' were drawn to them. The Dnieper route led them from the Baltic to the Black Sea and the city. They began the Rus'-Byzantine Wars. Some of these wars ended in trade treaties that favoured the Rus'. Varangians took part in trade, piracy and mercenary service.\n\nFrom at least the early 10th century, many Varangians served as mercenaries in the Byzantine Army. They formed the elite Varangian Guard, the bodyguards of the Byzantine emperors. Most Varangians began as followers of Norse paganism.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Many Varangians served as mercenaries and formed the Varangian Guard of the Byzantine emperors.",
+              "source_ids": [
+                "vikings.s06"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Eventually most Varangians in Byzantium and Eastern Europe converted from Norse paganism to Orthodox Christianity. The high point came in 988 CE with the Christianization of Kievan Rus'. Rurik's descendants ruled that state.\n\nThe Viking Age was also declining at the same time. Across Europe the great wave of Viking expansion was ending. The Varangians had roamed the river systems of Gardariki as traders and mercenaries. The flow of Scandinavians into Rus' stopped. The Varangians gradually blended into Slavic culture by the late 11th century. The Rus' people, the Normans, the Faroese and the Icelanders all emerged from Norse colonies.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s06",
+            "vikings.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vikings.l07",
+      "title_id": "vikings",
+      "index": 7,
+      "heading": "Leif Erikson sails to Vinland",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Leif Erikson was a Norse explorer, also called Leif the Lucky. His birthplace is unknown, but it is assumed to have been Iceland. His father, Erik the Red, founded the first Norse settlement in Greenland. Leif was raised there. He had two known sons, Thorgils and Thorkell.\n\nThe story of his voyage comes from the sagas of Icelanders. This part of his tale is legend from the sagas, not archaeology.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The Saga of the Greenlanders and the Saga of Erik the Red were written down in the 13th century. Sagas are secondary sources for the Viking Age. Archaeology can test what they say.",
+              "source_ids": [
+                "vikings.s08",
+                "vikings.s01"
+              ]
+            }
+          ],
+          "names": [
+            {
+              "name": "Erik the Red",
+              "tag": "Founder of the first Greenland settlement",
+              "source_ids": [
+                "vikings.s07"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "vikings.s07",
+            "vikings.s08"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "According to the sagas, Leif sailed to a land called Vinland and set up a settlement there. Vinland is usually interpreted as coastal North America.\n\nLeif is thought to have been the first European to set foot on continental America. That was about half a millennium before Christopher Columbus. The Vikings reached North America in 1021 CE, though historians did not fix that date until a thousand years later. After his voyage and his father's death, Leif became chief of the Greenland settlement. His son Thorkell later succeeded him as chieftain.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Leif Erikson is thought to have been the first European to reach continental America.",
+              "source_ids": [
+                "vikings.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s07",
+            "vikings.s01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vikings.l08",
+      "title_id": "vikings",
+      "index": 8,
+      "heading": "Norse camp at L'Anse aux Meadows",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The sagas spoke of Vinland, but only a dig could test them. In the 1960s archaeologists first excavated L'Anse aux Meadows. The site lies near St Anthony on the northernmost tip of Newfoundland, in Canada. Newfoundland is part of the province of Newfoundland and Labrador. It was a Norse settlement dating to around 1000 CE. Carbon dating gave a range of 990 to 1050 CE, with a mean date of 1014. Tree-ring dating gave the year 1021.\n\nThe site may connect with Leif Erikson's voyage as told in the sagas. These are the Saga of the Greenlanders and the Saga of Erik the Red. Both sagas were written down in the 13th century.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s08",
+            "vikings.s07"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The site held the remains of eight buildings made of sod over a wood frame. Diggers found over 800 Norse objects, including bronze, bone and stone items. There was also evidence of iron production.\n\nThe evidence suggests the settlement was a base camp for Norse exploration of North America, including regions to the south. Canada named it a National Historic Site in 1968. UNESCO made it a World Heritage Site in 1978. The site covers 8,000 hectares of land and sea and is managed by Parks Canada.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "L'Anse aux Meadows is the only undisputed pre-Columbian European site in the Americas outside Greenland.",
+              "source_ids": [
+                "vikings.s08"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vikings.l09",
+      "title_id": "vikings",
+      "index": 9,
+      "heading": "Stamford Bridge ends the Viking Age",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "By the 11th century the Norse homelands had been unified into larger kingdoms. Earlier Vikings had founded kingdoms and earldoms such as York, Dublin, Normandy and Kievan Rus'. A short-lived North Sea Empire even included large parts of Scandinavia and Britain. The great wave of Viking expansion had largely stopped. Norsemen had long since settled the British Isles, Ireland, Iceland, Greenland and Normandy.\n\nIn 1066 CE King Harald Hardrada of Norway invaded England. With him came Tostig Godwinson, the brother of the English king. Together they led an invading Norwegian force. King Harold Godwinson led the English army against the invaders.",
+          "blocks": [],
+          "names": [
+            {
+              "name": "Harald Hardrada",
+              "tag": "King of Norway who invaded England",
+              "source_ids": [
+                "vikings.s10"
+              ]
+            }
+          ],
+          "image": null,
+          "source_ids": [
+            "vikings.s01",
+            "vikings.s04",
+            "vikings.s10"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Battle of Stamford Bridge took place on 25 September 1066 CE. The village lies in the East Riding of Yorkshire. After a bloody battle, Hardrada and Tostig were killed, along with most of the Norwegians. Harold Godwinson repelled the Norwegian invaders.\n\nLess than three weeks later the Normans defeated his army at Hastings. Major Scandinavian campaigns still followed. King Sweyn Estridsen of Denmark fought in England in 1069 to 1070 CE. King Magnus Barefoot of Norway campaigned in 1098 and from 1102 to 1103 CE.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The battle has traditionally been presented as marking the end of the Viking Age.",
+              "source_ids": [
+                "vikings.s10"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "vikings.s10"
+          ]
+        }
       ]
     }
   ],
@@ -147,225 +485,750 @@
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i02",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i02-6822692944.jpg",
-      "width": 1600,
-      "height": 1200,
-      "alt": "Viking Age picture stone, Gotland, Sweden.",
-      "kind": "other",
-      "author": "historical museum",
-      "license": "CC BY",
-      "license_version": "2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Bildsten_fr%C3%A5n_Smiss,_Gotland.jpg",
-      "credit_line": "historical museum · CC BY 2.5 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i03",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i03-2ea7058c79.png",
-      "width": 1600,
-      "height": 923,
-      "alt": "Schematic drawing of the longship type",
-      "kind": "other",
-      "author": "No machine-readable author provided. Ningyou assumed (based on copyright claims).",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Viking_longship.png",
-      "credit_line": "No machine-readable author provided. Ningyou assumed (based on copyright claims). · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i04",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i04-8bcddbd2a4.jpg",
-      "width": 1600,
-      "height": 2023,
-      "alt": "Gokstad ship replica, \"Lofotr\"",
-      "kind": "photo",
-      "author": "Geir Are Johansen",
-      "license": "CC BY-SA",
-      "license_version": "2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Viking_ship_%22Lofotr%22.jpg",
-      "credit_line": "Geir Are Johansen · CC BY-SA 2.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i05",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i05-b1b58d7782.jpg",
-      "width": 1600,
-      "height": 640,
-      "alt": "Runepinne med grafitti av leidangsskip på 1200-tallet, funnet ved Bryggen i Bergen",
-      "kind": "other",
-      "author": "Svein Skare, UiB, CC BY-SA 4.0",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Runepinne_med_skipsgrafitti_(cropped).jpg",
-      "credit_line": "Svein Skare, UiB, CC BY-SA 4.0 · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i06",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i06-a3a7c80b47.png",
-      "width": 1600,
-      "height": 1990,
-      "alt": "Map of England in 878, depicting the Danelaw territory",
-      "kind": "map",
-      "author": "Hel-hama",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:England_878.svg",
-      "credit_line": "Hel-hama · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i07",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i07-445e8f103a.png",
-      "width": 1600,
-      "height": 1110,
-      "alt": "Map showing the major Varangian trade routes: the Volga trade route (in red) and the Dnieper and Dniester routes (in purple). Other trade routes of the 8th–11th centuries shown in orange.",
-      "kind": "map",
-      "author": "Briangotts",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Varangian_routes.png",
-      "credit_line": "Briangotts · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i08",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i08-f515643928.jpg",
-      "width": 1600,
-      "height": 2400,
-      "alt": "Modern artistic representation of Leif Erikson in Leif Erikson Park, Duluth, U.S.",
-      "kind": "art",
-      "author": "Sculptor Daniels, John K. 1875-1978 Photo: Sharon Mollerus",
-      "license": "CC BY",
-      "license_version": "2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Leif_Erikson_Statue,_Duluth_(15290644106).jpg",
-      "credit_line": "Sculptor Daniels, John K. 1875-1978 Photo: Sharon Mollerus · CC BY 2.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i09",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i09-089780e5ab.jpg",
-      "width": 1600,
-      "height": 1200,
-      "alt": "Modern recreation of the Norse site at L'Anse aux Meadows. The site was originally occupied c. 1021 and listed by UNESCO as a World Heritage Site in 1968",
-      "kind": "other",
-      "author": "Dylan Kereluk from White Rock, Canada",
-      "license": "CC BY",
-      "license_version": "2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Authentic_Viking_recreation.jpg",
-      "credit_line": "Dylan Kereluk from White Rock, Canada · CC BY 2.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i10",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i10-20ec6c83b5.png",
-      "width": 1600,
-      "height": 1829,
-      "alt": "Carte administrative de Terre-Neuve, Canada.",
-      "kind": "map",
-      "author": "NordNordWest (original map), Flappiefh (cropping, scale and graticules).",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Canada_Newfoundland_location_map.svg",
-      "credit_line": "NordNordWest (original map), Flappiefh (cropping, scale and graticules). · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i11",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i11-d51b0102e0.jpg",
-      "width": 1600,
-      "height": 1439,
-      "alt": "Rollo as depicted in the 13th century",
-      "kind": "portrait",
-      "author": "AnonymousUnknown author",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:RolloA.jpg",
-      "credit_line": "AnonymousUnknown author · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "vikings.i12",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i12-87c3c48d9c.png",
-      "width": 1600,
-      "height": 890,
-      "alt": "The Battle of Stamford Bridge, from The Life of King Edward the Confessor by Matthew Paris. 13th century. Cambridge, Cambridge University Library, MS Ee.3.59, f. 32v; MS produced c. 1250-60.",
-      "kind": "other",
-      "author": "Matthew Paris",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Stamford_Bridge,_full.png",
-      "credit_line": "Matthew Paris · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "vikings.i13",
-      "title_id": "vikings",
-      "url": "http://10.0.2.2:8000/media/vikings/i13-13c89cf12c.jpg",
-      "width": 1600,
-      "height": 1943,
-      "alt": "Location within England",
-      "kind": "map",
-      "author": "Nilfanion",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:England_relief_location_map.jpg",
-      "credit_line": "Nilfanion · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "vikings.q001",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l01",
+      "prompt": "In which year did Norse raiders attack Lindisfarne?",
+      "options": [
+        "793 CE",
+        "635 CE",
+        "865 CE",
+        "1066 CE"
+      ],
+      "correct_index": 0,
+      "explanation": "Norse seafarers raided the monastery on Lindisfarne in 793 CE.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 793 CE Norse seafarers raided the monastery on Lindisfarne"
+    },
+    {
+      "id": "vikings.q002",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l01",
+      "prompt": "What did many people in Christian Europe think the Lindisfarne raid was?",
+      "options": [
+        "A trade mission",
+        "A royal wedding",
+        "A natural flood",
+        "Divine punishment"
+      ],
+      "correct_index": 3,
+      "explanation": "People of the time saw the raid as divine punishment.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "saw the raid as divine punishment"
+    },
+    {
+      "id": "vikings.q003",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l01",
+      "prompt": "According to the lesson, which source adds to the written records and archaeology of the Viking Age?",
+      "options": [
+        "Roman laws",
+        "Greek plays",
+        "Icelandic sagas",
+        "Arab maps"
+      ],
+      "correct_index": 2,
+      "explanation": "The context block says Icelandic sagas are a secondary source that adds to the picture.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Icelandic sagas are a secondary source that adds to the picture"
+    },
+    {
+      "id": "vikings.q004",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l02",
+      "prompt": "What drove a longship besides oars?",
+      "options": [
+        "Steam",
+        "Horses",
+        "Sail",
+        "Wheels"
+      ],
+      "correct_index": 2,
+      "explanation": "Longships were driven by oars and later also by sail.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "driven by oars and later also by sail"
+    },
+    {
+      "id": "vikings.q005",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l02",
+      "prompt": "Where have longships from the 9th to 11th centuries been found?",
+      "options": [
+        "Spain, Italy and Egypt",
+        "Denmark, Norway and Germany",
+        "Iceland only",
+        "Canada and Greenland"
+      ],
+      "correct_index": 1,
+      "explanation": "Archaeologists found longships from the 9th, 10th and 11th centuries in Denmark, Norway and Germany.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Denmark, Norway and Germany"
+    },
+    {
+      "id": "vikings.q006",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l03",
+      "prompt": "Which route linked the Baltic to the Caspian Sea?",
+      "options": [
+        "The Dnieper route",
+        "The Volga route",
+        "The Uttarapath",
+        "The Silk Road"
+      ],
+      "correct_index": 1,
+      "explanation": "The Volga route linked the Baltic to the Caspian Sea.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Volga route linked the Baltic to the Caspian Sea"
+    },
+    {
+      "id": "vikings.q007",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l03",
+      "prompt": "What came to the West along these eastern trade routes?",
+      "options": [
+        "Most of its silver coinage",
+        "Most of its grain",
+        "Most of its timber",
+        "Most of its horses"
+      ],
+      "correct_index": 0,
+      "explanation": "Most of the silver coinage in the West came from the East along these routes.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Most of the silver coinage in the West came from the East"
+    },
+    {
+      "id": "vikings.q008",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l03",
+      "prompt": "Who conquered Kiev in 882 CE?",
+      "options": [
+        "Rurik",
+        "Guthrum",
+        "Harald Hardrada",
+        "Oleg"
+      ],
+      "correct_index": 3,
+      "explanation": "Rurik's relative Oleg conquered Kiev and founded Kievan Rus'.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Rurik's relative Oleg conquered Kiev"
+    },
+    {
+      "id": "vikings.q009",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l04",
+      "prompt": "What did the treaty let the Danes do in exchange for loyalty to England?",
+      "options": [
+        "Rule all of Wessex",
+        "Keep their longships",
+        "Collect English taxes",
+        "Govern themselves"
+      ],
+      "correct_index": 3,
+      "explanation": "The treaty let the Danes govern themselves in exchange for loyalty to England.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "govern themselves in exchange for loyalty to England"
+    },
+    {
+      "id": "vikings.q010",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l04",
+      "prompt": "What did the Danelaw grow out of?",
+      "options": [
+        "The Treaty of Wedmore",
+        "The siege of Paris",
+        "The invasion of the Great Heathen Army in 865 CE",
+        "The rise of Kievan Rus'"
+      ],
+      "correct_index": 2,
+      "explanation": "The Danelaw grew out of the Great Heathen Army's invasion in 865 CE.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "grew out of the invasion of the Great Heathen Army"
+    },
+    {
+      "id": "vikings.q011",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l05",
+      "prompt": "Between which river and the sea did Charles grant Rollo lands?",
+      "options": [
+        "The Thames",
+        "The Volga",
+        "The Epte",
+        "The Tiber"
+      ],
+      "correct_index": 2,
+      "explanation": "Charles granted Rollo lands between the river Epte and the sea.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "lands between the river Epte and the sea"
+    },
+    {
+      "id": "vikings.q012",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l05",
+      "prompt": "According to the lesson, who recorded Rollo's life?",
+      "options": [
+        "Alcuin of York",
+        "Dudo of St Quentin",
+        "Leif Erikson",
+        "Harald Klak"
+      ],
+      "correct_index": 1,
+      "explanation": "Dudo of St Quentin recorded Rollo's life, and historians have debated whether his account is accurate.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Dudo of St Quentin recorded Rollo's life"
+    },
+    {
+      "id": "vikings.q013",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l05",
+      "prompt": "What title did Rollo hold as the first ruler of Normandy?",
+      "options": [
+        "Count of Rouen",
+        "King of Norway",
+        "Duke of York",
+        "Emperor of Rome"
+      ],
+      "correct_index": 0,
+      "explanation": "As Count of Rouen, Rollo became the first ruler of Normandy.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "As Count of Rouen, Rollo became the first ruler of Normandy"
+    },
+    {
+      "id": "vikings.q014",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l06",
+      "prompt": "What was the Varangian Guard?",
+      "options": [
+        "Bodyguards of the Byzantine emperors",
+        "A Danish royal fleet",
+        "A Frankish border army",
+        "A group of Norse traders"
+      ],
+      "correct_index": 0,
+      "explanation": "The Varangian Guard formed the bodyguards of the Byzantine emperors.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the bodyguards of the Byzantine emperors"
+    },
+    {
+      "id": "vikings.q015",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l06",
+      "prompt": "In which year did Kievan Rus' become Christian?",
+      "options": [
+        "862 CE",
+        "1066 CE",
+        "793 CE",
+        "988 CE"
+      ],
+      "correct_index": 3,
+      "explanation": "The high point of the conversion came in 988 CE with the Christianization of Kievan Rus'.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "988 CE with the Christianization of Kievan Rus'"
+    },
+    {
+      "id": "vikings.q016",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l06",
+      "prompt": "What did many Varangians form in Byzantine service?",
+      "options": [
+        "A fleet at Hedeby",
+        "A senate at Kiev",
+        "The Varangian Guard of the emperors",
+        "A monastery at Iona"
+      ],
+      "correct_index": 2,
+      "explanation": "Many Varangians served as mercenaries and formed the Varangian Guard of the Byzantine emperors.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "formed the Varangian Guard of the Byzantine emperors"
+    },
+    {
+      "id": "vikings.q017",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l07",
+      "prompt": "Who founded the first Norse settlement in Greenland?",
+      "options": [
+        "Leif Erikson",
+        "Rollo",
+        "Erik the Red",
+        "Rurik"
+      ],
+      "correct_index": 2,
+      "explanation": "Leif's father, Erik the Red, founded the first Norse settlement in Greenland.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Erik the Red, founded the first Norse settlement in Greenland"
+    },
+    {
+      "id": "vikings.q018",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l07",
+      "prompt": "What is Vinland usually interpreted as?",
+      "options": [
+        "Coastal Iceland",
+        "Coastal North America",
+        "Northern Scotland",
+        "The Baltic shore"
+      ],
+      "correct_index": 1,
+      "explanation": "Vinland is usually interpreted as coastal North America.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Vinland is usually interpreted as coastal North America"
+    },
+    {
+      "id": "vikings.q019",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l07",
+      "prompt": "Who is thought to have been the first European to reach continental America?",
+      "options": [
+        "Leif Erikson",
+        "Rollo",
+        "Rurik",
+        "Erik the Red"
+      ],
+      "correct_index": 0,
+      "explanation": "Leif Erikson is thought to have been the first European to reach continental America.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "first European to reach continental America"
+    },
+    {
+      "id": "vikings.q020",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l08",
+      "prompt": "When did archaeologists first excavate L'Anse aux Meadows?",
+      "options": [
+        "In the 1960s",
+        "In the 1860s",
+        "In the 1920s",
+        "In the 1990s"
+      ],
+      "correct_index": 0,
+      "explanation": "Archaeologists first excavated the site in the 1960s.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In the 1960s archaeologists first excavated L'Anse aux Meadows"
+    },
+    {
+      "id": "vikings.q021",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l08",
+      "prompt": "What were the buildings at L'Anse aux Meadows made of?",
+      "options": [
+        "Solid stone",
+        "Fired brick",
+        "Whale bone only",
+        "Sod over a wood frame"
+      ],
+      "correct_index": 3,
+      "explanation": "The site held eight buildings made of sod over a wood frame.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "eight buildings made of sod over a wood frame"
+    },
+    {
+      "id": "vikings.q022",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l09",
+      "prompt": "On what date was the Battle of Stamford Bridge?",
+      "options": [
+        "14 October 1066 CE",
+        "8 June 793 CE",
+        "25 December 1000 CE",
+        "25 September 1066 CE"
+      ],
+      "correct_index": 3,
+      "explanation": "The battle took place on 25 September 1066 CE.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "took place on 25 September 1066 CE"
+    },
+    {
+      "id": "vikings.q023",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l09",
+      "prompt": "What happened less than three weeks after Stamford Bridge?",
+      "options": [
+        "The English won at Hastings",
+        "Hardrada took London",
+        "The Normans defeated Harold at Hastings",
+        "Canada was founded"
+      ],
+      "correct_index": 2,
+      "explanation": "Less than three weeks later the Normans defeated his army at Hastings.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Less than three weeks later the Normans defeated his army at Hastings"
+    },
+    {
+      "id": "vikings.q024",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l09",
+      "prompt": "What short-lived empire included large parts of Scandinavia and Britain?",
+      "options": [
+        "The Danelaw",
+        "The North Sea Empire",
+        "Kievan Rus'",
+        "The Roman Empire"
+      ],
+      "correct_index": 1,
+      "explanation": "A short-lived North Sea Empire included large parts of Scandinavia and Britain.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "North Sea Empire even included large parts of Scandinavia and Britain"
+    },
+    {
+      "id": "vikings.q025",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l09",
+      "prompt": "How has the Battle of Stamford Bridge traditionally been presented?",
+      "options": [
+        "As the end of the Viking Age",
+        "As the start of the Viking Age",
+        "As the founding of Normandy",
+        "As the fall of Kiev"
+      ],
+      "correct_index": 0,
+      "explanation": "The battle has traditionally been presented as marking the end of the Viking Age.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "marking the end of the Viking Age"
+    },
+    {
+      "id": "vikings.q026",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l01",
+      "prompt": "What does the lesson call the event often considered the start of the Viking Age?",
+      "options": [
+        "The siege of Paris",
+        "The Battle of Edington",
+        "The voyage to Vinland",
+        "The raid on Lindisfarne"
+      ],
+      "correct_index": 3,
+      "explanation": "Lindisfarne in 793 CE is often considered the beginning of the Viking Age.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "often considered the beginning of the Viking Age"
+    },
+    {
+      "id": "vikings.q027",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l02",
+      "prompt": "What were longships made from?",
+      "options": [
+        "Iron, with leather sails",
+        "Stone, with silk sails",
+        "Bone, with linen sails",
+        "Wood, with woven wool sails"
+      ],
+      "correct_index": 3,
+      "explanation": "Every part was wood and the sails were woven wool.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Every part was made of wood, and the sails were woven wool"
+    },
+    {
+      "id": "vikings.q028",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l03",
+      "prompt": "Under which leader did the Rus' settle in Novgorod in 862 CE, says the chronicle?",
+      "options": [
+        "Oleg",
+        "Rollo",
+        "Guthrum",
+        "Rurik"
+      ],
+      "correct_index": 3,
+      "explanation": "The chronicle said a group of Varangians called the Rus' settled in Novgorod in 862 CE under Rurik.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "settled in Novgorod in 862 CE under Rurik"
+    },
+    {
+      "id": "vikings.q029",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l03",
+      "prompt": "Which region did the Norse sagas call Gardariki?",
+      "options": [
+        "The coast of Normandy",
+        "Northern England",
+        "Lands in what is now Belarus, Russia and Ukraine",
+        "Greenland"
+      ],
+      "correct_index": 2,
+      "explanation": "The Norse sagas called this region Gardariki.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "The Norse sagas called this region Gardariki"
+    },
+    {
+      "id": "vikings.q030",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l04",
+      "prompt": "Which treaty set the boundaries between Alfred's and Guthrum's kingdoms?",
+      "options": [
+        "The Treaty of Saint-Clair-sur-Epte",
+        "The Treaty of Wedmore only",
+        "The Treaty of Alfred and Guthrum",
+        "The Peace of Callias"
+      ],
+      "correct_index": 2,
+      "explanation": "The Treaty of Alfred and Guthrum set the boundaries of their kingdoms.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "It set the boundaries of their kingdoms"
+    },
+    {
+      "id": "vikings.q031",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l05",
+      "prompt": "In which year did Rollo lead the failed siege of Chartres?",
+      "options": [
+        "885 CE",
+        "918 CE",
+        "911 CE",
+        "1021 CE"
+      ],
+      "correct_index": 2,
+      "explanation": "Rollo led the siege of Chartres in 911 CE.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "In 911 CE Rollo led the siege of Chartres"
+    },
+    {
+      "id": "vikings.q032",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l06",
+      "prompt": "What did the Rus'-Byzantine Wars sometimes win for the Rus'?",
+      "options": [
+        "Land in Italy",
+        "The crown of Byzantium",
+        "Trade treaties that favoured them",
+        "Control of the Danelaw"
+      ],
+      "correct_index": 2,
+      "explanation": "Some of these wars ended in trade treaties that favoured the Rus'.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "trade treaties that favoured the Rus'"
+    },
+    {
+      "id": "vikings.q033",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l07",
+      "prompt": "According to the lesson, when did the Vikings reach North America?",
+      "options": [
+        "In 793 CE",
+        "In 878 CE",
+        "In 1021 CE",
+        "In 1066 CE"
+      ],
+      "correct_index": 2,
+      "explanation": "The Vikings reached North America in 1021 CE.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The Vikings reached North America in 1021 CE"
+    },
+    {
+      "id": "vikings.q034",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l07",
+      "prompt": "According to the lesson, when were the Saga of Erik the Red and the Saga of the Greenlanders written down?",
+      "options": [
+        "In the 9th century",
+        "In the 13th century",
+        "In 1021 CE",
+        "In the 1960s"
+      ],
+      "correct_index": 1,
+      "explanation": "The Saga of the Greenlanders and the Saga of Erik the Red were written down in the 13th century.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "were written down in the 13th century"
+    },
+    {
+      "id": "vikings.q035",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l08",
+      "prompt": "Which site gave archaeological proof of a Norse presence in North America?",
+      "options": [
+        "Edington",
+        "L'Anse aux Meadows",
+        "Chartres",
+        "Lindisfarne"
+      ],
+      "correct_index": 1,
+      "explanation": "L'Anse aux Meadows is the only undisputed pre-Columbian European site in the Americas outside Greenland.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "is the only undisputed pre-Columbian European site in the Americas outside Greenland"
+    },
+    {
+      "id": "vikings.q036",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l08",
+      "prompt": "In which year did UNESCO make L'Anse aux Meadows a World Heritage Site?",
+      "options": [
+        "1978",
+        "1968",
+        "1914",
+        "2001"
+      ],
+      "correct_index": 0,
+      "explanation": "UNESCO made it a World Heritage Site in 1978. The site covers 8,000 hectares of land and sea and is managed by Parks Canada.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "UNESCO made it a World Heritage Site in 1978"
+    },
+    {
+      "id": "vikings.q037",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l09",
+      "prompt": "Which Norwegian king died at Stamford Bridge?",
+      "options": [
+        "Harald Hardrada",
+        "Magnus Barefoot",
+        "Sweyn Estridsen",
+        "Harold Godwinson"
+      ],
+      "correct_index": 0,
+      "explanation": "Hardrada and Tostig were killed at Stamford Bridge.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Hardrada and Tostig were killed"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
@@ -459,5 +1322,6 @@
       "license": "CC BY-SA 4.0",
       "confidence": null
     }
-  ]
+  ],
+  "lesson_format": 2
 }
