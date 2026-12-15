@@ -40,3 +40,4 @@ Resume from the first title below that is not `done`.
 | 15 | american-revolution | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. 11 lessons. Who fired first at Lexington left open. |
 | 16 | french-revolution | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Terror toll uses s09 figures; higher 40,000 estimate avoided. |
 | 17 | napoleon | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Russia losses hedged as uncertain; Waterloo credit shared. |
+| 18 | russian-revolution | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Old Style and New Style dates explained in L4 context block; Romanov order hedged. |
