@@ -32,133 +32,544 @@
       "id": "renaissance.l01",
       "title_id": "renaissance",
       "index": 1,
-      "heading": "A rebirth of ideas",
-      "body": "The Renaissance (UK: rin-AY-sənss, US: REN-ə-sahnss, \"rebirth\") was a European period of history and cultural movement taking place at the end of the Middle Ages and the beginning of the Early modern era. It is variously defined as covering the 15th and 16th centuries or, more broadly, as lasting from the 16th century to the 17th century. It was characterized by the European rediscovery and revival of the literary, philosophical, and artistic achievements of classical antiquity. Associated with great change in art, architecture, politics, literature, exploration and technology, the Renaissance was first centered in the Republic of Florence, then spread to the rest of Italy and later throughout Europe.\n\nThe Renaissance's intellectual basis was founded in its version of humanism, derived from the concept of Roman humanitas and the rediscovery of classical Greek philosophy, such as that of Protagoras, who said that \"man is the measure of all things\". Although the invention of metal movable type sped the dissemination of ideas from the later 15th century, the changes of the Renaissance were not uniform across Europe: the first traces appear in Italy as early as the late 13th century, in particular with the writings of Dante and the paintings of Giotto.\n\nAs a cultural movement, the Renaissance encompassed an innovative flowering of literary Latin and an explosion of vernacular literatures, beginning with the 14th-century resurgence of learning based on classical sources, which contemporaries credited to Petrarch; the development of linear perspective and other techniques of rendering a more natural reality in painting; and gradual but widespread educational reform. It saw myriad artistic developments and contributions from such polymaths as Leonardo da Vinci and Michelangelo, who inspired the term \"Renaissance man\". In politics, the Renaissance contributed to the development of the customs and conventions of diplomacy. The period also saw revolutions in printing and navigation, as well as the introduction of modern banking and the field of accounting.",
-      "reading_minutes": 2,
-      "image_ids": [],
+      "heading": "Petrarch revives ancient learning",
       "read_aloud_text": null,
-      "source_ids": [
-        "renaissance.s01"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "At the end of the Middle Ages, Italy was a land of rich, independent city-states. Florence, Venice, Milan and Rome competed in trade and power. The first signs of a new age appeared in Italy in the late 13th century. They showed in the writings of the poet Dante and the paintings of Giotto.\n\nBetween 1348 and 1350, the Black Death struck Europe. Florence was badly hit. One theory says the disaster changed how people in 14th-century Italy saw the world. Another argues that it sparked a new wave of piety and religious art. Historians still debate how much the plague shaped what came next.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s01",
+            "renaissance.s02"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In the 14th century, learning based on ancient Greek and Roman texts came back to life. People at the time gave the credit to the poet and scholar Petrarch. Scholars hunted for old texts and studied them closely.\n\nThis revival grew into a movement later called the Renaissance, meaning rebirth. It was a rediscovery of the literature, philosophy and art of classical times. It began in Florence, spread through Italy, and later reached all of Europe. One broad view says it lasted from about 1300 to 1600.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Renaissance began with the 14th-century revival of classical learning, which people at the time credited to Petrarch.",
+              "source_ids": [
+                "renaissance.s01"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A scholar in a long red robe reading an old book at a wooden desk piled with manuscripts",
+            "characters": [],
+            "setting": "a study in an Italian city, around 1350",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s01",
+            "renaissance.s03"
+          ]
+        }
       ]
     },
     {
       "id": "renaissance.l02",
       "title_id": "renaissance",
       "index": 2,
-      "heading": "Italy leads the way",
-      "body": "The Italian Renaissance is a period in Italian history covering the 15th and 16th centuries, marking the transition from the Middle Ages to the early modern era. It was the initial phase of the broader Renaissance culture, which later spread to the rest of Europe—setting off the Northern Renaissance from the late 15th century—as well as to extra-European territories ruled by colonial powers or where Christian missionaries and traders were active. Proponents of a \"long Renaissance\" argue that it started around 1300 and lasted until about 1600, with a Proto-Renaissance accepted in some fields beginning around 1250. The term—derived from the French renaissance—defines the period as one of cultural revival and renewed interest in classical antiquity following what humanists labelled the \"Dark Ages\". The movement began in Tuscany, centered in the city of Florence. The Florentine Republic, one of several city-states on the peninsula, rose to economic and political prominence by providing credit to European monarchs and laying the groundwork for modern capitalism and banking. Renaissance culture later spread to Venice, Milan, Rome and the whole of Italy.\n\nBy the late 15th century, Italy had become the model culture for painting, architecture, sculpture, literature, music, philosophy, science, technology, and exploration. The period peaked in the mid-16th century as domestic disputes and foreign invasions plunged the region into the Italian Wars (1494–1559). Meanwhile, Italian explorers from the maritime republics sailed under European monarchs, ushering in the Age of Discovery: Christopher Columbus (for Spain) laid the foundation for European dominance of the Americas, alongside Giovanni da Verrazzano (for France), Amerigo Vespucci (for Portugal), and John Cabot (for England). In science, Italian figures such as Falloppio, Tartaglia, Galileo, and Torricelli played key roles in the Scientific Revolution, while foreigners like Copernicus and Vesalius worked at Italian universities. Historiographers have proposed various 17th-century events, such as the conclusion of the European wars of religion in 1648, as marking the end of the era.",
-      "reading_minutes": 2,
-      "image_ids": [],
+      "heading": "Humanists go back to the sources",
       "read_aloud_text": null,
-      "source_ids": [
-        "renaissance.s02"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "The scholars of this revival were called humanists. At the time, the word meant teachers and students of the humanities. They studied Latin and Greek literature, grammar, rhetoric, history, poetry and moral philosophy.\n\nTheir aim was practical. They wanted citizens who could speak and write with clarity. Such citizens could take part in public life and persuade others to act wisely. Humanism began among a small elite with books and education. But it was meant to shape the whole of society. It set out to revive the culture and moral thinking of Greece and Rome. The name humanism itself only came into use in the 19th century.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s03"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "Most humanists were Christians. They wanted to purify and renew Christianity, not to abandon it. Their motto was ad fontes, meaning to the sources. They went back to the Gospels and the early Church writers.\n\nHumanists such as Poggio Bracciolini searched monastery libraries across Europe for lost Latin texts. After the Ottomans took Constantinople in 1453, Greek scholars fled west. They brought precious Greek manuscripts that the West had nearly forgotten. Humanism spread from Italy across Western Europe in the 14th, 15th and 16th centuries.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Most humanists were Christians who wanted to renew Christianity by returning to its original sources.",
+              "source_ids": [
+                "renaissance.s03"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Greek scholars in dark robes unpacking chests of old manuscripts for eager Italian students",
+            "characters": [],
+            "setting": "a library in Italy, around 1455",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s03",
+            "renaissance.s01"
+          ]
+        }
       ]
     },
     {
       "id": "renaissance.l03",
       "title_id": "renaissance",
       "index": 3,
-      "heading": "Humanism",
-      "body": "Renaissance humanism is a worldview centered on the nature and importance of humanity that emerged from the study of classical antiquity.\n\nRenaissance humanists sought to create a citizenry able to speak and write with eloquence and clarity, and thus capable of engaging in the civic life of their communities and persuading others to virtuous and prudent actions. Humanism, while set up by a small elite who had access to books and education, was intended as a cultural movement to influence all of society. It was a program to revive the cultural heritage, literary legacy, and moral philosophy of the Greco-Roman civilization.\n\nIt first began in Italy and then spread across Western Europe in the 14th, 15th, and 16th centuries. During the period, the term humanist referred to teachers and students of the humanities, known as the studia humanitatis, which included the study of Latin and Greek literatures, grammar, rhetoric, history, poetry, and moral philosophy. It was not until the 19th century that this began to be called humanism instead of the original humanities, and later by the retronym Renaissance humanism to distinguish it from later humanist developments.\n\nDuring the Renaissance period most humanists were Christians, so their concern was to \"purify and renew Christianity\", not to do away with it. Their vision was to return ad fontes (\"to the pure sources\") to the Gospels, the New Testament and the Church Fathers, bypassing the complexities of medieval Christian theology.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "renaissance.i01"
-      ],
+      "heading": "The Medici build a banking empire",
       "read_aloud_text": null,
-      "source_ids": [
-        "renaissance.s03"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Florence grew rich in a new way. It lent money to the kings and rulers of Europe. This helped lay the ground for modern banking. The city's wealth also came from cloth. Florence was one of several city-states on the Italian peninsula, and it rose to lead them in money and politics.\n\nThe Medici family came from the Mugello region of Tuscany. They first made money in the textile trade, under Florence's wool guild, the Arte della Lana. They prospered slowly. In time, they had enough money to start their own bank. Other great families shaped Italy too. The Sforza ruled Milan, the Este ruled Ferrara and the Gonzaga ruled Mantua.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s02",
+            "renaissance.s04"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Medici Bank was founded in 1397. In the 15th century it became the largest bank in Europe. The Medici were for a time considered the wealthiest family in Europe. Their bank was one of the first to use double-entry bookkeeping, to track money in and out.\n\nFrom this wealth came power. Cosimo de' Medici and later his grandson Lorenzo dominated the government of Florence. Officially they remained citizens, not monarchs. They paid for Florence Cathedral and other great buildings. They supported artists and thinkers and helped art and humanism flourish.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Medici Bank, founded in 1397, became the largest bank in Europe in the 15th century.",
+              "source_ids": [
+                "renaissance.s04"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Bankers in rich wool robes counting stacks of coins beside big account books at a green-covered table",
+            "characters": [],
+            "setting": "a Medici bank office in Florence, around 1420",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s04"
+          ]
+        }
       ]
     },
     {
       "id": "renaissance.l04",
       "title_id": "renaissance",
       "index": 4,
-      "heading": "The Medici bankers",
-      "body": "The House of Medici was an Italian banking family and political dynasty that first consolidated power in the Republic of Florence under Cosimo de' Medici and his grandson Lorenzo \"the Magnificent\" during the first half of the 15th century. The family originated in the Mugello region of Tuscany, and prospered gradually in trade until it was able to fund the Medici Bank. This bank was the largest in Europe in the 15th century and facilitated the Medicis' rise to political power in Florence, although they officially remained citizens rather than monarchs until the 16th century.\n\nIn 1532, the family acquired the hereditary title Duke of Florence. In 1569, the duchy was elevated to the Grand Duchy of Tuscany after territorial expansion. The Medici ruled the Grand Duchy from its inception under the builder Cosimo I until 1737, with the death of Gian Gastone de' Medici. The Medici produced four popes of the Catholic Church—Pope Leo X (1513–1521), Pope Clement VII (1523–1534), Pope Pius IV (1559–1565) and Pope Leo XI (1605)—and two queens of France—Catherine de' Medici (1547–1559) and Marie de' Medici (1600–1610). The Medici's grand duchy witnessed degrees of economic growth under the early grand dukes, but was bankrupt by the time of Cosimo III de' Medici (r. 1670–1723).\n\nThe Medicis' wealth and influence was initially derived from the textile trade guided by the wool guild of Florence, the Arte della Lana. Like other families ruling in Italian signorie, the Medici dominated their city's government, were able to bring Florence under their family's power, and created an environment in which art and humanism flourished. The Italian Renaissance was inspired by the Medici along with other families of Italy, such as the Visconti and Sforza in Milan, the Este in Ferrara, the Borgia and Della Rovere in Rome, and the Gonzaga in Mantua.\n\nThe Medici Bank, from when it was created in 1397 to its fall in 1494, was one of the most prosperous and respected institutions in Europe, and the Medici family was considered the wealthiest in Europe for a time. From this base, they acquired political power initially in Florence and later in wider Italy and Europe. They were among the earliest businesses to use the general ledger system of accounting through the development of the double-entry bookkeeping system for tracking credits and debits.\n\nThe Medici family financed the construction of Saint Peter's Basilica and Florence Cathedral, and were patrons of Donatello, Brunelleschi, Botticelli, Leonardo da Vinci, Michelangelo, Raphael, Machiavelli, Galileo, and Francesco Redi, among many others in the arts and sciences. They funded the invention of the piano, and arguably that of opera. They were also protagonists of the Counter-Reformation, from the beginning of the Reformation through the Council of Trent and the French Wars of Religion.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "renaissance.i02"
-      ],
+      "heading": "Lorenzo survives the Pazzi conspiracy",
       "read_aloud_text": null,
-      "source_ids": [
-        "renaissance.s04"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Lorenzo de' Medici was Cosimo's grandson. People called him Lorenzo the Magnificent. He led Florence in the second half of the 15th century, as his family's power peaked. His grandfather Cosimo had first made the Medici the leading power in the city.\n\nNot everyone accepted Medici rule. The Pazzi and Salviati were rival banking families. They wanted to end Medici influence in the city. They found allies in the Archbishop of Pisa and, to some degree, in Pope Sixtus IV. In 1478, they planned to kill Lorenzo and his younger brother Giuliano. They chose to strike during Easter services in the cathedral.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s04"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "The attack took place during the Easter service. Giuliano was killed. Lorenzo was wounded but survived. The plot to depose the Medici had failed.\n\nLorenzo stayed in charge of Florence. The Medici remained great patrons. Over the years they supported Donatello, Brunelleschi, Botticelli, Leonardo da Vinci, Michelangelo and Raphael. They also backed thinkers and scientists such as Machiavelli and Galileo. They even funded the invention of the piano. The family later produced four popes and two queens of France. The Medici, with families like them, helped inspire the Italian Renaissance.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "In the Pazzi conspiracy of 1478, Giuliano de' Medici was killed, but Lorenzo survived.",
+              "source_ids": [
+                "renaissance.s04"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "Men drawing daggers in a crowded cathedral during a service as a man in red flees",
+            "characters": [],
+            "setting": "Florence Cathedral at Easter, 1478",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s04"
+          ]
+        }
       ]
     },
     {
       "id": "renaissance.l05",
       "title_id": "renaissance",
       "index": 5,
-      "heading": "Leonardo da Vinci",
-      "body": "Leonardo di ser Piero da Vinci (15 April 1452 – 2 May 1519), better known as Leonardo da Vinci, was an Italian polymath of the High Renaissance who was active as a painter, draughtsman, engineer, scientist, anatomist, sculptor, and architect. While his fame initially rested on his achievements as a painter, he has also become known for his notebooks, in which he made drawings and notes on a variety of subjects, including anatomy, astronomy, botany, cartography, painting, and palaeontology. Leonardo is widely regarded as a genius who epitomised the Renaissance humanist ideal, and his collective works contributed to the development of European art to an extent rivalled only by that of his younger contemporary Michelangelo.\n\nBorn out of wedlock to a young peasant woman and a successful notary in (or near) Vinci in Tuscany, he was educated in Florence by the Italian painter and sculptor Andrea del Verrocchio. He began his career in the city, but then spent much time in the service of Ludovico Sforza in Milan. Later, he worked in Florence and Milan again, as well as briefly in Rome, all while attracting a large following of imitators and students. Upon the invitation of Francis I, he spent his last three years in France, where he died in 1519. Since his death, there has not been a time when his achievements, diverse interests, personal life, and empirical thinking have failed to incite interest and admiration, making him a frequent namesake and subject in culture.\n\nLeonardo is identified as one of the greatest painters in the history of Western art and is often credited as the founder of the High Renaissance. Despite having many lost works and fewer than 25 attributed major works – including numerous unfinished works – he created some of the most influential paintings in the Western canon. The Mona Lisa is regarded as the world's most famous painting. The Last Supper is the most reproduced religious painting of all time and his Vitruvian Man drawing is also regarded as a cultural icon. In 2017, Salvator Mundi, attributed in whole or part to Leonardo, was sold at auction for US$450.3 million, setting a new record for the most expensive painting ever sold at public auction.\n\nRevered for his technological ingenuity, he conceptualised flying machines, a type of armoured fighting vehicle, concentrated solar power, a ratio machine that could be used in an adding machine, and the double hull. Relatively few of his designs were constructed or were even feasible during his lifetime, as the modern scientific approaches to metallurgy and engineering were only in their infancy during the Renaissance. Some of his smaller inventions, however, entered the world of manufacturing unheralded, such as an automated bobbin winder and a machine for testing the tensile strength of wire. He made substantial discoveries in anatomy, civil engineering, hydrodynamics, geology, optics, and tribology, but he did not publish his findings and they had little to no direct influence on subsequent science.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "renaissance.i03"
-      ],
+      "heading": "Gutenberg prints with movable type",
       "read_aloud_text": null,
-      "source_ids": [
-        "renaissance.s05"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Before the press, books in Europe were handwritten manuscripts. Each copy could contain human errors. Movable type was already in use in East Asia, but not in Europe.\n\nJohannes Gutenberg was a German craftsman from Mainz. He was born sometime between about 1393 and 1406. He worked on a faster way to print. He developed a process for mass-producing metal type. His type was cast in a hand mould from an alloy of lead, tin and antimony. It melted at a low temperature, cast well and lasted. He also used oil-based ink and adjustable moulds.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s07"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "By 1450, Gutenberg's press was working. It was a wooden screw press, like the farm presses of the time. In 1452, he began work on a printed Bible. He completed it in 1455. The Gutenberg Bible was the first printed version of the Bible. It is praised for its beauty and technical quality.\n\nThe press printed far faster than before. It spread across the world and led to an information revolution. Literature spread through Europe on an unheard-of scale. From the later 15th century, printing sped the spread of Renaissance ideas.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Gutenberg's movable-type press printed much faster than earlier methods, and it led to an information revolution.",
+              "source_ids": [
+                "renaissance.s07"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A craftsman in an apron pulling the lever of a heavy wooden screw press as fresh pages dry",
+            "characters": [],
+            "setting": "Gutenberg's workshop in Mainz, around 1455",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s07",
+            "renaissance.s01"
+          ]
+        }
       ]
     },
     {
       "id": "renaissance.l06",
       "title_id": "renaissance",
       "index": 6,
-      "heading": "Michelangelo",
-      "body": "Michelangelo di Lodovico Buonarroti Simoni (6 March 1475 – 18 February 1564), known mononymously as Michelangelo, was an Italian sculptor, painter, architect, and poet of the High Renaissance. He was born in the Republic of Florence but was mostly active in Rome from his 30s onwards. His work was inspired by models from classical antiquity and had a lasting influence on Western art. Michelangelo's creative abilities and mastery in a range of artistic arenas define him as an archetypal Renaissance man, along with his rival and elder contemporary, Leonardo da Vinci. Given the sheer volume of surviving correspondence, sketches, and reminiscences, Michelangelo is one of the best-documented artists of the 16th century.\n\n![](renaissance.i05)\n\nMichelangelo achieved fame early. Two of his best-known works, the Pietà and David, were sculpted before the age of 30. Although he did not consider himself a painter, Michelangelo created two of the most influential frescoes in the history of Western art: the scenes from Genesis on the ceiling of the Sistine Chapel in Rome, and The Last Judgment on its altar wall. His design of the Laurentian Library pioneered Mannerist architecture. At the age of 71, he succeeded Antonio da Sangallo the Younger as the architect of St. Peter's Basilica. Michelangelo transformed the plan so that the Western end was finished to his design, as was the dome, with some modification, after his death.\n\nMichelangelo was the first Western artist whose biography was published during his lifetime. Giorgio Vasari's Lives (1550), in which he was the only living artist given a biography, presented his work as the culmination of the revival of the arts and called him divino, an honorific then extended to several celebrated writers and artists. Ascanio Condivi's Life (1553), prepared with Michelangelo's participation, corrected Vasari in places, and Vasari incorporated much of it into his expanded edition of 1568. His contemporaries admired his terribilità—his ability to instill a sense of awe in viewers of his art. Attempts by subsequent artists to imitate the expressive physicality of Michelangelo's style contributed to the rise of Mannerism, a short-lived movement in Western art between the High Renaissance and the Baroque.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "renaissance.i04",
-        "renaissance.i05"
-      ],
+      "heading": "Leonardo becomes a universal genius",
       "read_aloud_text": null,
-      "source_ids": [
-        "renaissance.s06"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Leonardo da Vinci was born on 15 April 1452, in or near Vinci in Tuscany. His mother was a young peasant woman. His father was a successful notary, and they were not married.\n\nLeonardo trained in Florence under the painter and sculptor Andrea del Verrocchio. He was an apprentice by 17 and trained for seven years. Then he began his own career in the city of Florence. Later he spent many years in Milan, serving the ruler Ludovico Sforza. He worked as a painter, engineer, scientist, sculptor and architect. His notebooks were full of drawings on anatomy, plants, maps and much more.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s05"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Leonardo is often credited as the founder of the High Renaissance. Fewer than 25 major works are attributed to him. Yet they include some of the most influential paintings in Western art. The Mona Lisa is seen as the world's most famous painting. The Last Supper is the most reproduced religious painting ever.\n\nHe also designed flying machines and an armoured fighting vehicle. Few of his designs were built in his lifetime. He made major discoveries in anatomy, optics and other fields. But he never published them, so they had little direct effect on later science.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Leonardo made major discoveries, but he did not publish them, so they had little direct influence on later science.",
+              "source_ids": [
+                "renaissance.s05"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A bearded man sketching a flying machine with bat-like wings in a notebook beside an open window",
+            "characters": [],
+            "setting": "Leonardo's workshop in Milan, around 1490",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s05"
+          ]
+        }
       ]
     },
     {
       "id": "renaissance.l07",
       "title_id": "renaissance",
       "index": 7,
-      "heading": "Gutenberg and the press",
-      "body": "Johannes Gensfleisch zur Laden zum Gutenberg (c. 1393–1406 – 1468) was a German inventor and craftsman who invented the movable-type printing press. Though movable type was already in use in East Asia, Gutenberg's invention of the printing press enabled a much faster rate of printing. The printing press later spread across the world, and led to an information revolution and the unprecedented mass-spread of literature throughout Europe. It had a profound impact on the development of the Renaissance, Reformation, and humanist movements.\n\nGutenberg's many contributions to printing include the invention of a process for mass-producing movable type; the use of oil-based ink for printing books; adjustable molds; mechanical movable type; and the invention of a wooden printing press similar to the agricultural screw presses of the period. Gutenberg's method for making type is traditionally considered to have included a type metal alloy and a hand mould for casting type. The alloy was a mixture of lead, tin, and antimony that melted at a relatively low temperature for faster and more economical casting, cast well, and created a durable type. His major work, the Gutenberg Bible, was the first printed version of the Bible and has been acclaimed for its high aesthetic and technical quality.\n\nGutenberg is often cited as among the most influential figures in human history and has been commemorated around the world. To celebrate the 500th anniversary of his birth, the Gutenberg Museum was founded in his hometown of Mainz in 1900. In 1997, Time Life picked Gutenberg's invention as the most important of the second millennium.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "renaissance.i06"
-      ],
+      "heading": "Michelangelo carves the David",
       "read_aloud_text": null,
-      "source_ids": [
-        "renaissance.s07"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Michelangelo was born on 6 March 1475 in the Republic of Florence. He worked as a sculptor, painter, architect and poet. His art drew on models from ancient Greece and Rome. In 1488, at the age of 13, he became an apprentice to Domenico Ghirlandaio. Ghirlandaio ran the largest painting workshop in Florence.\n\nFlorence was full of rivals and patrons. The older Leonardo da Vinci was his great rival. Michelangelo did not see himself as a painter. Above all, he was a sculptor who carved figures from marble. He became famous young. Few artists of his century are as well documented. Many of his letters, sketches and other records survive.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Two of Michelangelo's best-known works were carved before he was 30. They were the Pietà and the statue of David. He finished the David in 1504.\n\nFrom his 30s, he worked mostly in Rome. His contemporaries admired his terribilità, his power to fill viewers with awe. Later artists tried to copy the strong, muscular bodies in his work. This helped create a new style called Mannerism. Together with Leonardo, Michelangelo is seen as the model of a Renaissance man, skilled in many arts.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Michelangelo carved two of his best-known works, the Pietà and the David, before the age of 30.",
+              "source_ids": [
+                "renaissance.s06"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A young sculptor with a mallet and chisel on scaffolding beside a giant marble figure",
+            "characters": [],
+            "setting": "a workshop yard in Florence, around 1503",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s06"
+          ]
+        }
       ]
     },
     {
       "id": "renaissance.l08",
       "title_id": "renaissance",
       "index": 8,
-      "heading": "The Renaissance goes north",
-      "body": "The Northern Renaissance was a cultural awakening or boom that occurred in Europe north of the Alps, developing later than the Italian Renaissance, and in most respects only beginning in the last years of the 15th century. It took different forms in the various countries involved, and the German, French, English, Low Countries and Polish Renaissances often had different characteristics. Northern Renaissanse is also called Arts Nova as strictly speaking there was no equivalent ancient flourishing of art north of the Alps that could undergo a 'rebirth'.\n\nEarly Netherlandish painting, especially its later phases, is often classified as part of the Northern Renaissance. Rapidly expanding trade and commerce and a new class of rich merchant patrons in then Burgundian cities like Bruges in the 15th century and Antwerp in the 16th increased cultural exchange between Italy and the Low Countries; however in art, and especially architecture, late Gothic influences remained present until the arrival of Baroque even as painters increasingly drew on Italian models.\n\n![](renaissance.i08)\n\nIn France, King Francis I imported Italian Renaissance art, and commissioned Italian artists (including Leonardo da Vinci), building grand palaces at great expense, starting the French Renaissance. In England also, the first signs of Renaissance art and architecture were the result of patronage by a small circle of patrons at the royal courts of Henry VII of England and his son Henry VIII (Nonsuch Palace), and courtiers such as Cardinal Thomas Wolsey, who built Hampton Court Palace.\n\nUniversities and the printed book helped spread the spirit of the age through France, the Low Countries and the Holy Roman Empire, and then to Scandinavia and Britain in the early 16th century. Writers and humanists such as Rabelais, Pierre de Ronsard and Desiderius Erasmus were greatly influenced by the Italian Renaissance model and were part of the same intellectual movement. During the English Renaissance (which overlapped with the Elizabethan era) writers such as William Shakespeare and Christopher Marlowe composed works of lasting influence. The Renaissance was brought to Poland directly from Italy by artists from Florence and the Low Countries, starting the Polish Renaissance.\n\nIn some areas the Northern Renaissance was distinct from the Italian Renaissance in its centralization of political power. While Italy and Germany were dominated by independent city-states, most of Europe began emerging as nation-states or even unions of countries. The Northern Renaissance was also closely linked to the Protestant Reformation with the resulting long series of internal and external conflicts between various Protestant groups and the Catholic Church having lasting effects.",
-      "reading_minutes": 3,
-      "image_ids": [
-        "renaissance.i07",
-        "renaissance.i08"
-      ],
+      "heading": "Michelangelo paints the Sistine ceiling",
       "read_aloud_text": null,
-      "source_ids": [
-        "renaissance.s08"
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "In Rome, the popes were great patrons of art. In 1505, the new Pope Julius II invited Michelangelo to Rome. He asked him to build the Pope's tomb, with forty statues. Both men had hot tempers and soon argued. In 1508, Michelangelo began painting the ceiling of the Sistine Chapel in the Vatican. He did not consider himself a painter.\n\nThe work took about four years. He persuaded the Pope to give him a free hand. He painted scenes from the Book of Genesis across the vast ceiling. Years later, he painted The Last Judgment on the chapel's altar wall. These became two of the most influential frescoes in Western art. He painted them high above the floor of the chapel.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s06"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "Michelangelo also became an architect. His design for the Laurentian Library in Florence pioneered a new style. At the age of 71, he became the architect of St. Peter's Basilica in Rome. He changed its plan, and its dome was finished to his design after his death.\n\nIn 1550, Giorgio Vasari published his Lives of the artists. Michelangelo was the only living artist in it. Vasari called his work the high point of the revival of the arts. He was the first Western artist whose biography appeared in his lifetime. He died in 1564.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Michelangelo was the first Western artist to have his biography published during his own lifetime.",
+              "source_ids": [
+                "renaissance.s06"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A painter lying on high wooden scaffolding, brushing colour onto a vast curved ceiling",
+            "characters": [],
+            "setting": "the Sistine Chapel in the Vatican, around 1510",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s06"
+          ]
+        }
       ]
     },
     {
       "id": "renaissance.l09",
       "title_id": "renaissance",
       "index": 9,
-      "heading": "Galileo",
-      "body": "Galileo di Vincenzo Bonaiuti de' Galilei (15 February 1564 – 8 January 1642), commonly referred to as Galileo Galilei or mononymously as Galileo, was an Italian astronomer, physicist, engineer and polymath. He was born in Pisa, then part of the Duchy of Florence. Galileo has been called the father of observational astronomy, classical physics, the scientific method, and modern science.\n\nHe studied speed and velocity, gravity and free fall, the principle of relativity, inertia, projectile motion, and also worked in applied science and technology, describing the properties of the pendulum and \"hydrostatic balances\". He was one of the earliest developers of the thermoscope and the inventor of various military compasses. With an improved telescope he built, he observed the stars of the Milky Way, the phases of Venus, the four largest satellites of Jupiter, Saturn's rings, lunar craters, and sunspots. He also built an early microscope.\n\nGalileo's championing of Copernican heliocentrism was met with opposition from within the Catholic Church and from some astronomers. The matter was investigated by the Roman Inquisition in 1615, which concluded that his opinions contradicted accepted Biblical interpretations.\n\nGalileo defended his views in Dialogo sopra i due massimi sistemi del mondo\n\n(Dialogue Concerning the Two Chief World Systems, 1632), which appeared to dispute and satirize Pope Urban VIII, thus alienating both the Pope and the Jesuits, who had both strongly supported Galileo until this point. He was tried by the Inquisition, found \"vehemently suspect of heresy\", and forced to recant. He spent the rest of his life under house arrest. During this time, he wrote Discorsi e Dimostrazioni Matematiche, intorno a due nuove scienze (Discourses and Mathematical Demonstrations Relating to Two New Sciences, 1638) primarily about kinematics and the strength of materials.",
-      "reading_minutes": 2,
-      "image_ids": [
-        "renaissance.i09"
-      ],
+      "heading": "France invades and Italy burns",
       "read_aloud_text": null,
-      "source_ids": [
-        "renaissance.s09"
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "By the late 15th century, Italy was the model for all Europe. Its painting, building, music, science and exploration led the way. But the peninsula was split into many rival states.\n\nDomestic disputes made Italy weak. Foreign kings were drawn into the quarrels. Charles VIII of France claimed the Kingdom of Naples. Spain disputed his claim. In 1494, Charles VIII invaded Italy to take Naples. In Florence, Lorenzo's son Piero now led the Medici. He gave in to all of the French king's demands. This cost his family its rule.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s02",
+            "renaissance.s04"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "The Medici were expelled from Florence in 1494. They stayed in exile until 1512. The same year, 1494, the Medici Bank fell. Italy was plunged into the Italian Wars, which lasted until 1559.\n\nThe wars marked the peak of the Italian Renaissance. The Medici came back. In 1532, they took the hereditary title Duke of Florence. In 1569, their lands became the Grand Duchy of Tuscany. Medici rule lasted until 1737. Meanwhile, Italian sailors like Christopher Columbus explored new worlds for foreign kings.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Domestic disputes and foreign invasions plunged Italy into the Italian Wars, which lasted from 1494 to 1559.",
+              "source_ids": [
+                "renaissance.s02"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "French knights and soldiers with banners marching through an Italian town gate as townsfolk watch",
+            "characters": [],
+            "setting": "a town gate in Tuscany, 1494",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s02",
+            "renaissance.s04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renaissance.l10",
+      "title_id": "renaissance",
+      "index": 10,
+      "heading": "The Renaissance spreads north",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "North of the Alps, a cultural boom began later than in Italy. In most places, it started only in the last years of the 15th century. Historians call it the Northern Renaissance.\n\nTrade was growing fast. A new class of rich merchants appeared in cities like Bruges in the 15th century and Antwerp in the 16th. They paid for art. These links increased exchange between Italy and the Low Countries. Painters there drew more and more on Italian models. Early Netherlandish painting is often counted as part of this northern movement. Yet in building, late Gothic styles lasted until the Baroque. Universities and printed books also carried new ideas north.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s08"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In France, King Francis I brought in Italian art and artists. He invited Leonardo da Vinci, who spent his last three years in France and died there in 1519. Francis built grand palaces and started the French Renaissance.\n\nIn England, Henry VII and Henry VIII were early patrons. Writers across the north, such as Erasmus and Rabelais, followed Italian humanist models. In England, Shakespeare and Marlowe wrote works of lasting influence. The Northern Renaissance was also closely tied to the Protestant Reformation and its long conflicts.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "The Northern Renaissance began in the last years of the 15th century, later than in Italy.",
+              "source_ids": [
+                "renaissance.s08"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "An old painter with a white beard arriving at a French castle, greeted by a young king",
+            "characters": [],
+            "setting": "the court of Francis I in France, 1516",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s08",
+            "renaissance.s05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renaissance.l11",
+      "title_id": "renaissance",
+      "index": 11,
+      "heading": "Galileo turns his telescope skyward",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "situation_and_drive",
+          "body": "Galileo Galilei was born on 15 February 1564 in Pisa, then in the Duchy of Florence. He became an astronomer, physicist and engineer.\n\nHe studied motion, gravity and falling objects. He also studied inertia and the flight of projectiles. He was one of the earliest developers of the thermoscope, an early heat-measuring device. He described how pendulums behave. He invented military compasses and built an early microscope. In 1609 he built improved telescopes of his own. On 25 August 1609, he showed one to the lawmakers of Venice. It magnified about eight or nine times. Most educated people then believed the Earth was the centre of the universe.",
+          "blocks": [],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s09"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "deeds_and_result",
+          "body": "With his telescope, Galileo saw things no one had recorded before. He observed the four largest moons of Jupiter and the phases of Venus. He also saw craters on the Moon and spots on the Sun. He saw countless stars in the Milky Way.\n\nIn March 1610, he published his first telescope findings in a short book, the Sidereus Nuncius. His observations supported Copernicus. Galileo became a champion of heliocentrism, the idea that the Earth orbits the Sun. He has been called the father of observational astronomy and of modern science.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Galileo's telescope showed Jupiter's four largest moons, the phases of Venus and craters on the Moon.",
+              "source_ids": [
+                "renaissance.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "A man looking through a long telescope at the night sky from a balcony above a city of rooftops",
+            "characters": [],
+            "setting": "a rooftop in Padua, around 1610",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renaissance.l12",
+      "title_id": "renaissance",
+      "index": 12,
+      "heading": "Galileo faces the Inquisition",
+      "read_aloud_text": null,
+      "pages": [
+        {
+          "n": 1,
+          "role": "before_and_cause",
+          "body": "Galileo's support for the Sun-centred view met opposition. Some in the Catholic Church and some astronomers rejected it. In 1615, the Roman Inquisition looked into the matter. It concluded that his views went against accepted readings of the Bible.\n\nGalileo was encouraged when his friend Cardinal Maffeo Barberini became Pope Urban VIII. He revived his plan to write a book on the subject. In 1632, Galileo published his Dialogue Concerning the Two Chief World Systems. In it, a character named Simplicio defended the old Earth-centred view. Simplicio often came across as a fool.",
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The Dialogue appeared to dispute and mock Pope Urban VIII. This turned both the Pope and the Jesuits against Galileo. Until then, both had strongly supported him.",
+              "source_ids": [
+                "renaissance.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": null,
+          "source_ids": [
+            "renaissance.s09"
+          ]
+        },
+        {
+          "n": 2,
+          "role": "event_and_result",
+          "body": "In February 1633, Galileo arrived in Rome and was charged before the Inquisition. He was found vehemently suspect of heresy. He was forced to take back his views.\n\nGalileo spent the rest of his life under house arrest. Even so, he kept working. In 1638 he published Two New Sciences, about motion and the strength of materials. He died on 8 January 1642. His work helped build the Scientific Revolution that followed the Renaissance. Some historians see the end of the era in the 17th century.",
+          "blocks": [
+            {
+              "type": "key",
+              "text": "Galileo was found vehemently suspect of heresy and forced to recant. He lived under house arrest until he died.",
+              "source_ids": [
+                "renaissance.s09"
+              ]
+            }
+          ],
+          "names": [],
+          "image": {
+            "scene_brief": "An old scientist in a dark robe kneeling before seated church officials in red",
+            "characters": [],
+            "setting": "a hall of the Inquisition in Rome, 1633",
+            "image_id": null
+          },
+          "source_ids": [
+            "renaissance.s09"
+          ]
+        }
       ]
     }
   ],
@@ -180,153 +591,850 @@
       "modified": true,
       "focal_x": 0.5,
       "focal_y": 0.5
-    },
-    {
-      "id": "renaissance.i02",
-      "title_id": "renaissance",
-      "url": "http://10.0.2.2:8000/media/renaissance/i02-4a25c6b150.png",
-      "width": 1600,
-      "height": 1867,
-      "alt": "Arms of the House of MediciBlazon: Or, five balls in orle gules, in chief a larger one of the arms of France (viz.",
-      "kind": "other",
-      "author": "Heralder",
-      "license": "CC BY-SA",
-      "license_version": "3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Augmented_Arms_of_Medici.svg",
-      "credit_line": "Heralder · CC BY-SA 3.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "renaissance.i03",
-      "title_id": "renaissance",
-      "url": "http://10.0.2.2:8000/media/renaissance/i03-a22213a397.png",
-      "width": 1600,
-      "height": 2292,
-      "alt": "This portrait attributed to Francesco Melzi, c. 1515–1518, is the only certain contemporary depiction of Leonardo.",
-      "kind": "portrait",
-      "author": "Attributed to Francesco Melzi",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png",
-      "credit_line": "Attributed to Francesco Melzi · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "renaissance.i04",
-      "title_id": "renaissance",
-      "url": "http://10.0.2.2:8000/media/renaissance/i04-ffab1aff94.jpg",
-      "width": 1600,
-      "height": 1852,
-      "alt": "Portrait by Daniele da Volterra, c. 1545",
-      "kind": "portrait",
-      "author": "Attributed to Daniele da Volterra",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg",
-      "credit_line": "Attributed to Daniele da Volterra · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "renaissance.i05",
-      "title_id": "renaissance",
-      "url": "http://10.0.2.2:8000/media/renaissance/i05-f917816239.png",
-      "width": 1600,
-      "height": 433,
-      "alt": "Signature of Michelangelo",
-      "kind": "other",
-      "author": "Connormah, Michelangelo",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Signature2.svg",
-      "credit_line": "Connormah, Michelangelo · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "renaissance.i06",
-      "title_id": "renaissance",
-      "url": "http://10.0.2.2:8000/media/renaissance/i06-226b8a4428.jpg",
-      "width": 1600,
-      "height": 2131,
-      "alt": "Gutenberg Monument by Bertel Thorvaldsen, erected 1837",
-      "kind": "other",
-      "author": "Kenneth C. Zirkel",
-      "license": "CC BY-SA",
-      "license_version": "4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mainz_Gutenbergdenkmal_2016_(cropped).jpg",
-      "credit_line": "Kenneth C. Zirkel · CC BY-SA 4.0 · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "renaissance.i07",
-      "title_id": "renaissance",
-      "url": "http://10.0.2.2:8000/media/renaissance/i07-466c08f698.jpg",
-      "width": 1600,
-      "height": 2189,
-      "alt": "Jan van Eyck, The Arnolfini Portrait, 1434, National Gallery, London. An Italian merchant based in Bruges in modern Belgium",
-      "kind": "portrait",
-      "author": "Jan van Eyck",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
-      "credit_line": "Jan van Eyck · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
-    },
-    {
-      "id": "renaissance.i08",
-      "title_id": "renaissance",
-      "url": "http://10.0.2.2:8000/media/renaissance/i08-f458c80fab.jpg",
-      "width": 1600,
-      "height": 1056,
-      "alt": "The Adoration of the Magi in the snow, Pieter Brueghel the Younger, 1584–1638",
-      "kind": "other",
-      "author": "Pieter Brueghel the Younger",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Pieter_Brueghel,_the_Younger_-_The_Adoration_of_the_Magi_in_the_snow.jpeg",
-      "credit_line": "Pieter Brueghel the Younger · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.5
-    },
-    {
-      "id": "renaissance.i09",
-      "title_id": "renaissance",
-      "url": "http://10.0.2.2:8000/media/renaissance/i09-27dad1cce5.jpg",
-      "width": 1600,
-      "height": 2032,
-      "alt": "Portrait c. 1640",
-      "kind": "portrait",
-      "author": "Justus Sustermans",
-      "license": "PD",
-      "license_version": null,
-      "license_url": null,
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
-      "credit_line": "Justus Sustermans · Public domain · Wikimedia Commons · resized",
-      "modified": true,
-      "focal_x": 0.5,
-      "focal_y": 0.35
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "renaissance.q001",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l01",
+      "prompt": "What is the literal meaning of the word Renaissance?",
+      "options": [
+        "Wisdom",
+        "Discovery",
+        "Reform",
+        "Rebirth"
+      ],
+      "correct_index": 3,
+      "explanation": "The term Renaissance literally translates to rebirth.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "This revival grew into a movement later called the Renaissance, meaning rebirth."
+    },
+    {
+      "id": "renaissance.q002",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l01",
+      "prompt": "Whom did people at the time credit with reviving learning based on ancient Greek and Roman texts?",
+      "options": [
+        "Dante",
+        "Giotto",
+        "Petrarch",
+        "Boccaccio"
+      ],
+      "correct_index": 2,
+      "explanation": "People in the 14th century credited Petrarch with bringing ancient learning back to life.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "People at the time gave the credit to the poet and scholar Petrarch."
+    },
+    {
+      "id": "renaissance.q003",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l01",
+      "prompt": "In which Italian city did the Renaissance movement begin?",
+      "options": [
+        "Florence",
+        "Venice",
+        "Rome",
+        "Milan"
+      ],
+      "correct_index": 0,
+      "explanation": "The Renaissance originated in Florence before spreading across Italy and Europe.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "It began in Florence, spread through Italy, and later reached all of Europe."
+    },
+    {
+      "id": "renaissance.q004",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l02",
+      "prompt": "What Latin motto did humanists adopt to express their return to original texts?",
+      "options": [
+        "Carpe diem",
+        "Ad fontes",
+        "Memento mori",
+        "Sola scriptura"
+      ],
+      "correct_index": 1,
+      "explanation": "The humanist motto ad fontes meant to the sources.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Their motto was ad fontes, meaning to the sources."
+    },
+    {
+      "id": "renaissance.q005",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l02",
+      "prompt": "In which century did the word humanism itself come into use?",
+      "options": [
+        "The 16th century",
+        "The 15th century",
+        "The 14th century",
+        "The 19th century"
+      ],
+      "correct_index": 3,
+      "explanation": "The term humanism only came into use during the 19th century.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The name humanism itself only came into use in the 19th century."
+    },
+    {
+      "id": "renaissance.q006",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l03",
+      "prompt": "In what year was the Medici Bank founded?",
+      "options": [
+        "1397",
+        "1494",
+        "1478",
+        "1453"
+      ],
+      "correct_index": 0,
+      "explanation": "The Medici Bank was founded in 1397.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Medici Bank was founded in 1397."
+    },
+    {
+      "id": "renaissance.q007",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l03",
+      "prompt": "Under which guild did the Medici family first make their money in the textile trade?",
+      "options": [
+        "Arte di Calimala",
+        "Arte della Lana",
+        "Arte del Cambio",
+        "Arte dei Medici e Speziali"
+      ],
+      "correct_index": 1,
+      "explanation": "The Medici first accumulated wealth under Florence's wool guild, the Arte della Lana.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "They first made money in the textile trade, under Florence's wool guild, the Arte della Lana."
+    },
+    {
+      "id": "renaissance.q008",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l03",
+      "prompt": "From which region of Tuscany did the Medici family originate?",
+      "options": [
+        "The Maremma region",
+        "The Casentino region",
+        "The Mugello region",
+        "The Chianti region"
+      ],
+      "correct_index": 2,
+      "explanation": "The Medici family came from the Mugello region of Tuscany.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Medici family came from the Mugello region of Tuscany."
+    },
+    {
+      "id": "renaissance.q009",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l04",
+      "prompt": "By what title or epithet was Lorenzo de' Medici commonly known?",
+      "options": [
+        "Lorenzo the Bold",
+        "Lorenzo the Wise",
+        "Lorenzo the Magnificent",
+        "Lorenzo the Great"
+      ],
+      "correct_index": 2,
+      "explanation": "Lorenzo de' Medici was called Lorenzo the Magnificent.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "People called him Lorenzo the Magnificent."
+    },
+    {
+      "id": "renaissance.q010",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l04",
+      "prompt": "In what year did the Pazzi conspiracy against the Medici take place?",
+      "options": [
+        "1453",
+        "1450",
+        "1478",
+        "1494"
+      ],
+      "correct_index": 2,
+      "explanation": "The Pazzi conspiracy occurred in 1478.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1478, they planned to kill Lorenzo and his younger brother Giuliano."
+    },
+    {
+      "id": "renaissance.q011",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l05",
+      "prompt": "In which German city was Johannes Gutenberg based?",
+      "options": [
+        "Mainz",
+        "Nuremberg",
+        "Cologne",
+        "Frankfurt"
+      ],
+      "correct_index": 0,
+      "explanation": "Johannes Gutenberg was a craftsman from Mainz.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Johannes Gutenberg was a German craftsman from Mainz."
+    },
+    {
+      "id": "renaissance.q012",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l05",
+      "prompt": "In which region was movable type already in use before Gutenberg's invention?",
+      "options": [
+        "North Africa",
+        "Western Europe",
+        "East Asia",
+        "South America"
+      ],
+      "correct_index": 2,
+      "explanation": "Movable type was already used in East Asia before its European development.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Movable type was already in use in East Asia, but not in Europe."
+    },
+    {
+      "id": "renaissance.q013",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l05",
+      "prompt": "Between which years did Gutenberg work on and complete his printed Bible?",
+      "options": [
+        "1452 and 1455",
+        "1470 and 1475",
+        "1460 and 1465",
+        "1440 and 1445"
+      ],
+      "correct_index": 0,
+      "explanation": "Gutenberg began work on his Bible in 1452 and completed it in 1455.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1452, he began work on a printed Bible. He completed it in 1455."
+    },
+    {
+      "id": "renaissance.q014",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l06",
+      "prompt": "Under which Florentine master did Leonardo da Vinci train?",
+      "options": [
+        "Filippo Brunelleschi",
+        "Andrea del Verrocchio",
+        "Domenico Ghirlandaio",
+        "Sandro Botticelli"
+      ],
+      "correct_index": 1,
+      "explanation": "Leonardo trained in Florence under Andrea del Verrocchio.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Leonardo trained in Florence under the painter and sculptor Andrea del Verrocchio."
+    },
+    {
+      "id": "renaissance.q015",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l06",
+      "prompt": "Which ruler of Milan did Leonardo da Vinci serve for many years?",
+      "options": [
+        "Federico da Montefeltro",
+        "Cesare Borgia",
+        "Ludovico Sforza",
+        "Cosimo de' Medici"
+      ],
+      "correct_index": 2,
+      "explanation": "Leonardo served Ludovico Sforza in Milan for many years.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Later he spent many years in Milan, serving the ruler Ludovico Sforza."
+    },
+    {
+      "id": "renaissance.q016",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l07",
+      "prompt": "In what year did Michelangelo complete the statue of David?",
+      "options": [
+        "1504",
+        "1488",
+        "1494",
+        "1512"
+      ],
+      "correct_index": 0,
+      "explanation": "Michelangelo finished his statue of David in 1504.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He finished the David in 1504."
+    },
+    {
+      "id": "renaissance.q017",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l07",
+      "prompt": "To which workshop master did Michelangelo become apprenticed at age 13?",
+      "options": [
+        "Domenico Ghirlandaio",
+        "Andrea del Verrocchio",
+        "Sandro Botticelli",
+        "Filippo Lippi"
+      ],
+      "correct_index": 0,
+      "explanation": "Michelangelo was apprenticed to Domenico Ghirlandaio at age 13 in 1488.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1488, at the age of 13, he became an apprentice to Domenico Ghirlandaio."
+    },
+    {
+      "id": "renaissance.q018",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l07",
+      "prompt": "How did Michelangelo primarily see himself as an artist?",
+      "options": [
+        "As a sculptor who carved figures from marble",
+        "As a poet of classical sonnets",
+        "As an architect of grand basilicas",
+        "As a painter of large frescoes"
+      ],
+      "correct_index": 0,
+      "explanation": "Michelangelo viewed himself above all as a sculptor carving marble.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Above all, he was a sculptor who carved figures from marble."
+    },
+    {
+      "id": "renaissance.q019",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l08",
+      "prompt": "In what year did Michelangelo begin painting the Sistine Chapel ceiling?",
+      "options": [
+        "1508",
+        "1505",
+        "1550",
+        "1512"
+      ],
+      "correct_index": 0,
+      "explanation": "Michelangelo started painting the Sistine Chapel ceiling in 1508.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1508, Michelangelo began painting the ceiling of the Sistine Chapel in the Vatican."
+    },
+    {
+      "id": "renaissance.q020",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l08",
+      "prompt": "Which biblical book inspired the scenes Michelangelo painted across the Sistine Chapel ceiling?",
+      "options": [
+        "The Book of Revelation",
+        "The Gospel of Matthew",
+        "The Book of Genesis",
+        "The Book of Exodus"
+      ],
+      "correct_index": 2,
+      "explanation": "Michelangelo depicted scenes from the Book of Genesis on the ceiling.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He painted scenes from the Book of Genesis across the vast ceiling."
+    },
+    {
+      "id": "renaissance.q021",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l09",
+      "prompt": "Which French king invaded Italy in 1494 to seize the Kingdom of Naples?",
+      "options": [
+        "Charles VIII",
+        "Francis I",
+        "Henry II",
+        "Louis XII"
+      ],
+      "correct_index": 0,
+      "explanation": "Charles VIII of France invaded Italy in 1494 to take Naples.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1494, Charles VIII invaded Italy to take Naples."
+    },
+    {
+      "id": "renaissance.q022",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l09",
+      "prompt": "Which wars began with foreign invasions of Italy in 1494 and ended in 1559?",
+      "options": [
+        "The Hundred Years' War",
+        "The Italian Wars",
+        "The War of the League of Cambrai",
+        "The Thirty Years' War"
+      ],
+      "correct_index": 1,
+      "explanation": "The Italian Wars spanned from 1494 to 1559.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Italy was plunged into the Italian Wars, which lasted until 1559."
+    },
+    {
+      "id": "renaissance.q023",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l09",
+      "prompt": "What hereditary title did the Medici assume in 1532 upon regaining control?",
+      "options": [
+        "King of Etruria",
+        "Lord of the Republic",
+        "Duke of Florence",
+        "Grand Duke of Tuscany"
+      ],
+      "correct_index": 2,
+      "explanation": "The Medici took the hereditary title Duke of Florence in 1532.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1532, they took the hereditary title Duke of Florence."
+    },
+    {
+      "id": "renaissance.q024",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l10",
+      "prompt": "Which French monarch invited Leonardo da Vinci and initiated the French Renaissance?",
+      "options": [
+        "Henry II",
+        "Louis XII",
+        "Francis I",
+        "Charles VIII"
+      ],
+      "correct_index": 2,
+      "explanation": "King Francis I brought Italian artists to France, including Leonardo da Vinci.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In France, King Francis I brought in Italian art and artists. He invited Leonardo da Vinci, who spent his last three years in France and died there in 1519."
+    },
+    {
+      "id": "renaissance.q025",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l10",
+      "prompt": "In what year did Leonardo da Vinci die in France?",
+      "options": [
+        "1527",
+        "1519",
+        "1504",
+        "1564"
+      ],
+      "correct_index": 1,
+      "explanation": "Leonardo da Vinci died in France in 1519.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He invited Leonardo da Vinci, who spent his last three years in France and died there in 1519."
+    },
+    {
+      "id": "renaissance.q026",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l11",
+      "prompt": "In which Italian city was Galileo Galilei born in 1564?",
+      "options": [
+        "Pisa",
+        "Rome",
+        "Florence",
+        "Padua"
+      ],
+      "correct_index": 0,
+      "explanation": "Galileo Galilei was born in Pisa on 15 February 1564.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Galileo Galilei was born on 15 February 1564 in Pisa, then in the Duchy of Florence."
+    },
+    {
+      "id": "renaissance.q027",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l11",
+      "prompt": "What astronomical concept is defined as heliocentrism?",
+      "options": [
+        "The theory that stars orbit the Moon",
+        "The belief that the Earth is stationary",
+        "The idea that the Earth orbits the Sun",
+        "The view that planets move in squares"
+      ],
+      "correct_index": 2,
+      "explanation": "Heliocentrism is the scientific model stating that the Earth orbits the Sun.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Galileo became a champion of heliocentrism, the idea that the Earth orbits the Sun."
+    },
+    {
+      "id": "renaissance.q028",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l11",
+      "prompt": "Which heat-measuring device was Galileo one of the earliest to develop?",
+      "options": [
+        "The pyrometer",
+        "The barometer",
+        "The thermoscope",
+        "The calorimeter"
+      ],
+      "correct_index": 2,
+      "explanation": "Galileo was an early developer of the thermoscope for measuring heat.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He was one of the earliest developers of the thermoscope, an early heat-measuring device."
+    },
+    {
+      "id": "renaissance.q029",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l12",
+      "prompt": "What punishment did Galileo Galilei endure for the remainder of his life?",
+      "options": [
+        "House arrest for the rest of his life",
+        "Imprisonment in a papal dungeon",
+        "Banishment from Italy entirely",
+        "Public execution at the stake"
+      ],
+      "correct_index": 0,
+      "explanation": "Galileo spent the rest of his life confined under house arrest.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Galileo spent the rest of his life under house arrest."
+    },
+    {
+      "id": "renaissance.q030",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l12",
+      "prompt": "What formal verdict did the Roman Inquisition render against Galileo in 1633?",
+      "options": [
+        "Vehemently suspect of heresy",
+        "Cleared of all formal error",
+        "Guilty of secular treason",
+        "Guilty of criminal blasphemy"
+      ],
+      "correct_index": 0,
+      "explanation": "The Inquisition found Galileo vehemently suspect of heresy.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He was found vehemently suspect of heresy."
+    },
+    {
+      "id": "renaissance.q031",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l01",
+      "prompt": "In whose writings and paintings did the first signs of a new age appear in late 13th-century Italy?",
+      "options": [
+        "Petrarch and Giotto",
+        "Dante and Giotto",
+        "Petrarch and Cimabue",
+        "Dante and Masaccio"
+      ],
+      "correct_index": 1,
+      "explanation": "Early signs of the new age showed in Dante's writings and Giotto's paintings.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "They showed in the writings of the poet Dante and the paintings of Giotto."
+    },
+    {
+      "id": "renaissance.q032",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l01",
+      "prompt": "Between which years did the Black Death strike Europe?",
+      "options": [
+        "1380 and 1385",
+        "1348 and 1350",
+        "1300 and 1305",
+        "1400 and 1405"
+      ],
+      "correct_index": 1,
+      "explanation": "The Black Death struck Europe between 1348 and 1350.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Between 1348 and 1350, the Black Death struck Europe."
+    },
+    {
+      "id": "renaissance.q033",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l01",
+      "prompt": "What debate among historians concerns the impact of the Black Death on 14th-century Italy?",
+      "options": [
+        "Whether it originated in Venice or Florence",
+        "Whether it halted trade or expanded banking",
+        "Whether it shifted worldviews or sparked religious piety",
+        "Whether it increased classical literacy or ended it"
+      ],
+      "correct_index": 2,
+      "explanation": "Historians debate whether the plague changed worldviews or sparked a wave of piety and religious art.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "One theory says the disaster changed how people in 14th-century Italy saw the world. Another argues that it sparked a new wave of piety and religious art."
+    },
+    {
+      "id": "renaissance.q034",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l02",
+      "prompt": "Which humanist searched monastery libraries across Europe for lost Latin texts?",
+      "options": [
+        "Lorenzo Valla",
+        "Poggio Bracciolini",
+        "Giovanni Pico",
+        "Marsilio Ficino"
+      ],
+      "correct_index": 1,
+      "explanation": "Poggio Bracciolini searched monastic libraries across Europe for forgotten Latin works.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Humanists such as Poggio Bracciolini searched monastery libraries across Europe for lost Latin texts."
+    },
+    {
+      "id": "renaissance.q035",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l02",
+      "prompt": "What practical civic goal did Renaissance humanists pursue through education?",
+      "options": [
+        "Producing scribes to manage commercial accounts",
+        "Preparing administrators solely for church courts",
+        "Training diplomats exclusively in military tactics",
+        "Training citizens to speak and write clearly in public life"
+      ],
+      "correct_index": 3,
+      "explanation": "Humanists sought to educate citizens who could speak and write clearly to participate in public life.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "They wanted citizens who could speak and write with clarity. Such citizens could take part in public life and persuade others to act wisely."
+    },
+    {
+      "id": "renaissance.q036",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l03",
+      "prompt": "Which accounting method was the Medici Bank one of the first to adopt?",
+      "options": [
+        "Double-entry bookkeeping",
+        "Zero-balance accounting",
+        "Single-column auditing",
+        "Asset amortisation"
+      ],
+      "correct_index": 0,
+      "explanation": "The Medici Bank was an early user of double-entry bookkeeping to track funds.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Their bank was one of the first to use double-entry bookkeeping, to track money in and out."
+    },
+    {
+      "id": "renaissance.q037",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l03",
+      "prompt": "Which family ruled Milan during the Renaissance?",
+      "options": [
+        "The Sforza",
+        "The Pazzi",
+        "The Este",
+        "The Gonzaga"
+      ],
+      "correct_index": 0,
+      "explanation": "The Sforza family ruled Milan.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "The Sforza ruled Milan, the Este ruled Ferrara and the Gonzaga ruled Mantua."
+    },
+    {
+      "id": "renaissance.q038",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l03",
+      "prompt": "What was the official political status of Cosimo and Lorenzo de' Medici in Florence?",
+      "options": [
+        "Officially they were crowned monarchs",
+        "Officially they remained citizens",
+        "Officially they held hereditary dukedoms",
+        "Officially they ruled as papal governors"
+      ],
+      "correct_index": 1,
+      "explanation": "Officially, Cosimo and Lorenzo remained citizens rather than monarchs.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Officially they remained citizens, not monarchs."
+    },
+    {
+      "id": "renaissance.q039",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l05",
+      "prompt": "Which metals made up the alloy Gutenberg used to cast his movable metal type?",
+      "options": [
+        "Lead, tin and antimony",
+        "Iron, lead and nickel",
+        "Gold, tin and bronze",
+        "Copper, zinc and silver"
+      ],
+      "correct_index": 0,
+      "explanation": "Gutenberg's metal type was cast from an alloy of lead, tin, and antimony.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "His type was cast in a hand mould from an alloy of lead, tin and antimony."
+    },
+    {
+      "id": "renaissance.q040",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l07",
+      "prompt": "What term did contemporaries use to describe Michelangelo's ability to fill viewers with awe?",
+      "options": [
+        "Terribilità",
+        "Sfumato",
+        "Chiaroscuro",
+        "Sprezzatura"
+      ],
+      "correct_index": 0,
+      "explanation": "Contemporaries admired Michelangelo's terribilità, meaning awe-inspiring power.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "His contemporaries admired his terribilità, his power to fill viewers with awe."
+    },
+    {
+      "id": "renaissance.q041",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l09",
+      "prompt": "Which Italian realm did Charles VIII of France claim when invading the peninsula in 1494?",
+      "options": [
+        "The Kingdom of Sicily",
+        "The Kingdom of Sardinia",
+        "The Kingdom of Lombardy",
+        "The Kingdom of Naples"
+      ],
+      "correct_index": 3,
+      "explanation": "Charles VIII of France claimed the Kingdom of Naples.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Charles VIII of France claimed the Kingdom of Naples."
+    },
+    {
+      "id": "renaissance.q042",
+      "title_id": "renaissance",
+      "lesson_id": "renaissance.l11",
+      "prompt": "Which astronomical phenomena did Galileo record using his improved telescope?",
+      "options": [
+        "Saturn's rings and canals on Mars",
+        "The transit of Mercury and Neptune's orbit",
+        "Jupiter's moons, phases of Venus and lunar craters",
+        "Solar flares, asteroids and Uranus"
+      ],
+      "correct_index": 2,
+      "explanation": "Galileo observed Jupiter's four largest moons, Venus's phases, and lunar craters.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "He observed the four largest moons of Jupiter and the phases of Venus. He also saw craters on the Moon and spots on the Sun."
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
@@ -411,5 +1519,6 @@
       "license": "CC BY-SA 4.0",
       "confidence": null
     }
-  ]
+  ],
+  "lesson_format": 2
 }
