@@ -74,7 +74,7 @@ void main() {
   ) async {
     usePixel8(tester);
     final h = await AppHarness.pump(tester);
-    expect(find.byType(EmptyScores, skipOffstage: false), findsOneWidget);
+    expect(find.byType(ScoreTile, skipOffstage: false), findsNothing);
     await _openQuiz(tester);
     final d = await _detail(tester);
 
@@ -128,7 +128,6 @@ void main() {
     });
 
     await _tap(tester, find.bySemanticsLabel('Back'));
-    expect(find.byType(EmptyScores), findsNothing);
     expect(find.text('5/6', skipOffstage: false), findsOneWidget);
 
     await h.dispose(tester);
@@ -227,7 +226,7 @@ void main() {
     );
     final seen = await AppHarness.run(tester, h.db.select(h.db.quizSeen).get);
     expect(seen.single.questionId, q.id);
-    expect(find.byType(EmptyScores, skipOffstage: false), findsOneWidget);
+    expect(find.byType(ScoreTile, skipOffstage: false), findsNothing);
     await h.dispose(tester);
   });
 

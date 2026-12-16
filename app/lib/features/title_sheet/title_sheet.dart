@@ -40,7 +40,7 @@ class TitleSheet extends ConsumerWidget {
     if (t == null) {
       return ErrorState(
         title: 'No longer available',
-        body: 'This title is not in the library any more.',
+        body: 'This topic is not in the library any more.',
         onRetry: () => ref.invalidate(catalogueProvider),
       );
     }

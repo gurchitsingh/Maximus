@@ -1,5 +1,5 @@
-// Library (DESIGN_SPEC 9.2.3, 7.4, 15.3; CONTRACTS 3.2 row order, 19): Featured
-// hero, Your study list, For you, one row per topic group, Because you liked X, the people row.
+// Library (DESIGN_SPEC 9.2.3, 7.4, 15.3; CONTRACTS 3.2 row order, 19): Your
+// study list, Featured hero, Topics for you, one row per topic group, Because you liked X, the people row.
 // The people row uses plain posters until Claude Design Prompt 2b (Q2).
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
@@ -54,13 +54,6 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
     final studyIds = ref.watch(studyIdsProvider);
     final ratings = ref.watch(ratingsProvider).value ?? const <RatingRow>[];
 
-    PosterItem item(TitleSummary t) => PosterItem(
-      id: t.id,
-      data: posterData(t, c),
-      matchPercent: match.pctOf(t.id),
-    );
-    void open(String id) => openTitleSheet(context, id);
-
     final featured = c.title(c.featuredId ?? '');
     // Most recent rating up names the "Because you liked" row (6.3).
     final likedId = ratings.where((r) => r.value == 1).firstOrNull?.titleId;
@@ -70,24 +63,50 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
         ...c.titles.where((t) => t.group == g.key),
     ];
 
+    return SafeArea(
+      bottom: false,
+      child: Column(
+        children: [
+          const MxTabTopBar(title: 'Library'),
+          Expanded(child: _list(c, featured, liked, people, match, studyIds)),
+        ],
+      ),
+    );
+  }
+
+  Widget _list(
+    Catalogue c,
+    TitleSummary? featured,
+    TitleSummary? liked,
+    List<TitleSummary> people,
+    MatchResult match,
+    Set<String> studyIds,
+  ) {
+    PosterItem item(TitleSummary t) => PosterItem(
+      id: t.id,
+      data: posterData(t, c),
+      matchPercent: match.pctOf(t.id),
+    );
+    void open(String id) => openTitleSheet(context, id);
+
     return ListView(
       primary: false,
       padding: const EdgeInsets.only(bottom: 20),
       children: [
-        if (featured != null)
-          HeroBanner(
-            art: titleArt(featured, c.image, crop: PosterCrop.banner),
-            lines: featured.posterLines,
-            brief: featured.brief,
-            onTap: () => open(featured.id),
-            onStart: () => openReader(context, ref, featured.id),
-          )
-        else
-          SizedBox(height: MediaQuery.paddingOf(context).top),
         StudySection(catalogue: c, onBrowse: _browse),
+        if (featured != null)
+          Padding(
+            padding: const EdgeInsets.only(top: MxSpace.sectionGap),
+            child: HeroBanner(
+              art: titleArt(featured, c.image, crop: PosterCrop.banner),
+              lines: featured.posterLines,
+              brief: featured.brief,
+              onTap: () => open(featured.id),
+            ),
+          ),
         PosterRow(
           key: _forYouKey,
-          title: 'For you',
+          title: 'Topics for you',
           items: [
             for (final id in forYouIds(match, studyIds)) item(c.title(id)!),
           ],

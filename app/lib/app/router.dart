@@ -96,6 +96,18 @@ Page<void> _fadePage(GoRouterState state, Widget child) => CustomTransitionPage(
   transitionsBuilder: (_, a, _, c) => FadeTransition(opacity: a, child: c),
 );
 
+/// Screens reached with `go` have nothing under them, so Android Back would
+/// close the app. This sends Back to [to]; null keeps the default.
+Widget _backTo(String? to, Widget child) => Builder(
+  builder: (context) => PopScope(
+    canPop: to == null,
+    onPopInvokedWithResult: (didPop, _) {
+      if (!didPop && to != null) context.go(to);
+    },
+    child: child,
+  ),
+);
+
 /// First onboarding step: signed in and not done sends the person here
 /// (CONTRACTS 19). The step paths are [OnboardingStep], matched by the
 /// `onboarding*` entries of [AppRoute].
@@ -146,23 +158,46 @@ GoRouter buildRouter({
         GoRoute(
           path: route.path,
           name: route.name,
-          pageBuilder: (_, state) => _fadePage(state, screen),
+          pageBuilder: (_, state) => _fadePage(
+            state,
+            _backTo(
+              route == AppRoute.signUp ? AppRoute.signIn.path : null,
+              screen,
+            ),
+          ),
         ),
       GoRoute(
         path: AppRoute.forgotPassword.path,
         name: AppRoute.forgotPassword.name,
         builder: (_, _) => const ForgotPasswordScreen(),
       ),
-      for (final (route, screen) in [
-        (AppRoute.onboardingTheme, const OnboardingThemeScreen()),
-        (AppRoute.onboardingInterests, const OnboardingInterestsScreen()),
-        (AppRoute.onboardingLeaders, const OnboardingLeadersScreen()),
-        (AppRoute.onboardingMatches, const OnboardingMatchesScreen()),
+      for (final (route, step, screen) in [
+        (
+          AppRoute.onboardingTheme,
+          OnboardingStep.theme,
+          const OnboardingThemeScreen(),
+        ),
+        (
+          AppRoute.onboardingInterests,
+          OnboardingStep.interests,
+          const OnboardingInterestsScreen(),
+        ),
+        (
+          AppRoute.onboardingLeaders,
+          OnboardingStep.leaders,
+          const OnboardingLeadersScreen(),
+        ),
+        (
+          AppRoute.onboardingMatches,
+          OnboardingStep.matches,
+          const OnboardingMatchesScreen(),
+        ),
       ])
         GoRoute(
           path: route.path,
           name: route.name,
-          pageBuilder: (_, state) => _fadePage(state, screen),
+          pageBuilder: (_, state) =>
+              _fadePage(state, _backTo(step.previous?.path, screen)),
         ),
       StatefulShellRoute.indexedStack(
         builder: (context, state, shell) => MainShell(shell: shell),

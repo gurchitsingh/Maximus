@@ -7,6 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:maximus/data/api/api_error.dart';
 import 'package:maximus/data/repositories/content_source.dart';
 import 'package:maximus/data/repositories/on_this_day_repository.dart';
+import 'package:maximus/core/widgets/widgets.dart';
 import 'package:maximus/features/on_this_day/on_this_day_card.dart';
 
 import '../app_harness.dart';
@@ -60,20 +61,20 @@ class _EmptySource implements ContentSource {
 }
 
 void main() {
-  testWidgets('Home shows On This Day under the quiz scores', (tester) async {
+  testWidgets('Home shows On This Day under Continue', (tester) async {
     usePixel8(tester);
     await AppHarness.pump(
       tester,
       overrides: [onThisDaySourceProvider.overrideWithValue(_TodayOtd())],
     );
-    expect(find.text('Your quiz scores'), findsOneWidget);
+    expect(find.byType(ResumeCard), findsOneWidget);
     expect(find.text(onThisDayKicker(DateTime.now())), findsOneWidget);
     // The first linked item is featured (2.7).
     expect(find.text('44 BCE · Roman Republic'), findsOneWidget);
     expect(find.text('From Wikipedia · CC BY-SA 4.0'), findsOneWidget);
-    final scores = tester.getTopLeft(find.text('Your quiz scores')).dy;
+    final top = tester.getTopLeft(find.byType(ResumeCard)).dy;
     final otd = tester.getTopLeft(find.text('44 BCE · Roman Republic')).dy;
-    expect(otd, greaterThan(scores));
+    expect(otd, greaterThan(top));
   });
 
   testWidgets('Home hides On This Day when offline with no copy', (
@@ -84,7 +85,7 @@ void main() {
       tester,
       overrides: [onThisDaySourceProvider.overrideWithValue(_OfflineOtd())],
     );
-    expect(find.text('Your quiz scores'), findsOneWidget);
+    expect(find.byType(ResumeCard), findsOneWidget);
     expect(find.textContaining('ON THIS DAY'), findsNothing);
   });
 

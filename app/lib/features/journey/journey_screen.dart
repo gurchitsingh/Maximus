@@ -76,14 +76,16 @@ class JourneyScreen extends ConsumerWidget {
             ),
             error: (_, _) => ErrorState(
               title: 'Not available offline',
-              body: 'This title needs a connection the first time.',
+              body: 'Connect to the internet to open this topic.',
               offline: true,
               onRetry: () => ref.invalidate(titleDetailProvider(titleId)),
             ),
             data: (j) => j.nodes.isEmpty
-                ? const EmptyState(
+                ? EmptyState(
                     title: 'No lessons yet',
-                    body: 'This title has no lessons yet.',
+                    body: 'This topic is still being written.',
+                    actionLabel: 'Go back',
+                    onAction: () => context.pop(),
                   )
                 : _JourneyBody(titleId: titleId, journey: j, tint: tint),
           ),

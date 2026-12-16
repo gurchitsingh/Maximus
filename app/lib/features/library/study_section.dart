@@ -11,6 +11,8 @@ import '../../data/db/app_database.dart';
 import '../../data/models/catalogue.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/user_state_repository.dart';
+import '../home/continue_target.dart';
+import '../journey/journey_screen.dart' show journeyProvider;
 import '../shared/title_visuals.dart';
 
 class StudySection extends ConsumerWidget {
@@ -42,14 +44,33 @@ class StudySection extends ConsumerWidget {
         const SizedBox(height: MxSpace.headingToContent),
         if (items.isEmpty)
           _empty(context, c)
-        else
+        else ...[
+          _primary(context, ref, [for (final i in items) i.titleId]),
           for (final item in items)
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 14),
               child: _row(context, ref, repo, c, item.titleId),
             ),
+        ],
         const SizedBox(height: 4),
       ],
+    );
+  }
+
+  /// The one filled button on Library: go on reading, or pick a new topic
+  /// once everything on the list is read.
+  Widget _primary(BuildContext context, WidgetRef ref, List<String> ids) {
+    final id = continueTitleId(ref, ids);
+    // Keeps the next node loaded, so the tap opens it at once.
+    if (id != null) ref.watch(journeyProvider(id));
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(20, 0, 20, 14),
+      child: id == null
+          ? PrimaryButton(label: 'Browse topics', onPressed: onBrowse)
+          : PrimaryButton(
+              label: 'Continue',
+              onPressed: () => openContinue(context, ref, id),
+            ),
     );
   }
 
@@ -63,41 +84,40 @@ class StudySection extends ConsumerWidget {
         borderRadius: BorderRadius.circular(18),
         border: Border.all(color: m.divider, width: 2),
       ),
-      child: Row(
+      child: Column(
         children: [
-          if (greece != null) ...[
-            ClipRRect(
-              borderRadius: BorderRadius.circular(MxRadius.thumb),
-              child: SizedBox.square(
-                dimension: 64,
-                child: TitleArt(data: titleArt(greece, c.image)),
-              ),
-            ),
-            const SizedBox(width: 14),
-          ],
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'Nothing here yet',
-                  style: MxText.rowTitle.copyWith(color: m.text),
-                ),
-                const SizedBox(height: 4),
-                Text(
-                  'Add a topic from any poster below and it waits here.',
-                  style: MxText.body.copyWith(color: m.textMuted),
-                ),
-                Align(
-                  alignment: Alignment.centerLeft,
-                  child: MxTextButton(
-                    label: 'Browse the library',
-                    onPressed: onBrowse,
+          Row(
+            children: [
+              if (greece != null) ...[
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(MxRadius.thumb),
+                  child: SizedBox.square(
+                    dimension: 64,
+                    child: TitleArt(data: titleArt(greece, c.image)),
                   ),
                 ),
+                const SizedBox(width: 14),
               ],
-            ),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Your study list is empty',
+                      style: MxText.rowTitle.copyWith(color: m.text),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      'Add a topic and it waits here.',
+                      style: MxText.body.copyWith(color: m.textMuted),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
+          const SizedBox(height: 14),
+          PrimaryButton(label: 'Browse topics', onPressed: onBrowse),
         ],
       ),
     );

@@ -42,7 +42,7 @@ class EmptyCatalogueState extends ConsumerWidget {
     child: SingleChildScrollView(
       child: EmptyState(
         title: 'The library is empty',
-        body: 'New titles are on their way. Check back soon.',
+        body: 'New topics are on their way. Check back soon.',
         actionLabel: 'Try again',
         onAction: () => ref.invalidate(catalogueProvider),
       ),

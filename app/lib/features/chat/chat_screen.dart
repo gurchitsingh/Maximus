@@ -179,7 +179,7 @@ Future<bool?> _confirmClearChat(BuildContext context) => showDialog<bool>(
             ),
             const SizedBox(height: 10),
             Text(
-              'This deletes your questions and the answers for this title '
+              'This deletes your questions and the answers for this topic '
               'from your account. It cannot be undone.',
               style: MxText.body.copyWith(color: c.textMuted),
             ),

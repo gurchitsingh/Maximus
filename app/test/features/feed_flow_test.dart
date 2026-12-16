@@ -65,7 +65,7 @@ void main() {
     }
     await tapAndSettle(tester, find.text('Feed'));
     expect(find.text('Your feed is empty'), findsOneWidget);
-    await tapAndSettle(tester, find.text('Browse the library'));
+    await tapAndSettle(tester, find.text('Browse topics'));
     expect(find.text('FEATURED'), findsOneWidget);
   });
 
