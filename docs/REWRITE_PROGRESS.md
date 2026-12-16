@@ -60,8 +60,9 @@ Prompt: Plan `prompts/quizfill.txt`. Questions hand-written from the stored less
 gitignored `backend/data/drafts/<id>.quiz.json`. Every question has a lesson id, page and a quote under 15 words
 found word for word on that page. All `needs_check`. Status stays `draft`.
 Wrong page roles (people roles on a topic title) were corrected where the validator FAILed; lesson text untouched.
-Resume from the first title in the list below that is missing: american-civil-war, british-empire, cold-war,
-dotcom-bubble, great-depression, housing-crisis, napoleon, russian-revolution, space-history, ww1, ww2.
+State: all 11 titles done (american-civil-war, british-empire, cold-war, dotcom-bubble, great-depression,
+housing-crisis, napoleon, russian-revolution, space-history, ww1, ww2). Open: 38 key blocks across these titles have no
+question quoting them (validator WARN only); the pool files in backend/data/drafts exist only in the wt_quizfill worktree.
 
 | Title | Mini | Final in title | Final pool | Grounding | Validator |
 |---|---|---|---|---|---|
