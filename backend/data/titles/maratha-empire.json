@@ -40,7 +40,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Shivaji Maharaj was born at Shivneri fort, near Junnar. Scholars disagree on his exact date of birth. The usual date is 19 February 1630. His father, Shahaji Bhonsle, was a Maratha general who served the Deccan Sultanates. His mother was Jijabai, the daughter of a Mughal-aligned noble.\n\nIn his youth, the Deccan was split between rival powers. The Bijapur Sultanate held much of the land around Pune. The Mughal Empire pressed down from the north. He grew up on his father's lands around Pune. Shahaji himself was posted far south in Bangalore. An administrator, Dadoji Kondadeo, ran Pune.",
           "blocks": [],
           "names": [],
@@ -51,7 +51,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In 1647, the 16-year-old Shivaji Maharaj captured the fort of Torna. He used treasure found there to build up his strength. Over the next years he took more forts and outposts from the Bijapur Sultanate.\n\nHis gains alarmed Bijapur. In 1657, the court sent Afzal Khan, a veteran general, to arrest him. Shivaji Maharaj took refuge in the hill fort of Pratapgad. Afzal Khan had powerful cavalry but no siege equipment. Shivaji could not break the siege either. The two sides reached a stalemate. After two months, Afzal Khan proposed a private meeting outside the fort.",
           "blocks": [
             {
@@ -316,7 +316,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Once free, Shahu claimed the Maratha throne. He challenged his aunt Tarabai and her son. The Marathas split. In 1707, rival seats of government were set up. Shahu ruled from Satara and Tarabai from Kolhapur.\n\nShahu needed able ministers. In 1713, he appointed Balaji Vishwanath as Peshwa, or prime minister. Balaji came from the Bhat family. In 1719, he marched to Delhi with Sayyid Hussain Ali, the Mughal governor of the Deccan. Together they deposed the Mughal emperor, Farrukhsiyar. The Marathas were now strong enough to help decide who sat on the Mughal throne.",
           "blocks": [],
           "names": [],
@@ -328,7 +328,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The new Mughal emperor granted Shahu valuable rights. The Marathas could collect taxes called chauth and sardeshmukhi from six Mughal provinces of the Deccan. They also got full possession of the lands Shivaji Maharaj had held in 1680.\n\nBalaji Vishwanath died in 1720. Shahu gave the post of Peshwa to his son, Bajirao. From then on, the office became hereditary. Real power shifted from the royal house to the Peshwas. The Bhat family ruled as Peshwas from Pune. The Marathas still recognised the Mughal emperor as their overlord, but only in name.",
           "blocks": [
             {
@@ -362,7 +362,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Bajirao I was born on 18 August 1700. He became Peshwa in 1720, after his father's death. Shahu appointed him despite opposition from other chieftains. Bajirao was only about 20 years old.\n\nHis strongest rival in the Deccan was the Nizam of Hyderabad. On 25 February 1728, Bajirao's army faced the Nizam at Palkhed, near Aurangabad. The Marathas surrounded and trapped the Nizam. He was forced to make peace. He recognised the Maratha right to collect taxes in the Deccan. Bajirao now looked north.",
           "blocks": [],
           "names": [],
@@ -373,7 +373,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In 1737, Bajirao struck at Delhi itself. He fought a battle at Rikabganj, on the outskirts of the Mughal capital. Later that year, he defeated the combined forces of the Mughals, the Nizam and the Nawab of Awadh at Bhopal.\n\nThe Maratha Empire had now reached its greatest extent yet. It was among the largest powers of the subcontinent. He died on 28 April 1740.",
           "blocks": [
             {
@@ -460,7 +460,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Mahadji Shinde was born on 23 December 1730. After Panipat, he became a trusted lieutenant of the Peshwa. From 1768, he ruled as Maharaja of Gwalior. He was one of the great chiefs of the Maratha Confederacy.\n\nThe Mughal emperor Shah Alam II had spent six years in the fort at Allahabad. In 1771, the Marathas captured Delhi. Mahadji then escorted Shah Alam II back to his capital under Maratha protection. He restored the Mughal emperor in Delhi. He became the Deputy Regent of the Empire. Real power in Delhi lay with the Marathas.",
           "blocks": [],
           "names": [],
@@ -471,7 +471,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Mahadji modernised his army with the help of European adventurers such as Benoît de Boigne. During the First Anglo-Maratha War, he defeated the British at the Battle of Wadgaon.\n\nIn 1782, he helped make peace through the Treaty of Salbai. He mediated between the Peshwa and the British. Under leaders like Mahadji, Maratha power was a confederacy of great houses. The Peshwa at Pune led it, together with the Scindia, Holkar, Gaekwad and Bhonsle houses. Mahadji died on 13 February 1794.",
           "blocks": [
             {
@@ -1338,7 +1338,233 @@
       "quote": "on a pension at Bithur, near Kanpur"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "maratha-empire.f001",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l01",
+      "text": "Shivaji Maharaj was 16 when he captured the fort of Torna in 1647. He used treasure found there to build up his strength.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f002",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l01",
+      "text": "Scholars disagree on the exact date Shivaji Maharaj was born. The usual date given is 19 February 1630, at Shivneri fort.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f003",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l02",
+      "text": "Maratha accounts say Shivaji Maharaj met Afzal Khan wearing armour under his clothes and hiding a metal tiger claw. What really happened at the meeting is not known with certainty.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f004",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l02",
+      "text": "After the Battle of Pratapgarh in 1659, Shivaji Maharaj's forces captured 65 elephants, 4,000 horses and 1,200 camels.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f005",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l03",
+      "text": "On the night of 5 April 1663, Shivaji Maharaj raided the camp of Shaista Khan, whose army of about 80,000 men was occupying Pune. The Mughal general was wounded and fled.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f006",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l03",
+      "text": "By the Treaty of Purandar in 1665, Shivaji Maharaj gave up 23 forts, kept 12, agreed to pay 400,000 gold hun and became a Mughal vassal.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f007",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l04",
+      "text": "A popular legend says Shivaji Maharaj escaped Agra hidden in a basket of sweets. Historian Stewart Gordon notes there is no contemporary evidence for it. He likely bribed the guards.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f008",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l04",
+      "text": "At the Mughal court on 12 May 1666, Shivaji Maharaj was made to stand among low-ranking nobles. Some were men he had already beaten in battle.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f009",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l05",
+      "text": "Some Brahmins refused at first to crown Shivaji Maharaj, saying he was not a Kshatriya. The scholar Gaga Bhatt answered with a genealogy linking his family to the Sisodias.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f010",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l05",
+      "text": "Once crowned in 1674, Shivaji Maharaj governed with a council of eight ministers called the Ashta Pradhan. He also built a navy, and a sea fort at Sindhudurg.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f011",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l06",
+      "text": "After Sambhaji was executed in 1689, the Marathas fought on under his half-brother Rajaram, and then under Rajaram's widow, Tarabai.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f012",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l06",
+      "text": "Shahu, Sambhaji's son, grew up as a captive of the Mughals. He was released after Aurangzeb died in 1707.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f013",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l07",
+      "text": "In 1719, the Peshwa Balaji Vishwanath marched to Delhi with a Mughal governor, and together they deposed the Mughal emperor Farrukhsiyar.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f014",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l07",
+      "text": "The office of Peshwa became hereditary in 1720, when Shahu gave it to Balaji Vishwanath's son, Bajirao. Real power shifted from the royal house to the Peshwas.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f015",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l08",
+      "text": "Bajirao I was only about 20 years old when he became Peshwa, and other chieftains opposed his appointment.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f016",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l08",
+      "text": "In 1728, Bajirao I surrounded and trapped the army of the Nizam of Hyderabad at Palkhed, forcing him to recognise the Maratha right to collect taxes in the Deccan.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f017",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l09",
+      "text": "Losses at the Third Battle of Panipat in 1761 are heavily disputed. Usual estimates say 60,000 to 70,000 men were killed in the fighting.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f018",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l09",
+      "text": "The defeat at Panipat in 1761 did not finish the Marathas. Ten years later, under Peshwa Madhavrao I, they had retaken most of their lost lands.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f019",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l10",
+      "text": "In 1771, the Marathas captured Delhi. Mahadji Shinde then escorted the Mughal emperor Shah Alam II back to his own capital, under Maratha protection.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f020",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l10",
+      "text": "Mahadji Shinde modernised his army with the help of European adventurers such as Benoit de Boigne.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f021",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l10",
+      "text": "The Maratha Confederacy was led by the Peshwa at Pune together with great houses: Scindia, Holkar, Gaekwad and Bhonsle.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f022",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l11",
+      "text": "The Treaty of Bassein in 1802 put about 6,000 East India Company troops with Peshwa Baji Rao II, and barred him from making treaties or declaring war without consulting the Company.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f023",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l11",
+      "text": "Peshwa Baji Rao II turned to the British only after fleeing a defeat by another Maratha leader, Yashwantrao Holkar, in October 1802.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f024",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l12",
+      "text": "After he surrendered on 3 June 1818, the last Peshwa, Baji Rao II, was sent by the British to live on a pension at Bithur, near Kanpur.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "maratha-empire.f025",
+      "title_id": "maratha-empire",
+      "lesson_id": "maratha-empire.l12",
+      "text": "The Maratha Confederacy ended in 1818, but a few Maratha states, such as Gwalior and Baroda, survived as princely states under British rule.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

@@ -84,7 +84,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "After 1858, India was ruled by the British Crown through a Viceroy. The University of Calcutta was one of several new universities. A new class of educated Indians worked as lawyers, teachers and officials. Many wanted a greater voice in how India was governed.\n\nAllan Octavian Hume was a retired British civil servant known for his pro-Indian views. He wrote an open letter to graduates of the University of Calcutta. In it, he called for a body to represent Indian interests. Educated Indians across the country answered the call.",
           "blocks": [],
           "names": [],
@@ -95,7 +95,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The Indian National Congress was founded on 28 December 1885. Its first session met in Bombay, with W. C. Bonnerjee as president. It was the first modern nationalist movement to emerge in the British Empire outside Europe.\n\nAt first, the Congress asked for reforms within British rule. It wanted more Indians in government and fairer treatment. Over the following decades, it would grow into the main voice of the independence movement. Many of the movement's leaders would rise through the Congress.",
           "blocks": [
             {
@@ -234,7 +234,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Mohandas Gandhi had returned to India from South Africa. There he had led campaigns of non-violent resistance. After Jallianwala Bagh, he became the leading figure in the Congress. He drew ideas from earlier protests in India. Satguru Ram Singh is credited as the first Indian to use non-cooperation and boycott.\n\nIn 1920, Gandhi launched the Non-cooperation movement. He asked Indians to withdraw their cooperation from the British government. His aim was to persuade Britain to grant self-rule. People were asked to boycott British goods, courts and schools. They were urged to spin their own cloth, called khadi.",
           "blocks": [],
           "names": [],
@@ -245,7 +245,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The movement also supported the Khilafat movement, which opposed the breakup of Turkey. It called for an end to untouchability. Indians returned titles and honours given by the government. Some resigned from posts as teachers, lawyers and officials.\n\nThen, on 4 February 1922, violence broke out at Chauri Chaura in the United Provinces. A crowd clashed with police and set fire to the police station. Twenty-two policemen and three civilians died. Gandhi believed the movement must stay non-violent. On 12 February 1922, he called off the movement across the country.",
           "blocks": [
             {
@@ -367,7 +367,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The All-India Muslim League was founded in Dacca in December 1906. That year, Muslim leaders asked the new Viceroy, Lord Minto, for separate electorates for Muslims. Muhammad Ali Jinnah was a young lawyer from Bombay. He won the League's support and later rose to lead it. He also took part in the wider independence movement.\n\nBy the late 1930s, Jinnah led the Muslim League. He came to believe that religion defined the nationality of India's Muslims. In this view, Muslims and Hindus were two separate nations. This idea is called the two-nation theory.",
           "blocks": [],
           "names": [],
@@ -378,7 +378,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In 1940, the Muslim League held its annual session in Lahore. Jinnah gave a two-hour speech setting out the two-nation theory. The League then called for separate states in the Muslim-majority regions of the northwest and east.\n\nThe demand came to be known as the call for Pakistan. It changed the shape of the independence struggle. The Congress wanted a single, united India. The Muslim League now wanted a separate homeland. The two parties would find it harder and harder to agree.",
           "blocks": [
             {
@@ -455,7 +455,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Subhas Chandra Bose was a former Congress president. He believed India should use Britain's wartime troubles to win freedom by force. During the Second World War, he escaped from India in disguise. He travelled through Afghanistan and Central Asia to Nazi Germany. Later he reached Southeast Asia.\n\nIn 1943, in Singapore, Bose took command of the Indian National Army. Its name in Hindustani was Azad Hind Fauj, meaning Free India Army. It was made up of Indian prisoners of war and civilians from Southeast Asia. It was allied with and supported by Japan.",
           "blocks": [],
           "names": [],
@@ -466,7 +466,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In 1944, Japanese and INA forces invaded India from Burma. They were defeated at Imphal. The INA's battlefield performance was poor, and it never seriously threatened British rule. In August 1945, the remaining INA forces surrendered to the Allies.\n\nAfter the war, the British put about 300 INA officers on trial for treason. The Congress rallied behind the accused. Public anger spread, and some sailors in the Royal Indian Navy mutinied. The British backed down. Historians differ on how much the INA mattered.",
           "blocks": [
             {
@@ -1325,7 +1325,233 @@
       "quote": "from about 200,000 to 2 million"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "indian-independence.f001",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l01",
+      "text": "One spark for the 1857 rebellion was a rumour: that the grease on new Enfield rifle cartridges came from cow tallow and pig lard, offending both Hindu and Muslim soldiers.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f002",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l01",
+      "text": "The rebels of 1857 marched to Delhi and declared the 81-year-old Mughal ruler, Bahadur Shah Zafar, Emperor of Hindustan.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f003",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l01",
+      "text": "Even the name of the 1857 uprising is contested. It has been called both the Sepoy Mutiny and the First War of Independence.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f004",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l02",
+      "text": "A retired British civil servant, Allan Octavian Hume, helped spark the Indian National Congress with an open letter to graduates of the University of Calcutta.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f005",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l02",
+      "text": "The Indian National Congress, founded on 28 December 1885, did not start out demanding independence. At first it asked for reforms within British rule.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f006",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l03",
+      "text": "Officials said Bengal was partitioned in 1905 because it was too big to govern well. Many Bengalis believed the split was meant to weaken them.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f007",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l03",
+      "text": "Swadeshi means of one's own country. In the movement of that name, people boycotted British goods and used Indian-made goods instead.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f008",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l04",
+      "text": "Estimates of the dead at Jallianwala Bagh on 13 April 1919 range from 379 to over 1,500. More than 1,200 people were wounded.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f009",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l04",
+      "text": "After the Jallianwala Bagh massacre, the poet Rabindranath Tagore gave up his British knighthood in protest.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f010",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l05",
+      "text": "In the Non-cooperation movement, Indians were asked to boycott British goods, courts and schools, and urged to spin their own cloth, called khadi.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f011",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l05",
+      "text": "Gandhi called off a nationwide movement over an outbreak of violence. After 22 policemen and three civilians died at Chauri Chaura, he halted Non-cooperation on 12 February 1922.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f012",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l06",
+      "text": "The Congress asked Indians to mark 26 January 1930 as Independence Day. The constitution came into force on that date in 1950, and it is still celebrated as Republic Day.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f013",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l06",
+      "text": "On 31 December 1929, Jawaharlal Nehru raised the tricolour on the banks of the Ravi River in Lahore, after the Congress demanded Purna Swaraj, or complete independence.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f014",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l07",
+      "text": "Gandhi set out on the Salt March with 78 trusted volunteers. They walked for 24 days and covered 387 kilometres to the coastal village of Dandi.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f015",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l07",
+      "text": "Gandhi broke Britain's salt law by picking up a lump of salty mud from the shore at Dandi. Over 60,000 Indians were jailed in the campaign that followed.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f016",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l08",
+      "text": "The All-India Muslim League was founded in Dacca in December 1906.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f017",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l08",
+      "text": "In 1940 at Lahore, Jinnah gave a two-hour speech setting out the two-nation theory: the idea that India's Muslims and Hindus were two separate nations.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f018",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l09",
+      "text": "In 1939, Britain declared India at war with Germany without consulting Indian leaders.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f019",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l09",
+      "text": "Within hours of Gandhi's Do or Die speech on 8 August 1942, almost the entire Congress leadership was jailed without trial. Most were held until 1945.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f020",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l10",
+      "text": "Subhas Chandra Bose escaped from India in disguise during the Second World War, travelling through Afghanistan and Central Asia to Nazi Germany.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f021",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l10",
+      "text": "The Indian National Army's battlefield performance was poor, but Britain's attempt to try its officers for treason set off public anger and it backed down. Historians differ on how much the INA mattered.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f022",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l11",
+      "text": "Direct Action Day, called by the Muslim League for 16 August 1946, turned into Hindu-Muslim riots in Calcutta. More than 4,000 people were reported dead within 72 hours.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f023",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l12",
+      "text": "The borders of India and Pakistan were drawn by a London lawyer, Sir Cyril Radcliffe. The line was revealed on 17 August 1947, two days after partition.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f024",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l12",
+      "text": "Partition displaced between 12 and 20 million people along religious lines. Estimates of the dead vary greatly, from about 200,000 to 2 million.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "indian-independence.f025",
+      "title_id": "indian-independence",
+      "lesson_id": "indian-independence.l12",
+      "text": "Britain had planned to leave India by June 1948. As violence rose, the last Viceroy, Lord Mountbatten, moved independence forward to August 1947.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

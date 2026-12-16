@@ -224,7 +224,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In the 14th century, a movement called Flagellantism became popular in Western Christianity. Other outbreaks of it had come before, in 1296 and in 1333 and 1334. Its followers whipped their own bodies in public processions. They did this as penance for sins, in response to war, famine and plague.\n\nThe practice peaked during the Black Death. In 1349, flagellant groups arose on their own across Northern and Central Europe, including England. They marched from town to town in processions. Crowds gathered to watch them beat themselves. Many believed the plague was a punishment for sin.",
           "blocks": [],
           "names": [],
@@ -236,7 +236,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 20 October 1349, Pope Clement VI condemned the flagellants in a bull. He told Church leaders to suppress them.\n\nFear of death also shaped art. The Danse Macabre, or Dance of Death, was an art form of the late Middle Ages. It showed death leading people of every rank in a dance. Painted versions later appeared across Europe, such as canvases by Bernt Notke in Lübeck. The earliest recorded scheme was a lost mural in Paris. It was painted at Holy Innocents' Cemetery in 1424 and 1425.",
           "blocks": [
             {
@@ -323,7 +323,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The plague kept coming back. Trading cities faced a hard problem. Ships brought food and wealth. But they could also bring disease. In the first years of the Black Death, in 1348, Venice appointed three guardians of public health.\n\nRagusa was a small trading republic on the coast of Dalmatia. Today it is the city of Dubrovnik in Croatia. In 1377 it made a new rule. Newcomers had to spend 30 days in a restricted place before entering. At first, they waited on nearby islands. Officials watched to see whether symptoms of the Black Death appeared.",
           "blocks": [],
           "names": [],
@@ -334,7 +334,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "This thirty-day isolation was called a trentino. Later the period grew to forty days. In 1448, the Venetian Senate made the waiting period forty days.\n\nIsolation of the sick became a key tool against plague. Other cities built on the idea. In 1403, Venice founded the first lazaret, a plague hospital, on a small island next to the city. Genoa followed in 1467. In 1476, Marseille turned its old leper hospital into a plague hospital.",
           "blocks": [
             {
@@ -546,7 +546,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "For centuries, no one knew what caused plague. In 1894, an epidemic struck Hong Kong. Scientists came to study it.\n\nTwo bacteriologists worked on the problem at the same time. Alexandre Yersin was a Swiss-French scientist from the Pasteur Institute. Kitasato Shibasaburō was a Japanese bacteriologist who used the methods of Robert Koch. Each worked independently in Hong Kong. The plague would go on to reach Kobe and Calcutta. Both scientists isolated a bacterium during the Hong Kong outbreak. Yersin linked plague with a rod-shaped germ, called a bacillus. He named it in honour of the Pasteur Institute.",
           "blocks": [],
           "names": [],
@@ -557,7 +557,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The germ was first named Pasteurella pestis. In 1944, it was renamed Yersinia pestis, after Yersin. It caused both the Plague of Justinian and the Black Death. These were two of the deadliest pandemics in recorded history.\n\nModern science later confirmed the link. No other epidemic germ has been found in the remains tested. The great medieval pandemic finally had a name and a cause. Today plague can be treated with antibiotics, but it still survives in wild animals.",
           "blocks": [
             {
@@ -1565,7 +1565,233 @@
       "quote": "Ancient DNA from medieval graves shows Yersinia pestis was present in Black Death victims."
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "black-death.f001",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l01",
+      "text": "The earliest known Black Death victims identified by researchers in 2022 lay in two cemeteries near Lake Issyk-Kul, in what is now Kyrgyzstan. The burials date from 1338 and 1339.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 2022, 1338, 1339. Check against the source."
+    },
+    {
+      "id": "black-death.f002",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l01",
+      "text": "One account says Mongol besiegers threw plague corpses over the walls of Caffa. Its writer, Gabriele de' Mussi, was not there, and historians question whether this started the pandemic in Europe.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f003",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l02",
+      "text": "In October 1347, twelve Genoese galleys arrived in Sicily carrying the plague. By January 1348 it had reached Genoa and Venice.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 1347. Check against the source."
+    },
+    {
+      "id": "black-death.f004",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l02",
+      "text": "The name Black Death was not used in any European language at the time of the pandemic itself.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f005",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l02",
+      "text": "Estimates say the Black Death killed up to 50 million people, and somewhere between 30 and 60 percent of Europeans.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f006",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l03",
+      "text": "The first known case of the Black Death in England was a seaman who landed at Weymouth, in Dorset, in June 1348.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f007",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l03",
+      "text": "The plague did not strike England once and leave. A second outbreak in 1361 and 1362 killed about a fifth of the people, and hit children especially hard.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f008",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l04",
+      "text": "Pope Clement VI tried to protect Jews from claims that they had caused the plague. One of his arguments was simple: Jews were dying of it too.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f009",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l04",
+      "text": "On 14 February 1349, around 2,000 Jews were reportedly burnt alive in Strasbourg. The plague had not even reached the city.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f010",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l05",
+      "text": "During the Black Death, processions of flagellants marched from town to town, whipping themselves in public as penance while crowds gathered to watch.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f011",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l05",
+      "text": "The earliest recorded Dance of Death scheme was a mural at Holy Innocents' Cemetery in Paris, painted in 1424 and 1425. The mural is now lost.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f012",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l06",
+      "text": "After the plague left England short of workers, Edward III's government responded in 1349 by trying to freeze wages at pre-plague levels.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f013",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l06",
+      "text": "Under England's Statute of Labourers of 1351, a worker who refused to serve at the old rates could be jailed or put in the stocks.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f014",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l07",
+      "text": "In 1377, Ragusa, today's Dubrovnik, made newcomers wait 30 days before entering the city. At first they waited on nearby islands. The rule was called a trentino.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 1377. Check against the source."
+    },
+    {
+      "id": "black-death.f015",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l07",
+      "text": "The word quarantine comes from the Venetian quarantena, meaning forty days.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f016",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l07",
+      "text": "In 1403, Venice founded the first lazaret, a hospital for plague, on a small island next to the city.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 1403. Check against the source."
+    },
+    {
+      "id": "black-death.f017",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l08",
+      "text": "In 1377, England's Parliament introduced a poll tax of four pence on every person over 14. In 1381, collecting it helped set off the Peasants' Revolt.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 1377. Check against the source."
+    },
+    {
+      "id": "black-death.f018",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l08",
+      "text": "In June 1381, rebel English commoners entered London, destroyed the Savoy Palace, seized the Tower of London and killed the Lord Chancellor and the Treasurer.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f019",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l09",
+      "text": "When plague reached the village of Eyam, reportedly in a parcel of cloth from London, the villagers chose to quarantine themselves. About a third of them died over fourteen months.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f020",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l09",
+      "text": "The Great Plague of London killed an estimated 100,000 people in 18 months, almost a quarter of the city.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f021",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l10",
+      "text": "The port of Livorno refused entry to the plague ship Grand-Saint-Antoine. Marseille quarantined it in 1720, then merchants who wanted its silk and cotton pressed to have the quarantine lifted.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f022",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l10",
+      "text": "During the Marseille plague, a wall was built across the countryside to contain the disease. It was called the mur de la peste.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f023",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l11",
+      "text": "A third great plague pandemic began in Yunnan, China, in 1855. It reached every inhabited continent, and about ten to twelve million of its deaths were in British India.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f024",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l12",
+      "text": "Alexandre Yersin and Kitasato Shibasaburo worked independently in Hong Kong in 1894, and both isolated a bacterium during the same plague outbreak.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "black-death.f025",
+      "title_id": "black-death",
+      "lesson_id": "black-death.l12",
+      "text": "The plague germ was first named Pasteurella pestis, in honour of the Pasteur Institute. In 1944 it was renamed Yersinia pestis, after Alexandre Yersin.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

@@ -39,7 +39,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In the late 13th century, Anatolia was split among many small Turkish principalities, called beyliks. One was led by a Turkoman chief named Osman. His father, Ertuğrul, had been granted the town of Söğüt on the Byzantine frontier. The few sources agree that Osman was born there.\n\nOsman's beylik sat in the region of Bithynia, in northwest Anatolia. From there it was well placed to attack the weak Byzantine Empire. Very little is known about Osman's life. No written source survives from his reign. One historian even called the period a black hole. Later legends about him should not be read as fact.",
           "blocks": [],
           "names": [],
@@ -51,7 +51,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Osman's first gains came through the mountain passes into the fertile plains of Bithynia. Some of the local Byzantine nobles were beaten in battle. Others joined him peacefully, through purchase or marriage deals.\n\nThe first event in his life we can date is the Battle of Bapheus, in 1301 or 1302. There he defeated a Byzantine force that had been sent against him. After Osman, his son Orhan captured the city of Bursa in 1326 and made it the new Ottoman capital.",
           "blocks": [
             {
@@ -273,7 +273,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Suleiman succeeded his father, Selim I, on 30 September 1520. His father had grown the empire by seventy percent. He began his reign with campaigns against the Christian powers of Central Europe and the Mediterranean. His first target was Belgrade, held by the Kingdom of Hungary. His great-grandfather Mehmed II had failed to take it.\n\nBelgrade fell to him in 1521. Rhodes fell in 1522. Relations with Hungary grew worse. On 29 August 1526, Suleiman defeated King Louis II of Hungary at the Battle of Mohács. The way to the Habsburg lands now lay open.",
           "blocks": [
             {
@@ -292,7 +292,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In 1529, Suleiman laid siege to Vienna, the Habsburg capital. He failed to take the city. The defeat set a limit to the Ottoman advance into Central Europe.\n\nStill, his empire reached its peak. Under Suleiman, the Ottoman Empire became a global power. Its fleets fought across the Mediterranean Sea under the great admiral Hayreddin Barbarossa. Its armies also campaigned in the east and entered Baghdad in 1535. At its height, he ruled at least 25 million people. In the West, he became known as Suleiman the Magnificent.",
           "blocks": [
             {
@@ -326,7 +326,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Suleiman ruled a huge empire of many peoples and faiths. Its laws came from many sources and did not always agree. Different communities, called millets, ran many of their own affairs.\n\nSuleiman made major changes to laws on society, education, taxation and crime. It is unclear exactly when this name came into use. His court in Constantinople was also a centre of art and building. His wife, Hürrem, known in Europe as Roxelana, had great influence at court. His grand vizier, Pargalı Ibrahim Pasha, led armies in the east.",
           "blocks": [
             {
@@ -345,7 +345,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The master architect Mimar Sinan served as chief court architect from 1538 until 1588. He designed many great mosques and buildings across the empire. They include the Süleymaniye Mosque in Constantinople, built for the sultan. It is one of the best-known sights of Istanbul.\n\nIn 1566, Suleiman set out on his 13th military campaign. He laid siege to Szigetvár in Hungary. He died there during the siege, far from his capital. After him, scholars once spoke of a long decline. Today, many historians see the following era as one of crisis and adaptation instead. The empire kept growing in places for over a century.",
           "blocks": [],
           "names": [],
@@ -1592,7 +1592,233 @@
       "quote": "The Ottoman Empire lasted about 623 years, from around 1299 to 1922."
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "ottoman-empire.f001",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l01",
+      "text": "Very little is known about Osman, who gave the Ottomans their name. No written source survives from his reign, and one historian called the period a black hole.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f002",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l01",
+      "text": "Not all of Osman's early gains came by force. While some Byzantine nobles were beaten in battle, others joined him peacefully through purchase or marriage deals.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f003",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l02",
+      "text": "The Janissaries, an elite Ottoman infantry corps paid regular salaries, became one of the first standing armies in the world.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f004",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l02",
+      "text": "At the Battle of Kosovo in 1389, the leaders on both sides died: Sultan Murad I and Prince Lazar of Serbia were both killed.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 1389. Check against the source."
+    },
+    {
+      "id": "ottoman-empire.f005",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l03",
+      "text": "One trigger for war with Timur: Sultan Bayezid I demanded tribute from an emir loyal to Timur, and Timur took it as a personal insult.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f006",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l03",
+      "text": "At Ankara in 1402, Timur's army had war elephants, and some of Bayezid's troops changed sides mid-battle. The sultan was captured and died in captivity.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 1402. Check against the source."
+    },
+    {
+      "id": "ottoman-empire.f007",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l03",
+      "text": "Timur's invasion may be what saved Byzantine Constantinople for another half century. Sultan Bayezid had it under blockade and had to abandon it to march east.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f008",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l04",
+      "text": "For the siege of Constantinople, Mehmed II had huge cannons cast by Turkish founders and at least one foreign founder, named Orban.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f009",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l04",
+      "text": "Constantinople's Theodosian walls had kept out attackers for 800 years. In 1453, after a 53-day siege, Ottoman troops broke in.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f010",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l05",
+      "text": "In an eight-year reign, Sultan Selim I grew the Ottoman Empire by seventy percent.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f011",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l05",
+      "text": "Popular memory says Selim I received the title of caliph in an official handover after conquering Egypt. That handover story is a later invention.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f012",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l06",
+      "text": "Belgrade had held out against Mehmed the Conqueror. His great-grandson Suleiman took it in 1521.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f013",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l06",
+      "text": "At its height, Suleiman the Magnificent ruled at least 25 million people. His reign, from 1520 to 1566, was the longest of any Ottoman sultan.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f014",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l07",
+      "text": "In the West he was Suleiman the Magnificent. At home he was Kanuni Suleiman, meaning the Lawgiver.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f015",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l07",
+      "text": "Mimar Sinan served as chief Ottoman court architect from 1538 until 1588. His works include the Suleymaniye Mosque in Istanbul.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 1538, 1588. Check against the source."
+    },
+    {
+      "id": "ottoman-empire.f016",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l07",
+      "text": "Suleiman the Magnificent died on campaign, far from his capital, during the siege of Szigetvar in Hungary in 1566.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f017",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l08",
+      "text": "The Ottoman siege of Vienna in 1683 was broken by a relief army under King John III Sobieski of Poland, which attacked from Kahlenberg Mountain on 12 September.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f018",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l09",
+      "text": "Many Janissaries began as boys taken from Christian families in the Balkans, through a levy called the devshirme. Later, civilians paid to join the corps for its status.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f019",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l09",
+      "text": "In 1826, Sultan Mahmud II destroyed his own elite army. Loyal artillery shelled the Janissary barracks, and 6,000 or more Janissaries were executed.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f020",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l10",
+      "text": "The Edict of Gulhane in 1839 promised Ottoman subjects safety of life, property and honour, along with fair taxation and public trials.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f021",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l10",
+      "text": "Historians still disagree on whether the Tanzimat reforms made the Ottoman Empire stronger or sped up its breakup.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f022",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l11",
+      "text": "The group behind the Ottoman revolution of 1908, the Committee of Union and Progress, grew out of a secret society founded in Salonica in 1907.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 1907. Check against the source."
+    },
+    {
+      "id": "ottoman-empire.f023",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l11",
+      "text": "During World War I, the Ottoman government under the Committee of Union and Progress carried out the Armenian genocide. Armenians were killed in massacres and sent on death marches into the Syrian desert.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ottoman-empire.f024",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l12",
+      "text": "The last Ottoman sultan, Mehmed VI, left Constantinople in November 1922 aboard a British warship, HMS Malaya. He died in exile in San Remo, Italy, in 1926.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 1926. Check against the source."
+    },
+    {
+      "id": "ottoman-empire.f025",
+      "title_id": "ottoman-empire",
+      "lesson_id": "ottoman-empire.l12",
+      "text": "The Ottoman sultanate and caliphate did not end together. The sultanate was abolished in November 1922, the caliphate in March 1924.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {
