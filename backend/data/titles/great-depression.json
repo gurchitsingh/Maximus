@@ -36,7 +36,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The 1920s in the United States were called the Roaring Twenties. Industry grew fast. Many companies made big profits.\n\nMuch of that money was invested in speculation, including buying stocks. Many ordinary people joined in, hoping to get rich. Some bought shares with borrowed money, known as buying on margin. The stock market had been rising for nine years. The Dow Jones index, a measure of share prices, rose tenfold. It peaked at 381.17 in September 1929. Many people believed prices would keep going up.",
           "blocks": [],
           "names": [],
@@ -47,7 +47,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "But by 1929, there were warning signs. Steel production fell. Construction slowed. Car sales went down. Consumers were building up large debts because credit was easy to get.\n\nShare prices had risen far faster than the real economy. In September 1929, the market began to wobble. Some investors started to sell. Prices stalled and then fell. That made more people want to sell. Confidence was starting to crack.",
           "blocks": [
             {
@@ -125,7 +125,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The crash was followed by a deep economic downturn. Businesses cut production and laid off workers. People had less money to spend, so businesses sold even less. Incomes, prices, profits and tax revenues all fell. Construction almost stopped.\n\nThe Great Depression lasted from 1929 to 1939. It was the worst economic crisis of the 20th century. In the United States, the economy shrank by 30 percent. By 1933, a quarter of American workers were unemployed. About one-third of farmers had lost their land.",
           "blocks": [],
           "names": [],
@@ -136,7 +136,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Many people lost their homes. Homeless families built shacks from scrap wood, metal and cardboard. These shanty towns were called Hoovervilles, after President Herbert Hoover. Many people blamed him for the crisis.\n\nThere were hundreds of Hoovervilles across the country. The Depression spread around the world. Cities that depended on heavy industry were hit especially hard. Farming and mining areas also suffered badly. International trade fell by more than half. In some countries, unemployment reached 33 percent.",
           "blocks": [
             {
@@ -216,7 +216,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "As the economy shrank, many Americans wanted to protect their jobs from foreign competition. Some pushed for higher taxes on imports, called tariffs.\n\nIn 1930, Congress passed the Smoot-Hawley Tariff Act. It was named after its sponsors, Senator Reed Smoot and Representative Willis Hawley. It raised tariffs on more than 20,000 imported goods. Many senior economists urged Hoover not to sign it. He gave in to pressure from his party and business leaders. On 17 June 1930, he signed it anyway.",
           "blocks": [],
           "names": [],
@@ -227,7 +227,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The tariffs were meant to protect American industry and jobs. Instead, other countries struck back with tariffs of their own. American exports fell. World trade fell sharply.\n\nBy 1933, world trade had dropped to one-third of its level four years earlier. Economists and historians widely regard the tariff as a policy mistake. Some economists argue its effect was modest. Today it is still used as a warning against protectionism.",
           "blocks": [
             {
@@ -306,7 +306,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In November 1932, Franklin D. Roosevelt defeated Hoover in a landslide. He had promised Americans a New Deal. He took office on 4 March 1933.\n\nBy then, the banking system was collapsing. Michigan had declared an eight-day bank holiday. Fears of bank closures then spread from state to state. People rushed to withdraw their money. One of Roosevelt's first actions was to declare a national bank holiday. All banks closed. On 9 March, Congress passed the Emergency Banking Act with very little review.",
           "blocks": [],
           "names": [],
@@ -318,7 +318,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Roosevelt explained his plans directly to the public in radio talks. They became known as fireside chats. He gave his first one on 12 March, the evening before the banks began to reopen. Depositors then stood in line to put their cash back into the banks.\n\nIn his first hundred days, Roosevelt sent a flood of new laws to Congress. The 1933 Banking Act created the FDIC, which insured people's bank deposits. It also separated ordinary banking from riskier investment banking. A new agency, the SEC, was set up to police the stock market.",
           "blocks": [
             {
@@ -352,7 +352,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "When Roosevelt took office, a quarter of the workforce had no job. The New Deal aimed at relief for the poor, recovery of the economy, and reform of the system.\n\nNew programmes tried to create jobs. The Civilian Conservation Corps put young men to work on government land. They planted trees, fought erosion and built parks. The Tennessee Valley Authority built dams to bring electricity and development to a poor region. The new agencies were often known by their initials.",
           "blocks": [],
           "names": [],
@@ -363,7 +363,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Over nine years, three million young men joined the Civilian Conservation Corps. They earned 30 dollars a month, and most of it was sent home to their families.\n\nIn 1935, the Works Progress Administration was set up. It employed millions of jobseekers to build roads, bridges and public buildings. Even so, by 1935, unemployment was still above 20 percent. Stock prices were still below their pre-crash levels.",
           "blocks": [
             {
@@ -398,7 +398,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "By 1930, the United States was one of the few industrialised countries with no national social security system. Older people who could not work often fell into poverty.\n\nDuring the Depression, a doctor named Francis Townsend proposed direct payments to older people. His idea won wide support and put pressure on the government. Many older Americans had lost their savings in the crash and the bank failures. Roosevelt set up a committee to plan a system. He presented the plan in early 1935. It became the centre of a Second New Deal.",
           "blocks": [],
           "names": [],
@@ -409,7 +409,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 14 August 1935, Roosevelt signed the Social Security Act. It created old-age pensions paid for by taxes on wages. It also set up unemployment insurance and help for dependent children.\n\nThe Supreme Court upheld the law in 1937. Over the following decades, Social Security sharply reduced poverty among older Americans. It became one of the most lasting results of the New Deal. It still exists today.",
           "blocks": [
             {
@@ -442,7 +442,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In the 1920s, Germany's economy had recovered, in large part thanks to loans from the United States. When the Depression struck, those loans dried up.\n\nThe German economy was badly hit. Unemployment rose to nearly 30 percent. Millions of families fell into poverty. The government cut spending instead of increasing it. Many Germans lost faith in their democratic government. Extreme parties on both the left and the right gained support. Unemployed workers often backed the Communists. The Communists and the Nazis fought each other in the streets.",
           "blocks": [],
           "names": [],
@@ -454,7 +454,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In July 1932, the Nazi Party, led by Adolf Hitler, became the largest party in the German parliament. It still lacked a majority.\n\nOn 30 January 1933, Hitler was appointed chancellor of Germany. The Depression was not the only reason for his rise. But it fuelled political extremism and helped open the way for the Nazis. In March 1933, the Enabling Act gave his government power to override the constitution. Hitler became a dictator. His rule would lead to the Second World War.",
           "blocks": [
             {
@@ -488,7 +488,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "From 1933, the American economy began to grow again. But recovery was slow and far from complete. In 1937, a new recession interrupted it. Factory output and jobs fell again.\n\nIn 1938, the Republicans gained seats in Congress. They joined conservative Democrats to block further New Deal laws. The Supreme Court had already struck down some New Deal measures. Voters had re-elected Roosevelt in a landslide in 1936. But by 1939, a conservative coalition largely controlled Congress. The New Deal had lost its momentum. Millions of Americans were still out of work.",
           "blocks": [],
           "names": [],
@@ -499,7 +499,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The outbreak of the Second World War in 1939 ended the Depression. Factories worked hard to make weapons and supplies. Armies took in large numbers of young, unemployed men. Women found new factory jobs.\n\nHistorians still debate how well the New Deal worked. Most agree that full employment returned only when the United States entered the war in 1941. The Depression changed how many governments thought about their role in the economy.",
           "blocks": [
             {
@@ -545,7 +545,968 @@
       "focal_y": 0.35
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "great-depression.q001",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l01",
+      "prompt": "What were the 1920s in the United States called?",
+      "options": [
+        "The Gilded Age",
+        "The Roaring Twenties",
+        "The Golden Thirties",
+        "The Jazz Decade"
+      ],
+      "correct_index": 1,
+      "explanation": "The 1920s in the United States were called the Roaring Twenties.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The 1920s in the United States were called the Roaring Twenties"
+    },
+    {
+      "id": "great-depression.q002",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l01",
+      "prompt": "What was buying shares with borrowed money called?",
+      "options": [
+        "Buying on credit cards",
+        "Short selling",
+        "Buying on margin",
+        "Bank running"
+      ],
+      "correct_index": 2,
+      "explanation": "Some people bought shares with borrowed money, which was known as buying on margin.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "bought shares with borrowed money, known as buying on margin"
+    },
+    {
+      "id": "great-depression.q003",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l01",
+      "prompt": "Which of these was a warning sign in the economy by 1929?",
+      "options": [
+        "Car sales doubled",
+        "Construction boomed",
+        "Wages rose sharply",
+        "Steel production fell"
+      ],
+      "correct_index": 3,
+      "explanation": "By 1929 there were warning signs: steel production fell, construction slowed and car sales went down.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Steel production fell"
+    },
+    {
+      "id": "great-depression.q004",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l02",
+      "prompt": "What was Thursday 24 October 1929 called?",
+      "options": [
+        "Black Tuesday",
+        "Black Sunday",
+        "Black Monday",
+        "Black Thursday"
+      ],
+      "correct_index": 3,
+      "explanation": "On Thursday 24 October, a record 12.9 million shares were traded, and it became known as Black Thursday.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It became known as Black Thursday"
+    },
+    {
+      "id": "great-depression.q005",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l02",
+      "prompt": "What did leading bankers do to try to stop the fall in October 1929?",
+      "options": [
+        "Closed the stock exchange for a month",
+        "Asked the president to ban selling",
+        "Bought shares at prices above market value",
+        "Printed new money"
+      ],
+      "correct_index": 2,
+      "explanation": "Leading bankers joined together to buy shares at prices above market value.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "They joined together to buy shares at prices above market value"
+    },
+    {
+      "id": "great-depression.q006",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l02",
+      "prompt": "How many shares were traded on Black Tuesday?",
+      "options": [
+        "Some 12.9 million",
+        "Some 1.64 million",
+        "Some 16.4 million",
+        "Some 164 million"
+      ],
+      "correct_index": 2,
+      "explanation": "On 29 October 1929, Black Tuesday, some 16.4 million shares were traded.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "some 16.4 million shares were traded"
+    },
+    {
+      "id": "great-depression.q007",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l03",
+      "prompt": "How long did the Great Depression last?",
+      "options": [
+        "From 1920 to 1929",
+        "From 1929 to 1939",
+        "From 1933 to 1945",
+        "From 1929 to 1932"
+      ],
+      "correct_index": 1,
+      "explanation": "The Great Depression lasted from 1929 to 1939.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Great Depression lasted from 1929 to 1939"
+    },
+    {
+      "id": "great-depression.q008",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l03",
+      "prompt": "By how much did the US economy shrink in the Great Depression?",
+      "options": [
+        "30 percent",
+        "3 percent",
+        "90 percent",
+        "50 percent"
+      ],
+      "correct_index": 0,
+      "explanation": "In the United States, the economy shrank by 30 percent.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the economy shrank by 30 percent"
+    },
+    {
+      "id": "great-depression.q009",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l03",
+      "prompt": "What were the shanty towns built by homeless families called?",
+      "options": [
+        "Dust Bowls",
+        "Hoovervilles",
+        "Roosevelt Camps",
+        "Okietowns"
+      ],
+      "correct_index": 1,
+      "explanation": "Homeless families' shanty towns were called Hoovervilles, after President Herbert Hoover.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "These shanty towns were called Hoovervilles"
+    },
+    {
+      "id": "great-depression.q010",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l04",
+      "prompt": "What is it called when many people rush to withdraw their savings from a bank?",
+      "options": [
+        "A bank holiday",
+        "A bank run",
+        "A margin call",
+        "A tariff"
+      ],
+      "correct_index": 1,
+      "explanation": "When many people rush to withdraw their savings, it is called a bank run.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "This is called a bank run"
+    },
+    {
+      "id": "great-depression.q011",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l04",
+      "prompt": "Which New York bank failed after a run in December 1930?",
+      "options": [
+        "The Federal Reserve",
+        "The Bank of United States",
+        "The Bank of New York",
+        "The National Bank of America"
+      ],
+      "correct_index": 1,
+      "explanation": "In December 1930, a run hit the Bank of United States in New York, and it failed.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "a run hit the Bank of United States in New York"
+    },
+    {
+      "id": "great-depression.q012",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l04",
+      "prompt": "What did some economists argue the Federal Reserve failed to do?",
+      "options": [
+        "Raise tariffs on imports",
+        "Stop the bank panics and falling prices",
+        "Close the stock market",
+        "Pay for the New Deal"
+      ],
+      "correct_index": 1,
+      "explanation": "Some economists argue the Federal Reserve failed to stop the bank panics and falling prices.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the Federal Reserve failed to stop the bank panics and falling prices"
+    },
+    {
+      "id": "great-depression.q013",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l05",
+      "prompt": "What are taxes on imports called?",
+      "options": [
+        "Margins",
+        "Dividends",
+        "Tariffs",
+        "Deposits"
+      ],
+      "correct_index": 2,
+      "explanation": "Some Americans pushed for higher taxes on imports, called tariffs.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "higher taxes on imports, called tariffs"
+    },
+    {
+      "id": "great-depression.q014",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l05",
+      "prompt": "Which president signed the Smoot-Hawley Tariff?",
+      "options": [
+        "Franklin D. Roosevelt",
+        "Herbert Hoover",
+        "Reed Smoot",
+        "Willis Hawley"
+      ],
+      "correct_index": 1,
+      "explanation": "Many economists urged Hoover not to sign it, but on 17 June 1930 he signed it anyway.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "On 17 June 1930, he signed it anyway"
+    },
+    {
+      "id": "great-depression.q015",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l05",
+      "prompt": "How did other countries respond to the Smoot-Hawley Tariff?",
+      "options": [
+        "They lowered their own tariffs",
+        "They struck back with tariffs of their own",
+        "They lent money to America",
+        "They ignored it"
+      ],
+      "correct_index": 1,
+      "explanation": "Instead of protecting jobs, the tariff led other countries to strike back with tariffs of their own.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "other countries struck back with tariffs of their own"
+    },
+    {
+      "id": "great-depression.q016",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l06",
+      "prompt": "What had held the soil of the Great Plains in place during dry spells?",
+      "options": [
+        "The deep roots of native grasses",
+        "Stone walls built by settlers",
+        "Forests planted by the government",
+        "Irrigation canals"
+      ],
+      "correct_index": 0,
+      "explanation": "Deep ploughing destroyed the native grasses, whose deep roots had held the soil in place.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Their deep roots had held the soil in place"
+    },
+    {
+      "id": "great-depression.q017",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l06",
+      "prompt": "What were the huge dust storms on the plains called?",
+      "options": [
+        "Black Thursdays",
+        "Black blizzards",
+        "Grey storms",
+        "Dust devils"
+      ],
+      "correct_index": 1,
+      "explanation": "The huge dust storms that blew the topsoil away were called black blizzards.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "They were called black blizzards"
+    },
+    {
+      "id": "great-depression.q018",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l06",
+      "prompt": "Who took the famous 1936 photograph called Migrant Mother?",
+      "options": [
+        "John Steinbeck",
+        "Dorothea Lange",
+        "Francis Townsend",
+        "Eleanor Roosevelt"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1936, the photographer Dorothea Lange took a famous picture called Migrant Mother.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the photographer Dorothea Lange took a famous picture called Migrant Mother"
+    },
+    {
+      "id": "great-depression.q019",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l07",
+      "prompt": "What had Roosevelt promised Americans in the 1932 election?",
+      "options": [
+        "A Fair Deal",
+        "A New Deal",
+        "A Square Deal",
+        "A Great Society"
+      ],
+      "correct_index": 1,
+      "explanation": "Franklin D. Roosevelt had promised Americans a New Deal.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He had promised Americans a New Deal"
+    },
+    {
+      "id": "great-depression.q020",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l07",
+      "prompt": "Which state had declared an eight-day bank holiday before Roosevelt took office?",
+      "options": [
+        "New York",
+        "California",
+        "Texas",
+        "Michigan"
+      ],
+      "correct_index": 3,
+      "explanation": "By the time Roosevelt took office, Michigan had declared an eight-day bank holiday.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Michigan had declared an eight-day bank holiday"
+    },
+    {
+      "id": "great-depression.q021",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l07",
+      "prompt": "What were Roosevelt's radio talks to the public called?",
+      "options": [
+        "Fireside chats",
+        "Hundred-day speeches",
+        "Kitchen talks",
+        "Radio hours"
+      ],
+      "correct_index": 0,
+      "explanation": "Roosevelt explained his plans in radio talks that became known as fireside chats.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "They became known as fireside chats"
+    },
+    {
+      "id": "great-depression.q022",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l08",
+      "prompt": "Which programme put young men to work planting trees and building parks?",
+      "options": [
+        "The Civilian Conservation Corps",
+        "The Tennessee Valley Authority",
+        "The SEC",
+        "The FDIC"
+      ],
+      "correct_index": 0,
+      "explanation": "The Civilian Conservation Corps put young men to work on government land.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Civilian Conservation Corps put young men to work"
+    },
+    {
+      "id": "great-depression.q023",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l08",
+      "prompt": "What did the Tennessee Valley Authority build?",
+      "options": [
+        "Banks",
+        "Railways",
+        "Schools",
+        "Dams"
+      ],
+      "correct_index": 3,
+      "explanation": "The Tennessee Valley Authority built dams to bring electricity and development to a poor region.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Tennessee Valley Authority built dams"
+    },
+    {
+      "id": "great-depression.q024",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l08",
+      "prompt": "How much did Civilian Conservation Corps workers earn a month?",
+      "options": [
+        "3 dollars",
+        "30 dollars",
+        "300 dollars",
+        "100 dollars"
+      ],
+      "correct_index": 1,
+      "explanation": "Corps workers earned 30 dollars a month, most of which was sent home to their families.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "They earned 30 dollars a month"
+    },
+    {
+      "id": "great-depression.q025",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l09",
+      "prompt": "Which doctor proposed direct payments to older people?",
+      "options": [
+        "Herbert Hoover",
+        "Francis Townsend",
+        "Reed Smoot",
+        "John Steinbeck"
+      ],
+      "correct_index": 1,
+      "explanation": "During the Depression, a doctor named Francis Townsend proposed direct payments to older people.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "a doctor named Francis Townsend proposed direct payments"
+    },
+    {
+      "id": "great-depression.q026",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l09",
+      "prompt": "How were old-age pensions under the Social Security Act paid for?",
+      "options": [
+        "By tariffs on imports",
+        "By selling government land",
+        "By bank loans",
+        "By taxes on wages"
+      ],
+      "correct_index": 3,
+      "explanation": "The Social Security Act created old-age pensions paid for by taxes on wages.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "old-age pensions paid for by taxes on wages"
+    },
+    {
+      "id": "great-depression.q027",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l09",
+      "prompt": "When did the Supreme Court uphold the Social Security Act?",
+      "options": [
+        "1937",
+        "1935",
+        "1941",
+        "1933"
+      ],
+      "correct_index": 0,
+      "explanation": "The Supreme Court upheld the Social Security Act in 1937.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Supreme Court upheld the law in 1937"
+    },
+    {
+      "id": "great-depression.q028",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l10",
+      "prompt": "What helped Germany's economy recover in the 1920s?",
+      "options": [
+        "Loans from the United States",
+        "Gold from its colonies",
+        "Trade with Russia",
+        "High tariffs"
+      ],
+      "correct_index": 0,
+      "explanation": "In the 1920s, Germany's economy had recovered, in large part thanks to loans from the United States.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "thanks to loans from the United States"
+    },
+    {
+      "id": "great-depression.q029",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l10",
+      "prompt": "When was Hitler appointed chancellor of Germany?",
+      "options": [
+        "July 1932",
+        "30 January 1933",
+        "March 1933",
+        "4 March 1933"
+      ],
+      "correct_index": 1,
+      "explanation": "On 30 January 1933, Hitler was appointed chancellor of Germany.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 30 January 1933, Hitler was appointed chancellor of Germany"
+    },
+    {
+      "id": "great-depression.q030",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l10",
+      "prompt": "What did the Enabling Act of March 1933 give Hitler's government?",
+      "options": [
+        "A majority of seats in parliament",
+        "Power to override the constitution",
+        "Loans from America",
+        "Control of the banks only"
+      ],
+      "correct_index": 1,
+      "explanation": "In March 1933, the Enabling Act gave Hitler's government power to override the constitution.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "power to override the constitution"
+    },
+    {
+      "id": "great-depression.q031",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l11",
+      "prompt": "What interrupted the American recovery in 1937?",
+      "options": [
+        "A war with Germany",
+        "A second stock crash in 1929",
+        "A dust storm",
+        "A new recession"
+      ],
+      "correct_index": 3,
+      "explanation": "In 1937, a new recession interrupted the recovery.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1937, a new recession interrupted it"
+    },
+    {
+      "id": "great-depression.q032",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l11",
+      "prompt": "Who largely controlled Congress by 1939?",
+      "options": [
+        "A conservative coalition",
+        "Roosevelt's New Dealers",
+        "The Socialist Party",
+        "The Supreme Court"
+      ],
+      "correct_index": 0,
+      "explanation": "By 1939, a conservative coalition largely controlled Congress, and the New Deal lost its momentum.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "a conservative coalition largely controlled Congress"
+    },
+    {
+      "id": "great-depression.q033",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l11",
+      "prompt": "When was Roosevelt re-elected in a landslide?",
+      "options": [
+        "1932",
+        "1939",
+        "1941",
+        "1936"
+      ],
+      "correct_index": 3,
+      "explanation": "Voters had re-elected Roosevelt in a landslide in 1936.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Voters had re-elected Roosevelt in a landslide in 1936"
+    },
+    {
+      "id": "great-depression.q034",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l11",
+      "prompt": "What ended the Depression?",
+      "options": [
+        "The Smoot-Hawley Tariff",
+        "The outbreak of the Second World War",
+        "The 1937 recession",
+        "The end of the New Deal"
+      ],
+      "correct_index": 1,
+      "explanation": "The outbreak of the Second World War in 1939 ended the Depression.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The outbreak of the Second World War in 1939 ended the Depression"
+    },
+    {
+      "id": "great-depression.q035",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l11",
+      "prompt": "What new jobs did women find during the war?",
+      "options": [
+        "Factory jobs",
+        "Jobs on farms in the Dust Bowl",
+        "Jobs as bankers",
+        "Jobs in Congress"
+      ],
+      "correct_index": 0,
+      "explanation": "As factories made weapons and supplies, women found new factory jobs.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Women found new factory jobs"
+    },
+    {
+      "id": "great-depression.q036",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l11",
+      "prompt": "What did the Depression change, according to the lesson's end?",
+      "options": [
+        "The way people farmed the plains",
+        "How governments thought about their role in the economy",
+        "The rules of the stock exchange in Germany",
+        "The number of states in the Union"
+      ],
+      "correct_index": 1,
+      "explanation": "The Depression changed how many governments thought about their role in the economy.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "changed how many governments thought about their role in the economy"
+    },
+    {
+      "id": "great-depression.q037",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l01",
+      "prompt": "At what level did the Dow Jones index peak in September 1929?",
+      "options": [
+        "381.17",
+        "90.00",
+        "1,000.00",
+        "12.90"
+      ],
+      "correct_index": 0,
+      "explanation": "The Dow Jones index rose tenfold in nine years and peaked at 381.17 in September 1929.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "peaked at 381.17 in September 1929"
+    },
+    {
+      "id": "great-depression.q038",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l02",
+      "prompt": "How much of its pre-crash value had the US stock market lost by July 1932?",
+      "options": [
+        "About 10 percent",
+        "About 50 percent",
+        "About 25 percent",
+        "About 90 percent"
+      ],
+      "correct_index": 3,
+      "explanation": "By July 1932, the US stock market had lost about 90 percent of its value before the crash.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "had lost about 90 percent of its value before the crash"
+    },
+    {
+      "id": "great-depression.q039",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l03",
+      "prompt": "What share of American workers were unemployed by 1933?",
+      "options": [
+        "A quarter",
+        "A tenth",
+        "Half",
+        "Three quarters"
+      ],
+      "correct_index": 0,
+      "explanation": "By 1933, a quarter of American workers were unemployed.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "By 1933, a quarter of American workers were unemployed"
+    },
+    {
+      "id": "great-depression.q040",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l04",
+      "prompt": "How many of America's banks had gone out of business by 1933?",
+      "options": [
+        "About 900 of 25,000",
+        "About 20,000 of 25,000",
+        "About 9,000 of 25,000",
+        "About 2,500 of 9,000"
+      ],
+      "correct_index": 2,
+      "explanation": "By 1933, about 9,000 of America's 25,000 banks had gone out of business.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "about 9,000 of the country's 25,000 banks had gone out of business"
+    },
+    {
+      "id": "great-depression.q041",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l05",
+      "prompt": "On how many imported goods did the Smoot-Hawley Tariff raise tariffs?",
+      "options": [
+        "About 200",
+        "More than 20,000",
+        "About 2,000",
+        "More than 200,000"
+      ],
+      "correct_index": 1,
+      "explanation": "The Smoot-Hawley Tariff of 1930 raised tariffs on more than 20,000 imported goods.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "It raised tariffs on more than 20,000 imported goods"
+    },
+    {
+      "id": "great-depression.q042",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l06",
+      "prompt": "What happened on 14 April 1935, known as Black Sunday?",
+      "options": [
+        "The stock market crashed",
+        "The banks closed",
+        "Hitler became chancellor",
+        "A vast dust storm swept across the plains"
+      ],
+      "correct_index": 3,
+      "explanation": "On 14 April 1935, Black Sunday, a vast dust storm swept across the Great Plains.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "a vast storm swept across the plains"
+    },
+    {
+      "id": "great-depression.q043",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l07",
+      "prompt": "What did the 1933 Banking Act create to insure bank deposits?",
+      "options": [
+        "The SEC",
+        "The WPA",
+        "The Federal Reserve",
+        "The FDIC"
+      ],
+      "correct_index": 3,
+      "explanation": "The 1933 Banking Act created the FDIC to insure people's bank deposits.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The 1933 Banking Act created the FDIC"
+    },
+    {
+      "id": "great-depression.q044",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l08",
+      "prompt": "How many young men worked in the Civilian Conservation Corps over its nine years?",
+      "options": [
+        "Three hundred thousand",
+        "Thirty thousand",
+        "Thirty million",
+        "Three million"
+      ],
+      "correct_index": 3,
+      "explanation": "Three million young men worked in the Civilian Conservation Corps over its nine years.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Three million young men worked in the Civilian Conservation Corps"
+    },
+    {
+      "id": "great-depression.q045",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l09",
+      "prompt": "When did Roosevelt sign the Social Security Act?",
+      "options": [
+        "4 March 1933",
+        "17 June 1930",
+        "30 January 1933",
+        "14 August 1935"
+      ],
+      "correct_index": 3,
+      "explanation": "Roosevelt signed the Social Security Act on 14 August 1935.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Roosevelt signed the Social Security Act on 14 August 1935"
+    },
+    {
+      "id": "great-depression.q046",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l10",
+      "prompt": "How high did unemployment rise in Germany during the Depression?",
+      "options": [
+        "Nearly 5 percent",
+        "Nearly 30 percent",
+        "Nearly 60 percent",
+        "Nearly 90 percent"
+      ],
+      "correct_index": 1,
+      "explanation": "In Germany, the Depression pushed unemployment to nearly 30 percent and fuelled political extremism.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "pushed unemployment to nearly 30 percent"
+    },
+    {
+      "id": "great-depression.q047",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l11",
+      "prompt": "When did US full employment return, according to most historians?",
+      "options": [
+        "When Roosevelt took office in 1933",
+        "When the New Deal began in 1935",
+        "When the stock market recovered in 1929",
+        "When America entered the war in 1941"
+      ],
+      "correct_index": 3,
+      "explanation": "Most historians agree US full employment returned only when America entered the war in 1941.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "US full employment returned only when America entered the war in 1941"
+    },
+    {
+      "id": "great-depression.q048",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l11",
+      "prompt": "Which party gained seats in Congress in 1938?",
+      "options": [
+        "The Republicans",
+        "The Democrats",
+        "The Communists",
+        "The Progressives"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1938, the Republicans gained seats in Congress and joined conservative Democrats to block New Deal laws.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "In 1938, the Republicans gained seats in Congress"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
