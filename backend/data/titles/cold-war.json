@@ -40,7 +40,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The Second World War left two superpowers, the United States and the Soviet Union. They had been allies against Nazi Germany. But they had very different systems.\n\nThe United States led a capitalist Western Bloc. The Soviet Union led a communist Eastern Bloc. After the war, Soviet forces stayed in Eastern Europe. Communist governments took power there. The two sides grew deeply suspicious of each other. Their rivalry became known as the Cold War. It began in the years after the Second World War.",
           "blocks": [
             {
@@ -59,7 +59,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 5 March 1946, Winston Churchill gave a speech in Fulton, Missouri. President Harry Truman was in the audience. Churchill said that an iron curtain had descended across Europe. It stretched from the Baltic Sea to the Adriatic Sea.\n\nBehind that line lay the capitals of Central and Eastern Europe. They were now under Soviet influence. The phrase Iron Curtain became a name for the division of Europe. For more than forty years, the continent would be split into two hostile camps.",
           "blocks": [
             {
@@ -93,7 +93,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In 1947, Greece was fighting communist rebels. Turkey faced Soviet pressure over the straits to the Black Sea. British help to Turkey had ended that year.\n\nOn 12 March 1947, President Truman spoke to Congress. He said the United States must support free peoples resisting attempted subjugation. He warned that without aid, Greece and Turkey might fall into the communist bloc. This became the Truman Doctrine. It shifted American policy from wartime alliance with the Soviet Union to containment. The aim was to stop Soviet power from spreading further.",
           "blocks": [],
           "names": [],
@@ -104,7 +104,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In 1948, the United States launched the Marshall Plan. It sent 13.3 billion dollars to help Western Europe recover from the war. The money bought food, fuel, raw materials and machinery.\n\nThe Soviet Union was offered a share, but it refused. It also blocked aid to Eastern Bloc countries such as Poland and Romania. Historians still debate how much the plan helped Europe recover. But it tied Western Europe more closely to the United States. Europe's division grew deeper.",
           "blocks": [
             {
@@ -228,7 +228,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In 1955, the Soviet Union formed the Warsaw Pact, a military alliance of the Eastern Bloc. It matched NATO in the West. Soviet troops were based across Eastern Europe.\n\nOn 23 October 1956, students in Budapest, Hungary, protested against Soviet domination. The protests grew into a national uprising. A new government under Imre Nagy announced that Hungary would leave the Warsaw Pact. It promised free elections. On 4 November, Soviet troops moved in to crush the revolution. About 2,000 Hungarians were killed. Some 200,000 fled abroad.",
           "blocks": [],
           "names": [],
@@ -240,7 +240,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In East Germany, many people were also unhappy. Large numbers escaped to the West through Berlin. On 13 August 1961, the East German government began building the Berlin Wall.\n\nThe wall cut the city in two. It had concrete walls, guard towers and a wide death strip. Guards were allowed to shoot people who tried to cross. The Berlin Wall became the most famous symbol of the Cold War. It showed the Iron Curtain in concrete.",
           "blocks": [
             {
@@ -362,7 +362,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "After the Cuban crisis, both superpowers looked for ways to lower tensions. The Soviet Union and China had also fallen out. In 1969 they clashed on their border.\n\nFrom 1969, President Nixon tried a new approach called détente. He wanted to avoid a dangerous escalation with the Eastern Bloc. His government promoted dialogue with the Soviet leaders. The goal was to negotiate limits on weapons. Nixon also reached out to China, which was now a rival of the Soviet Union.",
           "blocks": [],
           "names": [],
@@ -374,7 +374,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In 1972, Nixon visited China. It began a new relationship between the two countries. That same year, the United States and the Soviet Union signed treaties limiting their nuclear arsenals.\n\nFurther agreements followed, including the Helsinki Accords in 1975. For a few years, tensions eased. But historians still debate how successful détente was. By the end of the 1970s, new crises were pulling the superpowers apart again.",
           "blocks": [
             {
@@ -453,7 +453,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "By the 1980s, the Soviet economy was struggling. The arms race and the war in Afghanistan were costly.\n\nIn 1985, Mikhail Gorbachev became leader of the Soviet Union. He wanted to reform the Soviet system. He promoted glasnost, meaning openness, and perestroika, meaning restructuring. He said no subject was off limits for open discussion in the media. Political prisoners were freed. Gorbachev also tried to reform the economy. He spoke of peaceful coexistence with the West as a goal in itself.",
           "blocks": [],
           "names": [],
@@ -465,7 +465,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Gorbachev's reforms expanded political freedoms. They also loosened Soviet control over Eastern Europe. In 1989, people across the Eastern Bloc rose up against their communist governments.\n\nIn Poland, Hungary, East Germany, Czechoslovakia and elsewhere, communist rule collapsed. Unlike in Hungary in 1956, the Soviet army did not move in to stop them. In 1990, all fifteen Soviet republics held their first competitive elections. Reformers and nationalists won many seats. The Iron Curtain was lifting.",
           "blocks": [
             {
@@ -600,7 +600,968 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "cold-war.q001",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l01",
+      "prompt": "Which superpower led the communist Eastern Bloc?",
+      "options": [
+        "The Soviet Union",
+        "The United States",
+        "Britain",
+        "China"
+      ],
+      "correct_index": 0,
+      "explanation": "The United States led a capitalist Western Bloc, and the Soviet Union led a communist Eastern Bloc.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Soviet Union led a communist Eastern Bloc"
+    },
+    {
+      "id": "cold-war.q002",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l01",
+      "prompt": "According to the lesson, why was the war called cold?",
+      "options": [
+        "It was fought mostly in winter",
+        "It was fought only in the Arctic",
+        "The two superpowers never fought each other directly",
+        "No one died in it"
+      ],
+      "correct_index": 2,
+      "explanation": "The war was called cold because the two superpowers never fought each other directly.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the two superpowers never fought each other directly"
+    },
+    {
+      "id": "cold-war.q003",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l01",
+      "prompt": "Where did Churchill give his iron curtain speech in 1946?",
+      "options": [
+        "London",
+        "Fulton, Missouri",
+        "Berlin",
+        "Washington"
+      ],
+      "correct_index": 1,
+      "explanation": "On 5 March 1946, Winston Churchill gave a speech in Fulton, Missouri.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Winston Churchill gave a speech in Fulton, Missouri"
+    },
+    {
+      "id": "cold-war.q004",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l02",
+      "prompt": "Which two countries did Truman warn might fall into the communist bloc in 1947?",
+      "options": [
+        "Greece and Turkey",
+        "Poland and Romania",
+        "Korea and Vietnam",
+        "Cuba and Italy"
+      ],
+      "correct_index": 0,
+      "explanation": "Truman warned that without aid, Greece and Turkey might fall into the communist bloc.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Greece and Turkey might fall into the communist bloc"
+    },
+    {
+      "id": "cold-war.q005",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l02",
+      "prompt": "What was the aim of containment?",
+      "options": [
+        "To stop Soviet power from spreading further",
+        "To invade the Soviet Union",
+        "To share nuclear secrets with Moscow",
+        "To bring American troops home from Europe"
+      ],
+      "correct_index": 0,
+      "explanation": "The Truman Doctrine shifted American policy to containment, which aimed to stop Soviet power from spreading further.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The aim was to stop Soviet power from spreading further"
+    },
+    {
+      "id": "cold-war.q006",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l02",
+      "prompt": "What did the Soviet Union do when offered a share of the Marshall Plan?",
+      "options": [
+        "It accepted half",
+        "It asked for more",
+        "It shared it with China",
+        "It refused"
+      ],
+      "correct_index": 3,
+      "explanation": "The Soviet Union was offered a share of the Marshall Plan, but it refused.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Soviet Union was offered a share, but it refused"
+    },
+    {
+      "id": "cold-war.q007",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l03",
+      "prompt": "What new currency did the Western Allies introduce in their zones in June 1948?",
+      "options": [
+        "The Euro",
+        "The Rouble",
+        "The Reichsmark",
+        "The Deutsche Mark"
+      ],
+      "correct_index": 3,
+      "explanation": "In June 1948, the Western Allies introduced a new currency, the Deutsche Mark, in their zones.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "a new currency, the Deutsche Mark"
+    },
+    {
+      "id": "cold-war.q008",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l03",
+      "prompt": "What did the Soviets block on 24 June 1948?",
+      "options": [
+        "All flights out of Moscow",
+        "The port of Hamburg",
+        "All railway, road and canal routes into West Berlin",
+        "The border with Poland"
+      ],
+      "correct_index": 2,
+      "explanation": "On 24 June 1948, the Soviets blocked all railway, road and canal routes into West Berlin.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "they blocked all railway, road and canal routes into West Berlin"
+    },
+    {
+      "id": "cold-war.q009",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l03",
+      "prompt": "When did the Soviets lift the Berlin blockade?",
+      "options": [
+        "24 June 1948",
+        "13 August 1961",
+        "12 May 1949",
+        "9 November 1989"
+      ],
+      "correct_index": 2,
+      "explanation": "On 12 May 1949, the Soviets lifted the blockade.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 12 May 1949, the Soviets lifted the blockade"
+    },
+    {
+      "id": "cold-war.q010",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l04",
+      "prompt": "At which line was Korea divided after the Second World War?",
+      "options": [
+        "The 38th parallel",
+        "The 17th parallel",
+        "The Yalu River",
+        "The Iron Curtain"
+      ],
+      "correct_index": 0,
+      "explanation": "After the Second World War, Korea was divided at the 38th parallel.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Korea was divided at the 38th parallel"
+    },
+    {
+      "id": "cold-war.q011",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l04",
+      "prompt": "Where did UN forces land on 15 September 1950?",
+      "options": [
+        "Pusan",
+        "Pyongyang",
+        "Saigon",
+        "Inchon, near Seoul"
+      ],
+      "correct_index": 3,
+      "explanation": "On 15 September 1950, UN forces landed at Inchon, near Seoul.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "UN forces landed at Inchon, near Seoul"
+    },
+    {
+      "id": "cold-war.q012",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l04",
+      "prompt": "Which country entered the Korean War on North Korea's side?",
+      "options": [
+        "The Soviet Union",
+        "China",
+        "Japan",
+        "Vietnam"
+      ],
+      "correct_index": 1,
+      "explanation": "As UN forces drove north toward the Chinese border, China entered the war on North Korea's side.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Then China entered the war on North Korea's side"
+    },
+    {
+      "id": "cold-war.q013",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l05",
+      "prompt": "What military alliance did the Soviet Union form in 1955?",
+      "options": [
+        "NATO",
+        "The Eastern Front",
+        "The Warsaw Pact",
+        "The Comintern"
+      ],
+      "correct_index": 2,
+      "explanation": "In 1955, the Soviet Union formed the Warsaw Pact, a military alliance of the Eastern Bloc.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the Soviet Union formed the Warsaw Pact"
+    },
+    {
+      "id": "cold-war.q014",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l05",
+      "prompt": "Who led the new Hungarian government in 1956?",
+      "options": [
+        "Nikita Khrushchev",
+        "Günter Schabowski",
+        "Fidel Castro",
+        "Imre Nagy"
+      ],
+      "correct_index": 3,
+      "explanation": "A new government under Imre Nagy announced that Hungary would leave the Warsaw Pact.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "A new government under Imre Nagy"
+    },
+    {
+      "id": "cold-war.q015",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l05",
+      "prompt": "What was the wide strip beside the Berlin Wall called?",
+      "options": [
+        "A no man's land",
+        "A death strip",
+        "A green belt",
+        "A demilitarized zone"
+      ],
+      "correct_index": 1,
+      "explanation": "The Berlin Wall had concrete walls, guard towers and a wide death strip.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "guard towers and a wide death strip"
+    },
+    {
+      "id": "cold-war.q016",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l06",
+      "prompt": "Who was Cuba's leader during the missile crisis?",
+      "options": [
+        "Nikita Khrushchev",
+        "Fidel Castro",
+        "Imre Nagy",
+        "Boris Yeltsin"
+      ],
+      "correct_index": 1,
+      "explanation": "Cuba's leader, Fidel Castro, had grown close to the Soviet Union.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Its leader, Fidel Castro, had grown close to the Soviet Union"
+    },
+    {
+      "id": "cold-war.q017",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l06",
+      "prompt": "What photographed the Soviet missile sites in Cuba in October 1962?",
+      "options": [
+        "An American U-2 spy plane",
+        "A Soviet defector's camera",
+        "A British warship",
+        "A satellite in space"
+      ],
+      "correct_index": 0,
+      "explanation": "In October 1962, an American U-2 spy plane photographed the missile sites in Cuba.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "an American U-2 spy plane photographed the missile sites"
+    },
+    {
+      "id": "cold-war.q018",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l06",
+      "prompt": "What did Kennedy call his naval blockade around Cuba?",
+      "options": [
+        "An airlift",
+        "A quarantine",
+        "A containment",
+        "A death strip"
+      ],
+      "correct_index": 1,
+      "explanation": "Kennedy ordered a naval blockade around Cuba and called it a quarantine.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He called it a quarantine"
+    },
+    {
+      "id": "cold-war.q019",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l07",
+      "prompt": "What were the communist guerrillas fighting in South Vietnam called?",
+      "options": [
+        "The mujahideen",
+        "The Red Army",
+        "The Khmer Rouge",
+        "The Viet Cong"
+      ],
+      "correct_index": 3,
+      "explanation": "The communist Viet Cong fought a guerrilla war in South Vietnam.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The communist Viet Cong fought a guerrilla war in the South"
+    },
+    {
+      "id": "cold-war.q020",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l07",
+      "prompt": "How many American soldiers were in Vietnam in 1969?",
+      "options": [
+        "536,000",
+        "184,000",
+        "115,000",
+        "53,600"
+      ],
+      "correct_index": 0,
+      "explanation": "The number of American soldiers rose from 184,000 in 1966 to 536,000 in 1969.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "from 184,000 in 1966 to 536,000 in 1969"
+    },
+    {
+      "id": "cold-war.q021",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l07",
+      "prompt": "What 1968 communist offensive increased American opposition to the war?",
+      "options": [
+        "The Saur Revolution",
+        "The Tet Offensive",
+        "Operation Uranus",
+        "The Gulf of Tonkin incident"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1968, the communists launched the Tet Offensive, which failed militarily but increased American opposition to the war.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1968, the communists launched the Tet Offensive"
+    },
+    {
+      "id": "cold-war.q022",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l08",
+      "prompt": "What was Nixon's new approach of lowering tensions called?",
+      "options": [
+        "Containment",
+        "Glasnost",
+        "Détente",
+        "Perestroika"
+      ],
+      "correct_index": 2,
+      "explanation": "From 1969, President Nixon tried a new approach called détente.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "President Nixon tried a new approach called détente"
+    },
+    {
+      "id": "cold-war.q023",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l08",
+      "prompt": "Which country clashed with the Soviet Union on its border in 1969?",
+      "options": [
+        "Afghanistan",
+        "Turkey",
+        "Hungary",
+        "China"
+      ],
+      "correct_index": 3,
+      "explanation": "The Soviet Union and China had fallen out, and in 1969 they clashed on their border.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1969 they clashed on their border"
+    },
+    {
+      "id": "cold-war.q024",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l08",
+      "prompt": "Which country did Nixon visit in 1972?",
+      "options": [
+        "Cuba",
+        "Vietnam",
+        "Afghanistan",
+        "China"
+      ],
+      "correct_index": 3,
+      "explanation": "In 1972, Nixon visited China, beginning a new relationship between the two countries.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 1972, Nixon visited China"
+    },
+    {
+      "id": "cold-war.q025",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l09",
+      "prompt": "What was the 1978 communist seizure of power in Afghanistan called?",
+      "options": [
+        "The Saur Revolution",
+        "The Tet Offensive",
+        "The Velvet Revolution",
+        "The Herat Uprising"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1978, a communist party seized power in Afghanistan in the Saur Revolution.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "in the Saur Revolution"
+    },
+    {
+      "id": "cold-war.q026",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l09",
+      "prompt": "What were the Afghan fighters who resisted the Soviets called?",
+      "options": [
+        "The mujahideen",
+        "The Viet Cong",
+        "The wallpeckers",
+        "The Bolsheviks"
+      ],
+      "correct_index": 0,
+      "explanation": "The Soviets met fierce resistance from Afghan fighters called the mujahideen.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Afghan fighters called the mujahideen"
+    },
+    {
+      "id": "cold-war.q027",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l09",
+      "prompt": "When did the last Soviet troops leave Afghanistan?",
+      "options": [
+        "9 November 1989",
+        "15 February 1989",
+        "26 December 1991",
+        "December 1979"
+      ],
+      "correct_index": 1,
+      "explanation": "The last Soviet troops left Afghanistan on 15 February 1989.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The last Soviet troops left on 15 February 1989"
+    },
+    {
+      "id": "cold-war.q028",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l10",
+      "prompt": "When did Mikhail Gorbachev become leader of the Soviet Union?",
+      "options": [
+        "1979",
+        "1985",
+        "1991",
+        "1972"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1985, Mikhail Gorbachev became leader of the Soviet Union.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1985, Mikhail Gorbachev became leader of the Soviet Union"
+    },
+    {
+      "id": "cold-war.q029",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l10",
+      "prompt": "What does glasnost mean?",
+      "options": [
+        "Restructuring",
+        "Openness",
+        "Peace",
+        "Unity"
+      ],
+      "correct_index": 1,
+      "explanation": "Gorbachev promoted glasnost, meaning openness, and perestroika, meaning restructuring.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He promoted glasnost, meaning openness"
+    },
+    {
+      "id": "cold-war.q030",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l10",
+      "prompt": "What happened in 1990 in all fifteen Soviet republics?",
+      "options": [
+        "They held their first competitive elections",
+        "They joined NATO",
+        "They built new border walls",
+        "They left the Warsaw Pact"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1990, all fifteen Soviet republics held their first competitive elections.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "all fifteen Soviet republics held their first competitive elections"
+    },
+    {
+      "id": "cold-war.q031",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l11",
+      "prompt": "Which East German official announced on live television that East Germans could travel freely?",
+      "options": [
+        "Günter Schabowski",
+        "Mikhail Gorbachev",
+        "Imre Nagy",
+        "Boris Yeltsin"
+      ],
+      "correct_index": 0,
+      "explanation": "On 9 November 1989, the official Günter Schabowski announced at a live press conference that East Germans could travel freely.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "an official named Günter Schabowski held a press conference"
+    },
+    {
+      "id": "cold-war.q032",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l11",
+      "prompt": "When did Schabowski say the new travel rule took effect?",
+      "options": [
+        "The next morning",
+        "In one month",
+        "Immediately, as far as he knew",
+        "On 1 January 1990"
+      ],
+      "correct_index": 2,
+      "explanation": "Schabowski replied that, as far as he knew, the new rule took effect immediately.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "as far as he knew, it took effect immediately"
+    },
+    {
+      "id": "cold-war.q033",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l11",
+      "prompt": "What were people who chipped souvenirs off the Berlin Wall nicknamed?",
+      "options": [
+        "Wallpeckers",
+        "Woodpeckers",
+        "Wallbreakers",
+        "Stonecutters"
+      ],
+      "correct_index": 0,
+      "explanation": "People nicknamed wallpeckers used tools to chip off pieces of the wall as souvenirs.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "People nicknamed wallpeckers used tools to chip off pieces"
+    },
+    {
+      "id": "cold-war.q034",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l12",
+      "prompt": "What happened to the hardliners' coup against Gorbachev in August 1991?",
+      "options": [
+        "It succeeded and lasted a year",
+        "It failed within days",
+        "It ended the Cold War",
+        "It brought back Khrushchev"
+      ],
+      "correct_index": 1,
+      "explanation": "Communist hardliners tried to overthrow Gorbachev in August 1991, but the coup failed within days.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The coup failed within days"
+    },
+    {
+      "id": "cold-war.q035",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l12",
+      "prompt": "Which looser group did Russia, Ukraine and Belarus found in December 1991?",
+      "options": [
+        "The Warsaw Pact",
+        "The Commonwealth of Independent States",
+        "NATO",
+        "The Eastern Bloc"
+      ],
+      "correct_index": 1,
+      "explanation": "The leaders of Russia, Ukraine and Belarus founded the Commonwealth of Independent States.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the Commonwealth of Independent States"
+    },
+    {
+      "id": "cold-war.q036",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l12",
+      "prompt": "To whom did Gorbachev hand his powers on 25 December 1991?",
+      "options": [
+        "Günter Schabowski",
+        "Boris Yeltsin",
+        "Nikita Khrushchev",
+        "Imre Nagy"
+      ],
+      "correct_index": 1,
+      "explanation": "Gorbachev resigned and handed his powers to the Russian president, Boris Yeltsin.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "to the Russian president, Boris Yeltsin"
+    },
+    {
+      "id": "cold-war.q037",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l01",
+      "prompt": "According to Churchill, the iron curtain stretched from the Baltic Sea to which sea?",
+      "options": [
+        "The Black Sea",
+        "The North Sea",
+        "The Caspian Sea",
+        "The Adriatic Sea"
+      ],
+      "correct_index": 3,
+      "explanation": "Churchill said the iron curtain stretched from the Baltic Sea to the Adriatic Sea.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "from the Baltic Sea to the Adriatic Sea"
+    },
+    {
+      "id": "cold-war.q038",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l02",
+      "prompt": "How much money did the Marshall Plan send to Western Europe?",
+      "options": [
+        "1.3 billion dollars",
+        "133 billion dollars",
+        "13.3 billion dollars",
+        "13.3 million dollars"
+      ],
+      "correct_index": 2,
+      "explanation": "The Marshall Plan sent 13.3 billion dollars to help Western Europe recover after the war.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "It sent 13.3 billion dollars to help Western Europe recover"
+    },
+    {
+      "id": "cold-war.q039",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l03",
+      "prompt": "How many times did Western planes land in Berlin during the airlift?",
+      "options": [
+        "About 2,000",
+        "More than 200,000",
+        "About 20,000",
+        "More than 2 million"
+      ],
+      "correct_index": 1,
+      "explanation": "During the Berlin airlift, Western planes landed in Berlin more than 200,000 times.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Western planes landed in Berlin more than 200,000 times"
+    },
+    {
+      "id": "cold-war.q040",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l04",
+      "prompt": "How did the Korean War end?",
+      "options": [
+        "In an armistice, with no peace treaty",
+        "With a peace treaty signed in Seoul",
+        "With the reunification of Korea",
+        "With a North Korean victory"
+      ],
+      "correct_index": 0,
+      "explanation": "The Korean War ended in an armistice in 1953, but no peace treaty was ever signed.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "ended in an armistice in 1953, but no peace treaty"
+    },
+    {
+      "id": "cold-war.q041",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l05",
+      "prompt": "When did East Germany begin building the Berlin Wall?",
+      "options": [
+        "9 November 1989",
+        "13 August 1961",
+        "24 June 1948",
+        "23 October 1956"
+      ],
+      "correct_index": 1,
+      "explanation": "East Germany began building the Berlin Wall on 13 August 1961.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "began building the Berlin Wall on 13 August 1961"
+    },
+    {
+      "id": "cold-war.q042",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l06",
+      "prompt": "How long did the Cuban Missile Crisis last?",
+      "options": [
+        "13 weeks",
+        "Two days",
+        "13 months",
+        "13 days"
+      ],
+      "correct_index": 3,
+      "explanation": "The Cuban Missile Crisis lasted 13 days in October 1962 and nearly led to nuclear war.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "lasted 13 days in October 1962"
+    },
+    {
+      "id": "cold-war.q043",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l07",
+      "prompt": "When did Saigon fall to North Vietnam?",
+      "options": [
+        "30 April 1975",
+        "27 July 1953",
+        "15 February 1989",
+        "1 January 1973"
+      ],
+      "correct_index": 0,
+      "explanation": "Saigon fell on 30 April 1975, ending the Vietnam War with a communist victory.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "On 30 April 1975, Saigon fell to North Vietnam"
+    },
+    {
+      "id": "cold-war.q044",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l08",
+      "prompt": "Which 1975 agreements followed the treaties of détente?",
+      "options": [
+        "The Helsinki Accords",
+        "The Paris Peace Accords",
+        "The Warsaw Pact",
+        "The Marshall Plan"
+      ],
+      "correct_index": 0,
+      "explanation": "Further agreements followed détente, including the Helsinki Accords in 1975.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "including the Helsinki Accords in 1975"
+    },
+    {
+      "id": "cold-war.q045",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l09",
+      "prompt": "Roughly how many Afghans died in the Soviet-Afghan War?",
+      "options": [
+        "About 15,000",
+        "About 115,000",
+        "Ten to twenty million",
+        "One to three million"
+      ],
+      "correct_index": 3,
+      "explanation": "The Soviet-Afghan War killed one to three million Afghans.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "killed one to three million Afghans"
+    },
+    {
+      "id": "cold-war.q046",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l10",
+      "prompt": "What does perestroika mean?",
+      "options": [
+        "Openness",
+        "Coexistence",
+        "Independence",
+        "Restructuring"
+      ],
+      "correct_index": 3,
+      "explanation": "Gorbachev promoted perestroika, meaning restructuring, alongside glasnost, meaning openness.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "perestroika, meaning restructuring"
+    },
+    {
+      "id": "cold-war.q047",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l11",
+      "prompt": "When was Germany reunified?",
+      "options": [
+        "9 November 1989",
+        "26 December 1991",
+        "13 August 1961",
+        "3 October 1990"
+      ],
+      "correct_index": 3,
+      "explanation": "Germany was reunified on 3 October 1990.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "On 3 October 1990, Germany was reunified"
+    },
+    {
+      "id": "cold-war.q048",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l12",
+      "prompt": "When was the Soviet Union formally dissolved?",
+      "options": [
+        "25 December 1991",
+        "26 December 1991",
+        "9 November 1989",
+        "3 October 1990"
+      ],
+      "correct_index": 1,
+      "explanation": "On 26 December 1991, the Soviet Union was formally dissolved, ending the Cold War.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "On 26 December 1991, the Soviet Union was formally dissolved"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [

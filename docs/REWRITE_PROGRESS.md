@@ -67,3 +67,4 @@ dotcom-bubble, great-depression, housing-crisis, napoleon, russian-revolution, s
 |---|---|---|---|---|---|
 | ww1 | 36 (6 x 6 pairs) | 12 | 26 | 0 FAIL 0 WARN | 0 FAIL (3 lessons' page roles fixed) |
 | ww2 | 36 (6 x 6 pairs) | 12 | 27 | 0 FAIL 0 WARN | 0 FAIL (L7 page roles fixed) |
+| cold-war | 36 (6 x 6 pairs) | 12 | 26 | 0 FAIL 0 WARN | 0 FAIL (5 lessons' page roles fixed) |
