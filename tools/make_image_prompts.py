@@ -9,6 +9,9 @@ from docs/IMAGE_STYLE.md with costume lines from docs/design/characters.json, an
 writes docs/images/prompts/<title-id>.md: one prompt per image, each headed by its
 file name <title-id>_<LL>_<PP>.png.
 
+An image with no characters (a crowd or object scene) gets the scene and setting
+only: the CHARACTERS section is left out of its prompt.
+
 It fails (exit 1, nothing written) if a character is missing from characters.json,
 a costume field is `unknown` or empty, a Sikh Guru is listed, or an image lacks a
 scene_brief or setting. All problems are listed in one run.
@@ -17,6 +20,7 @@ No third-party packages are needed.
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -85,6 +89,14 @@ def character_line(fig):
     )
 
 
+def without_characters(template):
+    """The template minus its CHARACTERS heading and placeholder, for crowd or object scenes."""
+    out, n = re.subn(r"CHARACTERS[^\n]*\n\{\{CHARACTERS\}\}\n\n", "", template)
+    if n != 1:
+        raise PromptError(["template needs a 'CHARACTERS' heading line directly above {{CHARACTERS}}"])
+    return out
+
+
 def _blank(value):
     return not isinstance(value, str) or not value.strip() or value.strip().lower() == "unknown"
 
@@ -112,7 +124,10 @@ def build_prompts(title, figures, template):
                 problems.append(f"{where}: image has no {key}")
         ids = image.get("characters") or []
         if not ids:
-            problems.append(f"{where}: image lists no characters")
+            text = f"{image.get('scene_brief') or ''} {image.get('setting') or ''}".casefold()
+            for fig in figures.values():
+                if fig.get("sikh_guru") and fig["display_name"].casefold() in text:
+                    problems.append(f"{where}: image names '{fig['display_name']}', a Sikh Guru who must never be drawn")
         lines = []
         for cid in ids:
             fig = figures.get(cid)
@@ -130,7 +145,7 @@ def build_prompts(title, figures, template):
         if len(problems) > before:
             continue
         prompt = (
-            template.replace("{{SCENE}}", image["scene_brief"].strip())
+            (template if ids else without_characters(template)).replace("{{SCENE}}", image["scene_brief"].strip())
             .replace("{{CHARACTERS}}", "\n".join(lines))
             .replace("{{SETTING}}", image["setting"].strip())
         )
