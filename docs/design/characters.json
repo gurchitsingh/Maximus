@@ -139,6 +139,159 @@
       "note": "Costume fields come from the owner brief of 15 Dec 2026 (Caesar, Octavian, senator, Republic legionary) and general period knowledge (the rest). No docs/research file exists for this title yet, so check them against a source before the first image batch. This title lists 11 figures, above the usual limit of 6. Title id roman-history is confirmed by backend/data/titles."
     },
     {
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "title": "Chhatrapati Shivaji Maharaj",
+      "figures": [
+        {
+          "id": "shivaji",
+          "display_name": "Chhatrapati Shivaji Maharaj",
+          "role": "Founder and first Chhatrapati of the Maratha kingdom",
+          "costume_notes": "long robe with a sash; short pointed beard and moustache",
+          "head_covering": "turban",
+          "distinguishing_prop": "sword at the waist",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "jijabai",
+          "display_name": "Jijabai",
+          "role": "Maratha noblewoman",
+          "costume_notes": "nine-yard sari",
+          "head_covering": "head covered",
+          "distinguishing_prop": "none specified",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "maratha-soldier",
+          "display_name": "Maratha soldier",
+          "role": "Soldier in Maratha service",
+          "costume_notes": "short tunic",
+          "head_covering": "cloth turban",
+          "distinguishing_prop": "round shield, sword or spear",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "mughal-soldier",
+          "display_name": "Mughal soldier",
+          "role": "Soldier in Mughal service",
+          "costume_notes": "long coat",
+          "head_covering": "turban with a cap",
+          "distinguishing_prop": "curved sword, matchlock gun",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ],
+      "note": "Costume fields are taken from the stored look text in backend/data/characters.json. 'none specified' means that source gives no value."
+    },
+    {
+      "title_id": "cleopatra-vii",
+      "title": "Cleopatra VII",
+      "figures": [
+        {
+          "id": "cleopatra",
+          "display_name": "Cleopatra VII",
+          "role": "Queen of Ptolemaic Egypt from 51 to 30 BC",
+          "costume_notes": "Greek-style dress; young woman, dark hair in a neat bun",
+          "head_covering": "plain royal headband",
+          "distinguishing_prop": "none specified",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "mark-antony",
+          "display_name": "Mark Antony",
+          "role": "Roman general",
+          "costume_notes": "red cloak and cuirass; broad build, short beard",
+          "head_covering": "none, curly dark hair",
+          "distinguishing_prop": "none specified",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "ptolemaic-soldier",
+          "display_name": "Ptolemaic soldier",
+          "role": "Soldier of Ptolemaic Egypt",
+          "costume_notes": "linen armour",
+          "head_covering": "Greek-style helmet",
+          "distinguishing_prop": "round shield, long spear",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ],
+      "note": "Costume fields are taken from the stored look text in backend/data/characters.json. 'none specified' means that source gives no value."
+    },
+    {
+      "title_id": "marcus-aurelius",
+      "title": "Marcus Aurelius",
+      "figures": [
+        {
+          "id": "marcus-aurelius",
+          "display_name": "Marcus Aurelius",
+          "role": "Roman emperor from 161 to 180 and Stoic philosopher",
+          "costume_notes": "plain cloak as a young man, armour and purple cloak as emperor; full curly beard",
+          "head_covering": "none, curly hair",
+          "distinguishing_prop": "none specified",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "lucius-verus",
+          "display_name": "Lucius Verus",
+          "role": "Roman co-emperor with Marcus Aurelius",
+          "costume_notes": "purple cloak; tall, with a thick curly beard",
+          "head_covering": "none, thick curly blond hair",
+          "distinguishing_prop": "none specified",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "antoninus-pius",
+          "display_name": "Antoninus Pius",
+          "role": "Old Roman emperor, died 161 CE",
+          "costume_notes": "white toga; short grey beard",
+          "head_covering": "none specified",
+          "distinguishing_prop": "none specified",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "parthian-horseman",
+          "display_name": "Parthian horseman",
+          "role": "Parthian mounted archer, on a small horse",
+          "costume_notes": "trousers and a belted tunic",
+          "head_covering": "none specified",
+          "distinguishing_prop": "bow and quiver",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        },
+        {
+          "id": "roman-legionary",
+          "display_name": "Roman legionary",
+          "role": "Soldier of the imperial Roman army",
+          "costume_notes": "red tunic, segmented iron armour",
+          "head_covering": "helmet",
+          "distinguishing_prop": "rectangular red shield",
+          "has_reliable_likeness": false,
+          "appearance_basis": "unknown",
+          "sikh_guru": false
+        }
+      ],
+      "note": "Costume fields are taken from the stored look text in backend/data/characters.json. 'none specified' means that source gives no value."
+    },
+    {
       "title_id": "ancient-greece",
       "title": "Ancient Greece: c. 800 to 146 BCE",
       "figures": [

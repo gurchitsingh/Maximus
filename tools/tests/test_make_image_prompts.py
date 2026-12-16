@@ -223,3 +223,53 @@ def test_real_roman_figures_make_a_prompt(template):
     assert name == "roman-history_06_02.png"
     assert "Julius Caesar, Roman general" in prompt and "Roman senator" in prompt
     assert "unknown" not in prompt.lower()
+
+
+def test_empty_characters_has_no_costume_section(template):
+    t = title([(1, 2, img(chars=(), brief="Steamships crowding a busy harbour", setting="Hong Kong harbour, 1894"))])
+    (name, prompt), = mip.build_prompts(t, {}, template)
+    assert name == "demo_01_02.png"
+    assert "SCENE:\nSteamships crowding a busy harbour\n\nSETTING:\nHong Kong harbour, 1894" in prompt
+    for absent in ("CHARACTERS", "Wears", "Head:", "Holds:", "{{"):
+        assert absent not in prompt
+    assert "Sikh Guru" in prompt
+
+
+def test_missing_characters_key_is_treated_as_empty(template):
+    image = img()
+    del image["characters"]
+    (_, prompt), = mip.build_prompts(title([(1, 1, image)]), {}, template)
+    assert "CHARACTERS" not in prompt
+
+
+@pytest.mark.parametrize("key", ["brief", "setting"])
+def test_empty_characters_still_needs_brief_and_setting(template, key):
+    t = title([(1, 1, img(chars=(), **{key: ""}))])
+    with pytest.raises(mip.PromptError) as e:
+        mip.build_prompts(t, {}, template)
+    assert len(e.value.problems) == 1
+
+
+@pytest.mark.parametrize("over", [{"brief": "Guru Nanak sitting under a tree"},
+                                  {"setting": "A village, with guru nanak teaching"}])
+def test_empty_characters_cannot_name_a_sikh_guru(template, over):
+    t = title([(1, 1, img(chars=(), **over))])
+    guru = fig("guru-nanak", display_name="Guru Nanak", sikh_guru=True)
+    with pytest.raises(mip.PromptError) as e:
+        mip.build_prompts(t, {"guru-nanak": guru}, template)
+    assert "Sikh Guru" in str(e.value)
+
+
+@pytest.mark.parametrize("title_id", [
+    "black-death", "indian-independence", "maratha-empire", "mongol-empire", "ottoman-empire",
+    "rajput-history", "renaissance", "sikh-history", "chhatrapati-shivaji-maharaj",
+    "cleopatra-vii", "marcus-aurelius", "roman-history"])
+def test_real_title_generates(tmp_path, title_id):
+    _, n = mip.run(title_id, REPO / "backend" / "data" / "titles", REAL_CHARS, STYLE, tmp_path)
+    assert n > 0
+
+
+def test_marcus_uses_imperial_legionary():
+    f = mip.load_figures(REAL_CHARS, "marcus-aurelius")["roman-legionary"]
+    assert "segmented iron armour" in f["costume_notes"]
+    assert "mail" in mip.load_figures(REAL_CHARS, "roman-history")["roman-legionary"]["costume_notes"]
