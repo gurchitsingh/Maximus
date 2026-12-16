@@ -39,7 +39,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Temüjin was born between 1155 and 1167 on the Mongolian steppe. He was the eldest child of Yesugei, a chieftain of the Borjigin clan, and his wife Hö'elün. Yesugei arranged for him to marry Börte, the daughter of another chieftain. When Temüjin was eight, his father died. Their tribe abandoned the family, and they were left in near poverty.\n\nThe steppe was home to many rival nomadic tribes. Temüjin's strong personality drew his first followers. He made alliances with two powerful steppe leaders, Jamukha and Toghrul. With their help, he won back his new wife, Börte, who had been kidnapped by raiders. His fame began to grow.",
           "blocks": [],
           "names": [],
@@ -55,7 +55,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "As Temüjin grew stronger, his friendship with Jamukha turned into open war. Around 1187, Temüjin was badly defeated. He came back in 1196 and quickly gained power.\n\nToghrul came to see Temüjin as a threat. In 1203 he launched a surprise attack on him. Temüjin regrouped and overpowered Toghrul. He then defeated the Naiman tribe and executed Jamukha. Now no rival was left. Temüjin was the only ruler on the Mongolian steppe. He had spent most of his life uniting the Mongol tribes.",
           "blocks": [
             {
@@ -360,7 +360,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Kublai was a grandson of Genghis Khan. He was the second son of Tolui and his chief wife, Sorghaghtani Beki. He was born in 1215 and was almost 12 when Genghis died.\n\nWhen his older brother Möngke died in 1259, the empire had no agreed heir. Rival assemblies met at the same time. One elected Kublai as Great Khan. The other elected his younger brother, Ariq Böke. Genghis's grandchildren were already split over which line should rule. They also disagreed over whether to settle down or keep the nomadic life of the steppe. In 1258, Möngke had put Kublai in command of the Eastern Army in China. Kublai relied heavily on Chinese advisers.",
           "blocks": [],
           "names": [],
@@ -372,7 +372,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Kublai and Ariq Böke fought the Toluid Civil War from 1260 to 1264. Kublai won. Ariq Böke surrendered to him at Xanadu on 21 August 1264. But he never regained control of the other branches of the family.\n\nThis war marked the beginning of the Mongol Empire's division. Kublai's real power was limited to China and its neighbours. As Great Khan, he still had some influence over the Ilkhanate. He had much less over the Golden Horde. By his death in 1294, the empire had broken into four parts. These were the Golden Horde, the Chagatai Khanate, the Ilkhanate and the Yuan dynasty.",
           "blocks": [
             {
@@ -406,7 +406,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The Mongols had ruled northern China for decades. Genghis's own title had even been written in Chinese as emperor. But no Mongol ruler had yet founded a dynasty in the traditional Chinese style. In the south, the Song dynasty still ruled.\n\nIn 1271, Kublai issued a proclamation. He named a new dynasty, the Great Yuan. He claimed to follow in the line of earlier Chinese dynasties. He named his grandfather Genghis Khan its official founder, with the temple name Taizu. Meanwhile his armies pressed the Song. In 1273 the great Song city of Xiangyang fell. Kublai's siege engineers had built a new kind of trebuchet for that battle.",
           "blocks": [],
           "names": [],
@@ -418,7 +418,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In 1279, the Yuan defeated the Southern Song at the Battle of Yamen. Kublai became the first non-Han emperor to rule all of China proper. His dynasty ruled most of present-day China, Mongolia and Korea, and nearby lands. Its capital was Dadu, also called Khanbaliq, in modern Beijing.\n\nAs emperor, Kublai ordered invasions of Japan, Vietnam, Burma and Java. Some Yuan emperors learned Chinese. Others used only Mongolian, written in the 'Phags-pa script. Kublai ruled until his death in 1294. The Yuan dynasty lasted until 1368.",
           "blocks": [
             {
@@ -1581,7 +1581,233 @@
       "quote": "The Pax Mongolica ended as the khanates broke up and the Black Death spread along trade routes."
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "mongol-empire.f001",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "text": "The man who became Genghis Khan lost his father at the age of eight. The tribe then abandoned his family, leaving them in near poverty.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f002",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "text": "Temujin's wife Borte was kidnapped by raiders. He won her back with the help of two powerful steppe leaders, Jamukha and Toghrul.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f003",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l01",
+      "text": "Jamukha helped Temujin early on. Their friendship later turned into open war, and Temujin eventually had him executed.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f004",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l02",
+      "text": "Temujin was proclaimed ruler of all the Mongols in 1206 and took the title Genghis Khan. The meaning of that title is still uncertain.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f005",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l02",
+      "text": "The Mongol Empire became the largest contiguous empire in history, stretching from the Sea of Japan to Eastern Europe.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f006",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l02",
+      "text": "Genghis Khan turned the old tribal system into a meritocracy, where men rose by ability and served the ruling family.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f007",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l03",
+      "text": "Genghis Khan's war on the Jin dynasty of northern China lasted four years, ending with the capture of the Jin capital, Zhongdu, in 1215.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f008",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l04",
+      "text": "In 1218, a Mongol caravan of 450 merchants was massacred as spies at the border town of Otrar. When Genghis Khan sent envoys, they were executed too. He invaded in 1219.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 450, 1219. Check against the source."
+    },
+    {
+      "id": "mongol-empire.f009",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l04",
+      "text": "Historians estimate that Genghis Khan's armies killed millions of people, though the exact numbers are disputed. Modern Mongolians see him as the founding father of their nation.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f010",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l05",
+      "text": "The Mongols won at Legnica in Poland on 9 April 1241. Just two days later, they crushed the King of Hungary at Mohi.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f011",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l05",
+      "text": "The most common explanation for the Mongol withdrawal from Central Europe is a death far away: the Great Khan Ogedei died in December 1241, and a new khan had to be elected.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f012",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l06",
+      "text": "The group known as the Assassins, the Nizari Ismailis, were overpowered by Hulegu's Mongol army. Their stronghold of Alamut surrendered in 1256.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f013",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l06",
+      "text": "Nobody knows how many died when Baghdad fell in 1258. Later Muslim sources said 800,000 to two million, and Hulegu's own claim of over two million is likely exaggerated.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 800,000. Check against the source."
+    },
+    {
+      "id": "mongol-empire.f014",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l07",
+      "text": "When Hulegu demanded that Egypt surrender, the Mamluk ruler Qutuz killed the Mongol envoys and displayed their heads on a city gate.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f015",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l07",
+      "text": "At Ain Jalut in 1260, the Mamluks used hit-and-run attacks and a pretend retreat against the Mongols, a battle that marked the first major halt to Mongol advances.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f016",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l08",
+      "text": "After Mongke died in 1259, two rival assemblies each elected a Great Khan. One chose Kublai and the other chose his younger brother, Ariq Boke. They fought for four years.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f017",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l08",
+      "text": "By Kublai Khan's death in 1294, the Mongol Empire had broken into four parts: the Golden Horde, the Chagatai Khanate, the Ilkhanate and the Yuan dynasty.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f018",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l09",
+      "text": "When Kublai declared his new Chinese-style dynasty in 1271, he named his grandfather Genghis Khan as its official founder.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f019",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l09",
+      "text": "Kublai Khan's siege engineers had built a new kind of trebuchet for the battle for Xiangyang, the great Song city that fell in 1273.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 1273. Check against the source."
+    },
+    {
+      "id": "mongol-empire.f020",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l10",
+      "text": "The Japanese called the typhoons that wrecked the Mongol invasion fleets kamikaze, meaning divine wind. Centuries later, the word was used for suicide pilots in World War II.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f021",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l10",
+      "text": "Old sources say Kublai's second invasion of Japan had over 140,000 men. Historians doubt that, with estimates ranging from about 14,000 to about 70,000.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "In the lesson text, but not found in stored source_text: 140,000, 14,000, 70,000. Check against the source."
+    },
+    {
+      "id": "mongol-empire.f022",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l11",
+      "text": "The term Pax Mongolica, or Mongol Peace, was modelled on an older phrase: Pax Romana.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f023",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l11",
+      "text": "It was said of the Mongol realm at peace that a girl carrying gold on her head could travel across it safely.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f024",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l12",
+      "text": "The Mongol Yuan dynasty lost China to the Ming in 1368, but its rulers kept going on the Mongolian Plateau as the Northern Yuan until 1635.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "mongol-empire.f025",
+      "title_id": "mongol-empire",
+      "lesson_id": "mongol-empire.l12",
+      "text": "Different pieces of the Mongol Empire died centuries apart. The Ilkhanate broke up between 1335 and 1353, while the Chagatai Khanate lasted until 1687.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {
