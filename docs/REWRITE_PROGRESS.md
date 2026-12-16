@@ -72,3 +72,4 @@ dotcom-bubble, great-depression, housing-crisis, napoleon, russian-revolution, s
 | russian-revolution | 36 (6 x 6 pairs) | 12 | 26 | 0 FAIL 0 WARN | 0 FAIL (page roles fixed) |
 | british-empire | 36 (6 x 6 pairs) | 12 | 26 | 0 FAIL 0 WARN | 0 FAIL |
 | american-civil-war | 36 (6 x 6 pairs; pair 6 is L11 alone) | 12 | 24 | 0 FAIL 0 WARN | 0 FAIL |
+| space-history | 36 (6 x 6 pairs) | 12 | 26 | 0 FAIL 0 WARN | 0 FAIL |
