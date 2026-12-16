@@ -39,7 +39,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Napoleone di Buonaparte was born on 15 August 1769 in Ajaccio, on the island of Corsica. Just one year earlier, the Republic of Genoa had handed Corsica to France. His father, Carlo, had fought for Corsican independence against the French.\n\nNapoleon grew up speaking Corsican and Italian. He had an elder brother, Joseph, and six younger brothers and sisters. In 1779, at the age of nine, he was sent to school in mainland France. He would have to make his way in a country that had just conquered his homeland.",
           "blocks": [],
           "names": [],
@@ -50,7 +50,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Napoleon learned French, but he always spoke it with a Corsican accent. His spelling was poor. At the military academy at Brienne, other boys bullied him for his accent, his birthplace and his small size.\n\nAn examiner praised his hard work in mathematics. In 1785, he became an officer in the French Royal Army. He joined the artillery. When the Revolution began in 1789, Napoleon supported it. He spent long periods back in Corsica, where he promoted the revolutionary cause. But he soon fell out with the Corsican leader Pasquale Paoli.",
           "blocks": [
             {
@@ -129,7 +129,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In 1796, France was still at war with Austria and its Italian allies. Napoleon was given command of the French army in Italy. He was 26 years old. The campaign would turn him into a national hero.\n\nNapoleon moved fast. He struck at his enemies before they could join together. He defeated the Austrian general Beaulieu at the Battle of Lodi on 10 May 1796. Then he laid siege to the fortress of Mantua. Austria sent army after army to rescue it.",
           "blocks": [],
           "names": [],
@@ -141,7 +141,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "At Arcole, in November 1796, Napoleon won a hard-fought three-day battle. In January 1797, he crushed another Austrian attack at Rivoli. Soon after, Mantua surrendered. The French marched toward Vienna.\n\nAustria asked for peace. In October 1797, the two sides signed the Treaty of Campo Formio. It ended the War of the First Coalition. Napoleon returned to Paris a national hero. Royalists accused him of looting Italy. They warned that he might become a dictator.",
           "blocks": [
             {
@@ -175,7 +175,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In 1798, Napoleon led an expedition to Egypt. Egypt was then ruled by the Mamluks under the Ottoman Empire. Wikipedia describes the campaign as a springboard for Napoleon's rise to power.\n\nNapoleon took about 36,000 troops. He also took a large team of scholars and scientists. They landed at Alexandria on 28 June 1798. The army marched across the desert toward Cairo. At the Battle of the Pyramids, Napoleon defeated the Mamluks. He took control of Cairo and set up a French government there.",
           "blocks": [],
           "names": [],
@@ -186,7 +186,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Then disaster struck. At Aboukir Bay, the British admiral Horatio Nelson destroyed the French fleet. Napoleon's army was cut off from France.\n\nThe scholars studied Egypt's ancient monuments. Their work laid the foundation for modern Egyptology. The Rosetta Stone was found during the campaign. It later allowed scholars to read Egyptian hieroglyphs. Napoleon also invaded Syria. But in October 1799, he left his army in Egypt and returned to France. The government in Paris was weak and unpopular.",
           "blocks": [
             {
@@ -220,7 +220,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In 1799, France was ruled by a weak Directory of five men. Prices were rising because of poor harvests. The Directory had lost the support of the people.\n\nAbbé Sieyès, one of the Directors, planned to change the government by force. He needed a general. He joined forces with Napoleon. On 9 November 1799, 18 Brumaire in the revolutionary calendar, they carried out a coup. It was bloodless. The Directory was overthrown. In the view of most historians, the coup ended the French Revolution.",
           "blocks": [],
           "names": [],
@@ -232,7 +232,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 13 December 1799, Bonaparte introduced a new constitution. Three consuls were appointed for ten years. Real power lay with Bonaparte as First Consul. A public vote approved the constitution in February 1800. Napoleon's brother Lucien had doubled the yes count.\n\nIn March 1802, France and Britain signed the Treaty of Amiens. It ended the Revolutionary Wars. In May 1802, Bonaparte brought back slavery in recovered French colonies. The Convention had abolished it in 1794. Historians have called his rule a dictatorship by plebiscite.",
           "blocks": [
             {
@@ -265,7 +265,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Before the Revolution, France had no single set of laws. Different regions followed different rules and customs. Since 1793, several commissions had tried to write one code of civil law for all of France. None had succeeded.\n\nBonaparte wanted to finish the task. A commission of four eminent jurists drafted a new civil code. Napoleon did not write it himself. But he chaired many of the commission's meetings. His support was crucial to getting it passed. On 21 March 1804, the Civil Code became law.",
           "blocks": [],
           "names": [],
@@ -276,7 +276,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The Code became known as the Napoleonic Code. It set out clear rules about property, contracts and families. It was the first modern legal code adopted with a Europe-wide scope.\n\nFrench armies carried the Code to the lands they conquered. It strongly shaped the laws of many countries formed during and after the Napoleonic Wars. But the Code was not equal for all. It made the husband supreme over his wife and children. Women had even fewer rights than children. Divorce by mutual consent was abolished.",
           "blocks": [
             {
@@ -309,7 +309,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "By 1804, Napoleon held supreme power in France. On 18 May 1804, he was proclaimed Emperor of the French.\n\nHe planned a grand coronation in Paris. He brought together traditions from Charlemagne, the old kings of France and the Revolution. Pope Pius VII agreed to come from Rome for the ceremony. French kings had been crowned at Reims Cathedral. Napoleon chose the great cathedral of Notre-Dame de Paris instead. A new crown, made to look medieval, was waiting on the altar. It was called the Crown of Charlemagne. The sceptre was said to have belonged to Charles V.",
           "blocks": [],
           "names": [],
@@ -321,7 +321,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The coronation took place on 2 December 1804. Napoleon and Joséphine arrived in a carriage drawn by eight horses. The pope blessed them at the altar.\n\nThen Napoleon took the crown and placed it on his own head. Next, he crowned the kneeling Joséphine. The ceremony has been described as a masterminded piece of modern propaganda. His rule brought back a hereditary monarchy and a nobility. The Revolution that had executed a king had now produced an emperor.",
           "blocks": [
             {
@@ -400,7 +400,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "After Trafalgar, Napoleon could not invade Britain. In May 1806, Britain blockaded the coasts of France. Napoleon decided to strike back at Britain's trade. Britain was a nation of merchants. Its wealth came from trade with Europe and the world.\n\nOn 21 November 1806, he issued the Berlin Decree. It banned the import of British goods into any European country allied with or dependent on France. All links with Britain were to be cut, even the mail. This became known as the Continental System. Napoleon hoped to ruin Britain's economy.",
           "blocks": [],
           "names": [],
@@ -411,7 +411,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "But there was a great deal of smuggling. Britain still controlled the oceans and traded with the Americas instead. The loss of British trade hurt France's allies too.\n\nNapoleon saw that much trade was passing through Spain and Russia. So he invaded both. In 1808, he forced the Spanish king to give up his throne. He made his own brother Joseph king of Spain. Spain and Portugal, with British help, fought back in the Peninsular War. Part of Napoleon's army was tied down in Spain for years.",
           "blocks": [
             {
@@ -591,7 +591,968 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "napoleon.q001",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l01",
+      "prompt": "In which town was Napoleon born?",
+      "options": [
+        "Toulon",
+        "Paris",
+        "Genoa",
+        "Ajaccio, on Corsica"
+      ],
+      "correct_index": 3,
+      "explanation": "Napoleon was born on 15 August 1769 in Ajaccio, on the island of Corsica.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "born on 15 August 1769 in Ajaccio"
+    },
+    {
+      "id": "napoleon.q002",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l01",
+      "prompt": "Which state handed Corsica to France a year before Napoleon was born?",
+      "options": [
+        "Austria",
+        "The Republic of Genoa",
+        "The Ottoman Empire",
+        "Britain"
+      ],
+      "correct_index": 1,
+      "explanation": "Just one year before his birth, the Republic of Genoa had handed Corsica to France.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the Republic of Genoa had handed Corsica to France"
+    },
+    {
+      "id": "napoleon.q003",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l01",
+      "prompt": "Why did other boys at Brienne bully Napoleon?",
+      "options": [
+        "For his accent, birthplace and small size",
+        "For his poor mathematics",
+        "For being the eldest son",
+        "For supporting the king"
+      ],
+      "correct_index": 0,
+      "explanation": "At the military academy at Brienne, boys bullied Napoleon for his accent, his birthplace and his small size.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "bullied him for his accent, his birthplace and his small size"
+    },
+    {
+      "id": "napoleon.q004",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l02",
+      "prompt": "Which foreign fleet arrived to help hold Toulon in 1793?",
+      "options": [
+        "An Anglo-Spanish fleet",
+        "A Russian fleet",
+        "An Austrian fleet",
+        "An Ottoman fleet"
+      ],
+      "correct_index": 0,
+      "explanation": "On 28 August 1793, an Anglo-Spanish fleet arrived with 13,000 troops to help hold Toulon.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "an Anglo-Spanish fleet arrived with 13,000 troops"
+    },
+    {
+      "id": "napoleon.q005",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l02",
+      "prompt": "Which general saw the value of Napoleon's plan at Toulon?",
+      "options": [
+        "General Beaulieu",
+        "Marshal Ney",
+        "General Dugommier",
+        "Marshal Soult"
+      ],
+      "correct_index": 2,
+      "explanation": "A new commander, General Dugommier, saw the value of Napoleon's plan and put it into action.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Then a new commander, General Dugommier, arrived"
+    },
+    {
+      "id": "napoleon.q006",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l02",
+      "prompt": "Whom did Napoleon marry on 9 March 1796?",
+      "options": [
+        "Joséphine de Beauharnais",
+        "Marie Louise",
+        "Augustin Robespierre's sister",
+        "A Corsican noblewoman"
+      ],
+      "correct_index": 0,
+      "explanation": "Napoleon met Joséphine de Beauharnais in 1795, and they married on 9 March 1796.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "he met Joséphine de Beauharnais"
+    },
+    {
+      "id": "napoleon.q007",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l03",
+      "prompt": "How old was Napoleon when he took command of the army in Italy?",
+      "options": [
+        "26",
+        "16",
+        "36",
+        "46"
+      ],
+      "correct_index": 0,
+      "explanation": "Napoleon was 26 years old when given command of the French army in Italy in 1796.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He was 26 years old"
+    },
+    {
+      "id": "napoleon.q008",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l03",
+      "prompt": "At which battle did Napoleon defeat the Austrian general Beaulieu?",
+      "options": [
+        "The Battle of Leipzig",
+        "The Battle of Trafalgar",
+        "The Battle of Borodino",
+        "The Battle of Lodi"
+      ],
+      "correct_index": 3,
+      "explanation": "Napoleon defeated the Austrian general Beaulieu at the Battle of Lodi on 10 May 1796.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He defeated the Austrian general Beaulieu at the Battle of Lodi"
+    },
+    {
+      "id": "napoleon.q009",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l03",
+      "prompt": "Where did Napoleon crush another Austrian attack in January 1797?",
+      "options": [
+        "Arcole",
+        "Lodi",
+        "Mantua",
+        "Rivoli"
+      ],
+      "correct_index": 3,
+      "explanation": "In January 1797, Napoleon crushed another Austrian attack at Rivoli, and Mantua soon surrendered.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In January 1797, he crushed another Austrian attack at Rivoli"
+    },
+    {
+      "id": "napoleon.q010",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l04",
+      "prompt": "Who ruled Egypt when Napoleon invaded in 1798?",
+      "options": [
+        "The Mamluks, under the Ottoman Empire",
+        "The British",
+        "The Austrians",
+        "The Spanish"
+      ],
+      "correct_index": 0,
+      "explanation": "Egypt was then ruled by the Mamluks under the Ottoman Empire.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Egypt was then ruled by the Mamluks under the Ottoman Empire"
+    },
+    {
+      "id": "napoleon.q011",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l04",
+      "prompt": "Where did the French land in Egypt on 28 June 1798?",
+      "options": [
+        "Alexandria",
+        "Cairo",
+        "Aboukir",
+        "Toulon"
+      ],
+      "correct_index": 0,
+      "explanation": "Napoleon's army landed at Alexandria on 28 June 1798.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "They landed at Alexandria on 28 June 1798"
+    },
+    {
+      "id": "napoleon.q012",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l04",
+      "prompt": "Which British admiral destroyed the French fleet at Aboukir Bay?",
+      "options": [
+        "Horatio Nelson",
+        "The Duke of Wellington",
+        "Blücher",
+        "Schwarzenberg"
+      ],
+      "correct_index": 0,
+      "explanation": "At Aboukir Bay, the British admiral Horatio Nelson destroyed the French fleet.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the British admiral Horatio Nelson destroyed the French fleet"
+    },
+    {
+      "id": "napoleon.q013",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l05",
+      "prompt": "Who ruled France in 1799 before Napoleon's coup?",
+      "options": [
+        "A Directory of five men",
+        "King Louis XVI",
+        "Three consuls",
+        "The Convention alone"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1799, France was ruled by a weak Directory of five men.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "France was ruled by a weak Directory of five men"
+    },
+    {
+      "id": "napoleon.q014",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l05",
+      "prompt": "Which Director joined forces with Napoleon to change the government?",
+      "options": [
+        "Lucien Bonaparte",
+        "Augustin Robespierre",
+        "Pasquale Paoli",
+        "Abbé Sieyès"
+      ],
+      "correct_index": 3,
+      "explanation": "Abbé Sieyès, one of the Directors, planned the coup and joined forces with Napoleon.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Abbé Sieyès, one of the Directors"
+    },
+    {
+      "id": "napoleon.q015",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l05",
+      "prompt": "Who doubled the yes count in the 1800 vote on the constitution?",
+      "options": [
+        "Abbé Sieyès",
+        "Joséphine",
+        "Napoleon's brother Lucien",
+        "Napoleon's brother Joseph"
+      ],
+      "correct_index": 2,
+      "explanation": "A public vote approved the constitution in February 1800, but Napoleon's brother Lucien had doubled the yes count.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Napoleon's brother Lucien had doubled the yes count"
+    },
+    {
+      "id": "napoleon.q016",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l06",
+      "prompt": "Who drafted the new civil code?",
+      "options": [
+        "A commission of four jurists",
+        "Napoleon himself, alone",
+        "Pope Pius VII",
+        "The Directory"
+      ],
+      "correct_index": 0,
+      "explanation": "A commission of four eminent jurists drafted the civil code; Napoleon did not write it himself.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "A commission of four eminent jurists drafted a new civil code"
+    },
+    {
+      "id": "napoleon.q017",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l06",
+      "prompt": "When did the Civil Code become law?",
+      "options": [
+        "2 December 1804",
+        "9 November 1799",
+        "21 March 1804",
+        "18 May 1804"
+      ],
+      "correct_index": 2,
+      "explanation": "On 21 March 1804, the Civil Code became law.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "On 21 March 1804, the Civil Code became law"
+    },
+    {
+      "id": "napoleon.q018",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l06",
+      "prompt": "What divorce rule did the Napoleonic Code abolish?",
+      "options": [
+        "Divorce for any reason by the wife",
+        "Divorce by mutual consent",
+        "All marriages outside churches",
+        "Divorce by court order"
+      ],
+      "correct_index": 1,
+      "explanation": "The Code made the husband supreme, and divorce by mutual consent was abolished.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Divorce by mutual consent was abolished"
+    },
+    {
+      "id": "napoleon.q019",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l07",
+      "prompt": "In which cathedral was Napoleon crowned?",
+      "options": [
+        "Reims Cathedral",
+        "St Peter's in Rome",
+        "Aachen Cathedral",
+        "Notre-Dame de Paris"
+      ],
+      "correct_index": 3,
+      "explanation": "French kings had been crowned at Reims, but Napoleon chose Notre-Dame de Paris.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Napoleon chose the great cathedral of Notre-Dame de Paris instead"
+    },
+    {
+      "id": "napoleon.q020",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l07",
+      "prompt": "Which pope came from Rome for the coronation?",
+      "options": [
+        "Pope Pius VII",
+        "Pope Leo X",
+        "Pope Gregory VII",
+        "Pope Pius IX"
+      ],
+      "correct_index": 0,
+      "explanation": "Pope Pius VII agreed to come from Rome for the coronation.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Pope Pius VII agreed to come from Rome for the ceremony"
+    },
+    {
+      "id": "napoleon.q021",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l07",
+      "prompt": "Who placed the crown on Napoleon's head?",
+      "options": [
+        "Pope Pius VII",
+        "Joséphine",
+        "Abbé Sieyès",
+        "Napoleon himself"
+      ],
+      "correct_index": 3,
+      "explanation": "At the coronation, Napoleon took the crown and placed it on his own head.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Napoleon took the crown and placed it on his own head"
+    },
+    {
+      "id": "napoleon.q022",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l08",
+      "prompt": "Where did Nelson defeat a French and Spanish fleet on 21 October 1805?",
+      "options": [
+        "Aboukir Bay",
+        "Toulon",
+        "Elba",
+        "Trafalgar"
+      ],
+      "correct_index": 3,
+      "explanation": "On 21 October 1805, Nelson defeated a French and Spanish fleet at Trafalgar, and Britain controlled the seas.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Nelson defeated a French and Spanish fleet at Trafalgar"
+    },
+    {
+      "id": "napoleon.q023",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l08",
+      "prompt": "Which high ground did Napoleon give up before Austerlitz to fool the Allies?",
+      "options": [
+        "The Meuse Heights",
+        "The Pratzen Heights",
+        "The Alps",
+        "Montmartre"
+      ],
+      "correct_index": 1,
+      "explanation": "Napoleon pretended his army was weak and gave up the high ground of the Pratzen Heights.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He even gave up the high ground of the Pratzen Heights"
+    },
+    {
+      "id": "napoleon.q024",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l08",
+      "prompt": "What was Austerlitz also called?",
+      "options": [
+        "The Battle of Nations",
+        "The Battle of the Pyramids",
+        "The Battle of the Three Emperors",
+        "The Battle of the Three Kings"
+      ],
+      "correct_index": 2,
+      "explanation": "Austerlitz was called the Battle of the Three Emperors, after the three rulers present.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the Battle of the Three Emperors"
+    },
+    {
+      "id": "napoleon.q025",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l09",
+      "prompt": "What was Napoleon's ban on British goods in Europe called?",
+      "options": [
+        "The Continental System",
+        "The Grande Armée",
+        "The Third Coalition",
+        "The Hundred Days"
+      ],
+      "correct_index": 0,
+      "explanation": "The Berlin Decree's ban on British goods became known as the Continental System.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "This became known as the Continental System"
+    },
+    {
+      "id": "napoleon.q026",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l09",
+      "prompt": "Whom did Napoleon make king of Spain in 1808?",
+      "options": [
+        "His brother Lucien",
+        "His brother Joseph",
+        "Marshal Ney",
+        "Louis XVIII"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1808, Napoleon made his own brother Joseph king of Spain.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He made his own brother Joseph king of Spain"
+    },
+    {
+      "id": "napoleon.q027",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l09",
+      "prompt": "What was the war fought by Spain and Portugal, with British help, against Napoleon called?",
+      "options": [
+        "The Peninsular War",
+        "The Spanish Civil War",
+        "The War of the Third Coalition",
+        "The Continental War"
+      ],
+      "correct_index": 0,
+      "explanation": "Spain and Portugal, with British help, fought back in the Peninsular War.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "fought back in the Peninsular War"
+    },
+    {
+      "id": "napoleon.q028",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l10",
+      "prompt": "Which river did the Grande Armée cross into Russia on 24 June 1812?",
+      "options": [
+        "The Berezina",
+        "The Volga",
+        "The Neman",
+        "The Rhine"
+      ],
+      "correct_index": 2,
+      "explanation": "On 24 June 1812, the Grande Armée crossed the Neman River into Russia.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the Grande Armée crossed the Neman River into Russia"
+    },
+    {
+      "id": "napoleon.q029",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l10",
+      "prompt": "At which battle, 110 kilometres west of Moscow, did the two armies clash?",
+      "options": [
+        "Austerlitz",
+        "Leipzig",
+        "Smolensk",
+        "Borodino"
+      ],
+      "correct_index": 3,
+      "explanation": "On 7 September 1812, at Borodino, 110 kilometres west of Moscow, the two armies clashed.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "at Borodino, 110 kilometres west of Moscow"
+    },
+    {
+      "id": "napoleon.q030",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l10",
+      "prompt": "What did Napoleon find when he entered Moscow?",
+      "options": [
+        "The tsar waiting to make peace",
+        "A huge Russian army",
+        "The city deserted and in flames",
+        "A city full of food and supplies"
+      ],
+      "correct_index": 2,
+      "explanation": "On 14 September, Napoleon entered Moscow and found it deserted and in flames.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He found the city deserted and in flames"
+    },
+    {
+      "id": "napoleon.q031",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l11",
+      "prompt": "Where was the Battle of Nations fought in 1813?",
+      "options": [
+        "Waterloo",
+        "Austerlitz",
+        "Vienna",
+        "Leipzig, in Saxony"
+      ],
+      "correct_index": 3,
+      "explanation": "In October 1813, the armies met at Leipzig, in Saxony.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the armies met at Leipzig, in Saxony"
+    },
+    {
+      "id": "napoleon.q032",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l11",
+      "prompt": "Whom had Napoleon married in 1810?",
+      "options": [
+        "Marie Louise",
+        "Joséphine",
+        "A Russian princess",
+        "A Spanish princess"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1810, Napoleon had married Marie Louise, the Austrian emperor's daughter.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Napoleon had married Marie Louise, the Austrian emperor's daughter"
+    },
+    {
+      "id": "napoleon.q033",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l11",
+      "prompt": "To which island was Napoleon exiled in May 1814?",
+      "options": [
+        "Elba",
+        "Saint Helena",
+        "Corsica",
+        "Malta"
+      ],
+      "correct_index": 0,
+      "explanation": "In May 1814, Napoleon was exiled to the small Mediterranean island of Elba.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "he was exiled to the small Mediterranean island of Elba"
+    },
+    {
+      "id": "napoleon.q034",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l12",
+      "prompt": "What had Marshal Ney promised to bring Napoleon to Paris in?",
+      "options": [
+        "A royal carriage",
+        "An iron cage",
+        "Chains",
+        "A coffin"
+      ],
+      "correct_index": 1,
+      "explanation": "Marshal Ney had promised to bring Napoleon to Paris in an iron cage, but he joined him instead.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "promised to bring Napoleon to Paris in an iron cage"
+    },
+    {
+      "id": "napoleon.q035",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l12",
+      "prompt": "What was the period after Napoleon returned to Paris in 1815 called?",
+      "options": [
+        "The Hundred Days",
+        "The Thousand Days",
+        "The Terror",
+        "The Phoney War"
+      ],
+      "correct_index": 0,
+      "explanation": "On 20 March 1815, Napoleon entered Paris, beginning the period known as the Hundred Days.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the period known as the Hundred Days"
+    },
+    {
+      "id": "napoleon.q036",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l12",
+      "prompt": "To which remote island did the British send Napoleon after Waterloo?",
+      "options": [
+        "Saint Helena",
+        "Elba",
+        "Corsica",
+        "Malta"
+      ],
+      "correct_index": 0,
+      "explanation": "After he abdicated, the British sent Napoleon to Saint Helena, a remote island in the South Atlantic.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The British sent him to Saint Helena"
+    },
+    {
+      "id": "napoleon.q037",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l01",
+      "prompt": "Which branch of the French Royal Army did Napoleon join in 1785?",
+      "options": [
+        "The cavalry",
+        "The artillery",
+        "The navy",
+        "The royal guard"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1785, Napoleon became an officer in the French Royal Army and joined the artillery.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "He joined the artillery"
+    },
+    {
+      "id": "napoleon.q038",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l02",
+      "prompt": "Which victory in 1793 first made Napoleon's name?",
+      "options": [
+        "The Battle of Lodi",
+        "The Battle of the Pyramids",
+        "The Battle of Austerlitz",
+        "The siege of Toulon"
+      ],
+      "correct_index": 3,
+      "explanation": "Napoleon rose quickly after winning the siege of Toulon in 1793.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "after winning the siege of Toulon in 1793"
+    },
+    {
+      "id": "napoleon.q039",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l03",
+      "prompt": "Which treaty did Austria sign in 1797 after Napoleon's victories in Italy?",
+      "options": [
+        "The Treaty of Campo Formio",
+        "The Treaty of Amiens",
+        "The Peace of Pressburg",
+        "The Treaty of Vienna"
+      ],
+      "correct_index": 0,
+      "explanation": "Napoleon's victories in Italy forced Austria to sign the Treaty of Campo Formio in 1797.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "sign the Treaty of Campo Formio in 1797"
+    },
+    {
+      "id": "napoleon.q040",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l04",
+      "prompt": "What famous object was found during the French expedition to Egypt?",
+      "options": [
+        "The Crown of Charlemagne",
+        "The Rosetta Stone",
+        "The Sphinx's nose",
+        "Tutankhamun's tomb"
+      ],
+      "correct_index": 1,
+      "explanation": "During the French expedition to Egypt, the Rosetta Stone was found, later allowing hieroglyphs to be read.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the Rosetta Stone was found"
+    },
+    {
+      "id": "napoleon.q041",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l05",
+      "prompt": "What position gave Bonaparte real power under the constitution of December 1799?",
+      "options": [
+        "Emperor of the French",
+        "First Consul",
+        "Director",
+        "King of Italy"
+      ],
+      "correct_index": 1,
+      "explanation": "Under the constitution of December 1799, real power lay with Bonaparte as First Consul.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "real power lay with Bonaparte as First Consul"
+    },
+    {
+      "id": "napoleon.q042",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l06",
+      "prompt": "What was special about the Napoleonic Code?",
+      "options": [
+        "First code written by a king",
+        "Only code to give women equal rights",
+        "First modern legal code adopted with a Europe-wide scope",
+        "First code to ban all property"
+      ],
+      "correct_index": 2,
+      "explanation": "The Napoleonic Code of 1804 was the first modern legal code adopted with a Europe-wide scope.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the first modern legal code adopted with a Europe-wide scope"
+    },
+    {
+      "id": "napoleon.q043",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l07",
+      "prompt": "On what date was Napoleon crowned at Notre-Dame?",
+      "options": [
+        "21 March 1804",
+        "18 May 1804",
+        "2 December 1804",
+        "2 December 1805"
+      ],
+      "correct_index": 2,
+      "explanation": "On 2 December 1804, at Notre-Dame, Napoleon crowned himself Emperor and then crowned Joséphine.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "On 2 December 1804, at Notre-Dame, Napoleon crowned himself Emperor"
+    },
+    {
+      "id": "napoleon.q044",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l08",
+      "prompt": "Which coalition did Napoleon's victory at Austerlitz end?",
+      "options": [
+        "The First Coalition",
+        "The Third Coalition",
+        "The Sixth Coalition",
+        "The Holy Alliance"
+      ],
+      "correct_index": 1,
+      "explanation": "At Austerlitz on 2 December 1805, Napoleon defeated a Russian and Austrian army and ended the Third Coalition.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "ended the Third Coalition"
+    },
+    {
+      "id": "napoleon.q045",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l09",
+      "prompt": "When did Napoleon issue the Berlin Decree?",
+      "options": [
+        "21 October 1805",
+        "21 November 1806",
+        "24 June 1812",
+        "2 December 1805"
+      ],
+      "correct_index": 1,
+      "explanation": "On 21 November 1806, Napoleon issued the Berlin Decree, banning British goods from Europe.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "On 21 November 1806, he issued the Berlin Decree"
+    },
+    {
+      "id": "napoleon.q046",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l10",
+      "prompt": "Of the 450,000 men who invaded Russia, about how many survived?",
+      "options": [
+        "About 380,000",
+        "About 12,000",
+        "About 400,000",
+        "About 120,000"
+      ],
+      "correct_index": 3,
+      "explanation": "Of over 450,000 men who invaded Russia in 1812, only about 120,000 survived.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "only about 120,000 survived"
+    },
+    {
+      "id": "napoleon.q047",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l11",
+      "prompt": "What made the Battle of Leipzig stand out?",
+      "options": [
+        "It was Napoleon's greatest victory",
+        "It was the first battle at sea",
+        "It was the largest battle of the Napoleonic Wars",
+        "It ended without any casualties"
+      ],
+      "correct_index": 2,
+      "explanation": "The Battle of Leipzig in October 1813 was the largest battle of the Napoleonic Wars.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the largest battle of the Napoleonic Wars"
+    },
+    {
+      "id": "napoleon.q048",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l12",
+      "prompt": "Who defeated Napoleon for the last time at Waterloo?",
+      "options": [
+        "Nelson's fleet",
+        "Tsar Alexander I alone",
+        "Wellington's army and Blücher's Prussians",
+        "Schwarzenberg's Austrians"
+      ],
+      "correct_index": 2,
+      "explanation": "At Waterloo on 18 June 1815, Wellington's army and Blücher's Prussians defeated Napoleon for the last time.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Wellington's army and Blücher's Prussians defeated Napoleon"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
