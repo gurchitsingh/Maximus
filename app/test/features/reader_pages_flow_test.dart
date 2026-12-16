@@ -1,4 +1,4 @@
-// 2-page reader, journey map, quiz stub and finish screen (FLOW 4 and 5,
+// 2-page reader, journey map, empty quiz node and finish screen (FLOW 4 and 5,
 // LESSON_FORMAT_RULES 2, 4, 11) on a v2 copy of the roman-history sample.
 import 'package:drift/drift.dart' show Value;
 import 'package:drift/native.dart';
@@ -185,17 +185,18 @@ void main() {
     expect(find.byType(LessonBody), findsOneWidget);
   });
 
-  testWidgets('quiz node opens the placeholder, back returns to the map', (
-    tester,
-  ) async {
-    usePixel8(tester);
-    await pumpV2(tester);
-    await openJourney(tester);
-    await tapAndSettle(tester, find.text('Quiz 1'));
-    expect(find.text('Quiz 1 is on its way'), findsOneWidget);
-    await tapAndSettle(tester, find.text('Back to your journey'));
-    expect(find.text('Your journey'), findsOneWidget);
-  });
+  testWidgets(
+    'a quiz node without a bank yet says so, back returns to the map',
+    (tester) async {
+      usePixel8(tester);
+      await pumpV2(tester);
+      await openJourney(tester);
+      await tapAndSettle(tester, find.text('Quiz 1'));
+      expect(find.text('Quiz 1 is on its way'), findsOneWidget);
+      await tapAndSettle(tester, find.text('Back to your journey'));
+      expect(find.text('Your journey'), findsOneWidget);
+    },
+  );
 
   testWidgets('Continue after lessons 1 and 2 goes to Quiz 1', (tester) async {
     usePixel8(tester);

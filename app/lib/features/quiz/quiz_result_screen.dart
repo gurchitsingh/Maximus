@@ -1,5 +1,7 @@
 // Quiz result (DESIGN_SPEC 9.3.10, CONTRACTS 7.1). Reads the stored attempt,
-// so it shows the same thing however it was reached.
+// so it shows the same thing however it was reached. A v2 title (LESSON_FORMAT
+// 4.3, 4.4) has two more: a mini quiz result (score and Continue) and the
+// final test result (rating band, lessons to read again, Retake, Read again).
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -14,10 +16,13 @@ import '../../data/models/title.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/quiz_repository.dart';
 import '../../domain/quiz/quiz_scoring.dart';
+import '../../domain/quiz/quiz_sets.dart';
+import '../journey/journey_screen.dart' show journeyProvider;
 import '../reader/reader_screen.dart';
 import '../shared/title_visuals.dart';
 import 'quiz_providers.dart';
 import 'quiz_widgets.dart';
+import 'title_quizzes.dart';
 
 class QuizResultScreen extends ConsumerStatefulWidget {
   const QuizResultScreen({super.key, required this.titleId, this.attemptId});
@@ -84,6 +89,9 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
                 );
               }
               final (detail, row) = data;
+              final key = row == null || !detail.hasQuizSets
+                  ? null
+                  : detail.quizKeyOf(row.shownIds);
               if (row == null) {
                 return Center(
                   child: EmptyState(
@@ -95,6 +103,10 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
                   ),
                 );
               }
+              if (key == finalQuizKey) {
+                return _finalResult(context, detail, row);
+              }
+              if (key != null) return _miniResult(context, key, row);
               return _result(context, detail, row);
             },
           ),
@@ -160,6 +172,191 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
         if (celebrate)
           IgnorePointer(child: Confetti(extra: hexColor(d.summary.tint))),
       ],
+    );
+  }
+
+  /// Continue: the next step of the journey in place of this result; back
+  /// to where the quiz was opened from when every step is done.
+  void _continue(String key) {
+    final next = ref.read(journeyProvider(widget.titleId)).value?.next;
+    if (next == null || next.quiz == key) {
+      context.pop();
+      return;
+    }
+    final t = widget.titleId;
+    if (next.lesson case final l?) {
+      context.pushReplacement(
+        AppRoute.reader.location({'titleId': t, 'lessonId': l.id}),
+      );
+    } else if (next.quiz case final q?) {
+      context.pushReplacement(
+        AppRoute.journeyQuiz.location({'titleId': t, 'quiz': q}),
+      );
+    }
+  }
+
+  Widget _miniResult(BuildContext context, String key, QuizResultRow r) {
+    final c = context.mx;
+    return SingleChildScrollView(
+      padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            '${quizName(key)} done',
+            style: MxText.sub.copyWith(color: c.textMuted),
+          ),
+          const SizedBox(height: 6),
+          Semantics(
+            header: true,
+            child: Text(
+              '${r.score} of ${r.total}',
+              style: MxText.scoreXL.copyWith(color: c.accentText),
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            r.score == r.total
+                ? 'Every answer right.'
+                : r.missedIds.length == 1
+                ? 'One to look at again.'
+                : '${r.missedIds.length} to look at again.',
+            style: MxText.readerHeading.copyWith(color: c.text),
+          ),
+          const SizedBox(height: 24),
+          PrimaryButton(label: 'Continue', onPressed: () => _continue(key)),
+        ],
+      ),
+    );
+  }
+
+  void _retake() => context.pushReplacement(
+    AppRoute.journeyQuiz.location({
+      'titleId': widget.titleId,
+      'quiz': finalQuizKey,
+    }),
+  );
+
+  void _read(Lesson l) => context.push(
+    AppRoute.reader.location({'titleId': widget.titleId, 'lessonId': l.id}),
+  );
+
+  Widget _finalResult(BuildContext context, TitleDetail d, QuizResultRow r) {
+    final c = context.mx;
+    final band = ratingBand(r.score, r.total);
+    final reread = d.lessonsToReread(r.missedIds);
+    final celebrate =
+        widget.attemptId != null &&
+        band == RatingBand.master &&
+        !MxMotion.reduced(context);
+    final content = SingleChildScrollView(
+      padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text('Final test', style: MxText.sub.copyWith(color: c.textMuted)),
+          const SizedBox(height: 6),
+          Semantics(
+            header: true,
+            child: Text(
+              band.label,
+              style: MxText.scoreXL.copyWith(color: c.accentText),
+            ),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            '${r.score} of ${r.total} \u00b7 ${scorePercent(r.score, r.total)}%',
+            style: MxText.rowTitle.copyWith(color: c.text),
+          ),
+          const SizedBox(height: 6),
+          Text(band.line, style: MxText.readerHeading.copyWith(color: c.text)),
+          if (reread.isNotEmpty) ...[
+            const SizedBox(height: 20),
+            Semantics(
+              header: true,
+              child: Text(
+                'Read these again',
+                style: MxText.rowTitle.copyWith(color: c.text),
+              ),
+            ),
+            const SizedBox(height: 8),
+            for (final l in reread) ...[
+              _RereadRow(lesson: l, onTap: () => _read(l)),
+              const SizedBox(height: 8),
+            ],
+          ],
+          const SizedBox(height: 16),
+          PrimaryButton(label: 'Retake', onPressed: _retake),
+          const SizedBox(height: 10),
+          SecondaryButton(
+            label: 'Read again',
+            onPressed: d.lessons.isEmpty
+                ? null
+                : () => _read(reread.isEmpty ? d.lessons.first : reread.first),
+          ),
+        ],
+      ),
+    );
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        content,
+        if (celebrate)
+          IgnorePointer(child: Confetti(extra: hexColor(d.summary.tint))),
+      ],
+    );
+  }
+}
+
+/// A lesson to read again: "Lesson 3" and its heading, opens the reader.
+class _RereadRow extends StatelessWidget {
+  const _RereadRow({required this.lesson, required this.onTap});
+
+  final Lesson lesson;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.mx;
+    return Semantics(
+      button: true,
+      label: 'Lesson ${lesson.index}: ${lesson.heading}',
+      hint: 'Opens the lesson',
+      excludeSemantics: true,
+      child: Material(
+        color: c.surface,
+        borderRadius: BorderRadius.circular(MxRadius.thumb),
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: BorderRadius.circular(MxRadius.thumb),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: MxSpace.minTouch),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          'Lesson ${lesson.index}',
+                          style: MxText.caption.copyWith(color: c.accentText),
+                        ),
+                        Text(
+                          lesson.heading,
+                          style: MxText.rowTitle.copyWith(color: c.text),
+                        ),
+                      ],
+                    ),
+                  ),
+                  MxIcon(MxIcons.chevronRight, size: 20, color: c.textMuted),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }

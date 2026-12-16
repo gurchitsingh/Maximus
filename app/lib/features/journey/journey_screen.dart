@@ -13,6 +13,7 @@ import '../../core/widgets/widgets.dart';
 import '../../data/db/app_database.dart';
 import '../../data/providers.dart';
 import '../quiz/quiz_providers.dart' show quizResultsProvider;
+import '../quiz/title_quizzes.dart';
 import 'journey.dart';
 
 /// The journey of [titleId] with live done states.
@@ -24,16 +25,22 @@ final journeyProvider = Provider.family<AsyncValue<Journey>, String>((
   final rows = ref.watch(progressProvider).value ?? const <LessonProgressRow>[];
   final results =
       ref.watch(quizResultsProvider).value ?? const <QuizResultRow>[];
-  return detail.whenData(
-    (d) => buildJourney(
+  return detail.whenData((d) {
+    final best = d.bestAttempts(results);
+    return buildJourney(
       lessons: d.lessons,
       readLessonIds: {
         for (final r in rows)
           if (r.titleId == titleId && r.completedAt != null) r.lessonId,
       },
-      doneQuizzes: doneQuizzes(d, results),
-    ),
-  );
+      doneQuizzes: best.keys.toSet(),
+      results: {
+        for (final e in best.entries)
+          e.key: bestLine(e.key, e.value, sets: d.hasQuizSets),
+      },
+      miniQuizzes: d.hasQuizSets,
+    );
+  });
 });
 
 /// Opens what a node points at: the reader or the quiz screen.
@@ -281,6 +288,13 @@ class JourneyNodeTile extends StatelessWidget {
                           node.description,
                           style: MxText.sub.copyWith(color: c.textMuted),
                         ),
+                        if (node.result case final result?) ...[
+                          const SizedBox(height: 2),
+                          Text(
+                            'Best: $result',
+                            style: MxText.caption.copyWith(color: c.accentText),
+                          ),
+                        ],
                       ],
                     ),
                   ),
@@ -290,63 +304,6 @@ class JourneyNodeTile extends StatelessWidget {
           ),
         ),
       ),
-    );
-  }
-}
-
-/// Placeholder for a mini quiz or the final test until the quiz flow for
-/// v2 titles lands (another session).
-class JourneyQuizScreen extends ConsumerWidget {
-  const JourneyQuizScreen({
-    super.key,
-    required this.titleId,
-    required this.quiz,
-  });
-
-  final String titleId;
-
-  /// A pair number ("1") or "final".
-  final String quiz;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final c = context.mx;
-    final summary = ref.watch(catalogueProvider).value?.title(titleId);
-    final isFinal = quiz == finalQuizKey;
-    final name = isFinal ? 'Final test' : 'Quiz $quiz';
-    return Column(
-      children: [
-        MxPushedTopBar(
-          kicker: summary?.name,
-          kickerColor: summary == null
-              ? null
-              : readableTint(hexColor(summary.tint), c.bg),
-          title: name,
-          onBack: () => context.pop(),
-        ),
-        Expanded(
-          child: Center(
-            child: SingleChildScrollView(
-              child: EmptyState(
-                art: ColoredBox(
-                  color: c.surfaceRaised,
-                  child: Center(
-                    child: MxIcon(MxIcons.quiz, size: 56, color: c.accentText),
-                  ),
-                ),
-                title: '$name is on its way',
-                body: isFinal
-                    ? 'The final test for this title is being written. '
-                          'Keep reading, it will appear here.'
-                    : 'This quick check is being written. '
-                          'Keep reading, it will appear here.',
-                actionLabel: 'Back to your journey',
-                onAction: () => context.pop(),
-              ),
-            ),
-          ),
-        ),
-      ],
     );
   }
 }
