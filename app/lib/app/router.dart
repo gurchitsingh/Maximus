@@ -261,7 +261,8 @@ GoRouter buildRouter({
             name: AppRoute.journeyQuiz.name,
             pageBuilder: (_, state) => _fadePage(
               state,
-              JourneyQuizScreen(
+              QuizScreen(
+                key: ValueKey('quiz:${state.pathParameters['quiz']}'),
                 titleId: state.pathParameters['titleId']!,
                 quiz: state.pathParameters['quiz']!,
               ),

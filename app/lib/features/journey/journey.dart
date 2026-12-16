@@ -2,10 +2,11 @@
 // Lesson 1, Lesson 2, Quiz 1, Lesson 3, Lesson 4, Quiz 2 ... Final test.
 // Pure: built from the lessons, the read lessons and the finished quizzes.
 // Nothing is ever locked; the states only say what is done and what is next.
-import 'dart:convert';
-
 import '../../data/db/app_database.dart' show QuizResultRow;
 import '../../data/models/title.dart';
+import '../quiz/title_quizzes.dart';
+
+export '../quiz/title_quizzes.dart' show finalQuizKey, miniQuizKey;
 
 enum JourneyKind { lesson, quiz, finalTest }
 
@@ -19,6 +20,7 @@ class JourneyNode {
     required this.state,
     this.lesson,
     this.quiz,
+    this.result,
   });
 
   final JourneyKind kind;
@@ -36,6 +38,10 @@ class JourneyNode {
   /// The quiz route key: the pair number ("1", "2") or "final".
   final String? quiz;
 
+  /// Best result of a finished quiz: "4 of 5", or "Strong, 9 of 12" for a
+  /// final test.
+  final String? result;
+
   bool get isDone => state == JourneyState.done;
 
   /// TalkBack label: "Lesson 3: Rome against Carthage, done".
@@ -45,7 +51,9 @@ class JourneyNode {
       JourneyState.current => 'up next',
       JourneyState.notYet => 'not done yet',
     };
-    return '$label: $description, $s';
+    return result == null
+        ? '$label: $description, $s'
+        : '$label: $description, $s, best $result';
   }
 }
 
@@ -69,13 +77,10 @@ class Journey {
       nodes.where((n) => n.kind == JourneyKind.lesson).length;
 }
 
-/// Key of the mini quiz after lesson pair [pair] (1-based).
-String miniQuizKey(int pair) => '$pair';
-
-const finalQuizKey = 'final';
-
 /// Builds the path. [readLessonIds] are completed lessons; [doneQuizzes]
-/// holds [miniQuizKey]s and [finalQuizKey] of finished quizzes.
+/// holds [miniQuizKey]s and [finalQuizKey] of finished quizzes, and
+/// [results] their best result lines. Without [miniQuizzes] (a v1 title,
+/// whose one bank has no pairs) the path is the lessons, then the quiz.
 ///
 /// The current node is the first unfinished node after the last finished
 /// one (wrapping to the first unfinished node), so a skipped quiz never
@@ -84,6 +89,8 @@ Journey buildJourney({
   required List<Lesson> lessons,
   required Set<String> readLessonIds,
   Set<String> doneQuizzes = const {},
+  Map<String, String> results = const {},
+  bool miniQuizzes = true,
 }) {
   final raw = <(JourneyKind, String, String, Lesson?, String?, bool)>[];
   for (var i = 0; i < lessons.length; i++) {
@@ -97,7 +104,7 @@ Journey buildJourney({
       readLessonIds.contains(l.id),
     ));
     final endOfPair = i.isOdd || i == lessons.length - 1;
-    if (endOfPair) {
+    if (miniQuizzes && endOfPair) {
       final pair = i ~/ 2 + 1;
       final first = lessons[i - (i.isOdd ? 1 : 0)].index;
       final last = l.index;
@@ -116,8 +123,8 @@ Journey buildJourney({
   if (lessons.isNotEmpty) {
     raw.add((
       JourneyKind.finalTest,
-      'Final test',
-      'Questions from every lesson',
+      miniQuizzes ? 'Final test' : 'Quiz',
+      miniQuizzes ? 'Questions from every lesson' : 'Questions on every lesson',
       null,
       finalQuizKey,
       doneQuizzes.contains(finalQuizKey),
@@ -142,6 +149,7 @@ Journey buildJourney({
         description: raw[i].$3,
         lesson: raw[i].$4,
         quiz: raw[i].$5,
+        result: raw[i].$6 ? results[raw[i].$5] : null,
         state: raw[i].$6
             ? JourneyState.done
             : (i == current ? JourneyState.current : JourneyState.notYet),
@@ -149,39 +157,8 @@ Journey buildJourney({
   ]);
 }
 
-/// Which quizzes of [detail] are finished, from the stored attempts. A v2
-/// attempt is a mini quiz when its questions are `mini` questions of one
-/// lesson pair, and the final test when they are `final` questions. In a v1
-/// title any attempt counts as the final test (its only quiz).
-Set<String> doneQuizzes(TitleDetail detail, Iterable<QuizResultRow> results) {
-  final byId = {for (final q in detail.quiz) q.id: q};
-  final pairOf = <String, int>{
-    for (var i = 0; i < detail.lessons.length; i++)
-      detail.lessons[i].id: i ~/ 2 + 1,
-  };
-  final out = <String>{};
-  for (final r in results) {
-    if (r.titleId != detail.id) continue;
-    if (detail.lessonFormat < 2) {
-      out.add(finalQuizKey);
-      continue;
-    }
-    final List<Object?> ids;
-    try {
-      ids = jsonDecode(r.questionIds) as List<Object?>;
-    } on FormatException {
-      continue;
-    }
-    final qs = [for (final id in ids) ?byId[id]];
-    if (qs.isEmpty) continue;
-    if (qs.every((q) => q.quizSet == 'final')) {
-      out.add(finalQuizKey);
-    } else if (qs.every((q) => q.quizSet == 'mini')) {
-      final pairs = {for (final q in qs) pairOf[q.lessonId]};
-      if (pairs.length == 1 && pairs.single != null) {
-        out.add(miniQuizKey(pairs.single!));
-      }
-    }
-  }
-  return out;
-}
+/// Which quizzes of [detail] are finished, from the stored attempts
+/// (TitleQuizzes.quizKeyOf). In a v1 title any attempt counts as its one
+/// quiz, keyed [finalQuizKey].
+Set<String> doneQuizzes(TitleDetail detail, Iterable<QuizResultRow> results) =>
+    detail.bestAttempts(results).keys.toSet();
