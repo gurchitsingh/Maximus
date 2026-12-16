@@ -39,7 +39,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In the 15th and 16th centuries, Portugal and Spain led the European voyages of discovery. They built large overseas empires. Their wealth inspired England, France and the Netherlands to set up colonies and trade networks of their own.\n\nIn 1497, John Cabot sailed from England and reached Newfoundland. He believed he had reached Asia. No colony followed. Later, England went to war with Spain and Portugal. Queen Elizabeth I backed privateers who raided Spanish ships and ports. Their captured cargoes showed the riches of distant trade.",
           "blocks": [],
           "names": [],
@@ -50,7 +50,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "London merchants asked Elizabeth I for permission to trade in the Indian Ocean. They wanted to break the Spanish and Portuguese hold on trade with the Far East. In 1600, the queen granted a charter to the East India Company.\n\nThe company was formed to tap into the rich spice trade. In 1607, the first permanent English settlement in the Americas was founded at Jamestown, in Virginia. In 1612, the East India Company beat the Portuguese at sea near Surat. By 1613, it had its first permanent trading post in India at Surat.",
           "blocks": [
             {
@@ -447,7 +447,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "By the start of the 20th century, Germany and the United States had begun to challenge Britain's economic lead. Tensions between Britain and Germany were major causes of the First World War.\n\nStill, the empire was vast. By 1913, it held sway over 412 million people. That was 23 percent of the world's population. Its settler colonies, such as Canada, Australia and New Zealand, ran their own affairs. They were known as dominions. Soldiers from across the empire fought for Britain in the First World War.",
           "blocks": [],
           "names": [],
@@ -458,7 +458,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "After the war, Britain took over some German and Ottoman lands. By 1920, the empire covered 35.5 million square kilometres. That was 24 percent of the Earth's land area. It was the largest the empire ever became.\n\nPeople said it was an empire on which the sun never set. But Britain was no longer the world's leading industrial or military power. The war had cost it dearly. In India, Ireland and elsewhere, calls for independence were growing louder.",
           "blocks": [
             {
@@ -491,7 +491,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The Second World War badly damaged Britain's economy and prestige. That damage helped speed the decline of the empire. In India, civil unrest grew. Prime Minister Clement Attlee promised independence no later than 30 June 1948. The last Viceroy, Lord Mountbatten, then brought the date forward.\n\nIndia was Britain's most valuable and populous possession. In 1947, it became independent and was divided into India and Pakistan. It was part of a larger wave of decolonisation. Burma and Ceylon, now Sri Lanka, followed in 1948. Burma chose not to join the Commonwealth. In 1957, Malaya became independent.",
           "blocks": [],
           "names": [],
@@ -502,7 +502,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "By 1960, British leaders recognised that an irresistible wind of change was blowing. Colony after colony in Africa and the Caribbean became independent through the 1960s.\n\nMany former colonies joined the Commonwealth of Nations. In 1949, India agreed to stay in the Commonwealth even as a republic. The Commonwealth became a free association of equal states. Today it has 56 members. Most were once part of the British Empire. They share the English language and historical ties.",
           "blocks": [
             {
@@ -594,7 +594,968 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "british-empire.q001",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l01",
+      "prompt": "Which two countries led the European voyages of discovery in the 15th and 16th centuries?",
+      "options": [
+        "England and France",
+        "The Netherlands and England",
+        "France and Italy",
+        "Portugal and Spain"
+      ],
+      "correct_index": 3,
+      "explanation": "In the 15th and 16th centuries, Portugal and Spain led the European voyages of discovery.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Portugal and Spain led the European voyages of discovery"
+    },
+    {
+      "id": "british-empire.q002",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l01",
+      "prompt": "Where did John Cabot reach in 1497?",
+      "options": [
+        "Virginia",
+        "India",
+        "Barbados",
+        "Newfoundland"
+      ],
+      "correct_index": 3,
+      "explanation": "In 1497, John Cabot sailed from England and reached Newfoundland, though he believed he had reached Asia.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1497, John Cabot sailed from England and reached Newfoundland"
+    },
+    {
+      "id": "british-empire.q003",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l01",
+      "prompt": "Where was the first permanent English settlement in the Americas founded in 1607?",
+      "options": [
+        "Quebec",
+        "Barbados",
+        "Jamestown, in Virginia",
+        "Newfoundland"
+      ],
+      "correct_index": 2,
+      "explanation": "In 1607, the first permanent English settlement in the Americas was founded at Jamestown, in Virginia.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "founded at Jamestown, in Virginia"
+    },
+    {
+      "id": "british-empire.q004",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l02",
+      "prompt": "On which island were large sugar plantations set up from the 1640s?",
+      "options": [
+        "Jamaica",
+        "Ceylon",
+        "Mauritius",
+        "Barbados"
+      ],
+      "correct_index": 3,
+      "explanation": "From the 1640s, large sugar plantations were set up on Barbados.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "large sugar plantations were set up on Barbados"
+    },
+    {
+      "id": "british-empire.q005",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l02",
+      "prompt": "What was the voyage carrying enslaved people across the Atlantic called?",
+      "options": [
+        "The Middle Passage",
+        "The Long Crossing",
+        "The Atlantic Road",
+        "The Sugar Route"
+      ],
+      "correct_index": 0,
+      "explanation": "Enslaved people were packed into ships and carried across the Atlantic, a voyage called the Middle Passage.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "This voyage was called the Middle Passage"
+    },
+    {
+      "id": "british-empire.q006",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l02",
+      "prompt": "On average, how many people died during the Middle Passage?",
+      "options": [
+        "One in a hundred",
+        "One in two",
+        "One in twenty",
+        "One in seven"
+      ],
+      "correct_index": 3,
+      "explanation": "On average, one in seven people died during the Middle Passage.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On average, one in seven people died during the Middle Passage"
+    },
+    {
+      "id": "british-empire.q007",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l03",
+      "prompt": "Who became Nawab of Bengal in 1756?",
+      "options": [
+        "Siraj-ud-Daulah",
+        "Mir Jafar",
+        "Shah Alam II",
+        "Robert Clive"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1756, Siraj-ud-Daulah became Nawab of Bengal.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Siraj-ud-Daulah became Nawab of Bengal"
+    },
+    {
+      "id": "british-empire.q008",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l03",
+      "prompt": "Whom did Robert Clive bribe before the Battle of Plassey?",
+      "options": [
+        "Siraj-ud-Daulah",
+        "Shah Alam II",
+        "Lin Zexu",
+        "Mir Jafar"
+      ],
+      "correct_index": 3,
+      "explanation": "Clive bribed Mir Jafar, the commander of the Nawab's army, promising to make him Nawab.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He bribed Mir Jafar, the commander of the Nawab's army"
+    },
+    {
+      "id": "british-empire.q009",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l03",
+      "prompt": "When was the Battle of Plassey fought?",
+      "options": [
+        "23 June 1757",
+        "1765",
+        "1600",
+        "1 August 1834"
+      ],
+      "correct_index": 0,
+      "explanation": "On 23 June 1757, the two armies met at Plassey.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 23 June 1757, the two armies met at Plassey"
+    },
+    {
+      "id": "british-empire.q010",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l04",
+      "prompt": "What war did Britain and France fight from 1756 to 1763?",
+      "options": [
+        "The Hundred Years' War",
+        "The Seven Years' War",
+        "The Opium War",
+        "The Napoleonic Wars"
+      ],
+      "correct_index": 1,
+      "explanation": "From 1756 to 1763, Britain and France fought the Seven Years' War.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "they fought the Seven Years' War"
+    },
+    {
+      "id": "british-empire.q011",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l04",
+      "prompt": "Which city, the heart of French North America, did the British capture in 1759?",
+      "options": [
+        "Montreal",
+        "Havana",
+        "Quebec",
+        "Manila"
+      ],
+      "correct_index": 2,
+      "explanation": "In 1759, the British captured Quebec, the heart of French North America.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the British captured Quebec"
+    },
+    {
+      "id": "british-empire.q012",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l04",
+      "prompt": "What did Britain gain in North America under the 1763 Treaty of Paris?",
+      "options": [
+        "Havana and Manila",
+        "Louisiana and Mexico",
+        "Florida only",
+        "Canada and other lands"
+      ],
+      "correct_index": 3,
+      "explanation": "Under the Treaty of Paris, France lost its North American possessions and Britain gained Canada.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Britain gained Canada and other lands"
+    },
+    {
+      "id": "british-empire.q013",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l05",
+      "prompt": "When did thirteen American colonies declare independence?",
+      "options": [
+        "1783",
+        "1763",
+        "1807",
+        "1776"
+      ],
+      "correct_index": 3,
+      "explanation": "In 1776, thirteen American colonies declared independence.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1776, thirteen colonies declared independence"
+    },
+    {
+      "id": "british-empire.q014",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l05",
+      "prompt": "Where did Britain turn to send convicts after losing the American colonies?",
+      "options": [
+        "Canada",
+        "India",
+        "Barbados",
+        "Australia"
+      ],
+      "correct_index": 3,
+      "explanation": "Britain had sent convicts to the American colonies, and after losing them it turned to Australia.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It turned to Australia"
+    },
+    {
+      "id": "british-empire.q015",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l05",
+      "prompt": "Which of these lands did Britain gain after Napoleon's defeat?",
+      "options": [
+        "The Cape Colony",
+        "Quebec",
+        "Hong Kong",
+        "Barbados"
+      ],
+      "correct_index": 0,
+      "explanation": "After Napoleon's defeat, Britain gained new lands, including the Cape Colony, Ceylon and Mauritius.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "including the Cape Colony, Ceylon and Mauritius"
+    },
+    {
+      "id": "british-empire.q016",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l06",
+      "prompt": "What did the Slave Trade Act of 1807 end?",
+      "options": [
+        "Slavery itself in all colonies",
+        "The sugar trade",
+        "Convict transport to Australia",
+        "The slave trade in the empire"
+      ],
+      "correct_index": 3,
+      "explanation": "The 1807 Slave Trade Act ended the slave trade in the empire, but not slavery itself.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It ended the slave trade in the empire, but not slavery itself"
+    },
+    {
+      "id": "british-empire.q017",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l06",
+      "prompt": "Which 1832 Act swept away many of the planters' seats in Parliament?",
+      "options": [
+        "The Slave Trade Act",
+        "The Reform Act",
+        "The Government of India Act",
+        "The Slavery Abolition Act"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1832, the Reform Act swept away many of the planters' seats, clearing the way for abolition.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1832, the Reform Act swept away many of the planters' seats"
+    },
+    {
+      "id": "british-empire.q018",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l06",
+      "prompt": "Who received the £20 million compensation after abolition?",
+      "options": [
+        "The freed people",
+        "The Royal Navy",
+        "The slave owners",
+        "The East India Company"
+      ],
+      "correct_index": 2,
+      "explanation": "Compensation of £20 million went to the slave owners, not to the enslaved.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Compensation of £20 million went to the slave owners"
+    },
+    {
+      "id": "british-empire.q019",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l07",
+      "prompt": "What drug did British merchants sell to China?",
+      "options": [
+        "Tea",
+        "Opium",
+        "Tobacco",
+        "Sugar"
+      ],
+      "correct_index": 1,
+      "explanation": "British merchants turned to selling opium, grown in British India, to China.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Merchants turned to selling opium, grown in British India, to China"
+    },
+    {
+      "id": "british-empire.q020",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l07",
+      "prompt": "Whom did the Daoguang Emperor send to Guangzhou to stop the opium trade?",
+      "options": [
+        "Shah Alam II",
+        "Lin Zexu",
+        "Siraj-ud-Daulah",
+        "Gamal Abdel Nasser"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1839, the Daoguang Emperor sent Lin Zexu to Guangzhou to stop the trade.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the Daoguang Emperor sent Lin Zexu to Guangzhou"
+    },
+    {
+      "id": "british-empire.q021",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l07",
+      "prompt": "What did China later call the Treaty of Nanking?",
+      "options": [
+        "The treaty of friendship",
+        "The Pax Britannica",
+        "The first of the unequal treaties",
+        "The free trade treaty"
+      ],
+      "correct_index": 2,
+      "explanation": "China later called the Treaty of Nanking the first of the unequal treaties.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the first of the unequal treaties"
+    },
+    {
+      "id": "british-empire.q022",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l08",
+      "prompt": "Who rebelled against the East India Company in 1857?",
+      "options": [
+        "Chinese merchants",
+        "French settlers",
+        "Indian soldiers in its army",
+        "British officials"
+      ],
+      "correct_index": 2,
+      "explanation": "In 1857, Indian soldiers in the company's army rebelled.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1857, Indian soldiers in its army rebelled"
+    },
+    {
+      "id": "british-empire.q023",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l08",
+      "prompt": "What was British rule in India known as?",
+      "options": [
+        "The Raj",
+        "The Diwani",
+        "The Commonwealth",
+        "The Pax Britannica"
+      ],
+      "correct_index": 0,
+      "explanation": "British rule in India became known as the Raj.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "British rule in India became known as the Raj"
+    },
+    {
+      "id": "british-empire.q024",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l08",
+      "prompt": "What was India called as the empire's most valuable possession?",
+      "options": [
+        "The Heart of the Empire",
+        "The Jewel in the Crown",
+        "The Pearl of the East",
+        "The Golden Land"
+      ],
+      "correct_index": 1,
+      "explanation": "India became the empire's most valuable possession, called the Jewel in the Crown.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "called the Jewel in the Crown"
+    },
+    {
+      "id": "british-empire.q025",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l09",
+      "prompt": "Which German chancellor called the conference in Berlin on Africa?",
+      "options": [
+        "King Leopold II",
+        "Kaiser Wilhelm II",
+        "Otto von Bismarck",
+        "Clement Attlee"
+      ],
+      "correct_index": 2,
+      "explanation": "The German chancellor, Otto von Bismarck, called a conference in Berlin.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Otto von Bismarck, called a conference in Berlin"
+    },
+    {
+      "id": "british-empire.q026",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l09",
+      "prompt": "At whose request was the Berlin Conference arranged?",
+      "options": [
+        "King Leopold II of Belgium",
+        "Queen Victoria",
+        "The Ottoman sultan",
+        "The king of Portugal"
+      ],
+      "correct_index": 0,
+      "explanation": "The Berlin Conference was arranged at the request of King Leopold II of Belgium.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "at the request of King Leopold II of Belgium"
+    },
+    {
+      "id": "british-empire.q027",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l09",
+      "prompt": "What did a power have to show to claim land in Africa under the Berlin rules?",
+      "options": [
+        "A treaty with Britain",
+        "Effective occupation of the land",
+        "A royal charter",
+        "A map drawn by explorers"
+      ],
+      "correct_index": 1,
+      "explanation": "Under the Berlin rules, a power had to show effective occupation of the land it claimed.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "A power had to show effective occupation of the land"
+    },
+    {
+      "id": "british-empire.q028",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l10",
+      "prompt": "What were settler colonies such as Canada and Australia, which ran their own affairs, called?",
+      "options": [
+        "Protectorates",
+        "Dominions",
+        "Mandates",
+        "Raj"
+      ],
+      "correct_index": 1,
+      "explanation": "Settler colonies such as Canada, Australia and New Zealand ran their own affairs and were known as dominions.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "They were known as dominions"
+    },
+    {
+      "id": "british-empire.q029",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l10",
+      "prompt": "Over how many people did the empire hold sway by 1913?",
+      "options": [
+        "412 million",
+        "41 million",
+        "4 billion",
+        "23 million"
+      ],
+      "correct_index": 0,
+      "explanation": "By 1913, the empire held sway over 412 million people, 23 percent of the world's population.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "it held sway over 412 million people"
+    },
+    {
+      "id": "british-empire.q030",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l10",
+      "prompt": "What did people say about the empire at its height?",
+      "options": [
+        "It was built in a day",
+        "It would last a thousand years",
+        "It was ruled by the sea alone",
+        "The sun never set on it"
+      ],
+      "correct_index": 3,
+      "explanation": "People said it was an empire on which the sun never set.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "an empire on which the sun never set"
+    },
+    {
+      "id": "british-empire.q031",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l11",
+      "prompt": "Who was the last Viceroy of India?",
+      "options": [
+        "Lord Mountbatten",
+        "Clement Attlee",
+        "Robert Clive",
+        "Lord Lin"
+      ],
+      "correct_index": 0,
+      "explanation": "The last Viceroy, Lord Mountbatten, brought the independence date forward.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The last Viceroy, Lord Mountbatten"
+    },
+    {
+      "id": "british-empire.q032",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l11",
+      "prompt": "Which country chose not to join the Commonwealth on independence in 1948?",
+      "options": [
+        "Burma",
+        "Ceylon",
+        "India",
+        "Malaya"
+      ],
+      "correct_index": 0,
+      "explanation": "Burma and Ceylon became independent in 1948, and Burma chose not to join the Commonwealth.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Burma chose not to join the Commonwealth"
+    },
+    {
+      "id": "british-empire.q033",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l11",
+      "prompt": "How many members does the Commonwealth have, according to the lesson?",
+      "options": [
+        "14",
+        "24",
+        "56",
+        "100"
+      ],
+      "correct_index": 2,
+      "explanation": "The Commonwealth today has 56 members, most of them once part of the British Empire.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Today it has 56 members"
+    },
+    {
+      "id": "british-empire.q034",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l12",
+      "prompt": "Who nationalised the Suez Canal in July 1956?",
+      "options": [
+        "Gamal Abdel Nasser",
+        "Clement Attlee",
+        "Lord Mountbatten",
+        "Otto von Bismarck"
+      ],
+      "correct_index": 0,
+      "explanation": "In July 1956, Egypt's President Gamal Abdel Nasser nationalised the Suez Canal.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Egypt's President Gamal Abdel Nasser nationalised the Suez Canal"
+    },
+    {
+      "id": "british-empire.q035",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l12",
+      "prompt": "What share of the Suez Canal company did Britain buy in 1875?",
+      "options": [
+        "44 percent",
+        "24 percent",
+        "10 percent",
+        "100 percent"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1875, Britain bought Egypt's 44 percent share in the canal company.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Britain bought Egypt's 44 percent share in the canal company"
+    },
+    {
+      "id": "british-empire.q036",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l12",
+      "prompt": "What did China promise Hong Kong for 50 years in the 1984 Joint Declaration?",
+      "options": [
+        "Full independence",
+        "British laws forever",
+        "No elections at all",
+        "One country, two systems"
+      ],
+      "correct_index": 3,
+      "explanation": "In the 1984 Joint Declaration, China promised one country, two systems for 50 years.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "China promised one country, two systems for 50 years"
+    },
+    {
+      "id": "british-empire.q037",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l01",
+      "prompt": "Who granted a charter to the East India Company in 1600?",
+      "options": [
+        "Queen Elizabeth I",
+        "Queen Victoria",
+        "King James I",
+        "King George III"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1600, Queen Elizabeth I granted a charter to the East India Company to trade in the Indian Ocean.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Queen Elizabeth I granted a charter to the East India Company"
+    },
+    {
+      "id": "british-empire.q038",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l02",
+      "prompt": "About how many Africans did British ships carry across the Atlantic?",
+      "options": [
+        "About 3.5 million",
+        "About 350,000",
+        "About 35 million",
+        "About 800,000"
+      ],
+      "correct_index": 0,
+      "explanation": "British ships carried about 3.5 million Africans across the Atlantic, about a third of all slaves shipped.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "British ships carried about 3.5 million Africans across the Atlantic"
+    },
+    {
+      "id": "british-empire.q039",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l03",
+      "prompt": "What right did the Mughal emperor grant the East India Company in 1765?",
+      "options": [
+        "To build forts in Calcutta",
+        "To mint coins for the empire",
+        "To collect taxes in Bengal, Bihar and Orissa",
+        "To trade opium with China"
+      ],
+      "correct_index": 2,
+      "explanation": "In 1765, the Mughal emperor gave the company the right to collect taxes in Bengal, Bihar and Orissa.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the right to collect taxes in Bengal, Bihar and Orissa"
+    },
+    {
+      "id": "british-empire.q040",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l04",
+      "prompt": "What did France lose under the 1763 Treaty of Paris?",
+      "options": [
+        "Its lands in India",
+        "Its North American possessions",
+        "Paris itself",
+        "All its Caribbean islands"
+      ],
+      "correct_index": 1,
+      "explanation": "Under the 1763 Treaty of Paris, France lost its North American possessions to Britain.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "France lost its North American possessions to Britain"
+    },
+    {
+      "id": "british-empire.q041",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l05",
+      "prompt": "What is the period of relative peace between the great powers from 1815 to 1914 called?",
+      "options": [
+        "The Pax Romana",
+        "The Wind of Change",
+        "The Pax Britannica",
+        "The Raj"
+      ],
+      "correct_index": 2,
+      "explanation": "The period of relative peace between the great powers from 1815 to 1914 is called the Pax Britannica.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "is called the Pax Britannica"
+    },
+    {
+      "id": "british-empire.q042",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l06",
+      "prompt": "About how many enslaved people were freed under the 1833 Act?",
+      "options": [
+        "About 3.5 million",
+        "About 800,000",
+        "About 80,000",
+        "About 20 million"
+      ],
+      "correct_index": 1,
+      "explanation": "Under the 1833 Act, about 800,000 enslaved people were freed.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "about 800,000 enslaved people were freed"
+    },
+    {
+      "id": "british-empire.q043",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l07",
+      "prompt": "What did China give to Britain under the Treaty of Nanking?",
+      "options": [
+        "Shanghai and Beijing",
+        "All of its tea trade",
+        "Hong Kong Island, and five ports opened",
+        "Taiwan and Macau"
+      ],
+      "correct_index": 2,
+      "explanation": "Under the Treaty of Nanking in 1842, China gave Hong Kong Island to Britain and opened five ports.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "China gave Hong Kong Island to Britain and opened five ports"
+    },
+    {
+      "id": "british-empire.q044",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l08",
+      "prompt": "Which Act put India under direct rule by the British Crown?",
+      "options": [
+        "The Reform Act 1832",
+        "The Government of India Act 1858",
+        "The Slave Trade Act 1807",
+        "The Treaty of Paris 1763"
+      ],
+      "correct_index": 1,
+      "explanation": "After the 1857 rebellion, the Government of India Act 1858 put India under direct rule by the British Crown.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the Government of India Act 1858 put India under direct rule"
+    },
+    {
+      "id": "british-empire.q045",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l09",
+      "prompt": "What share of Africa did Europeans control as late as the 1870s?",
+      "options": [
+        "About 50 percent",
+        "About 90 percent",
+        "About 25 percent",
+        "About 10 percent"
+      ],
+      "correct_index": 3,
+      "explanation": "As late as the 1870s, Europeans controlled only about 10 percent of Africa.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Europeans controlled only about 10 percent of Africa"
+    },
+    {
+      "id": "british-empire.q046",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l10",
+      "prompt": "How much of the Earth's land did the British Empire cover by 1920?",
+      "options": [
+        "10 percent",
+        "50 percent",
+        "24 percent",
+        "60 percent"
+      ],
+      "correct_index": 2,
+      "explanation": "By 1920, the British Empire covered 35.5 million square kilometres, 24 percent of the Earth's land.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "24 percent of the Earth's land"
+    },
+    {
+      "id": "british-empire.q047",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l11",
+      "prompt": "When did India become independent?",
+      "options": [
+        "1948",
+        "1857",
+        "1960",
+        "1947"
+      ],
+      "correct_index": 3,
+      "explanation": "India, Britain's most valuable and populous possession, became independent in 1947.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "India, Britain's most valuable and populous possession, became independent in 1947"
+    },
+    {
+      "id": "british-empire.q048",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l12",
+      "prompt": "How many years of British rule in Hong Kong ended with the 1997 handover?",
+      "options": [
+        "99 years",
+        "50 years",
+        "156 years",
+        "200 years"
+      ],
+      "correct_index": 2,
+      "explanation": "The handover of Hong Kong to China on 1 July 1997 ended 156 years of British rule there.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "ended 156 years of British rule"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
