@@ -52,3 +52,17 @@ Resume from the first title below that is not `done`.
 | 25 | great-depression | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. Causes left plural; crash hedged as trigger; New Deal effect hedged. 11 lessons. |
 | 26 | dotcom-bubble | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. 9 lessons. Gemini file facts from blogs/forex not used unless on Wikipedia. No single burst cause stated. |
 | 27 | housing-crisis | done | QUIZ NOT DRAFTED: Gemini daily quota (HTTP 429). Rerun finish.sh. 10 lessons. Blame left plural; TARP cost given as CBO estimate only. |
+
+## Quiz fill (branch content/quiz-fill)
+
+Prompt: Plan `prompts/quizfill.txt`. Questions hand-written from the stored lesson text (no Gemini). Each title gets
+6 mini questions per lesson pair and 12 final questions in the title file. The full final pool (about 25) is in the
+gitignored `backend/data/drafts/<id>.quiz.json`. Every question has a lesson id, page and a quote under 15 words
+found word for word on that page. All `needs_check`. Status stays `draft`.
+Wrong page roles (people roles on a topic title) were corrected where the validator FAILed; lesson text untouched.
+Resume from the first title in the list below that is missing: american-civil-war, british-empire, cold-war,
+dotcom-bubble, great-depression, housing-crisis, napoleon, russian-revolution, space-history, ww1, ww2.
+
+| Title | Mini | Final in title | Final pool | Grounding | Validator |
+|---|---|---|---|---|---|
+| ww1 | 36 (6 x 6 pairs) | 12 | 26 | 0 FAIL 0 WARN | 0 FAIL (3 lessons' page roles fixed) |
