@@ -217,7 +217,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "At the start of the war, Lincoln's main aim was to save the Union. Over time, he came to see ending slavery as part of winning the war.\n\nAs commander-in-chief, Lincoln said he had power to act in a time of armed rebellion. He called emancipation a fit and necessary war measure. He also called it an act of justice. On 1 January 1863, Lincoln issued the final Emancipation Proclamation. It declared enslaved people in the states still in rebellion to be free.",
           "blocks": [],
           "names": [],
@@ -228,7 +228,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The Proclamation applied to more than 3.5 million of the 4 million enslaved people in the country. It did not cover the border states loyal to the Union. It could not be enforced where Confederates still ruled. But as Union armies advanced, more people were freed.\n\nThe Proclamation also let freed slaves join the military. Nearly 200,000 Black men, most of them former slaves, joined the Union Army. They served in the United States Colored Troops. Their service was significant in winning the war.",
           "blocks": [
             {
@@ -307,7 +307,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Over 3,000 Union soldiers were killed at Gettysburg. A national cemetery was created for them on the battlefield. On 19 November 1863, a ceremony was held to dedicate it.\n\nAbout 15,000 people gathered. The main speaker was the statesman Edward Everett. His speech had 13,607 words and lasted two hours. Long speeches were normal at such events. Lincoln was asked to give only brief remarks afterwards. He used the moment to explain what the war was for. His closing words took up only a tiny part of the day.",
           "blocks": [],
           "names": [],
@@ -318,7 +318,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Lincoln's speech had only 271 words. It took less than two minutes. He said the nation must make sure that these dead shall not have died in vain. He called for a new birth of freedom. He said that government of the people, by the people, for the people, must not perish from the earth.\n\nAt first, few people saw the speech as special. Over time, it came to be seen as one of the greatest speeches in American history. It tied the war to the ideas of freedom and equality.",
           "blocks": [
             {
@@ -351,7 +351,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Grant's victories in the west impressed Lincoln. In 1864, Lincoln promoted him to command all the Union armies. Grant planned to attack the Confederacy from every side at once.\n\nThe Union navy tightened its blockade of Confederate ports. Grant pressed Lee's army in Virginia, in long and bloody battles. In the west, General William Tecumseh Sherman marched on Atlanta, a key railway centre in Georgia. In 1864, Atlanta fell to Sherman. Union forces now attacked the Confederacy from all directions. Its armies and supplies were stretched thin.",
           "blocks": [],
           "names": [],
@@ -362,7 +362,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 15 November 1864, Sherman's army left Atlanta and marched toward the sea. His soldiers followed a scorched earth policy. They destroyed factories, railways, farms and property in their path. They lived off the land.\n\nOn 21 December, Sherman captured the port of Savannah. Some historians see his hard war as an early example of total war. Sherman then turned north into the Carolinas. The march through South Carolina was even more destructive. The Confederacy was being torn apart from within.",
           "blocks": [
             {
@@ -485,7 +485,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The Emancipation Proclamation was a war measure. Many feared that courts might one day undo it after the war. To make abolition permanent, a change to the Constitution was needed. Lincoln also encouraged the loyal border states to end slavery themselves. Maryland, Missouri and West Virginia did so during the war.\n\nOn 8 April 1864, the Senate passed an amendment to abolish slavery. The House of Representatives at first failed to pass it. Lincoln's government worked hard to win votes. On 31 January 1865, the House finally passed it. The amendment then went to the states for approval.",
           "blocks": [],
           "names": [],
@@ -497,7 +497,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 6 December 1865, the Thirteenth Amendment was ratified by 27 of the 36 states. It banned slavery and forced labour in the United States, except as a punishment for crime.\n\nAbout four million African Americans were now free. The war had left an estimated 700,000 soldiers dead. Some newer studies put the toll higher. It was the deadliest war in American history. The long struggle of Reconstruction, and for equal rights, was only beginning.",
           "blocks": [
             {
@@ -543,7 +543,968 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "american-civil-war.q001",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l01",
+      "prompt": "About how many African Americans were enslaved in the United States by 1860?",
+      "options": [
+        "About forty thousand",
+        "About forty million",
+        "About four million",
+        "About 400"
+      ],
+      "correct_index": 2,
+      "explanation": "By 1860, about four million African Americans were enslaved in the United States.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "about four million African Americans were enslaved"
+    },
+    {
+      "id": "american-civil-war.q002",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l01",
+      "prompt": "How many electoral votes did Lincoln win in 1860?",
+      "options": [
+        "40",
+        "180",
+        "75",
+        "271"
+      ],
+      "correct_index": 1,
+      "explanation": "Lincoln won 180 electoral votes, all from Northern states.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Lincoln won 180 electoral votes, all from Northern states"
+    },
+    {
+      "id": "american-civil-war.q003",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l01",
+      "prompt": "Who was president of the Confederate States of America?",
+      "options": [
+        "Robert E. Lee",
+        "P. G. T. Beauregard",
+        "Andrew Johnson",
+        "Jefferson Davis"
+      ],
+      "correct_index": 3,
+      "explanation": "The seceding states formed the Confederate States of America, with Jefferson Davis as president.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "with Jefferson Davis as president"
+    },
+    {
+      "id": "american-civil-war.q004",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l02",
+      "prompt": "Where did Fort Sumter stand?",
+      "options": [
+        "On the Mississippi at Vicksburg",
+        "Near Washington",
+        "On the coast of Georgia",
+        "At the entrance to Charleston Harbor"
+      ],
+      "correct_index": 3,
+      "explanation": "Fort Sumter stood on an island at the entrance to Charleston Harbor, in South Carolina.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "at the entrance to Charleston Harbor, in South Carolina"
+    },
+    {
+      "id": "american-civil-war.q005",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l02",
+      "prompt": "Who commanded the United States force at Fort Sumter?",
+      "options": [
+        "General Irvin McDowell",
+        "General George Meade",
+        "Major Robert Anderson",
+        "General Philip Sheridan"
+      ],
+      "correct_index": 2,
+      "explanation": "In December 1860, Major Robert Anderson moved his small United States force to Fort Sumter.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Major Robert Anderson moved his small United States force there"
+    },
+    {
+      "id": "american-civil-war.q006",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l02",
+      "prompt": "How many volunteers did Lincoln call for after Fort Sumter?",
+      "options": [
+        "75,000",
+        "7,500",
+        "750,000",
+        "28,000"
+      ],
+      "correct_index": 0,
+      "explanation": "After Fort Sumter, Lincoln called for 75,000 volunteers to put down the rebellion.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Lincoln called for 75,000 volunteers"
+    },
+    {
+      "id": "american-civil-war.q007",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l03",
+      "prompt": "Who led the Union army into Virginia in July 1861?",
+      "options": [
+        "General Irvin McDowell",
+        "General George McClellan",
+        "General Ulysses S. Grant",
+        "General Joseph Hooker"
+      ],
+      "correct_index": 0,
+      "explanation": "Under political pressure, General Irvin McDowell led a Union army into Virginia.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "General Irvin McDowell led a Union army into Virginia"
+    },
+    {
+      "id": "american-civil-war.q008",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l03",
+      "prompt": "Along which stream did the first major battle of the war take place?",
+      "options": [
+        "Bull Run",
+        "Antietam Creek",
+        "Appomattox River",
+        "The Potomac"
+      ],
+      "correct_index": 0,
+      "explanation": "On 21 July 1861, the two armies met along a stream called Bull Run.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "along a stream called Bull Run"
+    },
+    {
+      "id": "american-civil-war.q009",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l03",
+      "prompt": "What nickname did Thomas J. Jackson earn at Bull Run?",
+      "options": [
+        "Old Hickory",
+        "Rock",
+        "Iron Tom",
+        "Stonewall"
+      ],
+      "correct_index": 3,
+      "explanation": "Thomas J. Jackson's brigade stood its ground, and he earned his famous nickname, Stonewall.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Jackson earned his famous nickname, Stonewall"
+    },
+    {
+      "id": "american-civil-war.q010",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l04",
+      "prompt": "Who commanded the Union Army of the Potomac at Antietam?",
+      "options": [
+        "General George Meade",
+        "General Irvin McDowell",
+        "General William Tecumseh Sherman",
+        "General George McClellan"
+      ],
+      "correct_index": 3,
+      "explanation": "The Union Army of the Potomac, under General George McClellan, followed Lee into Maryland.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "under General George McClellan"
+    },
+    {
+      "id": "american-civil-war.q011",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l04",
+      "prompt": "By how much was Lee outnumbered at Antietam?",
+      "options": [
+        "Three to one",
+        "Ten to one",
+        "He was not outnumbered",
+        "Two to one"
+      ],
+      "correct_index": 3,
+      "explanation": "At Antietam, Lee was outnumbered two to one and threw his whole army into the fight.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Lee was outnumbered two to one"
+    },
+    {
+      "id": "american-civil-war.q012",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l04",
+      "prompt": "What did Lincoln issue on 22 September 1862?",
+      "options": [
+        "The Gettysburg Address",
+        "The Thirteenth Amendment",
+        "A preliminary Emancipation Proclamation",
+        "A declaration of war on Britain"
+      ],
+      "correct_index": 2,
+      "explanation": "On 22 September 1862, Lincoln issued a preliminary Emancipation Proclamation.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "he issued a preliminary Emancipation Proclamation"
+    },
+    {
+      "id": "american-civil-war.q013",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l05",
+      "prompt": "What did Lincoln call emancipation, besides a war measure?",
+      "options": [
+        "An act of justice",
+        "An act of mercy",
+        "A gift to the South",
+        "A peace offer"
+      ],
+      "correct_index": 0,
+      "explanation": "Lincoln called emancipation a fit and necessary war measure, and also an act of justice.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "He also called it an act of justice"
+    },
+    {
+      "id": "american-civil-war.q014",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l05",
+      "prompt": "Which states did the Emancipation Proclamation not cover?",
+      "options": [
+        "The states in rebellion",
+        "The border states loyal to the Union",
+        "The Deep South",
+        "Virginia and Georgia"
+      ],
+      "correct_index": 1,
+      "explanation": "The Proclamation did not cover the border states loyal to the Union.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "It did not cover the border states loyal to the Union"
+    },
+    {
+      "id": "american-civil-war.q015",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l05",
+      "prompt": "How many Black men joined the Union Army after the Proclamation?",
+      "options": [
+        "Nearly 20,000",
+        "Nearly 2 million",
+        "Nearly 3.5 million",
+        "Nearly 200,000"
+      ],
+      "correct_index": 3,
+      "explanation": "Nearly 200,000 Black men, most of them former slaves, joined the Union Army.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Nearly 200,000 Black men, most of them former slaves, joined the Union Army"
+    },
+    {
+      "id": "american-civil-war.q016",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l06",
+      "prompt": "Whom did Lincoln put in command of the Army of the Potomac three days before Gettysburg?",
+      "options": [
+        "General George McClellan",
+        "General George Meade",
+        "General Ulysses S. Grant",
+        "General Irvin McDowell"
+      ],
+      "correct_index": 1,
+      "explanation": "Three days before the battle, Lincoln put General George Meade in command of the Army of the Potomac.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Lincoln put General George Meade in command"
+    },
+    {
+      "id": "american-civil-war.q017",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l06",
+      "prompt": "What was Lee's attack on the Union centre on 3 July 1863 called?",
+      "options": [
+        "Stonewall's Stand",
+        "Pickett's Charge",
+        "The March to the Sea",
+        "Hooker's Rush"
+      ],
+      "correct_index": 1,
+      "explanation": "On 3 July, Lee sent about 12,000 men at the Union centre in what became known as Pickett's Charge.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "This was Pickett's Charge"
+    },
+    {
+      "id": "american-civil-war.q018",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l06",
+      "prompt": "To whom did Vicksburg surrender?",
+      "options": [
+        "General George Meade",
+        "General Ulysses S. Grant",
+        "General William Tecumseh Sherman",
+        "General Philip Sheridan"
+      ],
+      "correct_index": 1,
+      "explanation": "On 4 July 1863, Vicksburg surrendered to General Ulysses S. Grant after a long siege.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Vicksburg surrendered to General Ulysses S. Grant"
+    },
+    {
+      "id": "american-civil-war.q019",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l07",
+      "prompt": "Who was the main speaker at the Gettysburg cemetery ceremony?",
+      "options": [
+        "Abraham Lincoln",
+        "Edward Everett",
+        "William Seward",
+        "Jefferson Davis"
+      ],
+      "correct_index": 1,
+      "explanation": "The main speaker at the ceremony was the statesman Edward Everett.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The main speaker was the statesman Edward Everett"
+    },
+    {
+      "id": "american-civil-war.q020",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l07",
+      "prompt": "How long did Edward Everett's speech last?",
+      "options": [
+        "Two minutes",
+        "Twenty minutes",
+        "Five hours",
+        "Two hours"
+      ],
+      "correct_index": 3,
+      "explanation": "Everett's speech had 13,607 words and lasted two hours.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "His speech had 13,607 words and lasted two hours"
+    },
+    {
+      "id": "american-civil-war.q021",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l07",
+      "prompt": "What did Lincoln call for in the Gettysburg Address?",
+      "options": [
+        "Revenge on the South",
+        "A return to the old Union",
+        "An end to all wars",
+        "A new birth of freedom"
+      ],
+      "correct_index": 3,
+      "explanation": "In the Gettysburg Address, Lincoln called for a new birth of freedom.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He called for a new birth of freedom"
+    },
+    {
+      "id": "american-civil-war.q022",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l08",
+      "prompt": "Whom did Lincoln promote to command all the Union armies in 1864?",
+      "options": [
+        "George McClellan",
+        "George Meade",
+        "Ulysses S. Grant",
+        "Joseph Hooker"
+      ],
+      "correct_index": 2,
+      "explanation": "Grant's victories in the west impressed Lincoln, and in 1864 he promoted him to command all the Union armies.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Lincoln promoted him to command all the Union armies"
+    },
+    {
+      "id": "american-civil-war.q023",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l08",
+      "prompt": "Which key railway centre in Georgia fell to Sherman in 1864?",
+      "options": [
+        "Savannah",
+        "Richmond",
+        "Atlanta",
+        "Charleston"
+      ],
+      "correct_index": 2,
+      "explanation": "In 1864, Atlanta, a key railway centre in Georgia, fell to Sherman.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1864, Atlanta fell to Sherman"
+    },
+    {
+      "id": "american-civil-war.q024",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l08",
+      "prompt": "What policy did Sherman's soldiers follow on the march to the sea?",
+      "options": [
+        "A policy of paying for all supplies",
+        "A scorched earth policy",
+        "A policy of avoiding farms",
+        "A policy of freeing prisoners only"
+      ],
+      "correct_index": 1,
+      "explanation": "Sherman's soldiers followed a scorched earth policy, destroying factories, railways and farms.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "His soldiers followed a scorched earth policy"
+    },
+    {
+      "id": "american-civil-war.q025",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l09",
+      "prompt": "How long did Grant besiege Petersburg?",
+      "options": [
+        "Nine and a half months",
+        "Nine days",
+        "Two years",
+        "Six weeks"
+      ],
+      "correct_index": 0,
+      "explanation": "For nine and a half months, Grant besieged Petersburg, the gateway to Richmond.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "For nine and a half months, Grant besieged Petersburg"
+    },
+    {
+      "id": "american-civil-war.q026",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l09",
+      "prompt": "Which Union general's infantry and cavalry cut off Lee's escape?",
+      "options": [
+        "General Philip Sheridan",
+        "General George Meade",
+        "General Irvin McDowell",
+        "General Joseph Hooker"
+      ],
+      "correct_index": 0,
+      "explanation": "Union infantry and cavalry under General Philip Sheridan chased Lee and cut off his escape.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Union infantry and cavalry under General Philip Sheridan"
+    },
+    {
+      "id": "american-civil-war.q027",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l09",
+      "prompt": "How many Confederate soldiers were paroled at Appomattox?",
+      "options": [
+        "Nearly 2,800",
+        "Nearly 280,000",
+        "Nearly 75,000",
+        "Nearly 28,000"
+      ],
+      "correct_index": 3,
+      "explanation": "Nearly 28,000 Confederate soldiers were paroled and free to go home.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Nearly 28,000 Confederate soldiers were paroled"
+    },
+    {
+      "id": "american-civil-war.q028",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l10",
+      "prompt": "Which play was Lincoln watching when he was shot?",
+      "options": [
+        "Hamlet",
+        "Our American Cousin",
+        "Uncle Tom's Cabin",
+        "The Rivals"
+      ],
+      "correct_index": 1,
+      "explanation": "On 14 April 1865, Lincoln went to see the play Our American Cousin at Ford's Theatre.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "to see a play, Our American Cousin, at Ford's Theatre"
+    },
+    {
+      "id": "american-civil-war.q029",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l10",
+      "prompt": "Who shot Lincoln?",
+      "options": [
+        "John Wilkes Booth",
+        "Lewis Powell",
+        "George Atzerodt",
+        "Henry Rathbone"
+      ],
+      "correct_index": 0,
+      "explanation": "John Wilkes Booth, a famous actor and Confederate sympathiser, shot Lincoln.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "John Wilkes Booth was a famous actor and a Confederate sympathiser"
+    },
+    {
+      "id": "american-civil-war.q030",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l10",
+      "prompt": "Why did George Atzerodt never attack Andrew Johnson?",
+      "options": [
+        "He was arrested first",
+        "He changed sides",
+        "Johnson was out of the city",
+        "He got drunk"
+      ],
+      "correct_index": 3,
+      "explanation": "George Atzerodt got drunk and never attacked Vice President Johnson.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "George Atzerodt got drunk and never attacked Johnson"
+    },
+    {
+      "id": "american-civil-war.q031",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l11",
+      "prompt": "Why was a change to the Constitution needed to end slavery?",
+      "options": [
+        "The South demanded it",
+        "Courts might undo the Proclamation after the war",
+        "Britain required it",
+        "The Proclamation had expired"
+      ],
+      "correct_index": 1,
+      "explanation": "The Emancipation Proclamation was a war measure, and many feared courts might one day undo it after the war.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Many feared that courts might one day undo it after the war"
+    },
+    {
+      "id": "american-civil-war.q032",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l11",
+      "prompt": "Which of these border states ended slavery themselves during the war?",
+      "options": [
+        "Mississippi",
+        "Maryland",
+        "South Carolina",
+        "Georgia"
+      ],
+      "correct_index": 1,
+      "explanation": "Maryland, Missouri and West Virginia ended slavery themselves during the war.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Maryland, Missouri and West Virginia did so during the war"
+    },
+    {
+      "id": "american-civil-war.q033",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l11",
+      "prompt": "When did the House of Representatives finally pass the amendment to abolish slavery?",
+      "options": [
+        "8 April 1864",
+        "31 January 1865",
+        "6 December 1865",
+        "1 January 1863"
+      ],
+      "correct_index": 1,
+      "explanation": "After an earlier failure, the House finally passed the amendment on 31 January 1865.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "On 31 January 1865, the House finally passed it"
+    },
+    {
+      "id": "american-civil-war.q034",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l11",
+      "prompt": "How many states ratified the Thirteenth Amendment?",
+      "options": [
+        "27 of the 36 states",
+        "All 36 states",
+        "11 of the 36 states",
+        "13 of the 36 states"
+      ],
+      "correct_index": 0,
+      "explanation": "The Thirteenth Amendment was ratified by 27 of the 36 states.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "ratified by 27 of the 36 states"
+    },
+    {
+      "id": "american-civil-war.q035",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l11",
+      "prompt": "What exception did the Thirteenth Amendment allow?",
+      "options": [
+        "In the border states",
+        "As a punishment for crime",
+        "For soldiers in wartime",
+        "In the western territories"
+      ],
+      "correct_index": 1,
+      "explanation": "The amendment banned slavery and forced labour, except as a punishment for crime.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "except as a punishment for crime"
+    },
+    {
+      "id": "american-civil-war.q036",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l11",
+      "prompt": "About how many soldiers did the war leave dead?",
+      "options": [
+        "An estimated 700,000",
+        "An estimated 70,000",
+        "An estimated 7 million",
+        "An estimated 22,726"
+      ],
+      "correct_index": 0,
+      "explanation": "The war had left an estimated 700,000 soldiers dead, though newer studies put it higher.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The war had left an estimated 700,000 soldiers dead"
+    },
+    {
+      "id": "american-civil-war.q037",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l01",
+      "prompt": "What happened after Lincoln won the 1860 election?",
+      "options": [
+        "Seven slave states seceded and formed the Confederacy",
+        "The South elected its own president of the United States",
+        "Slavery was abolished at once",
+        "Britain declared war on the North"
+      ],
+      "correct_index": 0,
+      "explanation": "After Lincoln won the 1860 election, seven slave states seceded and formed the Confederate States of America.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "seven slave states seceded and formed the Confederate States of America"
+    },
+    {
+      "id": "american-civil-war.q038",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l02",
+      "prompt": "When did Confederate guns bombard Fort Sumter?",
+      "options": [
+        "12 April 1861",
+        "6 November 1860",
+        "21 July 1861",
+        "4 July 1863"
+      ],
+      "correct_index": 0,
+      "explanation": "The war began when Confederate guns bombarded Fort Sumter on 12 April 1861.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Confederate guns bombarded Fort Sumter on 12 April 1861"
+    },
+    {
+      "id": "american-civil-war.q039",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l03",
+      "prompt": "What did both sides realise after Bull Run?",
+      "options": [
+        "The North would win within weeks",
+        "The war would be longer and bloodier than expected",
+        "Britain would join the South",
+        "The war was already over"
+      ],
+      "correct_index": 1,
+      "explanation": "After Bull Run on 21 July 1861, both sides realised the war would be longer and bloodier than expected.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the war would be longer and bloodier than expected"
+    },
+    {
+      "id": "american-civil-war.q040",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l04",
+      "prompt": "How many casualties were there at Antietam?",
+      "options": [
+        "2,272",
+        "50,000",
+        "22,726",
+        "227,260"
+      ],
+      "correct_index": 2,
+      "explanation": "Antietam, on 17 September 1862, remains the bloodiest day in American history, with 22,726 casualties.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "with 22,726 casualties"
+    },
+    {
+      "id": "american-civil-war.q041",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l05",
+      "prompt": "How many enslaved people did the Emancipation Proclamation apply to?",
+      "options": [
+        "All 4 million",
+        "About 200,000",
+        "About 1 million",
+        "Over 3.5 million of 4 million"
+      ],
+      "correct_index": 3,
+      "explanation": "The Emancipation Proclamation of 1 January 1863 applied to over 3.5 million of 4 million enslaved people.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "applied to over 3.5 million of 4 million enslaved people"
+    },
+    {
+      "id": "american-civil-war.q042",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l06",
+      "prompt": "What did the Union gain when Vicksburg surrendered?",
+      "options": [
+        "Control of the Mississippi River",
+        "The Confederate capital",
+        "Control of Charleston Harbor",
+        "The port of Savannah"
+      ],
+      "correct_index": 0,
+      "explanation": "When Vicksburg surrendered on 4 July 1863, the Union gained control of the Mississippi River.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the Union gained control of the Mississippi River"
+    },
+    {
+      "id": "american-civil-war.q043",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l07",
+      "prompt": "How many words did Lincoln's Gettysburg Address have?",
+      "options": [
+        "271",
+        "13,607",
+        "1,200",
+        "500"
+      ],
+      "correct_index": 0,
+      "explanation": "Lincoln's Gettysburg Address of 19 November 1863 had only 271 words and took less than two minutes.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "had only 271 words and took less than two minutes"
+    },
+    {
+      "id": "american-civil-war.q044",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l08",
+      "prompt": "Between which two cities did Sherman's March to the Sea run?",
+      "options": [
+        "Richmond to Washington",
+        "Atlanta to Savannah",
+        "Vicksburg to New Orleans",
+        "Charleston to Atlanta"
+      ],
+      "correct_index": 1,
+      "explanation": "Sherman's March to the Sea ran from Atlanta to Savannah, from 15 November to 21 December 1864.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Sherman's March to the Sea ran from Atlanta to Savannah"
+    },
+    {
+      "id": "american-civil-war.q045",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l09",
+      "prompt": "Where did Lee surrender to Grant?",
+      "options": [
+        "Ford's Theatre",
+        "Gettysburg",
+        "Appomattox Court House",
+        "Fort Sumter"
+      ],
+      "correct_index": 2,
+      "explanation": "Lee surrendered to Grant at Appomattox Court House on 9 April 1865, effectively ending the war.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Lee surrendered to Grant at Appomattox Court House"
+    },
+    {
+      "id": "american-civil-war.q046",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l10",
+      "prompt": "When did Lincoln die?",
+      "options": [
+        "9 April 1865",
+        "15 April 1865",
+        "12 April 1861",
+        "6 December 1865"
+      ],
+      "correct_index": 1,
+      "explanation": "Lincoln was shot on 14 April 1865 and died the next morning, 15 April 1865.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "He died the next morning, 15 April 1865"
+    },
+    {
+      "id": "american-civil-war.q047",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l11",
+      "prompt": "When was the Thirteenth Amendment ratified?",
+      "options": [
+        "6 December 1865",
+        "1 January 1863",
+        "9 April 1865",
+        "31 January 1865"
+      ],
+      "correct_index": 0,
+      "explanation": "The Thirteenth Amendment, ratified on 6 December 1865, abolished slavery in the United States.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The Thirteenth Amendment, ratified on 6 December 1865"
+    },
+    {
+      "id": "american-civil-war.q048",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l11",
+      "prompt": "When did the Senate pass the amendment to abolish slavery?",
+      "options": [
+        "31 January 1865",
+        "22 September 1862",
+        "19 November 1863",
+        "8 April 1864"
+      ],
+      "correct_index": 3,
+      "explanation": "On 8 April 1864, the Senate passed an amendment to abolish slavery.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "On 8 April 1864, the Senate passed an amendment to abolish slavery"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
