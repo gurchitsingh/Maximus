@@ -12,15 +12,22 @@ class MainShell extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: context.mx.bg,
-      body: shell,
-      bottomNavigationBar: MxNavBar(
-        items: MxNavItem.mainTabs,
-        currentIndex: shell.currentIndex,
-        // Tapping the active tab returns that tab to its first page.
-        onSelected: (i) =>
-            shell.goBranch(i, initialLocation: i == shell.currentIndex),
+    // Android Back: any other tab returns to Home; Home leaves the app.
+    return PopScope(
+      canPop: shell.currentIndex == 0,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) shell.goBranch(0);
+      },
+      child: Scaffold(
+        backgroundColor: context.mx.bg,
+        body: shell,
+        bottomNavigationBar: MxNavBar(
+          items: MxNavItem.mainTabs,
+          currentIndex: shell.currentIndex,
+          // Tapping the active tab returns that tab to its first page.
+          onSelected: (i) =>
+              shell.goBranch(i, initialLocation: i == shell.currentIndex),
+        ),
       ),
     );
   }

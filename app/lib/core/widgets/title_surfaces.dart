@@ -19,7 +19,7 @@ class HeroBanner extends StatelessWidget {
     required this.lines,
     required this.brief,
     required this.onTap,
-    required this.onStart,
+    this.onStart,
     this.startLabel = 'Start',
   });
 
@@ -27,7 +27,9 @@ class HeroBanner extends StatelessWidget {
   final List<String> lines;
   final String brief;
   final VoidCallback onTap;
-  final VoidCallback onStart;
+
+  /// Null hides the button: the banner itself still opens the title sheet.
+  final VoidCallback? onStart;
   final String startLabel;
 
   static const _shadow = [
@@ -98,12 +100,14 @@ class HeroBanner extends StatelessWidget {
                         color: MxFixed.textOnArt,
                       ),
                     ),
-                    const SizedBox(height: 14),
-                    PillCta(
-                      label: startLabel,
-                      tint: art.tint,
-                      onPressed: onStart,
-                    ),
+                    if (onStart != null) ...[
+                      const SizedBox(height: 14),
+                      PillCta(
+                        label: startLabel,
+                        tint: art.tint,
+                        onPressed: onStart,
+                      ),
+                    ],
                   ],
                 ),
               ),
@@ -122,12 +126,16 @@ class ResumeCard extends StatelessWidget {
     required this.art,
     required this.titleName,
     required this.lessonLine,
+    required this.progressLabel,
     required this.progress,
     required this.onTap,
   });
 
   final ArtData art;
   final String titleName;
+
+  /// "3 of 8 lessons read".
+  final String progressLabel;
 
   /// "Lesson 4: Why the Republic fell".
   final String lessonLine;
@@ -139,7 +147,7 @@ class ResumeCard extends StatelessWidget {
     final radius = BorderRadius.circular(MxRadius.resume);
     return Semantics(
       button: true,
-      label: 'Continue $titleName. $lessonLine',
+      label: 'Continue $titleName. $lessonLine. $progressLabel',
       excludeSemantics: true,
       child: MxPressable(
         onPressed: onTap,
@@ -147,18 +155,19 @@ class ResumeCard extends StatelessWidget {
         overlay: const Color(0x24000000),
         child: ClipRRect(
           borderRadius: radius,
-          child: SizedBox(
-            height: 190,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 210),
             child: Stack(
-              fit: StackFit.expand,
+              alignment: Alignment.bottomLeft,
               children: [
-                TitleArt(data: art),
-                const ArtScrim(alpha: 0.94, from: 0.08, to: 0.7),
-                Positioned(
-                  left: 18,
-                  right: 18,
-                  bottom: 16,
+                Positioned.fill(child: TitleArt(data: art)),
+                const Positioned.fill(
+                  child: ArtScrim(alpha: 0.94, from: 0.08, to: 0.7),
+                ),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(18, 48, 18, 16),
                   child: Column(
+                    mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
@@ -176,6 +185,11 @@ class ResumeCard extends StatelessWidget {
                           color: MxFixed.textOnArt,
                         ),
                       ),
+                      const SizedBox(height: 4),
+                      Text(
+                        progressLabel,
+                        style: MxText.sub.copyWith(color: MxFixed.textOnArt),
+                      ),
                       const SizedBox(height: 12),
                       Row(
                         children: [
@@ -190,7 +204,7 @@ class ResumeCard extends StatelessWidget {
                           // Visual only: the whole card is the button.
                           IgnorePointer(
                             child: PillCta(
-                              label: 'Resume',
+                              label: 'Continue',
                               size: PillSize.resume,
                               tint: art.tint,
                               onPressed: () {},

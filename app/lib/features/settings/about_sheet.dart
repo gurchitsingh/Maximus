@@ -35,8 +35,8 @@ Future<void> showAboutSheet(BuildContext context) => showMxBottomSheet<void>(
         row('Version', '$appVersion (build $appBuild)'),
         row(
           'What it is',
-          'Short history lessons, quizzes and a fact feed. Everything you do '
-              'stays on this phone.',
+          'Short history lessons, quizzes and a fact feed. Your progress is '
+              'saved to your account.',
         ),
         row(
           'Where lessons come from',

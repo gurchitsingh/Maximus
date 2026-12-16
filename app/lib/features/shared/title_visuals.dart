@@ -93,7 +93,7 @@ Future<void> openReader(
   } catch (_) {
     messenger?.showSnackBar(
       const SnackBar(
-        content: Text('This title needs a connection the first time.'),
+        content: Text('Connect to the internet to open this topic.'),
       ),
     );
   }

@@ -8,6 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:maximus/data/repositories/on_this_day_repository.dart';
 import 'package:maximus/features/factday/fact_of_the_day.dart';
 import 'package:maximus/features/factday/fact_of_the_day_card.dart';
+import 'package:maximus/features/home/home_screen.dart';
 import 'package:maximus/features/on_this_day/on_this_day_card.dart';
 
 import '../../app_harness.dart';
@@ -124,7 +125,7 @@ void main() {
           factsSourceProvider.overrideWithValue(() async => _json(0)),
         ],
       );
-      expect(find.text('Your quiz scores'), findsOneWidget);
+      expect(find.byType(HomeScreen), findsOneWidget);
       expect(find.textContaining('FACT OF THE DAY'), findsNothing);
     });
 
@@ -138,7 +139,7 @@ void main() {
           ),
         ],
       );
-      expect(find.text('Your quiz scores'), findsOneWidget);
+      expect(find.byType(HomeScreen), findsOneWidget);
       expect(find.textContaining('FACT OF THE DAY'), findsNothing);
       expect(tester.takeException(), isNull);
     });

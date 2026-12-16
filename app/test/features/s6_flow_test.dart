@@ -27,7 +27,7 @@ void main() {
     final h = await AppHarness.pump(tester);
 
     await tapAndSettle(tester, find.text('Library'));
-    expect(find.text('For you'), findsOneWidget);
+    expect(find.text('Topics for you'), findsOneWidget);
     await tester.scrollUntilVisible(
       find.text('Ancient and medieval'),
       300,
@@ -191,8 +191,8 @@ void main() {
     await tapAndSettle(tester, find.bySemanticsLabel('Remove Roman history'));
     expect(find.text('Lesson 2 of 6'), findsNothing);
     await tapAndSettle(tester, find.bySemanticsLabel('Remove Chanakya'));
-    expect(find.text('Nothing here yet'), findsOneWidget);
-    expect(find.text('Browse the library'), findsOneWidget);
+    expect(find.text('Your study list is empty'), findsOneWidget);
+    expect(find.text('Browse topics'), findsOneWidget);
     await h.dispose(tester);
   });
 
@@ -207,8 +207,7 @@ void main() {
     );
     await AppHarness.settle(tester);
     expect(find.text('Your study list'), findsOneWidget);
-    expect(find.text('For you'), findsOneWidget);
-    expect(find.text('Your quiz scores'), findsOneWidget);
+    expect(find.text('Topics for you'), findsOneWidget);
     // Roman history is on the list, so the For you row leaves it out.
     expect(find.bySemanticsLabel(RegExp('^ROMAN HISTORY')), findsNothing);
     expect(find.bySemanticsLabel(RegExp('^CHANAKYA')), findsOneWidget);
