@@ -76,7 +76,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Three Viking raiders pull a longship onto a pebble beach below a small stone monastery",
+            "characters": [],
+            "setting": "Lindisfarne off the northeast coast of England, 793 CE",
+            "image_id": null
+          },
           "source_ids": [
             "vikings.s02"
           ]
@@ -104,7 +109,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A long, slender wooden ship with a carved dragon head, oars out and a wool sail raised",
+            "characters": [],
+            "setting": "open sea off Scandinavia, Viking Age",
+            "image_id": null
+          },
           "source_ids": [
             "vikings.s03"
           ]
@@ -143,7 +153,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Varangian traders row a loaded wooden boat down a broad river lined with forest",
+            "characters": [],
+            "setting": "the Dnieper trade route, Viking Age",
+            "image_id": null
+          },
           "source_ids": [
             "vikings.s06"
           ]
@@ -190,7 +205,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A Danish settler guides a plough behind an ox across a field, with a farmhouse beyond",
+            "characters": [],
+            "setting": "eastern England, 876 CE",
+            "image_id": null
+          },
           "source_ids": [
             "vikings.s05"
           ]
@@ -253,7 +273,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Viking ships gather on a river below the walls of a fortified city",
+            "characters": [],
+            "setting": "the Seine at Paris, 885 CE",
+            "image_id": null
+          },
           "source_ids": [
             "vikings.s09"
           ]
@@ -300,7 +325,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Two Varangian guardsmen with long axes stand beside a Byzantine emperor seated on a throne",
+            "characters": [],
+            "setting": "an imperial hall in Constantinople, Viking Age",
+            "image_id": null
+          },
           "source_ids": [
             "vikings.s06"
           ]
@@ -369,7 +399,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A Norse ship approaches an unfamiliar wooded coastline while a small group of sailors looks ahead",
+            "characters": [],
+            "setting": "legend from the sagas: the coast of Vinland",
+            "image_id": null
+          },
           "source_ids": [
             "vikings.s07",
             "vikings.s01"
@@ -410,7 +445,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Low buildings with sod walls stand near the shore while a Norse worker tends an iron furnace",
+            "characters": [],
+            "setting": "L'Anse aux Meadows in Newfoundland, about 1000 CE",
+            "image_id": null
+          },
           "source_ids": [
             "vikings.s08"
           ]
@@ -438,7 +478,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Norwegian longships sail toward the English coast, with armed men standing on the decks",
+            "characters": [],
+            "setting": "the coast of northern England, 1066 CE",
+            "image_id": null
+          },
           "source_ids": [
             "vikings.s01",
             "vikings.s04",

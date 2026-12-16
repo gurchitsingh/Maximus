@@ -51,7 +51,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Farmers guide water from the Nile along irrigation channels into green fields of crops in a fertile valley",
+            "characters": [],
+            "setting": "the fertile Nile valley before unification",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s01",
             "ancient-egypt.s02"
@@ -108,7 +113,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Workers haul building stone across a large construction site in Memphis while other workers watch the work",
+            "characters": [],
+            "setting": "Memphis during the Old Kingdom",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s03"
           ]
@@ -135,7 +145,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "A stone step pyramid under construction at Saqqara, with a small group of builders working on its lower steps",
+            "characters": [],
+            "setting": "Saqqara under King Djoser, Third Dynasty",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s03"
           ]
@@ -155,7 +170,12 @@
           "body": "Sneferu was a king of the Fourth Dynasty. Under him the art of pyramid building was perfected. Khufu, Khafre and Menkaure commissioned the pyramids at Giza. The Old Kingdom is also called the Age of the Pyramids. Egypt reached its first sustained peak of civilization in this age. The king was not yet called the pharaoh. That title came into use only in the New Kingdom.\n\nThe Great Pyramid of Giza is the largest of the Egyptian pyramids. It served as the tomb of Khufu. It is the oldest of the Seven Wonders of the Ancient World. It is the only one that has remained largely intact.",
           "blocks": [],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Three large pyramids with smooth sides stand together on the desert plateau at Giza, seen from the sand below",
+            "characters": [],
+            "setting": "the Giza Plateau, Old Kingdom",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s03",
             "ancient-egypt.s04"
@@ -183,7 +203,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "A wooden boat carries large blocks of white limestone along the Nile as a small group of boatmen steer",
+            "characters": [],
+            "setting": "the Nile near Giza, about 2600 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s04"
           ]
@@ -320,7 +345,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "A small group of workers dismantles a royal stone monument, stacking the pieces beside a broken statue",
+            "characters": [],
+            "setting": "Egypt after the death of Akhenaten",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s07"
           ]
@@ -380,7 +410,12 @@
           "body": "Tutankhamun likely began a royal tomb in the Valley of the Kings, with a mortuary temple beside it. Both were still unfinished at the time of his death. In 2012 it was suggested that he died from a combination of malaria and a leg fracture.\n\nSince his royal tomb was incomplete, he was buried in a small non-royal tomb adapted for the purpose. The tomb door proclaims his devotion to the ancient Egyptian gods. Ay, who had held titles such as Fan-bearer on the Right Side of the King, succeeded him. Horemheb, the commander-in-chief of his armed forces, later became king.",
           "blocks": [],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A small, plain tomb entrance cut into the rock of a dry valley, with a closed door",
+            "characters": [],
+            "setting": "the Valley of the Kings at the time of Tutankhamun's death",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s08"
           ]
@@ -407,7 +442,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "A small group of excavators holds lamps inside a tomb crowded with ancient furniture, chests and gilded objects",
+            "characters": [],
+            "setting": "Tutankhamun's tomb in the Valley of the Kings, 1922",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s08"
           ]
@@ -435,7 +475,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Builders raise the columns of a new temple in a city beside a branch of the Nile",
+            "characters": [],
+            "setting": "Pi-Ramesses in the Nile Delta, reign of Ramesses II",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s09",
             "ancient-egypt.s06"
@@ -502,7 +547,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Ships lie in the busy harbour of Alexandria while traders carry goods along a quay below Greek-style buildings",
+            "characters": [],
+            "setting": "Alexandria under the Ptolemies",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s10"
           ]
@@ -557,7 +607,15 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Cleopatra and Julius Caesar stand on a palace terrace in Alexandria, watching soldiers camped outside the walls",
+            "characters": [
+              "cleopatra",
+              "julius-caesar"
+            ],
+            "setting": "the besieged royal palace in Alexandria, 48 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s11"
           ]
@@ -604,7 +662,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Two fleets of oared warships face each other across open water near a rocky coast",
+            "characters": [],
+            "setting": "the sea at Actium, 31 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-egypt.s11",
             "ancient-egypt.s10"

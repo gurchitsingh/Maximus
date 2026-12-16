@@ -62,7 +62,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Minoan traders unload raw metal and load jars and crafted goods beside a ship, with a large palace behind",
+            "characters": [],
+            "setting": "a Minoan harbour on Crete, Bronze Age",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s01"
           ]
@@ -73,7 +78,12 @@
           "body": "The first excavators called the huge, maze-like Minoan buildings palaces. Later research showed they served many religious and economic purposes, not only as royal homes. Their exact role is still debated, as is how the Minoans were governed. Their art included decorated pottery, seals, figurines and colourful frescoes. They used two scripts, Cretan hieroglyphs and Linear A. Neither has been fully deciphered.\n\nAfter around 1450 BCE the Minoans came under the cultural and perhaps political rule of the mainland Mycenaean Greeks. The hybrid culture lasted until around 1100 BCE. The Minoans were largely forgotten after the Late Bronze Age collapse. Excavations in the early twentieth century rediscovered them.",
           "blocks": [],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A Minoan painter works on a colourful wall fresco, with decorated pottery set on the floor nearby",
+            "characters": [],
+            "setting": "inside a Minoan palace on Crete",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s01"
           ]
@@ -128,7 +138,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A Mycenaean king sits on a throne inside a palace hall, with two armed warriors standing beside him",
+            "characters": [],
+            "setting": "a Mycenaean palace hall, late Bronze Age",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s02"
           ]
@@ -175,7 +190,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "A short line of Greek hoplites with round shields and spears marches along a dirt road",
+            "characters": [],
+            "setting": "the Greek mainland, Archaic period",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s03"
           ]
@@ -231,7 +251,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "A small group of Athenian men in plain tunics gathers to debate in an open public space",
+            "characters": [],
+            "setting": "Athens, 508 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s04",
             "ancient-greece.s03"
@@ -287,7 +312,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "A fleet of Persian ships crosses the blue Aegean Sea, passing a rocky island",
+            "characters": [],
+            "setting": "the Aegean Sea, 490 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s05"
           ]
@@ -334,7 +364,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Greek and Persian oared warships crowd a narrow channel of sea between rocky shores",
+            "characters": [],
+            "setting": "the sea at Salamis, 480 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s05"
           ]
@@ -440,7 +475,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A column of Spartan soldiers marches into the farmland of Attica, past olive trees and fields",
+            "characters": [],
+            "setting": "the countryside of Attica, 431 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s07"
           ]
@@ -476,7 +516,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Damaged Athenian warships lie wrecked in the water of a harbour, with a walled city on the shore",
+            "characters": [],
+            "setting": "the harbour of Syracuse in Sicily, 413 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s07"
           ]
@@ -534,7 +579,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Tired Macedonian soldiers stand on the bank of a wide river and turn away from the far shore",
+            "characters": [],
+            "setting": "the Beas River in India, during Alexander's campaign",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s08"
           ]
@@ -602,7 +652,12 @@
           "body": "In the mid second century BCE the expansionist Roman Republic fought Corinth and its allies in the Achaean League. This was the Achaean War. The decisive clash was also called the Battle of Leucapetra. Some scholars place the end of the Hellenistic era at 146 BCE, when Rome took the Greek heartlands.\n\nThe Romans had moved swiftly since the war began a few weeks earlier. They they destroyed the main Achaean force at Scarpheia and conquered Boeotia. They then marched on Corinth, the capital of the league. Despite these losses, the Achaeans refused to surrender. They gathered a final army to defend Corinth.",
           "blocks": [],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A small group of Achaean soldiers lines up before the walls of Corinth as a Roman army approaches",
+            "characters": [],
+            "setting": "outside Corinth, 146 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s10",
             "ancient-greece.s09"
@@ -622,7 +677,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Smoke rises from the burning city of Corinth, seen from a quiet hillside far outside its walls",
+            "characters": [],
+            "setting": "Corinth after the Roman capture, 146 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-greece.s10",
             "ancient-greece.s09"
