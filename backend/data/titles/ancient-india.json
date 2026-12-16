@@ -80,7 +80,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Mauryan soldiers march across a river plain toward a walled city in the distance",
+            "characters": [],
+            "setting": "Magadha in the Ganges Valley, about 320 BCE",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-india.s02",
             "ancient-india.s01"
@@ -101,7 +106,12 @@
           "body": "The Maurya economy gained from the earlier rise of Buddhism and Jainism. These creeds promoted nonviolence and discouraged ostentation and superfluous sacrifices. This reduced the costs of economic transactions. Coinage and the use of writing also helped. Writing might have boosted more intricate business dealings.\n\nThe eastern Gangetic plain was fertile and its agriculture was profitable. Even so, trade by sea and river was essential. It brought goods for consumption and metals of high economic value. The empire had an estimated 15 to 30 million people. The main written sources are partial records of Megasthenes in later Roman texts and the Edicts of Ashoka.",
           "blocks": [],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Boatmen unload metals and other goods from a wooden river boat beside fertile fields",
+            "characters": [],
+            "setting": "a river landing on the eastern Gangetic plain, Maurya period",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-india.s01"
           ]
@@ -128,7 +138,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Travellers with loaded carts ford a shallow river on a long road in winter",
+            "characters": [],
+            "setting": "the Uttarapath road, Maurya period",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-india.s01"
           ]
@@ -169,7 +184,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A quiet, empty battlefield below low hills beside a river, with broken spears and shields on the ground",
+            "characters": [],
+            "setting": "the Dhauli hills on the Daya River, after the Kalinga War",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-india.s05",
             "ancient-india.s01",
@@ -227,7 +247,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "Two Buddhist monks in simple robes walk down to a wooden boat waiting on the shore",
+            "characters": [],
+            "setting": "a coast on the way to Sri Lanka, reign of Ashoka",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-india.s04",
             "ancient-india.s01"
@@ -330,7 +355,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A sculptor carves a stone figure while a painter colours a wall in an open workshop",
+            "characters": [],
+            "setting": "an artists' workshop in the Gupta period",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-india.s06"
           ]
@@ -358,7 +388,12 @@
               ]
             }
           ],
-          "image": null,
+          "image": {
+            "scene_brief": "Shrines cut into a rocky hillside, with a small group of visitors climbing toward them",
+            "characters": [],
+            "setting": "the cave shrines at Udayagiri, reign of Chandragupta II",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-india.s07"
           ]
@@ -377,7 +412,12 @@
             }
           ],
           "names": [],
-          "image": null,
+          "image": {
+            "scene_brief": "A travelling pilgrim in plain robes walks through a calm, busy market town full of traders",
+            "characters": [],
+            "setting": "a town in the Gupta Empire, reign of Chandragupta II",
+            "image_id": null
+          },
           "source_ids": [
             "ancient-india.s07"
           ]
