@@ -1128,7 +1128,233 @@
       "quote": "numerous regional kingdoms again ruled India"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "ancient-india.f001",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l01",
+      "text": "Almost nothing is securely known about Chandragupta Maurya's early life: there are only legends. The sources for his reign were all written centuries after his death.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f002",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l01",
+      "text": "Chandragupta Maurya defeated the unpopular Nanda dynasty of Magadha and founded the Maurya Empire around 320 BCE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f003",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l01",
+      "text": "According to the play Mudrarakshasa, Chandragupta Maurya was helped by his mentor Chanakya, who later became his minister.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f004",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l02",
+      "text": "The Maurya Empire had an estimated 15 to 30 million people.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f005",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l02",
+      "text": "The Uttarapath, a major Mauryan road, was chiefly a winter route. It linked eastern Afghanistan to the capital Pataliputra, when river levels were low enough to ford easily.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f006",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l02",
+      "text": "Outside its core regions, the Maurya Empire relied on the loyalty of military commanders who controlled armed cities.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f007",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l03",
+      "text": "Before Ashoka conquered it, Kalinga was an independent kingdom on the Bay of Bengal coast, in present-day Odisha and northern Andhra Pradesh.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f008",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l03",
+      "text": "The Kalinga War is said to have cost nearly 250,000 lives.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": "Ancient casualty figure. Lesson and stored source state it flatly; hedged here as \"said to\". Check against a second source."
+    },
+    {
+      "id": "ancient-india.f009",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l03",
+      "text": "Ashoka's own edicts say he conquered Kalinga in his eighth regnal year. It was the only major war he fought after taking the throne.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f010",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l04",
+      "text": "After the Kalinga War, Ashoka devoted himself to spreading dhamma, or righteous conduct. It is the major theme of his edicts.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f011",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l04",
+      "text": "Ashoka's edicts forbade the killing of wild animals and the destruction of forests. Some modern environmental historians see him as an early example of that ethos.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f012",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l04",
+      "text": "Ashoka was nearly forgotten until the 19th century, when sources written in the Brahmi script were deciphered.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f013",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l04",
+      "text": "India's State Emblem is the Lion Capital of Ashoka at Sarnath, accepted by the Constituent Assembly in December 1947.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f014",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l05",
+      "text": "The Arthashastra tells a king to start public projects after famine, epidemic or war, and to exempt the people affected from taxes.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f015",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l05",
+      "text": "The Arthashastra disappeared in the 12th century. R. Shamasastry rediscovered it in 1905, published it in 1909 and brought out an English translation in 1915.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f016",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l05",
+      "text": "Tradition identifies Kautilya, the name attached to the Arthashastra, with Chanakya, the legendary counsellor of Chandragupta Maurya. Since 1965 the main studies have rejected this link.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f017",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l06",
+      "text": "The Gupta rulers presented themselves as heirs of the Mauryas.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f018",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l06",
+      "text": "Some historians call the Gupta period the Golden Age of India. Others dispute the label.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f019",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l06",
+      "text": "The Gupta age is associated with scholars such as the poet Kalidasa, the astronomer Aryabhata, Varahamihira and Vatsyayana.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f020",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l07",
+      "text": "Chandragupta II, also called Vikramaditya, ruled from around 375 to around 415 CE. The legendary King Vikramaditya is probably based on him.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f021",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l07",
+      "text": "When the Chinese pilgrim Faxian travelled through the realm of Chandragupta II, he found a peaceful and prosperous kingdom.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f022",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l07",
+      "text": "Tradition says the court of Chandragupta II hosted nine scholars known as the Navaratnas. The poet Kalidasa may have been his court poet.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f023",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l08",
+      "text": "Aryabhata dated himself. His Aryabhatiya says that he was 23 years old in the year 3600 of the Kali Yuga, which is 499 CE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f024",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l08",
+      "text": "Aryabhata, who lived from 476 to 550 CE, was the first of the major mathematician-astronomers of the classical age of Indian mathematics.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-india.f025",
+      "title_id": "ancient-india",
+      "lesson_id": "ancient-india.l08",
+      "text": "The Gupta Empire lost much of its territory to its own former feudatories, while Huna peoples from Central Asia invaded. After its 6th-century collapse, regional kingdoms ruled again.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

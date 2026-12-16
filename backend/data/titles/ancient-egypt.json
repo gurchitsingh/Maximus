@@ -1538,7 +1538,233 @@
       "quote": "Cleopatra and Antony began an affair"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "ancient-egypt.f001",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l01",
+      "text": "The Nile flooded in a predictable way. Irrigation in its fertile valley produced surplus crops, which supported a denser population and the growth of Egyptian culture.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f002",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l01",
+      "text": "Upper and Lower Egypt are dated as united around 3150 BCE under Menes, though early dates are approximate. Most Egyptologists believe Menes was the same person as Narmer.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f003",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l02",
+      "text": "Imhotep, the architect of King Djoser, is credited with developing building in stone and with the idea of the step pyramid.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f004",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l02",
+      "text": "Egypt's Old Kingdom, from around 2686 to around 2181 BCE, is also called the Age of the Pyramid Builders.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f005",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l03",
+      "text": "The Great Pyramid of Giza is the oldest of the Seven Wonders of the Ancient World, and the only one that has remained largely intact.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f006",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l03",
+      "text": "The Great Pyramid took an estimated 2.3 million large blocks. Boats carried white limestone from Tura and granite from Aswan along the Nile to supply it.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f007",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l03",
+      "text": "The Great Pyramid was the world's tallest human-made structure for more than 3,700 years. It originally stood 146.6 metres high.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f008",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l03",
+      "text": "There is still no definite consensus on exactly how the Great Pyramid was built. Some believe its architect was Khufu's vizier, Hemiunu.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f009",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l04",
+      "text": "Egypt was split apart after the Old Kingdom. Mentuhotep II, who ruled from Thebes, reunified the country around 2040 BCE and so began the Middle Kingdom.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f010",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l04",
+      "text": "During Egypt's Middle Kingdom, Osiris became the most important deity in popular religion.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f011",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l05",
+      "text": "Between the Middle and New Kingdoms, the Hyksos of West Asia held foreign rule over Lower Egypt.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f012",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l05",
+      "text": "The New Kingdom was the peak of ancient Egypt's power, stretching from the Levant to Nubia. Radiocarbon dating places its start between 1570 and 1544 BCE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f013",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l06",
+      "text": "In the fifth year of his reign, Amenhotep IV changed his name to Akhenaten. He abandoned the traditional religion for one centred on the god Aten.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f014",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l06",
+      "text": "After Akhenaten died, his monuments were dismantled, his statues destroyed and his name left off later king lists. He was all but lost to history until the late 19th century.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f015",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l06",
+      "text": "Was Akhenaten's worship of the Aten true monotheism? Egyptologists still differ on whether it was fully monotheistic or something else.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f016",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l07",
+      "text": "Tutankhamun was not his first name. He was born Tutankhaten, and changed it early in his reign as the cult of Amun was restored.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f017",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l07",
+      "text": "Tutankhamun was one of only a few Egyptian kings known to have been worshipped as a deity during their lifetime. He died at about the age of 19.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f018",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l08",
+      "text": "Tutankhamun's royal tomb was unfinished when he died, so he was buried in a small non-royal tomb adapted for the purpose.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f019",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l08",
+      "text": "When Howard Carter's team found Tutankhamun's tomb in 1922, it had already been robbed in ancient times. It still held over 5,000 artifacts and the king's undisturbed mummy.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f020",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l09",
+      "text": "Ramesses II ruled for 66 years, the longest recorded reign of any pharaoh. He most likely died at the age of 90 or 91.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f021",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l09",
+      "text": "Ramesses II fought at least 15 campaigns. All ended in victory except Kadesh, which is generally seen as a stalemate.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f022",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l10",
+      "text": "To win recognition from native Egyptians, the Greek-speaking Ptolemies took the title of pharaoh and had themselves shown in Egyptian style and dress.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f023",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l11",
+      "text": "Cleopatra's first language was Koine Greek. She was the only Ptolemaic ruler known to have learned the Egyptian language.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f024",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l11",
+      "text": "Cleopatra had a son with Julius Caesar named Caesarion. She travelled to Rome as a client queen in 46 and 44 BCE and stayed at Caesar's villa.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-egypt.f025",
+      "title_id": "ancient-egypt",
+      "lesson_id": "ancient-egypt.l12",
+      "text": "After Antony's defeat and suicide, Cleopatra reportedly killed herself, probably by poison. She wished to avoid being shown in a Roman triumphal procession.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

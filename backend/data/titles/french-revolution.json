@@ -1512,7 +1512,233 @@
       "quote": "The coup took place on 9 November 1799"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "french-revolution.f001",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l01",
+      "text": "Before the Revolution, the clergy and nobility together made up 2 percent of France's population. The other 98 percent belonged to the Third Estate.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f002",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l01",
+      "text": "An old French maxim summed up the three estates: the nobles fight, the clergy pray, and the people pay.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f003",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l01",
+      "text": "Historians disagree on what caused the French Revolution most. Lefebvre and Soboul stress social tension, François Furet the Enlightenment and Simon Schama the financial crisis.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f004",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l02",
+      "text": "When the Estates General opened at Versailles on 5 May 1789, it was the first such meeting since 1614.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f005",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l02",
+      "text": "The Estates General was paralysed for six weeks by one question: should they vote by estate, as the privileged wanted, or by head, as the Third Estate wanted?",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f006",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l02",
+      "text": "On 17 June 1789, the deputies of the Third Estate voted 491 to 89 to call themselves the National Assembly.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f007",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l03",
+      "text": "When the Bastille was stormed, it held only seven prisoners.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f008",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l03",
+      "text": "The Bastille was already scheduled for demolition before it was stormed, because it cost so much to maintain.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f009",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l03",
+      "text": "Crowds took roughly 29,000 to 32,000 muskets from the Hôtel des Invalides, but there was no powder or shot. Gunpowder had been moved to the Bastille.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f010",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l04",
+      "text": "Lafayette drafted an early text of the Declaration of the Rights of Man with help from Thomas Jefferson. Most of the final draft came from Abbé Sieyès.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f011",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l04",
+      "text": "The Declaration of the Rights of Man and of the Citizen of 1789 later opened both the 1946 and the 1958 constitutions of France.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f012",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l05",
+      "text": "The march on Versailles began with women in the marketplaces of Paris rioting over the high price of bread on 5 October 1789.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f013",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l05",
+      "text": "The crowd that marched from Paris to Versailles walked for about six hours in autumn rain. The next day it forced the royal family to return with it to Paris.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f014",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l06",
+      "text": "The royal family slipped out of Paris on the night of 20 to 21 June 1791, hoping to reach royalist troops. They were stopped and arrested at Varennes-en-Argonne.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f015",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l06",
+      "text": "The king's brother, the comte de Provence, fled on the same night as Louis XVI by another route. He escaped, and later returned as King Louis XVIII.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f016",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l07",
+      "text": "In 1792 the Duke of Brunswick issued a manifesto threatening to destroy Paris if the royal family was endangered. Parisian radicals responded by storming the Tuileries on 10 August.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f017",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l07",
+      "text": "The French First Republic was proclaimed on 21 September 1792.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f018",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l08",
+      "text": "In November 1792 a secret iron chest was found in the Tuileries. It held evidence of Louis XVI's secret dealings with Mirabeau and of intrigues with foreigners.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f019",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l08",
+      "text": "At the trial of Louis XVI, no deputy voted not guilty, though several abstained. He was guillotined on 21 January 1793.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f020",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l09",
+      "text": "The Committee of Public Safety was established on 6 April 1793 and gradually became the war-time government of France.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f021",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l09",
+      "text": "Death tolls for the Terror differ by how they are counted. There were 16,594 official death sentences by July 1794, while another count says over 40,000 people died.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f022",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l10",
+      "text": "Before the Law of 22 Prairial in June 1794, about half of those arrested by the Revolutionary Tribunal were acquitted. After it, only about a quarter were.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f023",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l11",
+      "text": "The Directory took its name from the committee of five men who held executive power. It governed France from 26 October 1795.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f024",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l11",
+      "text": "Under the Directory, conquered states had to send France huge sums of money and art treasures. The art filled the new Louvre museum.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "french-revolution.f025",
+      "title_id": "french-revolution",
+      "lesson_id": "french-revolution.l12",
+      "text": "The Coup of 18 Brumaire, on 9 November 1799, was bloodless. It made Bonaparte First Consul, and most historians see it as the end of the French Revolution.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

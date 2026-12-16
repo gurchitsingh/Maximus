@@ -1553,7 +1553,233 @@
       "quote": "they set it on fire"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "ancient-greece.f001",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l01",
+      "text": "The Minoan civilization of Crete is often regarded as the first civilization in Europe.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f002",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l01",
+      "text": "The Minoans used two scripts, Cretan hieroglyphs and Linear A. Neither has been fully deciphered.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f003",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l02",
+      "text": "Linear B, the script of the Mycenaeans, offers the first written records of the Greek language.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f004",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l02",
+      "text": "Nobody is certain what ended Mycenaean civilization. Theories include a Dorian invasion, the Sea Peoples, natural disasters and climate change.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f005",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l03",
+      "text": "The Archaic period, beginning around 800 BCE, established the poleis: the distinctively Greek city-states.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f006",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l03",
+      "text": "In the Archaic period the Greek alphabet developed, the earliest surviving Greek literature was composed, and the hoplite became the core of Greek armies.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f007",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l04",
+      "text": "In 508 BCE Cleisthenes organised Athenian citizens into ten groups based on where they lived, not on how wealthy they were.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f008",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l04",
+      "text": "Athenian democracy was limited to free adult male citizens. They were probably no more than 30 percent of adults.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f009",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l04",
+      "text": "Athens is the best known democracy of ancient Greece, but it was not the first. Several other city-states adopted similar constitutions earlier.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f010",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l05",
+      "text": "After Athens and Eretria helped Ionian rebels, Persia's king Darius the Great vowed revenge. A Persian force razed Eretria, but was defeated at Marathon in 490 BCE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f011",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l05",
+      "text": "At the Battle of Marathon in 490 BCE, the Athenians did not face Persia alone. The Plataeans fought beside them.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f012",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l06",
+      "text": "Xerxes won at Thermopylae and razed an Athens that had been emptied of people. His fleet then suffered a severe defeat at Salamis.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f013",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l06",
+      "text": "In 479 BCE the united Greeks routed the Persian army at Plataea, and then destroyed the rest of the Persian fleet at Mycale.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f014",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l07",
+      "text": "After the Persians withdrew from Europe, the Greek alliance against them came under Athenian leadership as the Delian League.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f015",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l07",
+      "text": "The Delian League backed an Egyptian rebellion led by Inaros II against Persia. After early success, the league suffered a disastrous defeat.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f016",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l08",
+      "text": "The Peace of Nicias, signed in 421 BCE, paused the war between Athens and Sparta. The war as a whole lasted from 431 to 404 BCE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f017",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l09",
+      "text": "The Sicilian Expedition of 415 to 413 BCE, an Athenian attempt to conquer Syracuse, ended with the destruction of most of the Athenian navy.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f018",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l09",
+      "text": "Sparta helped beat Athens with Persian money. Led by Lysander, the Spartans built a Persian-financed fleet to break Athenian naval superiority.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f019",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l10",
+      "text": "Alexander the Great was tutored by the philosopher Aristotle until he was 16. He became king at the age of 20.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f020",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l10",
+      "text": "Alexander founded more than twenty cities during his reign. The most prominent was Alexandria in Egypt.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f021",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l10",
+      "text": "Alexander invaded India and beat King Porus at the Hydaspes in 326 BCE, but his own troops mutinied and he turned back at the Beas River.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f022",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l11",
+      "text": "Alexander died in 323 BCE in Babylon. After his death his closest friends and companions, the Diadochi, fought over his empire and it broke apart.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f023",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l11",
+      "text": "The mix of Greek and local cultures after Alexander gave rise to Koine Greek, which became the common language of the ancient world.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f024",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l12",
+      "text": "After the Romans entered Corinth in 146 BCE, they set the city on fire on Mummius's orders. They killed the men and enslaved the women and children.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ancient-greece.f025",
+      "title_id": "ancient-greece",
+      "lesson_id": "ancient-greece.l12",
+      "text": "When does the Hellenistic era end? Some scholars say 146 BCE, when Rome took the Greek heartlands. Most place the end at 31 or 30 BCE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

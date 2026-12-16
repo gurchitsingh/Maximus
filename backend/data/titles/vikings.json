@@ -1274,7 +1274,233 @@
       "quote": "Hardrada and Tostig were killed"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "vikings.f001",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l01",
+      "text": "The Norse raid on Lindisfarne in 793 CE is often considered the beginning of the Viking Age. People living at the time saw the attack as divine punishment.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f002",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l01",
+      "text": "Few Norsemen were pirates, but the name Vikings stuck to all of them. In the Viking Age they raided, traded and settled across Europe.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f003",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l01",
+      "text": "Most written records of the Viking Age come from the people the Vikings met. Historians join these accounts with archaeology.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f004",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l02",
+      "text": "A Viking longship was made of wood, moved by oars and later also by sail. Its sails were woven from wool.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f005",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l02",
+      "text": "Some people called Viking longships dragonships, because of the carved dragon head at the front.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f006",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l02",
+      "text": "Vikings acted as looters, traders, colonists and mercenaries. They sailed as far south as North Africa and as far east as Russia.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f007",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l03",
+      "text": "Varangians controlled two great river trade routes: the Volga route to the Caspian Sea and the Dnieper route to the Black Sea and Constantinople.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f008",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l03",
+      "text": "A chronicle written centuries after the events says the Rus' settled in Novgorod in 862 CE under a leader named Rurik.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f009",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l03",
+      "text": "In 882 CE Rurik's relative Oleg conquered Kiev and founded the state of Kievan Rus'. Rurik's descendants ruled it afterwards.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f010",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l04",
+      "text": "The Anglo-Saxon Chronicle records that in 876 CE, Danes who had come to England as invaders \"proceeded to plough and support themselves\".",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f011",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l04",
+      "text": "Alfred the Great of Wessex defeated the Danish warlord Guthrum at the Battle of Edington in 878 CE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f012",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l04",
+      "text": "In the Danelaw, a region covering much of northern and eastern England, Danish laws applied. The clash of cultures also produced Anglo-Norse dialects.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f013",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l05",
+      "text": "Rollo's siege of Chartres in 911 CE ended badly for him. Yet the episode set off talks with King Charles the Simple that won him lands in Normandy.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f014",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l05",
+      "text": "To get his lands, Rollo agreed to end his brigandage, swear loyalty to King Charles, convert to Christianity and defend the Seine estuary from other Vikings.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f015",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l05",
+      "text": "Much of Rollo's life was recorded by Dudo of St Quentin, and historians debate whether that account is accurate. Rollo's origin is heavily disputed.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f016",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l06",
+      "text": "From at least the early 10th century, Varangians served as mercenaries in the Byzantine army. They formed the Varangian Guard, the elite bodyguards of the emperors.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f017",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l06",
+      "text": "Most Varangians began as followers of Norse paganism and eventually became Orthodox Christians. A high point of that change was the Christianization of Kievan Rus' in 988 CE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f018",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l07",
+      "text": "According to the sagas, Leif Erikson sailed to a land called Vinland and set up a settlement there. Vinland is usually interpreted as coastal North America.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f019",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l07",
+      "text": "Leif Erikson is thought to have been the first European to set foot on continental America, about half a millennium before Christopher Columbus.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f020",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l07",
+      "text": "The two main sagas about Vinland, the Saga of the Greenlanders and the Saga of Erik the Red, were written down in the 13th century.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f021",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l08",
+      "text": "Diggers at L'Anse aux Meadows in Newfoundland found the remains of eight buildings made of sod over a wood frame, and over 800 Norse objects.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f022",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l08",
+      "text": "Carbon dating put the Norse camp at L'Anse aux Meadows between 990 and 1050 CE. Tree-ring dating gave a single year: 1021.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f023",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l08",
+      "text": "L'Anse aux Meadows is the only undisputed pre-Columbian European site in the Americas outside Greenland. UNESCO made it a World Heritage Site in 1978.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f024",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l09",
+      "text": "At Stamford Bridge on 25 September 1066 CE, King Harald Hardrada of Norway and his ally Tostig Godwinson were both killed. Tostig was the English king's own brother.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "vikings.f025",
+      "title_id": "vikings",
+      "lesson_id": "vikings.l09",
+      "text": "Stamford Bridge is traditionally presented as the end of the Viking Age, yet major Scandinavian campaigns followed it. King Sweyn Estridsen of Denmark fought in England in 1069 to 1070 CE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

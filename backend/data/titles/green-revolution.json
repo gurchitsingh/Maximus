@@ -1051,7 +1051,233 @@
       "quote": "advice from the Commission for Agricultural Costs and Prices"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "green-revolution.f001",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l01",
+      "text": "In Bengal in 1943, the year of the famine, prices rose sharply while wages did not. The loss of rice imports from Japanese-occupied Burma added to the pressure.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f002",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l01",
+      "text": "Estimates of deaths in the Bengal famine vary widely, from 800,000 to 3.8 million, from starvation, malaria and other diseases.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f003",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l01",
+      "text": "During the Bengal famine, the provincial government never formally declared a famine.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f004",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l02",
+      "text": "The Ford Foundation and the Rockefeller Foundation were heavily involved in the early development of the Green Revolution in Mexico.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f005",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l02",
+      "text": "The Green Revolution was a package: dwarf wheat and rice, irrigation, synthetic fertilisers, pesticides and often machines. The new seeds needed far more fertiliser than traditional varieties.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f006",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l02",
+      "text": "Norman Borlaug is called the Father of the Green Revolution. Another key figure, Yuan Longping, is credited with saving at least as many lives through his work on hybrid rice.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f007",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l03",
+      "text": "Before Norman Borlaug earned his PhD in plant pathology and genetics, his first degree was a B.S. in forestry, earned in 1937.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f008",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l03",
+      "text": "Norman Borlaug developed semi-dwarf, high-yield, disease-resistant wheat in Mexico. By 1963 Mexico had become a net exporter of wheat.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f009",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l03",
+      "text": "Borlaug is often credited with saving over a billion people from starvation. That figure traces to a 1997 article, which said his farming may have prevented a billion deaths.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f010",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l03",
+      "text": "Norman Borlaug won the Nobel Peace Prize in 1970, as well as the Presidential Medal of Freedom and the Congressional Gold Medal. Only seven people have won all three.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f011",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l04",
+      "text": "The Green Revolution within India commenced in 1968, under the premiership of Indira Gandhi. Food grain output rose especially in Punjab, Haryana and Western Uttar Pradesh.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f012",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l04",
+      "text": "Between 1965 and 1970, wheat yields in India and Pakistan nearly doubled. Rust-resistant strains of wheat were one of the milestones of the period.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f013",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l05",
+      "text": "M. S. Swaminathan worked closely with Norman Borlaug, and has been called the main architect of the green revolution in India.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f014",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l05",
+      "text": "In 1990 M. S. Swaminathan coined the term Evergreen Revolution, his vision of farm productivity in perpetuity without associated ecological harm.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f015",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l05",
+      "text": "M. S. Swaminathan won the first World Food Prize in 1987. In 2024 he was awarded the Bharat Ratna.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f016",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l06",
+      "text": "India's White Revolution, also called Operation Flood, was launched on 13 January 1970. It became the world's largest dairy development programme.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f017",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l06",
+      "text": "A breakthrough for Amul was making skimmed milk powder from buffalo milk. It let the cooperative compete with cow milk suppliers such as Nestlé.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f018",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l06",
+      "text": "India passed the United States in milk output in 1998. Operation Flood turned a milk-deficient nation into the world's largest milk producer.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f019",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l07",
+      "text": "India's Public Distribution System sold staples such as wheat, rice, sugar and kerosene to the poor at subsidised rates, through a network of fair price shops also called ration shops.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f020",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l07",
+      "text": "Under India's Public Distribution System, each family below the poverty line was eligible for 35 kg of rice or wheat every month.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f021",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l07",
+      "text": "Haryana and Punjab provided 70 to 90 percent of the wheat in India's Public Distribution System.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f022",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l07",
+      "text": "India's ration system had serious critics. It was faulted for urban bias and for failing the poorer sections, and corruption until the early 2000s kept people from their full entitlement.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f023",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l08",
+      "text": "India's minimum support price was announced before the sowing season, for about two dozen crops. In the 1960s it gave farmers an incentive to adopt new technology.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f024",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l08",
+      "text": "The Food Corporation of India, formed under an act of 1964 and set up in 1965, helped carry out the minimum support price and supplied the ration system.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "green-revolution.f025",
+      "title_id": "green-revolution",
+      "lesson_id": "green-revolution.l08",
+      "text": "India's minimum support price did not reach everyone. Only about 20 to 25 percent of wheat and paddy produce was sold at that price, and farmer awareness of it was 23 percent.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {
