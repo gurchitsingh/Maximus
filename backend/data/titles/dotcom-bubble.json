@@ -82,7 +82,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Netscape dominated the browser market in 1995. Microsoft, the maker of the Windows operating system, had licensed an older browser called Mosaic to build its own.\n\nMicrosoft released its own browser, Internet Explorer, in August 1995. Unlike Netscape Navigator, it was free for all Windows users, including businesses. Microsoft later bundled Internet Explorer with every copy of Windows. Since most computers ran Windows, users already had it installed. Netscape found it hard to compete. The first browser war ran from 1995 to 2001.",
           "blocks": [],
           "names": [],
@@ -93,7 +93,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Internet Explorer won the first browser war. Netscape's share of the market fell. In February 1998, Netscape released the source code of its browser to the public.\n\nIn 1999, the online company AOL bought Netscape in a deal worth about 10 billion dollars. Meanwhile, the United States government took Microsoft to court for breaking competition law. The case would later shake the stock market. The browser war showed that a fast-growing internet company could lose its lead quickly.",
           "blocks": [
             {
@@ -127,7 +127,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "By the late 1990s, it seemed anyone with a dot-com idea could find money. Venture capitalists were eager to invest, even in companies that made no profit. Falling interest rates made money cheaper to borrow.\n\nIn 1996, the Telecommunications Act became law. It was the first time the internet was added to American communications law. Many people expected new technologies and wanted to profit from them. In 1997, a tax cut on gains from investments also encouraged people to take bigger risks.",
           "blocks": [
             {
@@ -147,7 +147,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Companies could sell shares to the public without ever having made a profit. Staff with share options became paper millionaires overnight. Some firms threw lavish launch parties.\n\nOn 5 December 1996, Alan Greenspan, head of the US central bank, asked a famous question. How could anyone know when irrational exuberance had pushed prices too high? Many heard it as a warning. But prices kept rising. By late 1999, the Nasdaq had a price-to-earnings ratio of over 200.",
           "blocks": [
             {
@@ -181,7 +181,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Pets.com launched in November 1998. It sold pet supplies online, from food to toys, and delivered them to people's homes. Its founders believed shoppers would buy pet products online.\n\nThe company spent heavily on marketing. Its mascot was a talking sock puppet dog. The puppet appeared in the 1999 Macy's Thanksgiving Day Parade. It was even interviewed by People magazine. In January 2000, Pets.com paid 1.2 million dollars for an advertisement during the Super Bowl. Seventeen dot-com companies advertised during that game.",
           "blocks": [],
           "names": [],
@@ -192,7 +192,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In February 2000, Pets.com sold shares to the public at 11 dollars each. It raised 82.5 million dollars. Sales rose fast, but the company never made a profit.\n\nOn 7 November 2000, Pets.com announced it would shut down. It laid off 255 of its 320 workers. On the day of the announcement, its shares were worth just 19 cents. Pets.com became one of the best-known symbols of the dot-com crash.",
           "blocks": [
             {
@@ -226,7 +226,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Other start-ups dreamed even bigger. Boo.com was a London company that planned to sell fashion clothing online. Its founders had already built a successful online bookshop. Investors trusted them.\n\nAfter several delays, Boo.com launched in the autumn of 1999. By October, it had 400 staff in offices across Europe and New York. In the United States, Webvan promised to deliver groceries within a 30-minute window of the customer's choosing. It ordered warehouses costing 1 billion dollars and bought a fleet of delivery trucks.",
           "blocks": [],
           "names": [],
@@ -238,7 +238,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Boo.com spent 135 million dollars of investors' money in just 18 months. On 18 May 2000, it was placed into receivership and closed.\n\nWebvan sold shares to the public in November 1999. At that point it had earned only 395,000 dollars in total sales. Yet investors valued it at more than 4.8 billion dollars. Webvan lost over 800 million dollars. In 2001, it went bankrupt, and 2,000 workers lost their jobs.",
           "blocks": [
             {
@@ -272,7 +272,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "America Online, or AOL, was an internet company led by Steve Case. It sold internet access and online services to millions of homes. Its share price had soared during the boom.\n\nTime Warner was an old media giant. It owned magazines, film studios and cable television. It had far more assets and revenue than AOL. But AOL's shares were valued so highly that AOL could afford to buy it. The leaders of both companies believed that joining traditional media with the internet would create a powerful new business.",
           "blocks": [],
           "names": [],
@@ -283,7 +283,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 10 January 2000, AOL announced a 180 billion dollar deal to buy Time Warner. It was the largest merger to that date. Many analysts questioned it. The deal closed on 11 January 2001, creating AOL Time Warner.\n\nThe hoped-for benefits never came. AOL's internet style and Time Warner's more traditional approach did not fit well. The share price fell. In January 2003, the company reported an annual loss of 99 billion dollars. It was the largest ever for a corporation. The deal became one of the most infamous mergers in history.",
           "blocks": [
             {
@@ -405,7 +405,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Not every internet company failed. Amazon was founded by Jeff Bezos in 1994 as an online bookstore. In November 1994, Bezos renamed it after the Amazon, the world's largest river. It went public in May 1997. During the crash, Amazon lost a large part of its value, but it survived.\n\nGoogle was founded in 1998 by Larry Page and Sergey Brin. At first, its founders opposed advertising. Then they made adverts that matched what people searched for. Brin and Page insisted that every advert be relevant to the search. Google sold shares to the public in 2004.",
           "blocks": [],
           "names": [],
@@ -418,7 +418,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Amazon slowly expanded from books to almost every kind of product. It later grew into one of the largest companies in the world.\n\nIt took the Nasdaq fifteen years to recover. On 23 April 2015, it finally closed above its March 2000 record. The dot-com bubble left a lasting lesson. A new technology can be real and important, while many of the companies built on it still fail.",
           "blocks": [
             {
@@ -464,7 +464,848 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "dotcom-bubble.q001",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l01",
+      "prompt": "What was Netscape's popular web browser called?",
+      "options": [
+        "Internet Explorer",
+        "Netscape Navigator",
+        "Mosaic",
+        "Google Chrome"
+      ],
+      "correct_index": 1,
+      "explanation": "Netscape made the most popular web browser, Netscape Navigator.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Netscape made the most popular web browser, Netscape Navigator"
+    },
+    {
+      "id": "dotcom-bubble.q002",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l01",
+      "prompt": "At what price did Netscape shares close on their first day of trading?",
+      "options": [
+        "14 dollars",
+        "58.25 dollars",
+        "28 dollars",
+        "75 dollars"
+      ],
+      "correct_index": 1,
+      "explanation": "Netscape's shares soared to 75 dollars and closed at 58.25 dollars on the first day.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "It closed at 58.25 dollars"
+    },
+    {
+      "id": "dotcom-bubble.q003",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l01",
+      "prompt": "What does the phrase a Netscape moment mean?",
+      "options": [
+        "A sudden crash in share prices",
+        "A public share sale that signals a new industry",
+        "A browser that crashes",
+        "A company that never makes a profit"
+      ],
+      "correct_index": 1,
+      "explanation": "A Netscape moment means a public share sale that signals a new industry.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "a public share sale that signals a new industry"
+    },
+    {
+      "id": "dotcom-bubble.q004",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l02",
+      "prompt": "What was Microsoft's own browser called?",
+      "options": [
+        "Netscape Navigator",
+        "Internet Explorer",
+        "Mosaic",
+        "Windows"
+      ],
+      "correct_index": 1,
+      "explanation": "Microsoft released its own browser, Internet Explorer, in August 1995.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Microsoft released its own browser, Internet Explorer"
+    },
+    {
+      "id": "dotcom-bubble.q005",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l02",
+      "prompt": "How did Microsoft make sure Windows users already had Internet Explorer?",
+      "options": [
+        "It sold it in shops for one dollar",
+        "It bought Netscape",
+        "It sent it to users by post",
+        "It bundled it with every copy of Windows"
+      ],
+      "correct_index": 3,
+      "explanation": "Microsoft bundled Internet Explorer with every copy of Windows, so users already had it installed.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Microsoft later bundled Internet Explorer with every copy of Windows"
+    },
+    {
+      "id": "dotcom-bubble.q006",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l02",
+      "prompt": "Which company bought Netscape in 1999?",
+      "options": [
+        "Microsoft",
+        "Time Warner",
+        "AOL",
+        "Google"
+      ],
+      "correct_index": 2,
+      "explanation": "In 1999, the online company AOL bought Netscape in a deal worth about 10 billion dollars.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the online company AOL bought Netscape"
+    },
+    {
+      "id": "dotcom-bubble.q007",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l03",
+      "prompt": "Which 1996 law first added the internet to American communications law?",
+      "options": [
+        "The Telecommunications Act",
+        "The Internet Freedom Act",
+        "The Banking Act",
+        "The Computer Act"
+      ],
+      "correct_index": 0,
+      "explanation": "In 1996, the Telecommunications Act became law, the first time the internet was added to American communications law.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1996, the Telecommunications Act became law"
+    },
+    {
+      "id": "dotcom-bubble.q008",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l03",
+      "prompt": "Who asked the famous question about irrational exuberance?",
+      "options": [
+        "Alan Greenspan",
+        "Steve Case",
+        "Jeff Bezos",
+        "Bill Gates"
+      ],
+      "correct_index": 0,
+      "explanation": "On 5 December 1996, Alan Greenspan, head of the US central bank, asked his famous question about irrational exuberance.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Alan Greenspan, head of the US central bank, asked a famous question"
+    },
+    {
+      "id": "dotcom-bubble.q009",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l03",
+      "prompt": "What did staff with share options become overnight during the boom?",
+      "options": [
+        "Paper millionaires",
+        "Bankrupt",
+        "Company owners",
+        "Government advisers"
+      ],
+      "correct_index": 0,
+      "explanation": "Staff with share options became paper millionaires overnight.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Staff with share options became paper millionaires overnight"
+    },
+    {
+      "id": "dotcom-bubble.q010",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l04",
+      "prompt": "What did Pets.com sell?",
+      "options": [
+        "Pet supplies online",
+        "Groceries online",
+        "Fashion clothing online",
+        "Books online"
+      ],
+      "correct_index": 0,
+      "explanation": "Pets.com sold pet supplies online, from food to toys, and delivered them to people's homes.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It sold pet supplies online"
+    },
+    {
+      "id": "dotcom-bubble.q011",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l04",
+      "prompt": "What was the Pets.com mascot?",
+      "options": [
+        "A talking sock puppet dog",
+        "A cartoon cat",
+        "A singing parrot",
+        "A robot goldfish"
+      ],
+      "correct_index": 0,
+      "explanation": "Pets.com's mascot was a talking sock puppet dog.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Its mascot was a talking sock puppet dog"
+    },
+    {
+      "id": "dotcom-bubble.q012",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l04",
+      "prompt": "What were Pets.com shares worth on the day it announced it would shut down?",
+      "options": [
+        "11 dollars",
+        "1.2 dollars",
+        "82 cents",
+        "19 cents"
+      ],
+      "correct_index": 3,
+      "explanation": "On the day of the announcement, Pets.com's shares were worth just 19 cents.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "its shares were worth just 19 cents"
+    },
+    {
+      "id": "dotcom-bubble.q013",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l05",
+      "prompt": "What did Boo.com plan to sell online?",
+      "options": [
+        "Groceries",
+        "Pet supplies",
+        "Books",
+        "Fashion clothing"
+      ],
+      "correct_index": 3,
+      "explanation": "Boo.com was a London company that planned to sell fashion clothing online.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Boo.com was a London company that planned to sell fashion clothing online"
+    },
+    {
+      "id": "dotcom-bubble.q014",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l05",
+      "prompt": "What did Webvan promise to deliver?",
+      "options": [
+        "Groceries",
+        "Pet food",
+        "Clothing",
+        "Computers"
+      ],
+      "correct_index": 0,
+      "explanation": "Webvan promised to deliver groceries within a 30-minute window of the customer's choosing.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Webvan promised to deliver groceries within a 30-minute window"
+    },
+    {
+      "id": "dotcom-bubble.q015",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l05",
+      "prompt": "How much money did Boo.com spend in 18 months?",
+      "options": [
+        "13.5 million dollars",
+        "1 billion dollars",
+        "135 million dollars",
+        "800 million dollars"
+      ],
+      "correct_index": 2,
+      "explanation": "Boo.com spent 135 million dollars of investors' money in just 18 months.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Boo.com spent 135 million dollars of investors' money in just 18 months"
+    },
+    {
+      "id": "dotcom-bubble.q016",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l06",
+      "prompt": "Who led AOL?",
+      "options": [
+        "Steve Case",
+        "Jeff Bezos",
+        "Alan Greenspan",
+        "Larry Page"
+      ],
+      "correct_index": 0,
+      "explanation": "America Online, or AOL, was an internet company led by Steve Case.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "an internet company led by Steve Case"
+    },
+    {
+      "id": "dotcom-bubble.q017",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l06",
+      "prompt": "What kind of company was Time Warner?",
+      "options": [
+        "An old media giant",
+        "A new internet start-up",
+        "A computer maker",
+        "An online bookshop"
+      ],
+      "correct_index": 0,
+      "explanation": "Time Warner was an old media giant that owned magazines, film studios and cable television.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Time Warner was an old media giant"
+    },
+    {
+      "id": "dotcom-bubble.q018",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l06",
+      "prompt": "What did AOL Time Warner report in January 2003?",
+      "options": [
+        "A record profit",
+        "A merger with Microsoft",
+        "A move to London",
+        "An annual loss of 99 billion dollars"
+      ],
+      "correct_index": 3,
+      "explanation": "In January 2003, AOL Time Warner reported an annual loss of 99 billion dollars, the largest ever for a corporation.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the company reported an annual loss of 99 billion dollars"
+    },
+    {
+      "id": "dotcom-bubble.q019",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l07",
+      "prompt": "What news set off a global sell-off three days after the Nasdaq peak?",
+      "options": [
+        "Microsoft had broken competition law",
+        "Pets.com had closed",
+        "Enron had collapsed",
+        "Japan had fallen back into recession"
+      ],
+      "correct_index": 3,
+      "explanation": "Three days after the peak, news that Japan had fallen back into recession set off a global sell-off.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "news that Japan had fallen back into recession"
+    },
+    {
+      "id": "dotcom-bubble.q020",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l07",
+      "prompt": "What was the Barron's cover story of 20 March 2000 called?",
+      "options": [
+        "Irrational Exuberance",
+        "The Bubble Bursts",
+        "Burning Up",
+        "Netscape Moment"
+      ],
+      "correct_index": 2,
+      "explanation": "On 20 March, Barron's ran a cover story called Burning Up, warning that internet companies were running out of cash.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Barron's ran a cover story called Burning Up"
+    },
+    {
+      "id": "dotcom-bubble.q021",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l07",
+      "prompt": "How much did Microsoft's shares fall after the judge's ruling on 3 April 2000?",
+      "options": [
+        "8 percent",
+        "25 percent",
+        "15 percent",
+        "78 percent"
+      ],
+      "correct_index": 2,
+      "explanation": "After a judge ruled Microsoft had broken competition law, its shares fell 15 percent in a day.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Microsoft's shares fell 15 percent in a day"
+    },
+    {
+      "id": "dotcom-bubble.q022",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l08",
+      "prompt": "How did the bubble burst, according to the lesson?",
+      "options": [
+        "All in one single day",
+        "Over one afternoon in 2001",
+        "Prices fell in waves for more than two years",
+        "It never burst"
+      ],
+      "correct_index": 2,
+      "explanation": "There was no single day when the bubble burst; prices fell in waves for more than two years.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "prices fell in waves for more than two years"
+    },
+    {
+      "id": "dotcom-bubble.q023",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l08",
+      "prompt": "How much of its share value did Cisco Systems lose?",
+      "options": [
+        "80 percent",
+        "8 percent",
+        "25 percent",
+        "15 percent"
+      ],
+      "correct_index": 0,
+      "explanation": "Cisco Systems, which made internet equipment, lost 80 percent of its share value.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Cisco Systems, which made internet equipment, lost 80 percent of its share value"
+    },
+    {
+      "id": "dotcom-bubble.q024",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l08",
+      "prompt": "Which energy company collapsed in 2001 in an accounting scandal?",
+      "options": [
+        "WorldCom",
+        "Enron",
+        "Cisco Systems",
+        "MicroStrategy"
+      ],
+      "correct_index": 1,
+      "explanation": "Investors' trust was hurt by accounting scandals, including the collapse of the energy company Enron in 2001.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The energy company Enron collapsed in 2001"
+    },
+    {
+      "id": "dotcom-bubble.q025",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l09",
+      "prompt": "Who founded Amazon?",
+      "options": [
+        "Steve Case",
+        "Larry Page",
+        "Jeff Bezos",
+        "Sergey Brin"
+      ],
+      "correct_index": 2,
+      "explanation": "Amazon was founded by Jeff Bezos in 1994 as an online bookstore.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Amazon was founded by Jeff Bezos in 1994"
+    },
+    {
+      "id": "dotcom-bubble.q026",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l09",
+      "prompt": "What did Amazon sell when it was first founded?",
+      "options": [
+        "Groceries",
+        "Pet supplies",
+        "Clothing",
+        "Books"
+      ],
+      "correct_index": 3,
+      "explanation": "Amazon was founded in 1994 as an online bookstore.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "founded by Jeff Bezos in 1994 as an online bookstore"
+    },
+    {
+      "id": "dotcom-bubble.q027",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l09",
+      "prompt": "After what was Amazon renamed in November 1994?",
+      "options": [
+        "The world's largest river",
+        "A Greek warrior queen",
+        "A Brazilian city",
+        "A rainforest bird"
+      ],
+      "correct_index": 0,
+      "explanation": "In November 1994, Bezos renamed the company after the Amazon, the world's largest river.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Bezos renamed it after the Amazon, the world's largest river"
+    },
+    {
+      "id": "dotcom-bubble.q028",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l09",
+      "prompt": "Who founded Google in 1998?",
+      "options": [
+        "Jeff Bezos and Steve Case",
+        "Bill Gates and Paul Allen",
+        "Steve Jobs and Steve Wozniak",
+        "Larry Page and Sergey Brin"
+      ],
+      "correct_index": 3,
+      "explanation": "Google was founded in 1998 by Larry Page and Sergey Brin.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Google was founded in 1998 by Larry Page and Sergey Brin"
+    },
+    {
+      "id": "dotcom-bubble.q029",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l09",
+      "prompt": "What did Brin and Page insist on about Google's adverts?",
+      "options": [
+        "Adverts had to be free",
+        "Every advert had to be relevant to the search",
+        "Adverts had to be shown on television",
+        "There would never be any adverts"
+      ],
+      "correct_index": 1,
+      "explanation": "Brin and Page insisted that every advert be relevant to the search.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Brin and Page insisted that every advert be relevant to the search"
+    },
+    {
+      "id": "dotcom-bubble.q030",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l09",
+      "prompt": "How long did it take the Nasdaq to recover from the crash?",
+      "options": [
+        "Fifteen years",
+        "Five years",
+        "Two years",
+        "Fifty years"
+      ],
+      "correct_index": 0,
+      "explanation": "It took the Nasdaq fifteen years to recover.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "It took the Nasdaq fifteen years to recover"
+    },
+    {
+      "id": "dotcom-bubble.q031",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l01",
+      "prompt": "By how much did the Nasdaq rise between 1995 and March 2000?",
+      "options": [
+        "60 percent",
+        "25 percent",
+        "600 percent",
+        "78 percent"
+      ],
+      "correct_index": 2,
+      "explanation": "Between 1995 and March 2000, the Nasdaq stock index rose by 600 percent.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the Nasdaq stock index rose by 600 percent"
+    },
+    {
+      "id": "dotcom-bubble.q032",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l01",
+      "prompt": "How long after it was founded did Netscape first sell shares to the public?",
+      "options": [
+        "Six years",
+        "Two weeks",
+        "Sixteen months",
+        "Ten years"
+      ],
+      "correct_index": 2,
+      "explanation": "On 9 August 1995, just sixteen months after it was founded, Netscape sold shares to the public.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "just sixteen months after it was founded"
+    },
+    {
+      "id": "dotcom-bubble.q033",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l02",
+      "prompt": "Which browser won the first browser war?",
+      "options": [
+        "Netscape Navigator",
+        "Mosaic",
+        "Internet Explorer",
+        "AOL Browser"
+      ],
+      "correct_index": 2,
+      "explanation": "Microsoft's free Internet Explorer won the first browser war against Netscape.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Microsoft's free Internet Explorer won the first browser war"
+    },
+    {
+      "id": "dotcom-bubble.q034",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l03",
+      "prompt": "What was the Nasdaq's price-to-earnings ratio by late 1999?",
+      "options": [
+        "About 20",
+        "About 5",
+        "Over 200",
+        "Over 2,000"
+      ],
+      "correct_index": 2,
+      "explanation": "By late 1999, the Nasdaq index had a price-to-earnings ratio of over 200.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the Nasdaq index had a price-to-earnings ratio of over 200"
+    },
+    {
+      "id": "dotcom-bubble.q035",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l04",
+      "prompt": "At what price did Pets.com first sell its shares in February 2000?",
+      "options": [
+        "28 dollars",
+        "11 dollars",
+        "1.2 million dollars",
+        "19 cents"
+      ],
+      "correct_index": 1,
+      "explanation": "Pets.com sold shares at 11 dollars in February 2000 and shut down nine months later.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Pets.com sold shares at 11 dollars in February 2000"
+    },
+    {
+      "id": "dotcom-bubble.q036",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l05",
+      "prompt": "What happened to Webvan in 2001?",
+      "options": [
+        "It bought Amazon",
+        "It merged with AOL",
+        "It moved to London",
+        "It went bankrupt"
+      ],
+      "correct_index": 3,
+      "explanation": "Webvan lost over 800 million dollars and went bankrupt in 2001.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Webvan lost over 800 million dollars and went bankrupt in 2001"
+    },
+    {
+      "id": "dotcom-bubble.q037",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l05",
+      "prompt": "How much had Webvan earned in total sales when it sold shares to the public?",
+      "options": [
+        "About 4.8 billion dollars",
+        "About 800 million dollars",
+        "About 135 million dollars",
+        "Only 395,000 dollars"
+      ],
+      "correct_index": 3,
+      "explanation": "When Webvan sold shares in November 1999, it had earned only 395,000 dollars in total sales.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "it had earned only 395,000 dollars in total sales"
+    },
+    {
+      "id": "dotcom-bubble.q038",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l06",
+      "prompt": "How much was AOL's deal to buy Time Warner worth?",
+      "options": [
+        "180 billion dollars",
+        "10 billion dollars",
+        "99 billion dollars",
+        "1.8 billion dollars"
+      ],
+      "correct_index": 0,
+      "explanation": "On 10 January 2000, AOL announced a 180 billion dollar deal to buy the media giant Time Warner.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "a 180 billion dollar deal to buy the media giant Time Warner"
+    },
+    {
+      "id": "dotcom-bubble.q039",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l07",
+      "prompt": "When did the Nasdaq reach its peak?",
+      "options": [
+        "10 March 2000",
+        "9 August 1995",
+        "9 October 2002",
+        "23 April 2015"
+      ],
+      "correct_index": 0,
+      "explanation": "The Nasdaq index peaked on 10 March 2000 and lost 25 percent in one week in April.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The Nasdaq index peaked on 10 March 2000"
+    },
+    {
+      "id": "dotcom-bubble.q040",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l08",
+      "prompt": "How far had the Nasdaq fallen from its peak by October 2002?",
+      "options": [
+        "78 percent",
+        "25 percent",
+        "15 percent",
+        "600 percent"
+      ],
+      "correct_index": 0,
+      "explanation": "By October 2002, the Nasdaq had fallen 78 percent and stocks had lost about 5 trillion dollars in value.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the Nasdaq had fallen 78 percent"
+    },
+    {
+      "id": "dotcom-bubble.q041",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l09",
+      "prompt": "When did the Nasdaq first close above its March 2000 record?",
+      "options": [
+        "9 October 2002",
+        "23 April 2015",
+        "10 March 2000",
+        "11 January 2001"
+      ],
+      "correct_index": 1,
+      "explanation": "The Nasdaq did not close above its March 2000 record until 23 April 2015.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "until 23 April 2015"
+    },
+    {
+      "id": "dotcom-bubble.q042",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l09",
+      "prompt": "What lasting lesson did the dot-com bubble leave?",
+      "options": [
+        "Internet companies never make money",
+        "Share prices always rise in the end",
+        "A new technology can be real while many firms built on it fail",
+        "Only old media firms survive"
+      ],
+      "correct_index": 2,
+      "explanation": "The bubble showed that a new technology can be real and important, while many companies built on it still fail.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "A new technology can be real and important"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
