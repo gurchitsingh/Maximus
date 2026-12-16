@@ -75,3 +75,4 @@ dotcom-bubble, great-depression, housing-crisis, napoleon, russian-revolution, s
 | space-history | 36 (6 x 6 pairs) | 12 | 26 | 0 FAIL 0 WARN | 0 FAIL |
 | great-depression | 36 (6 x 6 pairs; pair 6 is L11 alone) | 12 | 24 | 0 FAIL 0 WARN | 0 FAIL |
 | dotcom-bubble | 30 (6 x 5 pairs; pair 5 is L9 alone) | 12 | 24 | 0 FAIL 0 WARN | 0 FAIL |
+| housing-crisis | 30 (6 x 5 pairs) | 12 | 23 | 0 FAIL 0 WARN | 0 FAIL |
