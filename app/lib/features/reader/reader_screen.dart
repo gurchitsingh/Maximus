@@ -29,10 +29,14 @@ class ReaderScreen extends ConsumerStatefulWidget {
     super.key,
     required this.titleId,
     required this.lessonId,
+    this.startPage = 1,
   });
 
   final String titleId;
   final String lessonId;
+
+  /// 1-based page to open a paged lesson on, clamped to its pages.
+  final int startPage;
 
   @override
   ConsumerState<ReaderScreen> createState() => _ReaderScreenState();
@@ -167,6 +171,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
         return _ReaderBody(
           detail: d,
           lesson: lesson,
+          startPage: widget.startPage,
           onPrevious: lesson.index > 1
               ? () => _goTo(d.lessons[d.lessons.indexOf(lesson) - 1])
               : null,
@@ -181,12 +186,14 @@ class _ReaderBody extends ConsumerStatefulWidget {
   const _ReaderBody({
     required this.detail,
     required this.lesson,
+    required this.startPage,
     required this.onPrevious,
     required this.onNext,
   });
 
   final TitleDetail detail;
   final Lesson lesson;
+  final int startPage;
   final VoidCallback? onPrevious;
   final Future<void> Function() onNext;
 
@@ -195,9 +202,26 @@ class _ReaderBody extends ConsumerStatefulWidget {
 }
 
 class _ReaderBodyState extends ConsumerState<_ReaderBody> {
-  final _pages = PageController();
+  late final PageController _pages;
   int _page = 0;
   Future<void>? _marked;
+
+  @override
+  void initState() {
+    super.initState();
+    if (lesson.paged) {
+      _page = widget.startPage.clamp(1, lesson.pages.length) - 1;
+    }
+    // Not kept: a stored scroll position must not override the start page.
+    _pages = PageController(initialPage: _page, keepPage: false);
+    // onPageChanged does not fire for the initial page. After the frame:
+    // never write to the database during build.
+    if (lesson.paged && _page > 0) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) _onPage(_page);
+      });
+    }
+  }
 
   TitleDetail get detail => widget.detail;
   Lesson get lesson => widget.lesson;

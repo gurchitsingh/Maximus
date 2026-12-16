@@ -16,6 +16,7 @@ import 'package:maximus/features/on_this_day/on_this_day_card.dart';
 import 'package:maximus/features/reader/reader_screen.dart';
 
 import '../app_harness.dart';
+import '../fakes/v2_quiz_content.dart';
 import '../helpers.dart';
 
 /// The sample On This Day, re-dated to today so the card shows.
@@ -98,8 +99,12 @@ void main() {
       expect(find.text('Lesson 1 of 6'), findsOneWidget);
     });
 
-    testWidgets('after two lessons the next node is Quiz 1', (tester) async {
-      final h = await pump(tester);
+    testWidgets('after two lessons of a v2 title the next node is Quiz 1', (
+      tester,
+    ) async {
+      // The bundled roman-history is v1, which has no mini quizzes.
+      usePixel8(tester);
+      final h = await AppHarness.pump(tester, contentSource: V2QuizDevSource());
       await complete(tester, h.db, 1);
       await complete(tester, h.db, 2);
       expect(

@@ -246,10 +246,18 @@ class MxTextField extends StatelessWidget {
 
 /// Home quiz score tile: "5/6" in success colour + topic name.
 class ScoreTile extends StatelessWidget {
-  const ScoreTile({super.key, required this.score, required this.topic});
+  const ScoreTile({
+    super.key,
+    required this.score,
+    required this.topic,
+    this.compact = false,
+  });
 
   final String score;
   final String topic;
+
+  /// Smaller type for a worded result ("Strong, 9 of 12").
+  final bool compact;
 
   @override
   Widget build(BuildContext context) {
@@ -266,7 +274,10 @@ class ScoreTile extends StatelessWidget {
         children: [
           Text(
             score,
-            style: MxText.scoreXL.copyWith(fontSize: 28, color: c.success),
+            style: MxText.scoreXL.copyWith(
+              fontSize: compact ? 18 : 28,
+              color: c.success,
+            ),
           ),
           const SizedBox(height: 4),
           Text(topic, style: MxText.sub.copyWith(color: c.textMuted)),
