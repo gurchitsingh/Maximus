@@ -78,6 +78,7 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 | dotcom-bubble | 30 (6 x 5 pairs; pair 5 is L9 alone) | 12 | 24 | 0 FAIL 0 WARN | 0 FAIL |
 | housing-crisis | 30 (6 x 5 pairs) | 12 | 23 | 0 FAIL 0 WARN | 0 FAIL |
 
+<<<<<<< HEAD
 ## Lengthen pages (branch content/lengthen-c)
 
 - napoleon: 8 pages lengthened to 107-114 words, insert-only, validator and grounding 0 FAIL.
@@ -87,3 +88,15 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - mongol-empire: no pages under 90 words; 12 quiz quotes cut under 15 words; validator and grounding 0 FAIL.
 - ottoman-empire: no pages under 90 words; 20 quiz quotes cut under 15 words; validator and grounding 0 FAIL.
 - renaissance: no pages under 90 words; 2 proving sentences added for quiz #23 and #32, 15 quotes cut under 15 words; validator and grounding 0 FAIL.
+=======
+## Lengthen A (branch content/lengthen-a)
+
+- american-revolution: 1 page lengthened (l06 p1), facts from stored s01.
+- black-death: 1 page lengthened (l03 p2). Quote shortening taken from content/quote-fix 8c244eb (incl. feed f017). Quiz #12 and #16 got one new proving sentence each (l05 p2, l07 p1).
+- ancient-greece: no page under 90 words. Fixed "They they" in l12 p1.
+- ancient-india: no page under 90 words. Kalinga now around 261 BCE, some say 260 (l03 p2). Maurya end around 185 BCE, some say 180 (l04 p2). Two sentences each because semicolons are banned.
+- ancient-egypt: no page under 90 words, no change. Validator and grounding 0 FAIL.
+- american-civil-war: 10 pages lengthened to 100-115 words from the live Wikipedia articles already cited on each page. No stored source text for this title.
+- british-empire: 11 pages lengthened to 100-115 words from the live Wikipedia articles already cited on each page. No stored source text for this title.
+- cold-war: 13 pages lengthened to 100-115 words from the live Wikipedia articles already cited on each page. No stored source text for this title.
+>>>>>>> origin/content/lengthen-a

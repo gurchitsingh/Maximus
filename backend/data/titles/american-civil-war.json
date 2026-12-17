@@ -38,7 +38,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By 1860, about four million African Americans were enslaved in the United States. Most lived in the Southern states. The North and South had quarrelled for decades over whether slavery could spread into the western territories.\n\nOn 6 November 1860, Abraham Lincoln won the presidential election. He was a Republican who opposed spreading slavery into the territories. Lincoln won 180 electoral votes, all from Northern states. He took only about 40 percent of the popular vote. Many white Southerners saw his victory as a threat to slavery.",
+          "body": "By 1860, about four million African Americans were enslaved in the United States. Most lived in the Southern states. The North and South had quarrelled for decades over whether slavery could spread into the western territories.\n\nOn 6 November 1860, Abraham Lincoln won the presidential election. He was a Republican who opposed spreading slavery into the territories. Lincoln won 180 electoral votes, all from Northern states. He took only about 40 percent of the popular vote. Many white Southerners saw his victory as a threat to slavery. Within months, that fear would push seven slave states of the Deep South to declare secession.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -129,7 +129,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In the North, many people expected a quick victory. Under political pressure, General Irvin McDowell led a Union army into Virginia. His soldiers were new and untrained.\n\nThe Confederates, under Beauregard, were camped near Manassas Junction, about thirty miles from Washington. Their troops were just as inexperienced. Neither army had fought a large battle before. McDowell had 35,000 men, and the Confederates about 32,000. On 21 July 1861, the two armies met along a stream called Bull Run. It was the first major battle of the war.",
+          "body": "In the North, many people expected a quick victory. Under political pressure, General Irvin McDowell led a Union army into Virginia. Many believed that capturing Richmond, the Confederate capital, would quickly end the war. His soldiers were new and untrained.\n\nThe Confederates, under Beauregard, were camped near Manassas Junction, about thirty miles from Washington. Their troops were just as inexperienced. Neither army had fought a large battle before. McDowell had 35,000 men, and the Confederates about 32,000. On 21 July 1861, the two armies met along a stream called Bull Run. It was the first major battle of the war. Richmond was only about 100 miles south of Washington.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -173,7 +173,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In September 1862, the Confederate General Robert E. Lee led his Army of Northern Virginia into Maryland. It was his first major invasion of Union soil.\n\nThe Union Army of the Potomac, under General George McClellan, followed him. Lee's army took up defensive positions behind Antietam Creek, near the town of Sharpsburg. At dawn on 17 September 1862, General Joseph Hooker's Union corps attacked Lee's left flank. Lee was outnumbered two to one. He threw his whole army into the fight.",
+          "body": "In September 1862, the Confederate General Robert E. Lee led his Army of Northern Virginia into Maryland. It was his first major invasion of Union soil. His army of about 55,000 men was following up a victory at Second Bull Run.\n\nThe Union Army of the Potomac, under General George McClellan, followed him. Lee's army took up defensive positions behind Antietam Creek, near the town of Sharpsburg. At dawn on 17 September 1862, General Joseph Hooker's Union corps attacked Lee's left flank. Lee was outnumbered two to one. He threw his whole army into the fight. Some Confederate leaders believed a victory on Union soil might win recognition from Britain and France.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -218,7 +218,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "At the start of the war, Lincoln's main aim was to save the Union. Over time, he came to see ending slavery as part of winning the war.\n\nAs commander-in-chief, Lincoln said he had power to act in a time of armed rebellion. He called emancipation a fit and necessary war measure. He also called it an act of justice. On 1 January 1863, Lincoln issued the final Emancipation Proclamation. It declared enslaved people in the states still in rebellion to be free.",
+          "body": "At the start of the war, Lincoln's main aim was to save the Union. Over time, he came to see ending slavery as part of winning the war. Already in May 1861, a Union general had refused to return escaped slaves, calling them contraband of war.\n\nAs commander-in-chief, Lincoln said he had power to act in a time of armed rebellion. He called emancipation a fit and necessary war measure. He also called it an act of justice. He had first issued a preliminary version on 22 September 1862. On 1 January 1863, Lincoln issued the final Emancipation Proclamation. It declared enslaved people in the states still in rebellion to be free.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -263,7 +263,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In the summer of 1863, Lee invaded the North again. He wanted to take the fighting out of war-torn Virginia. He hoped to reach Harrisburg or Philadelphia. That might convince Northern politicians to end the war.\n\nThree days before the battle, Lincoln put General George Meade in command of the Army of the Potomac. On 1 July 1863, the two armies collided near the small town of Gettysburg, in Pennsylvania. For three days they fought over the ridges and hills around the town.",
+          "body": "In the summer of 1863, Lee invaded the North again. He had just won a major victory at the Battle of Chancellorsville in May. He wanted to take the fighting out of war-torn Virginia. He hoped to reach Harrisburg or Philadelphia. That might convince Northern politicians to end the war. The Union army under General Joseph Hooker followed, staying between Lee and Washington.\n\nThree days before the battle, Lincoln put General George Meade in command of the Army of the Potomac. On 1 July 1863, the two armies collided near the small town of Gettysburg, in Pennsylvania. For three days they fought over the ridges and hills around the town.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -308,7 +308,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Over 3,000 Union soldiers were killed at Gettysburg. A national cemetery was created for them on the battlefield. On 19 November 1863, a ceremony was held to dedicate it.\n\nAbout 15,000 people gathered. The main speaker was the statesman Edward Everett. His speech had 13,607 words and lasted two hours. Long speeches were normal at such events. Lincoln was asked to give only brief remarks afterwards. He used the moment to explain what the war was for. His closing words took up only a tiny part of the day.",
+          "body": "Over 3,000 Union soldiers were killed at Gettysburg. A national cemetery was created for them on the battlefield. On 19 November 1863, a ceremony was held to dedicate it. The battle had been fought four and a half months earlier.\n\nAbout 15,000 people gathered. The main speaker was the statesman Edward Everett. His speech had 13,607 words and lasted two hours. Long speeches were normal at such events. Lincoln was asked to give only brief remarks afterwards. The invitation asked him to formally set the grounds apart for their sacred use. He used the moment to explain what the war was for. His closing words took up only a tiny part of the day.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -352,7 +352,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Grant's victories in the west impressed Lincoln. In 1864, Lincoln promoted him to command all the Union armies. Grant planned to attack the Confederacy from every side at once.\n\nThe Union navy tightened its blockade of Confederate ports. Grant pressed Lee's army in Virginia, in long and bloody battles. In the west, General William Tecumseh Sherman marched on Atlanta, a key railway centre in Georgia. In 1864, Atlanta fell to Sherman. Union forces now attacked the Confederacy from all directions. Its armies and supplies were stretched thin.",
+          "body": "Grant's victories in the west impressed Lincoln. In 1864, Lincoln promoted him to command all the Union armies. Grant planned to attack the Confederacy from every side at once. He aimed to draw Lee into defending Richmond, then pin down and destroy his army.\n\nThe Union navy tightened its blockade of Confederate ports. Grant pressed Lee's army in Virginia, in long and bloody battles. In the west, General William Tecumseh Sherman marched on Atlanta, a key railway centre in Georgia. In 1864, Atlanta fell to Sherman. Union forces now attacked the Confederacy from all directions. Its armies and supplies were stretched thin. The fall of Atlanta on 2 September helped secure Lincoln his reelection.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -396,7 +396,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "For nine and a half months, Grant besieged Petersburg, the gateway to the Confederate capital of Richmond. In April 1865, Lee's lines finally broke. The Confederates abandoned Richmond.\n\nLee retreated west with his exhausted army. He hoped to join other Confederate forces in North Carolina. But Union infantry and cavalry under General Philip Sheridan chased him and cut off his escape. On the morning of 9 April 1865, Lee made one last attempt to break through. It was near Appomattox Court House in Virginia. It failed.",
+          "body": "For nine and a half months, Grant besieged Petersburg, the gateway to the Confederate capital of Richmond. In April 1865, Lee's lines finally broke. The Confederates abandoned Richmond.\n\nLee retreated west with his exhausted army. He hoped to join other Confederate forces in North Carolina. But when his hungry troops reached Amelia Court House on 4 April, they found no provisions. But Union infantry and cavalry under General Philip Sheridan chased him and cut off his escape. On the morning of 9 April 1865, Lee made one last attempt to break through. It was near Appomattox Court House in Virginia. It failed. With his path blocked and his supplies captured, Lee had few choices left.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -442,7 +442,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "John Wilkes Booth was a famous actor and a Confederate sympathiser. With the war almost lost, he and others first plotted to kidnap Lincoln. That plan failed.\n\nThey then decided to kill three leaders on the same night. They targeted Lincoln, Secretary of State William Seward and Vice President Andrew Johnson. Booth hoped this would revive the Confederate cause. On 14 April 1865, Lincoln went to see a play, Our American Cousin, at Ford's Theatre in Washington. He was with his wife Mary, Major Henry Rathbone and Clara Harris.",
+          "body": "John Wilkes Booth was a famous actor and a Confederate sympathiser. With the war almost lost, he and others first plotted to kidnap Lincoln. Booth wanted to blackmail the Union into resuming prisoner exchanges. That plan failed. Then, on 9 April, Lee surrendered his army to Grant.\n\nThey then decided to kill three leaders on the same night. They targeted Lincoln, Secretary of State William Seward and Vice President Andrew Johnson. Booth hoped this would revive the Confederate cause. On 14 April 1865, Lincoln went to see a play, Our American Cousin, at Ford's Theatre in Washington. He was with his wife Mary, Major Henry Rathbone and Clara Harris.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -498,7 +498,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 6 December 1865, the Thirteenth Amendment was ratified by 27 of the 36 states. It banned slavery and forced labour in the United States, except as a punishment for crime.\n\nAbout four million African Americans were now free. The war had left an estimated 700,000 soldiers dead. Some newer studies put the toll higher. It was the deadliest war in American history. The long struggle of Reconstruction, and for equal rights, was only beginning.",
+          "body": "On 6 December 1865, the Thirteenth Amendment was ratified by 27 of the 36 states. It banned slavery and forced labour in the United States, except as a punishment for crime. Unlike the wartime Emancipation Proclamation, the amendment made abolition a permanent part of the Constitution.\n\nAbout four million African Americans were now free. The war had left an estimated 700,000 soldiers dead. Some newer studies put the toll higher. It was the deadliest war in American history. The long struggle of Reconstruction, and for equal rights, was only beginning.",
           "blocks": [
             {
               "type": "key",

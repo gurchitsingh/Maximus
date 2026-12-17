@@ -40,7 +40,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In the 15th and 16th centuries, Portugal and Spain led the European voyages of discovery. They built large overseas empires. Their wealth inspired England, France and the Netherlands to set up colonies and trade networks of their own.\n\nIn 1497, John Cabot sailed from England and reached Newfoundland. He believed he had reached Asia. No colony followed. Later, England went to war with Spain and Portugal. Queen Elizabeth I backed privateers who raided Spanish ships and ports. Their captured cargoes showed the riches of distant trade.",
+          "body": "In the 15th and 16th centuries, Portugal and Spain led the European voyages of discovery. They built large overseas empires. Their wealth inspired England, France and the Netherlands to set up colonies and trade networks of their own.\n\nIn 1497, John Cabot sailed from England and reached Newfoundland. He believed he had reached Asia. No colony followed. Later, England went to war with Spain and Portugal. Queen Elizabeth I backed privateers who raided Spanish ships and ports. Among them were John Hawkins and Francis Drake, whom she had encouraged to raid for slaves. Their captured cargoes showed the riches of distant trade.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -96,7 +96,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On average, one in seven people died during the Middle Passage. British ships carried about a third of all the slaves shipped across the Atlantic. That was about 3.5 million Africans.\n\nTheir forced labour on the plantations made sugar planters and merchants very rich. The slave trade became one of the foundations of Britain's empire in the Atlantic. It continued until Parliament abolished it in 1807.",
+          "body": "On average, one in seven people died during the Middle Passage. British ships carried about a third of all the slaves shipped across the Atlantic. That was about 3.5 million Africans. Harsh and unhygienic conditions on the ships, with poor diets, drove the high death rate.\n\nTheir forced labour on the plantations made sugar planters and merchants very rich. The slave trade became one of the foundations of Britain's empire in the Atlantic. It continued until Parliament abolished it in 1807. Parliament passed that law with support from the British abolitionist movement.",
           "blocks": [
             {
               "type": "key",
@@ -129,7 +129,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By the 1750s, the East India Company had trading posts across India. It also had its own soldiers. The Mughal Empire was weakening, and regional rulers grew powerful.\n\nIn 1756, Siraj-ud-Daulah became Nawab of Bengal. He ordered the British to stop strengthening their fort at Calcutta. Tensions grew. The company's commander, Robert Clive, made a secret deal. He bribed Mir Jafar, the commander of the Nawab's army. Clive promised to make Mir Jafar the new Nawab if he betrayed Siraj-ud-Daulah.",
+          "body": "By the 1750s, the East India Company had trading posts across India. It also had its own soldiers. The Mughal Empire was weakening, and regional rulers grew powerful.\n\nIn 1756, Siraj-ud-Daulah became Nawab of Bengal. He ordered the British to stop strengthening their fort at Calcutta. Tensions grew. The Nawab attacked British-controlled Calcutta, and Clive was sent from Madras with reinforcements to retake it. The company's commander, Robert Clive, made a secret deal. He bribed Mir Jafar, the commander of the Nawab's army. Clive promised to make Mir Jafar the new Nawab if he betrayed Siraj-ud-Daulah. The French were Britain's rivals in India, and they sided with the Nawab.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -175,7 +175,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In the 18th century, Britain and France were rivals around the world. They competed for colonies in North America, the Caribbean and India.\n\nFrom 1756 to 1763, they fought the Seven Years' War. It was fought in Europe and across the oceans. In North America, the British and French fought for control of the continent. British forces also captured Havana and Manila from France's ally Spain. In 1759, the British captured Quebec, the heart of French North America. In India, the war became known as the Third Carnatic War.",
+          "body": "In the 18th century, Britain and France were rivals around the world. They competed for colonies in North America, the Caribbean and India. In North America, both sides wanted the Ohio River Valley. Fighting broke out there about two years before war was formally declared.\n\nFrom 1756 to 1763, they fought the Seven Years' War. It was fought in Europe and across the oceans. In North America, the British and French fought for control of the continent. British forces also captured Havana and Manila from France's ally Spain. In 1759, the British captured Quebec, the heart of French North America. In India, the war became known as the Third Carnatic War.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -266,7 +266,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "A movement to end slavery grew in Britain. Abolitionists campaigned for years. In 1807, Parliament passed the Slave Trade Act. It ended the slave trade in the empire, but not slavery itself.\n\nSlave owners in the West Indies had powerful friends in Parliament. They held many seats and blocked moves to free the enslaved. Regular slave rebellions in the colonies were costly to suppress. In 1832, the Reform Act swept away many of the planters' seats. That cleared the way for abolition.",
+          "body": "A movement to end slavery grew in Britain. Abolitionists campaigned for years. William Wilberforce alone fought the slave trade for about 20 years. In 1807, Parliament passed the Slave Trade Act. It ended the slave trade in the empire, but not slavery itself. The Anti-Slavery Society, founded in London in 1823, kept up the campaign.\n\nSlave owners in the West Indies had powerful friends in Parliament. They held many seats and blocked moves to free the enslaved. Regular slave rebellions in the colonies were costly to suppress. In 1832, the Reform Act swept away many of the planters' seats. That cleared the way for abolition.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -312,7 +312,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "British merchants wanted Chinese tea, silk and porcelain. But China wanted little that Britain made. Merchants turned to selling opium, grown in British India, to China.\n\nOpium addiction spread in China, and the Qing government banned the drug. In 1839, the Daoguang Emperor sent Lin Zexu to Guangzhou to stop the trade completely. Lin wrote an open letter to Queen Victoria. Then he seized and destroyed the opium stocks of British and other merchants. Britain sent a naval force to demand payment and an end to the restrictions.",
+          "body": "British merchants wanted Chinese tea, silk and porcelain. But China wanted little that Britain made. China required payment in silver for its exports, which left European traders with a chronic trade deficit. Merchants turned to selling opium, grown in British India, to China.\n\nOpium addiction spread in China, and the Qing government banned the drug. In 1839, the Daoguang Emperor sent Lin Zexu to Guangzhou to stop the trade completely. Lin wrote an open letter to Queen Victoria. Then he seized and destroyed the opium stocks of British and other merchants. Britain sent a naval force to demand payment and an end to the restrictions.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -357,7 +357,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By the 1850s, the East India Company ruled much of India. In 1857, Indian soldiers in its army rebelled. The rebellion spread across northern India.\n\nThe fighting was brutal on both sides. It took the British six months to suppress the rebellion, with heavy loss of life. In Britain, the government decided that a trading company could no longer rule India. In 1858, Parliament passed the Government of India Act. The British Crown took direct control of the company's lands.",
+          "body": "By the 1850s, the East India Company ruled much of India. In 1857, Indian soldiers in its army rebelled. These soldiers, known as sepoys, served under British officers and discipline. The rebellion spread across northern India.\n\nThe fighting was brutal on both sides. It took the British six months to suppress the rebellion, with heavy loss of life. In Britain, the government decided that a trading company could no longer rule India. In 1858, Parliament passed the Government of India Act. The British Crown took direct control of the company's lands. What had begun as a mutiny of soldiers brought about the end of company rule.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -403,7 +403,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "As late as the 1870s, Europeans controlled only about 10 percent of Africa. Their lands were mostly near the coasts. Then the European powers began racing to claim more land.\n\nRivalry grew between Britain, France, Germany, Belgium, Portugal and Italy. To avoid war among themselves, the powers agreed to meet. The German chancellor, Otto von Bismarck, called a conference in Berlin. It was arranged at the request of King Leopold II of Belgium. Africans had no say in the decisions.",
+          "body": "As late as the 1870s, Europeans controlled only about 10 percent of Africa. Their lands were mostly near the coasts. Then the European powers began racing to claim more land. The Second Industrial Revolution drove demand for raw materials such as rubber, palm oil and tin. Quinine, a treatment for malaria, made the tropics easier for Europeans to enter.\n\nRivalry grew between Britain, France, Germany, Belgium, Portugal and Italy. To avoid war among themselves, the powers agreed to meet. The German chancellor, Otto von Bismarck, called a conference in Berlin. It was arranged at the request of King Leopold II of Belgium. Africans had no say in the decisions.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -448,7 +448,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By the start of the 20th century, Germany and the United States had begun to challenge Britain's economic lead. Tensions between Britain and Germany were major causes of the First World War.\n\nStill, the empire was vast. By 1913, it held sway over 412 million people. That was 23 percent of the world's population. Its settler colonies, such as Canada, Australia and New Zealand, ran their own affairs. They were known as dominions. Soldiers from across the empire fought for Britain in the First World War.",
+          "body": "By the start of the 20th century, Germany and the United States had begun to challenge Britain's economic lead. Tensions between Britain and Germany were major causes of the First World War.\n\nStill, the empire was vast. By 1913, it held sway over 412 million people. That was 23 percent of the world's population. Its settler colonies, such as Canada, Australia and New Zealand, ran their own affairs. They were known as dominions. The term dominion status was officially introduced at the Imperial Conference of 1907. Soldiers from across the empire fought for Britain in the First World War. Over 2.5 million men served in the armies of the dominions alone.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -503,7 +503,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "By 1960, British leaders recognised that an irresistible wind of change was blowing. Colony after colony in Africa and the Caribbean became independent through the 1960s.\n\nMany former colonies joined the Commonwealth of Nations. In 1949, India agreed to stay in the Commonwealth even as a republic. The Commonwealth became a free association of equal states. Today it has 56 members. Most were once part of the British Empire. They share the English language and historical ties.",
+          "body": "By 1960, British leaders recognised that an irresistible wind of change was blowing. Colony after colony in Africa and the Caribbean became independent through the 1960s.\n\nMany former colonies joined the Commonwealth of Nations. In 1949, India agreed to stay in the Commonwealth even as a republic. The agreement, known as the London Declaration, opened the way for other republics to remain members. The Commonwealth became a free association of equal states. Today it has 56 members. Most were once part of the British Empire. They share the English language and historical ties.",
           "blocks": [
             {
               "type": "key",
@@ -537,7 +537,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In July 1956, Egypt's President Gamal Abdel Nasser nationalised the Suez Canal. The canal had opened in 1869. In 1875, Britain bought Egypt's 44 percent share in the canal company. On 29 October, Israel invaded Egypt. On 31 October, Britain and France joined in. They aimed to remove Nasser and regain the canal.\n\nThe United States, the Soviet Union and the United Nations put heavy pressure on them to withdraw. They were forced to pull out. The crisis humiliated Britain. It confirmed Britain's decline as a global power.",
+          "body": "In July 1956, Egypt's President Gamal Abdel Nasser nationalised the Suez Canal. The United States had just withdrawn its funding for Egypt's Aswan Dam project. The canal had opened in 1869. In 1875, Britain bought Egypt's 44 percent share in the canal company. The British prime minister, Anthony Eden, was privately committed to removing Nasser. On 29 October, Israel invaded Egypt. On 31 October, Britain and France joined in. They aimed to remove Nasser and regain the canal.\n\nThe United States, the Soviet Union and the United Nations put heavy pressure on them to withdraw. They were forced to pull out. The crisis humiliated Britain. It confirmed Britain's decline as a global power.",
           "blocks": [],
           "names": [],
           "image": null,
