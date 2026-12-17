@@ -85,3 +85,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - ancient-greece: no page under 90 words. Fixed "They they" in l12 p1.
 - ancient-india: no page under 90 words. Kalinga now around 261 BCE, some say 260 (l03 p2). Maurya end around 185 BCE, some say 180 (l04 p2). Two sentences each because semicolons are banned.
 - ancient-egypt: no page under 90 words, no change. Validator and grounding 0 FAIL.
+- american-civil-war: 10 pages lengthened to 100-115 words from the live Wikipedia articles already cited on each page. No stored source text for this title.
