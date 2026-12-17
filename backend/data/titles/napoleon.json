@@ -130,7 +130,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1796, France was still at war with Austria and its Italian allies. Napoleon was given command of the French army in Italy. He was 26 years old. The campaign would turn him into a national hero.\n\nNapoleon moved fast. He struck at his enemies before they could join together. He defeated the Austrian general Beaulieu at the Battle of Lodi on 10 May 1796. Then he laid siege to the fortress of Mantua. Austria sent army after army to rescue it.",
+          "body": "In 1796, France was still at war with Austria and its Italian allies. Napoleon was given command of the French army in Italy. He was 26 years old. The campaign would turn him into a national hero. The army he led faced numerically superior Austrian and Sardinian forces.\n\nNapoleon moved fast. He struck at his enemies before they could join together. Sardinia had resisted French armies for over three years. He forced it to accept an armistice on 28 April 1796. He defeated the Austrian general Beaulieu at the Battle of Lodi on 10 May 1796. Then he laid siege to the fortress of Mantua. Austria sent army after army to rescue it.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -176,7 +176,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1798, Napoleon led an expedition to Egypt. Egypt was then ruled by the Mamluks under the Ottoman Empire. Wikipedia describes the campaign as a springboard for Napoleon's rise to power.\n\nNapoleon took about 36,000 troops. He also took a large team of scholars and scientists. They landed at Alexandria on 28 June 1798. The army marched across the desert toward Cairo. At the Battle of the Pyramids, Napoleon defeated the Mamluks. He took control of Cairo and set up a French government there.",
+          "body": "In 1798, Napoleon led an expedition to Egypt. France was still at war with Britain, but a direct invasion of Britain had become impossible. Napoleon hoped to damage Britain's profitable trade with India instead. Egypt was then ruled by the Mamluks under the Ottoman Empire. Wikipedia describes the campaign as a springboard for Napoleon's rise to power.\n\nNapoleon took about 36,000 troops. He also took a large team of scholars and scientists. They landed at Alexandria on 28 June 1798. The army marched across the desert toward Cairo. At the Battle of the Pyramids, Napoleon defeated the Mamluks. He took control of Cairo and set up a French government there.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -221,7 +221,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1799, France was ruled by a weak Directory of five men. Prices were rising because of poor harvests. The Directory had lost the support of the people.\n\nAbbé Sieyès, one of the Directors, planned to change the government by force. He needed a general. He joined forces with Napoleon. On 9 November 1799, 18 Brumaire in the revolutionary calendar, they carried out a coup. It was bloodless. The Directory was overthrown. In the view of most historians, the coup ended the French Revolution.",
+          "body": "In 1799, France was ruled by a weak Directory of five men. The Republic had been at war with Europe's major powers since 1792. Prices were rising because of poor harvests. The Directory had lost the support of the people.\n\nAbbé Sieyès, one of the Directors, planned to change the government by force. He needed a general. He joined forces with Napoleon. On 9 November 1799, 18 Brumaire in the revolutionary calendar, they carried out a coup. It was bloodless. The Directory was overthrown. In the view of most historians, the coup ended the French Revolution. A thinned-out legislature then named Napoleon, Sieyès and Roger Ducos as provisional consuls.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -266,7 +266,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Before the Revolution, France had no single set of laws. Different regions followed different rules and customs. Since 1793, several commissions had tried to write one code of civil law for all of France. None had succeeded.\n\nBonaparte wanted to finish the task. A commission of four eminent jurists drafted a new civil code. Napoleon did not write it himself. But he chaired many of the commission's meetings. His support was crucial to getting it passed. On 21 March 1804, the Civil Code became law.",
+          "body": "Before the Revolution, France had no single set of laws. Different regions followed different rules and customs. Kings and lords had granted many special privileges. The Revolution swept away the last remains of feudalism. Since 1793, several commissions had tried to write one code of civil law for all of France. None had succeeded.\n\nBonaparte wanted to finish the task. A commission of four eminent jurists drafted a new civil code. Napoleon did not write it himself. But he chaired many of the commission's meetings. His support was crucial to getting it passed. On 21 March 1804, the Civil Code became law. Its clear wording helped end the old legal patchwork.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -355,7 +355,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The peace with Britain soon broke down. In 1805, Britain, Austria and Russia formed the Third Coalition against France. On 21 October 1805, the British admiral Nelson defeated a French and Spanish fleet at Trafalgar. Britain now controlled the seas.\n\nOn land, Napoleon marched his Grande Armée east. He faced a Russian and Austrian army near the village of Austerlitz. Napoleon pretended his army was weak. He even gave up the high ground of the Pratzen Heights. He weakened his right flank to tempt the Allies to attack it.",
+          "body": "The peace with Britain soon broke down. In 1805, Britain, Austria and Russia formed the Third Coalition against France. On 21 October 1805, the British admiral Nelson defeated a French and Spanish fleet at Trafalgar. Britain now controlled the seas.\n\nOn land, Napoleon marched his Grande Armée east. He eliminated an Austrian army in the Ulm campaign and seized Vienna in November. He faced a Russian and Austrian army near the village of Austerlitz. Napoleon pretended his army was weak. He even gave up the high ground of the Pratzen Heights. He weakened his right flank to tempt the Allies to attack it. If they moved against it, they would weaken their own centre.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -446,7 +446,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1812, Napoleon decided to invade Russia. His aim was to force Russia to obey the blockade of Britain. He gathered an army of more than 450,000 men, with 150,000 horses and 1,400 cannons.\n\nOn 24 June 1812, the Grande Armée crossed the Neman River into Russia. The Russians retreated deeper into their country and refused to give battle. Disease, desertion and poor supplies cost the French heavily. On 7 September, at Borodino, 110 kilometres west of Moscow, the two armies clashed. Napoleon failed to destroy the Russian army.",
+          "body": "In 1812, Napoleon decided to invade Russia. Russia had been his ally since 1807 and had joined his blockade of Britain. His aim was to force Russia to obey the blockade of Britain. He gathered an army of more than 450,000 men, with 150,000 horses and 1,400 cannons.\n\nOn 24 June 1812, the Grande Armée crossed the Neman River into Russia. The Russians retreated deeper into their country and refused to give battle. A new commander, Mikhail Kutuzov, largely continued the retreat. Disease, desertion and poor supplies cost the French heavily. On 7 September, at Borodino, 110 kilometres west of Moscow, the two armies clashed. Napoleon failed to destroy the Russian army.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -457,7 +457,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 14 September, Napoleon entered Moscow with about 100,000 men. He found the city deserted and in flames. The Russian governor had left it burning. The tsar would not make peace.\n\nAfter five weeks, Napoleon retreated. Winter set in. By the Berezina River, he had only about 49,000 fighting men. Of the 450,000 who entered Russia, only about 120,000 survived. About 380,000 were dead, missing or captured, half of them from disease. Exact figures are uncertain.",
+          "body": "On 14 September, Napoleon entered Moscow with about 100,000 men. He found the city deserted and in flames. The Russian governor had left it burning. The tsar would not make peace.\n\nAfter five weeks, Napoleon retreated. Winter set in. Food, warm clothing and supplies for the horses ran short. Russian peasants and Cossacks harassed the retreating army. By the Berezina River, he had only about 49,000 fighting men. Of the 450,000 who entered Russia, only about 120,000 survived. About 380,000 were dead, missing or captured, half of them from disease. Exact figures are uncertain.",
           "blocks": [
             {
               "type": "key",
@@ -502,7 +502,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The French were defeated. The fighting caused about 133,000 casualties. It was the largest battle of the Napoleonic Wars. Some historians call it the deciding battle of the wars.\n\nNapoleon retreated to France. The Allies followed and invaded France early the next year. Napoleon was forced to abdicate. In May 1814, he was exiled to the small Mediterranean island of Elba. The old royal family returned, and Louis XVIII became king of France.",
+          "body": "The French were defeated. The fighting caused about 133,000 casualties. It was the largest battle of the Napoleonic Wars. Some historians call it the deciding battle of the wars. Tsar Alexander now pressed to carry the war into France.\n\nNapoleon retreated to France. The Coalition went on to dissolve the Confederation of the Rhine, his bloc of German states. The Allies followed and invaded France early the next year. Napoleon was forced to abdicate. In May 1814, he was exiled to the small Mediterranean island of Elba. The old royal family returned, and Louis XVIII became king of France.",
           "blocks": [
             {
               "type": "key",
