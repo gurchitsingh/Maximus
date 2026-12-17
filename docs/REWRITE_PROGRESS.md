@@ -77,3 +77,9 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 | great-depression | 36 (6 x 6 pairs; pair 6 is L11 alone) | 12 | 24 | 0 FAIL 0 WARN | 0 FAIL |
 | dotcom-bubble | 30 (6 x 5 pairs; pair 5 is L9 alone) | 12 | 24 | 0 FAIL 0 WARN | 0 FAIL |
 | housing-crisis | 30 (6 x 5 pairs) | 12 | 23 | 0 FAIL 0 WARN | 0 FAIL |
+
+## Lengthen D (branch content/lengthen-d)
+
+Pages under 90 words lengthened to 100-115 by inserted sentences only; no existing sentence edited.
+
+- sikh-history: 2 pages lengthened (L4 p1 from the PunjabSaga Sikh source, L9 p2 from Sikh Confederacy); 9 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
