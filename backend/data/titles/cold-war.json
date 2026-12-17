@@ -94,7 +94,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1947, Greece was fighting communist rebels. Turkey faced Soviet pressure over the straits to the Black Sea. British help to Turkey had ended that year.\n\nOn 12 March 1947, President Truman spoke to Congress. He said the United States must support free peoples resisting attempted subjugation. He warned that without aid, Greece and Turkey might fall into the communist bloc. This became the Truman Doctrine. It shifted American policy from wartime alliance with the Soviet Union to containment. The aim was to stop Soviet power from spreading further.",
+          "body": "In 1947, Greece was fighting communist rebels. Turkey faced Soviet pressure over the straits to the Black Sea. British help to Turkey had ended that year. Britain warned that its own economy could no longer support the Greek government.\n\nOn 12 March 1947, President Truman spoke to Congress. He said the United States must support free peoples resisting attempted subjugation. He warned that without aid, Greece and Turkey might fall into the communist bloc. This became the Truman Doctrine. It shifted American policy from wartime alliance with the Soviet Union to containment. The aim was to stop Soviet power from spreading further. In May 1947, Congress approved 400 million dollars in aid for both countries.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -185,7 +185,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After the Second World War, Korea was divided at the 38th parallel. The Soviet Union controlled the north and the United States the south. In 1948, each side formed its own government.\n\nOn 25 June 1950, North Korea invaded South Korea. The Soviet representative was absent from the United Nations Security Council. The Council called on members to help repel the invasion. A United Nations force led by the United States came to South Korea's aid. At first, it was pushed back to a small area in the south-east.",
+          "body": "After the Second World War, Korea was divided at the 38th parallel. The Soviet Union controlled the north and the United States the south. In 1948, each side formed its own government. Both governments claimed to rule all of Korea.\n\nOn 25 June 1950, North Korea invaded South Korea. Its leader, Kim Il Sung, had sought Stalin's support for an invasion since March 1949. The Soviet representative was absent from the United Nations Security Council. The Council called on members to help repel the invasion. A United Nations force led by the United States came to South Korea's aid. At first, it was pushed back to a small area in the south-east.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -229,7 +229,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1955, the Soviet Union formed the Warsaw Pact, a military alliance of the Eastern Bloc. It matched NATO in the West. Soviet troops were based across Eastern Europe.\n\nOn 23 October 1956, students in Budapest, Hungary, protested against Soviet domination. The protests grew into a national uprising. A new government under Imre Nagy announced that Hungary would leave the Warsaw Pact. It promised free elections. On 4 November, Soviet troops moved in to crush the revolution. About 2,000 Hungarians were killed. Some 200,000 fled abroad.",
+          "body": "In 1955, the Soviet Union formed the Warsaw Pact, a military alliance of the Eastern Bloc. It matched NATO in the West. Soviet troops were based across Eastern Europe. In February 1956, Nikita Khrushchev denounced Stalin's abuses of power. That raised hopes of reform across the Eastern Bloc.\n\nOn 23 October 1956, students in Budapest, Hungary, protested against Soviet domination. The protests grew into a national uprising. A new government under Imre Nagy announced that Hungary would leave the Warsaw Pact. It promised free elections. On 4 November, Soviet troops moved in to crush the revolution. About 2,000 Hungarians were killed. Some 200,000 fled abroad.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -241,7 +241,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In East Germany, many people were also unhappy. Large numbers escaped to the West through Berlin. On 13 August 1961, the East German government began building the Berlin Wall.\n\nThe wall cut the city in two. It had concrete walls, guard towers and a wide death strip. Guards were allowed to shoot people who tried to cross. The Berlin Wall became the most famous symbol of the Cold War. It showed the Iron Curtain in concrete.",
+          "body": "In East Germany, many people were also unhappy. Large numbers escaped to the West through Berlin. By 1961, about 3.5 million had left, roughly a fifth of the population. Many were young and well educated, and officials feared a brain drain. On 13 August 1961, the East German government began building the Berlin Wall.\n\nThe wall cut the city in two. It had concrete walls, guard towers and a wide death strip. Guards were allowed to shoot people who tried to cross. The Berlin Wall became the most famous symbol of the Cold War. It showed the Iron Curtain in concrete.",
           "blocks": [
             {
               "type": "key",
@@ -318,7 +318,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Vietnam was divided into a communist North and a non-communist South. North Vietnam was backed by the Soviet Union and China. The communist Viet Cong fought a guerrilla war in the South. The United States supported South Vietnam.\n\nIn 1964, after the Gulf of Tonkin incident, Congress gave President Lyndon B. Johnson authority to expand the war. He did not need to declare war. Johnson began bombing North Vietnam and sent in combat troops. The number of American soldiers rose from 184,000 in 1966 to 536,000 in 1969.",
+          "body": "Vietnam was divided into a communist North and a non-communist South. The division followed France's defeat in the First Indochina War in 1954. North Vietnam was backed by the Soviet Union and China. The communist Viet Cong fought a guerrilla war in the South. The United States supported South Vietnam. American leaders feared that if one country fell to communism, its neighbours would follow.\n\nIn 1964, after the Gulf of Tonkin incident, Congress gave President Lyndon B. Johnson authority to expand the war. He did not need to declare war. Johnson began bombing North Vietnam and sent in combat troops. The number of American soldiers rose from 184,000 in 1966 to 536,000 in 1969.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -363,7 +363,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After the Cuban crisis, both superpowers looked for ways to lower tensions. The Soviet Union and China had also fallen out. In 1969 they clashed on their border.\n\nFrom 1969, President Nixon tried a new approach called détente. He wanted to avoid a dangerous escalation with the Eastern Bloc. His government promoted dialogue with the Soviet leaders. The goal was to negotiate limits on weapons. Nixon also reached out to China, which was now a rival of the Soviet Union.",
+          "body": "After the Cuban crisis, both superpowers looked for ways to lower tensions. They set up a direct hotline between Washington and Moscow, so leaders could talk quickly in a crisis. The Soviet Union and China had also fallen out. In 1969 they clashed on their border.\n\nFrom 1969, President Nixon tried a new approach called détente. He wanted to avoid a dangerous escalation with the Eastern Bloc. His government promoted dialogue with the Soviet leaders. The goal was to negotiate limits on weapons. Nixon also reached out to China, which was now a rival of the Soviet Union. Both sides still mistrusted each other, and the risk of nuclear war remained.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -375,7 +375,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In 1972, Nixon visited China. It began a new relationship between the two countries. That same year, the United States and the Soviet Union signed treaties limiting their nuclear arsenals.\n\nFurther agreements followed, including the Helsinki Accords in 1975. For a few years, tensions eased. But historians still debate how successful détente was. By the end of the 1970s, new crises were pulling the superpowers apart again.",
+          "body": "In 1972, Nixon visited China. It began a new relationship between the two countries. That same year, the United States and the Soviet Union signed treaties limiting their nuclear arsenals.\n\nFurther agreements followed, including the Helsinki Accords in 1975. They covered economic and political questions, as well as human rights. For a few years, tensions eased. But historians still debate how successful détente was. By the end of the 1970s, new crises were pulling the superpowers apart again. Both sides still aimed thousands of nuclear warheads at each other.",
           "blocks": [
             {
               "type": "key",
@@ -409,7 +409,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1978, a communist party seized power in Afghanistan in the Saur Revolution. Many Afghans rose up against it. In March 1979, a violent uprising broke out in the city of Herat.\n\nThe Afghan government could not put down the rebels alone. In 1979, it sent over 20 requests to Moscow for military help. At first, Soviet leaders declined to send troops. But in December 1979, Soviet forces entered Afghanistan. They planned to secure the towns and roads quickly and leave within a year.",
+          "body": "In 1978, a communist party seized power in Afghanistan in the Saur Revolution. Many Afghans rose up against it. The new government was itself split by bitter rivalries between factions. In March 1979, a violent uprising broke out in the city of Herat.\n\nThe Afghan government could not put down the rebels alone. In 1979, it sent over 20 requests to Moscow for military help. At first, Soviet leaders declined to send troops. Then, in September 1979, Hafizullah Amin seized power and had the leader, Nur Muhammad Taraki, killed. But in December 1979, Soviet forces entered Afghanistan. They planned to secure the towns and roads quickly and leave within a year.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -454,7 +454,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By the 1980s, the Soviet economy was struggling. The arms race and the war in Afghanistan were costly.\n\nIn 1985, Mikhail Gorbachev became leader of the Soviet Union. He wanted to reform the Soviet system. He promoted glasnost, meaning openness, and perestroika, meaning restructuring. He said no subject was off limits for open discussion in the media. Political prisoners were freed. Gorbachev also tried to reform the economy. He spoke of peaceful coexistence with the West as a goal in itself.",
+          "body": "By the 1980s, the Soviet economy was struggling. The arms race and the war in Afghanistan were costly. The country had sunk into a period of political and economic stagnation.\n\nIn 1985, Mikhail Gorbachev became leader of the Soviet Union. He wanted to reform the Soviet system. He realised that reviving the economy would require changing its political and social structures. He promoted glasnost, meaning openness, and perestroika, meaning restructuring. He said no subject was off limits for open discussion in the media. Political prisoners were freed. Gorbachev also tried to reform the economy. He spoke of peaceful coexistence with the West as a goal in itself.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -466,7 +466,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Gorbachev's reforms expanded political freedoms. They also loosened Soviet control over Eastern Europe. In 1989, people across the Eastern Bloc rose up against their communist governments.\n\nIn Poland, Hungary, East Germany, Czechoslovakia and elsewhere, communist rule collapsed. Unlike in Hungary in 1956, the Soviet army did not move in to stop them. In 1990, all fifteen Soviet republics held their first competitive elections. Reformers and nationalists won many seats. The Iron Curtain was lifting.",
+          "body": "Gorbachev's reforms expanded political freedoms. They also loosened Soviet control over Eastern Europe. In 1989, people across the Eastern Bloc rose up against their communist governments. That summer, Hungary opened its border, giving East Germans a new route to the West.\n\nIn Poland, Hungary, East Germany, Czechoslovakia and elsewhere, communist rule collapsed. Unlike in Hungary in 1956, the Soviet army did not move in to stop them. In December 1989, Gorbachev and President Bush declared the Cold War over at Malta. In 1990, all fifteen Soviet republics held their first competitive elections. Reformers and nationalists won many seats. The Iron Curtain was lifting.",
           "blocks": [
             {
               "type": "key",
@@ -500,7 +500,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1989, thousands of East Germans fled to the West through other countries. Protests spread across East Germany. The government decided to ease travel rules.\n\nOn the evening of 9 November 1989, an official named Günter Schabowski held a press conference. It was broadcast live. He had not been fully briefed. He announced that East Germans could now travel freely. A reporter asked when the rule would take effect. Schabowski replied that, as far as he knew, it took effect immediately.",
+          "body": "In 1989, thousands of East Germans fled to the West through other countries. Hungary had opened its border in August, and others crowded into the West German embassy in Prague. Protests spread across East Germany. The government decided to ease travel rules. It hoped that letting refugees leave directly would ease the pressure on neighbouring countries.\n\nOn the evening of 9 November 1989, an official named Günter Schabowski held a press conference. It was broadcast live. He had not been fully briefed. He announced that East Germans could now travel freely. A reporter asked when the rule would take effect. Schabowski replied that, as far as he knew, it took effect immediately.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -511,7 +511,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "That night, crowds gathered at the Berlin Wall's crossing points. The guards had no clear orders. In the late evening, they let people pass. Television showed the scenes around the world. Strangers hugged and celebrated together.\n\nIn the following days, thousands crossed the border. People nicknamed wallpeckers used tools to chip off pieces of the wall as souvenirs. In 1990, East Germans voted in free elections. On 3 October 1990, Germany was reunified.",
+          "body": "That night, crowds gathered at the Berlin Wall's crossing points. They demanded that the border guards open the gates at once. The guards had no clear orders. In the late evening, they let people pass. At Bornholmer Street, the commander, Harald Jäger, gave in and opened his checkpoint. Television showed the scenes around the world. Strangers hugged and celebrated together.\n\nIn the following days, thousands crossed the border. People nicknamed wallpeckers used tools to chip off pieces of the wall as souvenirs. In 1990, East Germans voted in free elections. On 3 October 1990, Germany was reunified.",
           "blocks": [
             {
               "type": "key",
@@ -555,7 +555,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 25 December 1991, Gorbachev resigned. He handed his powers, including control of the nuclear launch codes, to the Russian president, Boris Yeltsin. That evening, the Soviet flag was lowered from the Kremlin for the last time.\n\nOn 26 December 1991, the Soviet Union was formally dissolved. The Cold War was over. Its fifteen republics became independent countries. The United States was left as the sole remaining superpower.",
+          "body": "On 25 December 1991, Gorbachev resigned. He handed his powers, including control of the nuclear launch codes, to the Russian president, Boris Yeltsin. That evening, the Soviet flag was lowered from the Kremlin for the last time.\n\nOn 26 December 1991, the Soviet Union was formally dissolved. The Cold War was over. Its fifteen republics became independent countries. Years of economic stagnation, the cost of the arms race and rising nationalism had all contributed. Gorbachev's own reforms had helped to destabilise the system. The United States was left as the sole remaining superpower.",
           "blocks": [
             {
               "type": "key",

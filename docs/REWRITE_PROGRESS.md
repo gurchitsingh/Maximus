@@ -87,3 +87,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - ancient-egypt: no page under 90 words, no change. Validator and grounding 0 FAIL.
 - american-civil-war: 10 pages lengthened to 100-115 words from the live Wikipedia articles already cited on each page. No stored source text for this title.
 - british-empire: 11 pages lengthened to 100-115 words from the live Wikipedia articles already cited on each page. No stored source text for this title.
+- cold-war: 13 pages lengthened to 100-115 words from the live Wikipedia articles already cited on each page. No stored source text for this title.
