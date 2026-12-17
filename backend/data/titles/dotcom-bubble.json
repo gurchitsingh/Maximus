@@ -37,7 +37,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In the mid-1990s, the World Wide Web and the internet were being widely adopted. Many investors believed the internet would change everything. They wanted to own a piece of the companies building it.\n\nNetscape made the most popular web browser, Netscape Navigator. Its revenues were doubling every quarter in 1995. But it had not yet made a profit. It was unusual then for a company to sell shares to the public before making money. On 9 August 1995, just sixteen months after it was founded, Netscape did exactly that.",
+          "body": "In the mid-1990s, the World Wide Web and the internet were being widely adopted. Many investors believed the internet would change everything. They wanted to own a piece of the companies building it. Venture capital was easy to raise, and falling interest rates had made more money available.\n\nNetscape made the most popular web browser, Netscape Navigator. Its revenues were doubling every quarter in 1995. But it had not yet made a profit. It was unusual then for a company to sell shares to the public before making money. On 9 August 1995, just sixteen months after it was founded, Netscape did exactly that.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -83,7 +83,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Netscape dominated the browser market in 1995. Microsoft, the maker of the Windows operating system, had licensed an older browser called Mosaic to build its own.\n\nMicrosoft released its own browser, Internet Explorer, in August 1995. Unlike Netscape Navigator, it was free for all Windows users, including businesses. Microsoft later bundled Internet Explorer with every copy of Windows. Since most computers ran Windows, users already had it installed. Netscape found it hard to compete. The first browser war ran from 1995 to 2001.",
+          "body": "Netscape dominated the browser market in 1995. But it was a small, financially vulnerable company that earned the great bulk of its income from one product. Microsoft could use revenue from Windows to fund a free rival. Microsoft, the maker of the Windows operating system, had licensed an older browser called Mosaic to build its own.\n\nMicrosoft released its own browser, Internet Explorer, in August 1995. Unlike Netscape Navigator, it was free for all Windows users, including businesses. Microsoft later bundled Internet Explorer with every copy of Windows. Since most computers ran Windows, users already had it installed. Netscape found it hard to compete. The first browser war ran from 1995 to 2001.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -182,7 +182,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Pets.com launched in November 1998. It sold pet supplies online, from food to toys, and delivered them to people's homes. Its founders believed shoppers would buy pet products online.\n\nThe company spent heavily on marketing. Its mascot was a talking sock puppet dog. The puppet appeared in the 1999 Macy's Thanksgiving Day Parade. It was even interviewed by People magazine. In January 2000, Pets.com paid 1.2 million dollars for an advertisement during the Super Bowl. Seventeen dot-com companies advertised during that game.",
+          "body": "Pets.com launched in November 1998. It sold pet supplies online, from food to toys, and delivered them to people's homes. Its founders believed shoppers would buy pet products online. Yet no independent market research was done before the launch. Even before advertising costs, Pets.com was selling goods for far less than it paid for them.\n\nThe company spent heavily on marketing. Its mascot was a talking sock puppet dog. The puppet appeared in the 1999 Macy's Thanksgiving Day Parade. It was even interviewed by People magazine. In January 2000, Pets.com paid 1.2 million dollars for an advertisement during the Super Bowl. Seventeen dot-com companies advertised during that game.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -193,7 +193,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In February 2000, Pets.com sold shares to the public at 11 dollars each. It raised 82.5 million dollars. Sales rose fast, but the company never made a profit.\n\nOn 7 November 2000, Pets.com announced it would shut down. It laid off 255 of its 320 workers. On the day of the announcement, its shares were worth just 19 cents. Pets.com became one of the best-known symbols of the dot-com crash.",
+          "body": "In February 2000, Pets.com sold shares to the public at 11 dollars each. It raised 82.5 million dollars. Sales rose fast, but the company never made a profit. Shipping heavy bags of cat litter and cans of pet food was costly. Discounts and free shipping made profit impossible.\n\nOn 7 November 2000, Pets.com announced it would shut down. It laid off 255 of its 320 workers. On the day of the announcement, its shares were worth just 19 cents. Pets.com became one of the best-known symbols of the dot-com crash.",
           "blocks": [
             {
               "type": "key",
@@ -227,7 +227,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Other start-ups dreamed even bigger. Boo.com was a London company that planned to sell fashion clothing online. Its founders had already built a successful online bookshop. Investors trusted them.\n\nAfter several delays, Boo.com launched in the autumn of 1999. By October, it had 400 staff in offices across Europe and New York. In the United States, Webvan promised to deliver groceries within a 30-minute window of the customer's choosing. It ordered warehouses costing 1 billion dollars and bought a fleet of delivery trucks.",
+          "body": "Other start-ups dreamed even bigger. Boo.com was a London company that planned to sell fashion clothing online. Its founders had already built a successful online bookshop. Investors trusted them.\n\nAfter several delays, Boo.com launched in the autumn of 1999. By October, it had 400 staff in offices across Europe and New York. In the United States, Webvan promised to deliver groceries within a 30-minute window of the customer's choosing. It ordered warehouses costing 1 billion dollars and bought a fleet of delivery trucks. Venture capitalists put more than 396 million dollars into Webvan, which hoped to serve 26 cities by 2001.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -239,7 +239,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Boo.com spent 135 million dollars of investors' money in just 18 months. On 18 May 2000, it was placed into receivership and closed.\n\nWebvan sold shares to the public in November 1999. At that point it had earned only 395,000 dollars in total sales. Yet investors valued it at more than 4.8 billion dollars. Webvan lost over 800 million dollars. In 2001, it went bankrupt, and 2,000 workers lost their jobs.",
+          "body": "Boo.com spent 135 million dollars of investors' money in just 18 months. On 18 May 2000, it was placed into receivership and closed. It had expanded into several countries at once. The plan counted on new investor money, which dried up in 2000.\n\nWebvan sold shares to the public in November 1999. At that point it had earned only 395,000 dollars in total sales. Yet investors valued it at more than 4.8 billion dollars. Webvan lost over 800 million dollars. In 2001, it went bankrupt, and 2,000 workers lost their jobs.",
           "blocks": [
             {
               "type": "key",
@@ -273,7 +273,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "America Online, or AOL, was an internet company led by Steve Case. It sold internet access and online services to millions of homes. Its share price had soared during the boom.\n\nTime Warner was an old media giant. It owned magazines, film studios and cable television. It had far more assets and revenue than AOL. But AOL's shares were valued so highly that AOL could afford to buy it. The leaders of both companies believed that joining traditional media with the internet would create a powerful new business.",
+          "body": "America Online, or AOL, was an internet company led by Steve Case. It sold internet access and online services to millions of homes. Its share price had soared during the boom.\n\nTime Warner was an old media giant. It owned magazines, film studios and cable television. It had far more assets and revenue than AOL. But AOL's shares were valued so highly that AOL could afford to buy it. The leaders of both companies believed that joining traditional media with the internet would create a powerful new business. Under the plan, AOL co-founder Steve Case would be executive chairman. Time Warner's Gerald Levin would be chief executive of the new company.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -329,7 +329,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 3 April 2000, a judge ruled that Microsoft had broken competition law. Microsoft's shares fell 15 percent in a day. The Nasdaq dropped 8 percent. Many saw the ruling as bad news for all of technology.\n\nOn 14 April, the Nasdaq fell 9 percent. That week, it lost 25 percent of its value. By June, dot-com companies were cutting back their advertising. The bubble had begun to burst.",
+          "body": "On 3 April 2000, a judge ruled that Microsoft had broken competition law. Microsoft's shares fell 15 percent in a day. The Nasdaq dropped 8 percent. Many saw the ruling as bad news for all of technology.\n\nOn 14 April, the Nasdaq fell 9 percent. That week, it lost 25 percent of its value. Part of the selling came from investors who needed cash before Tax Day, to pay tax on earlier gains. By June, dot-com companies were cutting back their advertising. The bubble had begun to burst.",
           "blocks": [
             {
               "type": "key",
@@ -362,7 +362,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "There was no single day when the bubble burst. Instead, prices fell in waves for more than two years.\n\nMany dot-com companies ran out of money and closed. Others were bought cheaply by rivals. Even big, profitable companies lost much of their value. Cisco Systems, which made internet equipment, lost 80 percent of its share value. Programmers were laid off in large numbers. Fewer students signed up for computer degrees. The September 11 attacks in 2001 pushed share prices down further.",
+          "body": "There was no single day when the bubble burst. Instead, prices fell in waves for more than two years.\n\nMany dot-com companies ran out of money and closed. Others were bought cheaply by rivals. Without new venture capital, survival depended on how fast a company burned through its cash. Advertising and shipping firms that served the dot-coms also cut back. Even big, profitable companies lost much of their value. Cisco Systems, which made internet equipment, lost 80 percent of its share value. Programmers were laid off in large numbers. Fewer students signed up for computer degrees. The September 11 attacks in 2001 pushed share prices down further.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -373,7 +373,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Investors' trust was also hurt by accounting scandals. The energy company Enron collapsed in 2001. The telecoms company WorldCom followed in 2002.\n\nOn 9 October 2002, the Nasdaq reached its lowest point. It had fallen 78 percent from its peak. It had given up all its gains from the bubble years. By then, stocks had lost about 5 trillion dollars in value since the peak.",
+          "body": "Investors' trust was also hurt by accounting scandals. The energy company Enron collapsed in 2001. The telecoms company WorldCom followed in 2002. Telecoms companies had already invested huge sums, mostly borrowed, in cables and networks. The new capacity vastly outstripped the growth in demand.\n\nOn 9 October 2002, the Nasdaq reached its lowest point. It had fallen 78 percent from its peak. It had given up all its gains from the bubble years. By then, stocks had lost about 5 trillion dollars in value since the peak.",
           "blocks": [
             {
               "type": "key",
@@ -419,7 +419,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Amazon slowly expanded from books to almost every kind of product. It later grew into one of the largest companies in the world.\n\nIt took the Nasdaq fifteen years to recover. On 23 April 2015, it finally closed above its March 2000 record. The dot-com bubble left a lasting lesson. A new technology can be real and important, while many of the companies built on it still fail.",
+          "body": "Amazon slowly expanded from books to almost every kind of product. It later grew into one of the largest companies in the world. Amazon was far from the only survivor. About 48 percent of dot-com companies survived through 2004, though at lower values.\n\nIt took the Nasdaq fifteen years to recover. On 23 April 2015, it finally closed above its March 2000 record. The dot-com bubble left a lasting lesson. A new technology can be real and important, while many of the companies built on it still fail.",
           "blocks": [
             {
               "type": "key",
@@ -438,7 +438,8 @@
           },
           "source_ids": [
             "dotcom-bubble.s11",
-            "dotcom-bubble.s10"
+            "dotcom-bubble.s10",
+            "dotcom-bubble.s01"
           ]
         }
       ]
