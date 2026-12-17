@@ -81,3 +81,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 ## Lengthen pages (branch content/lengthen-c)
 
 - napoleon: 8 pages lengthened to 107-114 words, insert-only, validator and grounding 0 FAIL.
+- rajput-history: 5 pages lengthened to 108-114 words, insert-only, validator and grounding 0 FAIL.

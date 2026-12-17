@@ -86,7 +86,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Prithviraj Chauhan was born around 1166. He was a king of the Chauhan dynasty. His capital was Ajmer, in what is now Rajasthan. He became king as a boy, around 1177.\n\nTo the northwest, a new power was rising. Muhammad of Ghor led the Ghurid armies from what is now Afghanistan. Sometime before January 1191, his army captured the fort of Tabarhindah, today's Bathinda. The fort had probably been under Chauhan control. Prithviraj gathered a confederacy of Rajput kings to meet the threat.",
+          "body": "Prithviraj Chauhan was born around 1166. He was a king of the Chauhan dynasty. His capital was Ajmer, in what is now Rajasthan. He became king as a boy, around 1177. His father, King Someshvara, had died, and his mother ruled as regent.\n\nTo the northwest, a new power was rising. Muhammad of Ghor led the Ghurid armies from what is now Afghanistan. The Ghurids had already captured Multan in 1175 and conquered Lahore in 1186. Sometime before January 1191, his army captured the fort of Tabarhindah, today's Bathinda. The fort had probably been under Chauhan control. Prithviraj gathered a confederacy of Rajput kings to meet the threat.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -278,7 +278,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Sangram Singh, known as Rana Sanga, was born on 12 April 1482. He became Maharana of Mewar on 24 May 1509. Around Mewar were the powerful sultanates of Malwa, Gujarat and Delhi.\n\nSanga was a fierce warrior. He fought many battles against these sultans. He is said to have received more than 80 wounds in his lifetime. He lost an eye in battle. In 1519, he defeated the Malwa Sultanate at the Battle of Gagron. He also beat the Lodi sultans of Delhi at Khatoli.",
+          "body": "Sangram Singh, known as Rana Sanga, was born on 12 April 1482. He became Maharana of Mewar on 24 May 1509. He was the third son of King Raimal. He won the throne only after a struggle with his brothers. Around Mewar were the powerful sultanates of Malwa, Gujarat and Delhi.\n\nSanga was a fierce warrior. He fought many battles against these sultans. He is said to have received more than 80 wounds in his lifetime. He lost an eye in battle. In 1519, he defeated the Malwa Sultanate at the Battle of Gagron. He then captured much of eastern Malwa. He also beat the Lodi sultans of Delhi at Khatoli.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -322,7 +322,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After Panipat, Babur ruled Delhi and Agra. Rana Sanga gathered a large army of Rajput allies to challenge him. Babur's soldiers were worried by the size of Sanga's forces.\n\nBabur prepared his army as he had at Panipat. He lined up carts along his front, with gaps between them for guns and cannons.",
+          "body": "After Panipat, Babur ruled Delhi and Agra. Sanga soon realised that Babur meant to stay in India. Rana Sanga gathered a large army of Rajput allies to challenge him. He hoped to drive Babur out of India or confine him to Afghanistan. Babur's soldiers were worried by the size of Sanga's forces.\n\nBabur prepared his army as he had at Panipat. He lined up carts along his front, with gaps between them for guns and cannons. Ditches protected his flanks.",
           "blocks": [
             {
               "type": "context",
@@ -376,7 +376,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After Sanga's death, Mewar was weak and divided. His son Vikramaditya was young and unpopular. In 1535, Bahadur Shah of Gujarat took advantage of the unrest. He besieged and sacked Chittor.\n\nSanga's last son, Udai Singh II, survived. He later ruled Mewar and founded the city of Udaipur. In 1567, the Mughal emperor Akbar marched on Chittor. On Akbar's advance, Udai Singh moved to the hills of his kingdom. His war councils advised it. He left the fort under the command of Jaimal Rathore.",
+          "body": "After Sanga's death, Mewar was weak and divided. His son Vikramaditya was young and unpopular. In 1535, Bahadur Shah of Gujarat took advantage of the unrest. He besieged and sacked Chittor.\n\nSanga's last son, Udai Singh II, survived. He later ruled Mewar and founded the city of Udaipur. Akbar had sent envoys asking him to accept Mughal authority, but Udai Singh refused. In 1567, the Mughal emperor Akbar marched on Chittor. Chittor mattered to Akbar because it helped secure a stable route to Malwa and Gujarat. On Akbar's advance, Udai Singh moved to the hills of his kingdom. His war councils advised it. He left the fort under the command of Jaimal Rathore.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -422,7 +422,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Pratap Singh, known as Maharana Pratap, was the son of Udai Singh II. He was born in 1540. In 1572, he was crowned Rana of Mewar. Akbar now held Chittor and eastern Mewar. He wanted a stable route to Gujarat through the rest of Mewar.\n\nMany Rajput rulers had already joined the Mughals. Some served as Akbar's generals. Some Rajput families married their daughters into the Mughal family. The Sisodias of Mewar did not. They had not accepted Mughal rule.",
+          "body": "Pratap Singh, known as Maharana Pratap, was the son of Udai Singh II. He was born in 1540. When Udai Singh died in 1572, one queen wanted her son Jagmal to rule. Senior courtiers preferred Pratap, the eldest son. In 1572, he was crowned Rana of Mewar. Akbar now held Chittor and eastern Mewar. He wanted a stable route to Gujarat through the rest of Mewar.\n\nMany Rajput rulers had already joined the Mughals. Some served as Akbar's generals. Some Rajput families married their daughters into the Mughal family. The Sisodias of Mewar did not. They had not accepted Mughal rule. Mewar was acknowledged as the leading state in Rajasthan, so its refusal mattered.",
           "blocks": [],
           "names": [],
           "image": null,
