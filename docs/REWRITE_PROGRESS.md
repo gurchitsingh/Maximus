@@ -83,3 +83,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 Pages under 90 words lengthened to 100-115 by inserted sentences only; no existing sentence edited.
 
 - sikh-history: 2 pages lengthened (L4 p1 from the PunjabSaga Sikh source, L9 p2 from Sikh Confederacy); 9 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
+- space-history: 16 pages lengthened from the Wikipedia articles already in its sources; 8 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
