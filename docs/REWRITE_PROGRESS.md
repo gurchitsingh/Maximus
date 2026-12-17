@@ -82,3 +82,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 
 - chhatrapati-shivaji-maharaj: no pages under 90 words, nothing changed
 - cleopatra-vii: no pages under 90 words, nothing changed
+- french-revolution: 1 page lengthened (L7p2), from stored s07; L8 vote claim untouched
