@@ -37,7 +37,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "From 2000 to 2003, the US central bank, the Federal Reserve, cut interest rates. Borrowing money became cheaper. Many more Americans could afford to take out a mortgage to buy a home.\n\nLenders also began offering more subprime loans. These are loans to people who may struggle to keep up repayments. Subprime loans charge higher interest rates to make up for the higher risk. Supporters said such loans let in people who had been excluded from home ownership. They included the young and people without savings for a deposit.",
+          "body": "From 2000 to 2003, the US central bank, the Federal Reserve, cut interest rates. Borrowing money became cheaper. Many more Americans could afford to take out a mortgage to buy a home.\n\nLenders also began offering more subprime loans. These are loans to people who may struggle to keep up repayments. Subprime loans charge higher interest rates to make up for the higher risk. Supporters said such loans let in people who had been excluded from home ownership. They included the young and people without savings for a deposit. Lenders competed for market share, and the supply of creditworthy borrowers was limited. Many relaxed their lending standards.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -82,7 +82,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "With easy loans available, demand for homes soared. House prices across the United States climbed year after year. In many places, prices rose faster than family incomes.\n\nMany people came to believe that house prices would always go up. Some official reports said people should not be concerned that prices were rising faster than incomes. They said there was virtually no risk of a national housing bubble. Banks and investors around the world wanted a share of the booming American housing market.",
+          "body": "With easy loans available, demand for homes soared. House prices across the United States climbed year after year. In many places, prices rose faster than family incomes.\n\nMany people came to believe that house prices would always go up. Some official reports said people should not be concerned that prices were rising faster than incomes. They said there was virtually no risk of a national housing bubble. Banks and investors around the world wanted a share of the booming American housing market. Low interest rates and lax lending standards helped push prices up. So did speculation and the failure of regulators to intervene.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -127,13 +127,14 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By the 2000s, many lenders did not keep the mortgages they made. They sold them on to be packaged for investors.\n\nBanks bundled thousands of mortgages together into a pool. They then sold investors securities backed by that pool. These were called mortgage-backed securities. The homeowners' monthly payments flowed through to the investors. During the early to mid-2000s, many subprime loans were packaged this way. The securities were often divided into slices, called tranches. Each slice had a different level of risk.",
+          "body": "By the 2000s, many lenders did not keep the mortgages they made. They sold them on to be packaged for investors. Lenders could pass on both the loans and the risks that came with them. That allowed many to adopt loose standards when deciding who could borrow.\n\nBanks bundled thousands of mortgages together into a pool. They then sold investors securities backed by that pool. These were called mortgage-backed securities. The homeowners' monthly payments flowed through to the investors. During the early to mid-2000s, many subprime loans were packaged this way. The securities were often divided into slices, called tranches. Each slice had a different level of risk.",
           "blocks": [],
           "names": [],
           "image": null,
           "source_ids": [
             "housing-crisis.s03",
-            "housing-crisis.s04"
+            "housing-crisis.s04",
+            "housing-crisis.s01"
           ]
         },
         {
@@ -218,7 +219,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "From 2004 to 2006, interest rates rose again. Many borrowers had adjustable-rate mortgages. Their monthly payments jumped.\n\nAt the same time, house prices stopped rising. Borrowers could no longer sell or refinance their way out of trouble. In early 2007, a wave of defaults and foreclosures swept the country. Families lost their homes. Many subprime lenders went bankrupt. Housing demand and prices continued to fall. Mortgage-backed securities tied to US homes began to collapse in value. So did a vast web of other financial products linked to them.",
+          "body": "From 2004 to 2006, interest rates rose again. Many borrowers had adjustable-rate mortgages. Their monthly payments jumped.\n\nAt the same time, house prices stopped rising. Borrowers could no longer sell or refinance their way out of trouble. In early 2007, a wave of defaults and foreclosures swept the country. Families lost their homes. Many subprime lenders went bankrupt. One of them, New Century, filed for bankruptcy protection on 2 April 2007. Housing demand and prices continued to fall. Mortgage-backed securities tied to US homes began to collapse in value. So did a vast web of other financial products linked to them.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -229,7 +230,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "As house prices kept falling, losses spread through the financial system. A shortage of cash spread to financial institutions around the world. By August 2007, the crisis had spread to credit markets around the world.\n\nIn September 2007, the Federal Reserve began cutting interest rates. But the damage was spreading. In December 2007, the United States officially entered a recession. It became known as the Great Recession.",
+          "body": "As house prices kept falling, losses spread through the financial system. A shortage of cash spread to financial institutions around the world. By August 2007, the crisis had spread to credit markets around the world. On 9 August, BNP Paribas blocked withdrawals from three of its hedge funds. It said cash in the market had dried up, making the funds impossible to value.\n\nIn September 2007, the Federal Reserve began cutting interest rates. But the damage was spreading. In December 2007, the United States officially entered a recession. It became known as the Great Recession.",
           "blocks": [
             {
               "type": "key",
@@ -263,7 +264,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Bear Stearns was one of the largest investment banks in the United States. It had borrowed heavily. By late 2007, each dollar of its own capital supported more than 35 dollars of assets.\n\nIn June 2007, two Bear Stearns hedge funds that had invested in CDOs got into serious trouble. Bear Stearns had to rescue one of them. Other banks began to worry about the risky assets Bear held. In March 2008, its customers rushed to pull out their money. It was a run on the bank.",
+          "body": "Bear Stearns was one of the largest investment banks in the United States. It had borrowed heavily. By late 2007, each dollar of its own capital supported more than 35 dollars of assets.\n\nIn June 2007, two Bear Stearns hedge funds that had invested in CDOs got into serious trouble. Bear Stearns had to rescue one of them. Other banks began to worry about the risky assets Bear held. In March 2008, its customers rushed to pull out their money. It was a run on the bank. Its pool of ready cash fell from 18.1 billion dollars on 10 March to 2 billion on 13 March.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -308,7 +309,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Fannie Mae and Freddie Mac were government-sponsored companies. Together they owned or guaranteed half of the US housing market. They had more than 5 trillion dollars in mortgage-backed securities and debt.\n\nAs the crisis deepened, their losses grew. On 7 September 2008, the federal government took control of them. Meanwhile, the investment bank Lehman Brothers was in deep trouble. It held huge amounts of subprime mortgages. Officials tried to find a buyer. Talks with Bank of America and Barclays failed.",
+          "body": "Fannie Mae and Freddie Mac were government-sponsored companies. Together they owned or guaranteed half of the US housing market. They had more than 5 trillion dollars in mortgage-backed securities and debt.\n\nAs the crisis deepened, their losses grew. Congress had passed a law in July 2008 that let the Treasury advance them money. It also gave a new regulator wider powers over both companies. On 7 September 2008, the federal government took control of them. Meanwhile, the investment bank Lehman Brothers was in deep trouble. It held huge amounts of subprime mortgages. Officials tried to find a buyer. Talks with Bank of America and Barclays failed.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -400,7 +401,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The financial crisis spread into the wider economy. Businesses could not borrow. Many cut jobs. Families cut their spending. Housing markets suffered, and many families faced eviction and foreclosure.\n\nThe International Monetary Fund called it the most severe economic meltdown since the Great Depression of the 1930s. No known economic model had accurately predicted it. In the United States, the recession lasted from December 2007 to June 2009. Some countries, such as China and India, kept growing. But world trade fell, and many countries suffered deep recessions.",
+          "body": "The financial crisis spread into the wider economy. Businesses could not borrow. Many cut jobs. Families cut their spending. Many households had built up record debts, and after prices fell they cut back to pay them off. Housing markets suffered, and many families faced eviction and foreclosure.\n\nThe International Monetary Fund called it the most severe economic meltdown since the Great Depression of the 1930s. No known economic model had accurately predicted it. In the United States, the recession lasted from December 2007 to June 2009. Some countries, such as China and India, kept growing. But world trade fell, and many countries suffered deep recessions.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -446,7 +447,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After the crisis, many people demanded new rules for banks. It had been the worst financial crisis since the Great Depression. They wanted to stop another crash and end taxpayer-funded bailouts.\n\nSenator Chris Dodd and Representative Barney Frank led the effort in Congress. Their law aimed to end the problem of banks that were too big to fail. It also aimed to protect consumers from abusive lending. On 21 July 2010, President Obama signed the Dodd-Frank Act. It was the main legal response to the crisis.",
+          "body": "After the crisis, many people demanded new rules for banks. It had been the worst financial crisis since the Great Depression. They wanted to stop another crash and end taxpayer-funded bailouts.\n\nSenator Chris Dodd and Representative Barney Frank led the effort in Congress. It built on a proposal that Obama had put forward in June 2009 to overhaul financial regulation. Their law aimed to end the problem of banks that were too big to fail. It also aimed to protect consumers from abusive lending. On 21 July 2010, President Obama signed the Dodd-Frank Act. It was the main legal response to the crisis.",
           "blocks": [],
           "names": [],
           "image": null,
