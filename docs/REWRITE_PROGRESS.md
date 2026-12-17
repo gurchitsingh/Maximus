@@ -86,3 +86,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - marcus-aurelius: no pages under 90 words; 1 quiz quote cut under 15 words; validator and grounding 0 FAIL.
 - mongol-empire: no pages under 90 words; 12 quiz quotes cut under 15 words; validator and grounding 0 FAIL.
 - ottoman-empire: no pages under 90 words; 20 quiz quotes cut under 15 words; validator and grounding 0 FAIL.
+- renaissance: no pages under 90 words; 2 proving sentences added for quiz #23 and #32, 15 quotes cut under 15 words; validator and grounding 0 FAIL.
