@@ -82,7 +82,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "After Bloody Sunday, unrest swept through Russia. Workers went on strike. Peasants rose up. Russia was also losing a war against Japan.\n\nIn June 1905, after Japan destroyed the Russian fleet at Tsushima, sailors on the battleship Potemkin mutinied. In October, a railway strike turned into a general strike in Saint Petersburg and Moscow. Workers set up councils called soviets. The first was the Saint Petersburg Soviet of Workers' Deputies. The tsar had to find a way to end the crisis.",
           "blocks": [],
           "names": [],
@@ -93,7 +93,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The tsar issued the October Manifesto. It promised a legislative assembly, called the State Duma. It promised to end censorship, allow freedom of association and widen the right to vote.\n\nThe promises calmed some of the unrest. But the Duma had no power to make laws of its own. It soon clashed with the tsar. In July 1906, Nicholas dissolved the first Duma. He appointed Pyotr Stolypin as prime minister to restore order. Many of the rights granted in 1905 were later undermined.",
           "blocks": [
             {
@@ -224,7 +224,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Vladimir Lenin led the Bolsheviks, a radical socialist party. In 1917, he was living in exile in Switzerland. Russia was at war with Germany, which lay between them.\n\nLenin made a plan to travel through Germany. The German government saw that these exiles could cause trouble for Russia. It agreed to let 32 Russians, including Lenin and his wife, cross Germany in a sealed train carriage. From there they travelled on to Russia. On 3 April 1917, Lenin arrived in Petrograd.",
           "blocks": [
             {
@@ -243,7 +243,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Lenin quickly set out his plans in the April Theses. He called for the soviets, the workers' councils, to take power. His slogan was all power to the soviets.\n\nHe attacked the Provisional Government and the liberals in it. He told the Bolsheviks not to cooperate with it. He called for an end to the war. The theses were published in the Bolshevik newspaper Pravda. His call for peace set the Bolsheviks apart from the other parties.",
           "blocks": [
             {
@@ -544,7 +544,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "By 1922, the Bolsheviks had won the civil war. They had also regained control of Ukraine, Belarus, Georgia, Armenia and Azerbaijan. Each was run as a separate Soviet republic, led by the Communist Party.\n\nThe Bolsheviks wanted to bind these republics together in one state. Delegations from Russia, Ukraine, Belarus and the Transcaucasian republic met in Moscow. They agreed a treaty and a declaration creating a new union. The treaty allowed other republics to join later. Its key government functions would be centred in Moscow.",
           "blocks": [],
           "names": [],
@@ -556,7 +556,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 30 December 1922, the treaty was approved. The Union of Soviet Socialist Republics, or USSR, was born. It began with four founding republics. By 1940, it had grown to 16 republics.\n\nThe revolutions of 1917 had swept away the tsars. In their place stood the world's first communist state. Lenin did not live long to lead it. The Soviet Union would last for almost seventy years. On 8 December 1991, the leaders of Russia, Ukraine and Belarus signed an agreement dissolving it.",
           "blocks": [
             {
@@ -602,7 +602,968 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "russian-revolution.q001",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l01",
+      "prompt": "Who ruled Russia in 1905?",
+      "options": [
+        "Lenin",
+        "Tsar Nicholas II",
+        "Alexander Kerensky",
+        "Pyotr Stolypin"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1905, Russia was ruled by Tsar Nicholas II, who held almost unlimited power.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In 1905, Russia was ruled by Tsar Nicholas II"
+    },
+    {
+      "id": "russian-revolution.q002",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l01",
+      "prompt": "Which priest led the workers' march to the Winter Palace in 1905?",
+      "options": [
+        "Grigori Rasputin",
+        "Georgy Lvov",
+        "Father Georgy Gapon",
+        "Yakov Sverdlov"
+      ],
+      "correct_index": 2,
+      "explanation": "Father Georgy Gapon led a workers' organisation in Saint Petersburg and planned the march.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Father Georgy Gapon was a priest who led a workers' organisation"
+    },
+    {
+      "id": "russian-revolution.q003",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l01",
+      "prompt": "How many dead did officials record on Bloody Sunday?",
+      "options": [
+        "96",
+        "4,000",
+        "1,000",
+        "333"
+      ],
+      "correct_index": 0,
+      "explanation": "Officials recorded 96 dead and 333 injured, but opponents claimed more than 4,000 dead.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Officials recorded 96 dead and 333 injured"
+    },
+    {
+      "id": "russian-revolution.q004",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l02",
+      "prompt": "On which battleship did sailors mutiny in June 1905?",
+      "options": [
+        "The Potemkin",
+        "The Aurora",
+        "The Tsushima",
+        "The Narva"
+      ],
+      "correct_index": 0,
+      "explanation": "In June 1905, sailors on the battleship Potemkin mutinied.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "sailors on the battleship Potemkin mutinied"
+    },
+    {
+      "id": "russian-revolution.q005",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l02",
+      "prompt": "What were the workers' councils set up in 1905 called?",
+      "options": [
+        "Dumas",
+        "Cheka",
+        "Zemstvos",
+        "Soviets"
+      ],
+      "correct_index": 3,
+      "explanation": "During the 1905 general strike, workers set up councils called soviets.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Workers set up councils called soviets"
+    },
+    {
+      "id": "russian-revolution.q006",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l02",
+      "prompt": "Whom did Nicholas appoint as prime minister in 1906 to restore order?",
+      "options": [
+        "Pyotr Stolypin",
+        "Georgy Lvov",
+        "Alexander Kerensky",
+        "Leon Trotsky"
+      ],
+      "correct_index": 0,
+      "explanation": "In July 1906, Nicholas dissolved the first Duma and appointed Pyotr Stolypin as prime minister.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "He appointed Pyotr Stolypin as prime minister"
+    },
+    {
+      "id": "russian-revolution.q007",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l03",
+      "prompt": "At which battle did Russia suffer a major defeat in August 1914?",
+      "options": [
+        "Borodino",
+        "Verdun",
+        "Tsushima",
+        "Tannenberg"
+      ],
+      "correct_index": 3,
+      "explanation": "Russia suffered major defeats in the First World War, including Tannenberg in August 1914.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "including Tannenberg in August 1914"
+    },
+    {
+      "id": "russian-revolution.q008",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l03",
+      "prompt": "Who acted as a healer for the empress's son, Alexei?",
+      "options": [
+        "Georgy Gapon",
+        "Yakov Yurovsky",
+        "Pyotr Stolypin",
+        "Grigori Rasputin"
+      ],
+      "correct_index": 3,
+      "explanation": "Empress Alexandra relied on Grigori Rasputin, a holy man who acted as a healer for her son Alexei.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "She relied on Grigori Rasputin"
+    },
+    {
+      "id": "russian-revolution.q009",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l03",
+      "prompt": "What illness did Alexei suffer from?",
+      "options": [
+        "Typhus",
+        "Haemophilia",
+        "Tuberculosis",
+        "Smallpox"
+      ],
+      "correct_index": 1,
+      "explanation": "Alexei suffered from haemophilia, a bleeding disorder.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Alexei suffered from haemophilia, a bleeding disorder"
+    },
+    {
+      "id": "russian-revolution.q010",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l04",
+      "prompt": "What was the Russian capital called by 1917?",
+      "options": [
+        "Moscow",
+        "Leningrad",
+        "Kiev",
+        "Petrograd"
+      ],
+      "correct_index": 3,
+      "explanation": "By 1917, the capital was called Petrograd and was short of food.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the capital, now called Petrograd"
+    },
+    {
+      "id": "russian-revolution.q011",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l04",
+      "prompt": "Who led the Provisional Government after the tsar abdicated?",
+      "options": [
+        "Vladimir Lenin",
+        "Georgy Lvov",
+        "Leon Trotsky",
+        "Lavr Kornilov"
+      ],
+      "correct_index": 1,
+      "explanation": "The Provisional Government, led by Georgy Lvov, took charge.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Provisional Government, led by Georgy Lvov"
+    },
+    {
+      "id": "russian-revolution.q012",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l04",
+      "prompt": "What was the sharing of power between the Provisional Government and the Petrograd Soviet called?",
+      "options": [
+        "Double rule",
+        "Joint command",
+        "The Duma",
+        "Dual power"
+      ],
+      "correct_index": 3,
+      "explanation": "The Provisional Government had to share power with the Petrograd Soviet, which was called dual power.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "This was called dual power"
+    },
+    {
+      "id": "russian-revolution.q013",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l05",
+      "prompt": "Where was Lenin living in exile in 1917?",
+      "options": [
+        "Finland",
+        "Germany",
+        "Switzerland",
+        "France"
+      ],
+      "correct_index": 2,
+      "explanation": "In 1917, Lenin was living in exile in Switzerland.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "he was living in exile in Switzerland"
+    },
+    {
+      "id": "russian-revolution.q014",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l05",
+      "prompt": "How did Lenin and other exiles travel across Germany?",
+      "options": [
+        "In a sealed train carriage",
+        "On foot over the mountains",
+        "By ship across the Baltic",
+        "In a German army truck"
+      ],
+      "correct_index": 0,
+      "explanation": "Germany let 32 Russians, including Lenin, cross Germany in a sealed train carriage.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "cross Germany in a sealed train carriage"
+    },
+    {
+      "id": "russian-revolution.q015",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l05",
+      "prompt": "In which newspaper were the April Theses published?",
+      "options": [
+        "Izvestia",
+        "Pravda",
+        "The Spark",
+        "The Times"
+      ],
+      "correct_index": 1,
+      "explanation": "The April Theses were published in the Bolshevik newspaper Pravda.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "published in the Bolshevik newspaper Pravda"
+    },
+    {
+      "id": "russian-revolution.q016",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l06",
+      "prompt": "After whom was the July 1917 offensive named?",
+      "options": [
+        "Leon Trotsky",
+        "Alexander Kerensky",
+        "Lavr Kornilov",
+        "Georgy Lvov"
+      ],
+      "correct_index": 1,
+      "explanation": "The July 1917 attack was named the Kerensky Offensive, after the war minister, Alexander Kerensky.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "after the war minister, Alexander Kerensky"
+    },
+    {
+      "id": "russian-revolution.q017",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l06",
+      "prompt": "Where did Lenin flee after the July Days?",
+      "options": [
+        "Switzerland",
+        "Germany",
+        "Siberia",
+        "Finland"
+      ],
+      "correct_index": 3,
+      "explanation": "After the July Days, many Bolshevik leaders were arrested, and Lenin fled to Finland.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Lenin fled to Finland"
+    },
+    {
+      "id": "russian-revolution.q018",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l06",
+      "prompt": "Whom did Kerensky have to ask to defend Petrograd against Kornilov?",
+      "options": [
+        "The Petrograd Soviet",
+        "The tsar's generals",
+        "The German army",
+        "The Czechoslovak Legion"
+      ],
+      "correct_index": 0,
+      "explanation": "Kerensky had to ask the Petrograd Soviet to defend the city against Kornilov.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "he had to ask the Petrograd Soviet to defend the city"
+    },
+    {
+      "id": "russian-revolution.q019",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l07",
+      "prompt": "Who was president of the Petrograd Soviet by autumn 1917?",
+      "options": [
+        "Vladimir Lenin",
+        "Alexander Kerensky",
+        "Leon Trotsky",
+        "Georgy Lvov"
+      ],
+      "correct_index": 2,
+      "explanation": "By autumn 1917, Trotsky was president of the Petrograd Soviet.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Trotsky was president of the Petrograd Soviet"
+    },
+    {
+      "id": "russian-revolution.q020",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l07",
+      "prompt": "In which building did the Military-Revolutionary Committee have its headquarters?",
+      "options": [
+        "The Winter Palace",
+        "The Kremlin",
+        "The Ipatiev House",
+        "The Smolny building"
+      ],
+      "correct_index": 3,
+      "explanation": "The Military-Revolutionary Committee worked from its headquarters in the Smolny building.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "its headquarters in the Smolny building"
+    },
+    {
+      "id": "russian-revolution.q021",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l07",
+      "prompt": "What was the new government formed by the Bolsheviks called?",
+      "options": [
+        "The Provisional Government",
+        "The Council of People's Commissars",
+        "The State Duma",
+        "The Constituent Assembly"
+      ],
+      "correct_index": 1,
+      "explanation": "A new government was formed, the Council of People's Commissars, led by Lenin.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the Council of People's Commissars, led by Lenin"
+    },
+    {
+      "id": "russian-revolution.q022",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l08",
+      "prompt": "Which party won the most seats in the Constituent Assembly election?",
+      "options": [
+        "The Bolsheviks",
+        "The Socialist Revolutionary Party",
+        "The Liberals",
+        "The Monarchists"
+      ],
+      "correct_index": 1,
+      "explanation": "The Socialist Revolutionary Party won 370 seats; the Bolsheviks came second with 175.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Socialist Revolutionary Party won 370 seats"
+    },
+    {
+      "id": "russian-revolution.q023",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l08",
+      "prompt": "How many of the 715 seats did the Bolsheviks win?",
+      "options": [
+        "370",
+        "715",
+        "175",
+        "13"
+      ],
+      "correct_index": 2,
+      "explanation": "The Bolsheviks won 175 of the 715 seats and came second.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Bolsheviks won 175 of the 715 seats"
+    },
+    {
+      "id": "russian-revolution.q024",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l08",
+      "prompt": "What did the deputies find the day after the Assembly met?",
+      "options": [
+        "The Bolsheviks had resigned",
+        "The tsar had returned",
+        "The building was locked",
+        "Lenin had fled"
+      ],
+      "correct_index": 2,
+      "explanation": "The next day, the deputies found the building locked, and the government declared the Assembly dissolved.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the deputies found the building locked"
+    },
+    {
+      "id": "russian-revolution.q025",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l09",
+      "prompt": "Who led the Soviet delegation at the Brest-Litovsk peace talks?",
+      "options": [
+        "Vladimir Lenin",
+        "Georgy Lvov",
+        "Yakov Sverdlov",
+        "Leon Trotsky"
+      ],
+      "correct_index": 3,
+      "explanation": "Trotsky, now in charge of foreign affairs, led the Soviet delegation and tried to stall the talks.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Trotsky, now in charge of foreign affairs, led the Soviet delegation"
+    },
+    {
+      "id": "russian-revolution.q026",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l09",
+      "prompt": "Which group left the government in protest at the treaty of Brest-Litovsk?",
+      "options": [
+        "The Mensheviks",
+        "The Whites",
+        "The Left Socialist Revolutionaries",
+        "The Kadets"
+      ],
+      "correct_index": 2,
+      "explanation": "Many Russians were outraged, and the Left Socialist Revolutionaries left the government in protest.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Left Socialist Revolutionaries left the government in protest"
+    },
+    {
+      "id": "russian-revolution.q027",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l09",
+      "prompt": "What share of the old empire's coalfields did Russia lose at Brest-Litovsk?",
+      "options": [
+        "34 percent",
+        "54 percent",
+        "89 percent",
+        "20 percent"
+      ],
+      "correct_index": 2,
+      "explanation": "The lands lost at Brest-Litovsk held 89 percent of the old empire's coalfields.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "They held 89 percent of its coalfields"
+    },
+    {
+      "id": "russian-revolution.q028",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l10",
+      "prompt": "Which force revolted in Siberia in May 1918?",
+      "options": [
+        "The Red Army",
+        "The Cheka",
+        "The Kronstadt sailors",
+        "The Czechoslovak Legion"
+      ],
+      "correct_index": 3,
+      "explanation": "In May 1918, the Czechoslovak Legion revolted in Siberia.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the Czechoslovak Legion, revolted in Siberia"
+    },
+    {
+      "id": "russian-revolution.q029",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l10",
+      "prompt": "Who rebuilt the Red Army into a powerful force?",
+      "options": [
+        "Admiral Kolchak",
+        "Lavr Kornilov",
+        "Leon Trotsky",
+        "Yakov Yurovsky"
+      ],
+      "correct_index": 2,
+      "explanation": "Leon Trotsky rebuilt the Red Army into a powerful force.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Leon Trotsky rebuilt it into a powerful force"
+    },
+    {
+      "id": "russian-revolution.q030",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l10",
+      "prompt": "What was the Bolshevik secret police called?",
+      "options": [
+        "The Duma",
+        "The Red Guards",
+        "The Cheka",
+        "The Soviet"
+      ],
+      "correct_index": 2,
+      "explanation": "The Cheka, the Bolshevik secret police, carried out mass repression.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Cheka, the Bolshevik secret police"
+    },
+    {
+      "id": "russian-revolution.q031",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l11",
+      "prompt": "Where was the tsar's family moved in 1918?",
+      "options": [
+        "Tobolsk",
+        "Petrograd",
+        "Moscow",
+        "Yekaterinburg"
+      ],
+      "correct_index": 3,
+      "explanation": "In 1918, the family was moved to Yekaterinburg in the Ural Mountains.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "to Yekaterinburg in the Ural Mountains"
+    },
+    {
+      "id": "russian-revolution.q032",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l11",
+      "prompt": "What did the guards call the Ipatiev House?",
+      "options": [
+        "The House of Special Purpose",
+        "The House of the Tsar",
+        "The Red House",
+        "The House of Prisoners"
+      ],
+      "correct_index": 0,
+      "explanation": "The family was held in the Ipatiev House, which their guards called the House of Special Purpose.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the House of Special Purpose"
+    },
+    {
+      "id": "russian-revolution.q033",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l11",
+      "prompt": "When was the Romanovs' burial site found?",
+      "options": [
+        "1979",
+        "1918",
+        "1991",
+        "1922"
+      ],
+      "correct_index": 0,
+      "explanation": "The burial site was found in 1979.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The burial site was found in 1979"
+    },
+    {
+      "id": "russian-revolution.q034",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l12",
+      "prompt": "What did the treaty creating the new union allow?",
+      "options": [
+        "Each republic to have its own army",
+        "The return of the tsar",
+        "Free elections for all parties",
+        "Other republics to join later"
+      ],
+      "correct_index": 3,
+      "explanation": "The treaty creating the new union allowed other republics to join later.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The treaty allowed other republics to join later"
+    },
+    {
+      "id": "russian-revolution.q035",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l12",
+      "prompt": "How many republics did the USSR have by 1940?",
+      "options": [
+        "4",
+        "16",
+        "15",
+        "30"
+      ],
+      "correct_index": 1,
+      "explanation": "The USSR began with four founding republics and had grown to 16 by 1940.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "By 1940, it had grown to 16 republics"
+    },
+    {
+      "id": "russian-revolution.q036",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l12",
+      "prompt": "What does USSR stand for?",
+      "options": [
+        "Union of Soviet Socialist Republics",
+        "United States of Soviet Russia",
+        "Union of Socialist States of Russia",
+        "United Soviet States of the Republics"
+      ],
+      "correct_index": 0,
+      "explanation": "On 30 December 1922, the Union of Soviet Socialist Republics, or USSR, was born.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Union of Soviet Socialist Republics, or USSR"
+    },
+    {
+      "id": "russian-revolution.q037",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l01",
+      "prompt": "What did the shooting of marchers on 22 January 1905 become known as?",
+      "options": [
+        "The July Days",
+        "Bloody Sunday",
+        "The October Manifesto",
+        "The February Revolution"
+      ],
+      "correct_index": 1,
+      "explanation": "The day soldiers fired on the marchers became known as Bloody Sunday.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The day became known as Bloody Sunday"
+    },
+    {
+      "id": "russian-revolution.q038",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l02",
+      "prompt": "What did the October Manifesto promise?",
+      "options": [
+        "An end to the war with Japan",
+        "An elected assembly, the State Duma",
+        "Land for every peasant",
+        "The tsar's abdication"
+      ],
+      "correct_index": 1,
+      "explanation": "In 1905, the October Manifesto promised Russia an elected legislative assembly, the State Duma.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "promised Russia an elected legislative assembly, the State Duma"
+    },
+    {
+      "id": "russian-revolution.q039",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l03",
+      "prompt": "About how many Russian soldiers had been killed in the war by early 1917?",
+      "options": [
+        "About 170,000",
+        "About 1.7 million",
+        "About 17 million",
+        "About 17,000"
+      ],
+      "correct_index": 1,
+      "explanation": "By early 1917, about 1.7 million Russian soldiers had been killed in the war.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "about 1.7 million Russian soldiers had been killed"
+    },
+    {
+      "id": "russian-revolution.q040",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l04",
+      "prompt": "What happened after the Petrograd garrison joined the protesters in 1917?",
+      "options": [
+        "Lenin returned from Finland",
+        "Kornilov marched on Petrograd",
+        "The Duma was dissolved",
+        "Nicholas II abdicated, ending Romanov rule"
+      ],
+      "correct_index": 3,
+      "explanation": "Nicholas II abdicated in March 1917, ending Romanov rule, after the Petrograd garrison joined the protesters.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Nicholas II abdicated in March 1917, ending Romanov rule"
+    },
+    {
+      "id": "russian-revolution.q041",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l05",
+      "prompt": "What was Lenin's slogan in the April Theses?",
+      "options": [
+        "All power to the soviets",
+        "Peace, land and bread for the tsar",
+        "Workers of the world, unite",
+        "Russia for the Russians"
+      ],
+      "correct_index": 0,
+      "explanation": "In his April Theses, Lenin called for all power to the soviets and an end to the war.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "His slogan was all power to the soviets"
+    },
+    {
+      "id": "russian-revolution.q042",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l06",
+      "prompt": "What was the result of General Kornilov's march on Petrograd?",
+      "options": [
+        "It failed, but strengthened the Bolsheviks",
+        "It made Kornilov ruler of Russia",
+        "It brought back the tsar",
+        "It ended the war with Germany"
+      ],
+      "correct_index": 0,
+      "explanation": "General Kornilov's march on Petrograd in August 1917 failed, but it strengthened the Bolsheviks.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "failed, but it strengthened the Bolsheviks"
+    },
+    {
+      "id": "russian-revolution.q043",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l07",
+      "prompt": "Which building, the seat of the Provisional Government, did the Bolsheviks capture?",
+      "options": [
+        "The Smolny building",
+        "The Kremlin",
+        "The Winter Palace",
+        "The Tauride Palace"
+      ],
+      "correct_index": 2,
+      "explanation": "Early on 8 November 1917, the Red Guards captured the Winter Palace, the seat of the Provisional Government.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "they captured the Winter Palace, the seat of the Provisional Government"
+    },
+    {
+      "id": "russian-revolution.q044",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l08",
+      "prompt": "How long did the Constituent Assembly sit before it was dissolved?",
+      "options": [
+        "13 days",
+        "13 hours",
+        "3 months",
+        "One year"
+      ],
+      "correct_index": 1,
+      "explanation": "The Constituent Assembly met for 13 hours in January 1918 before it was dissolved.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "It sat for 13 hours, until the early morning"
+    },
+    {
+      "id": "russian-revolution.q045",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l09",
+      "prompt": "What share of the old empire's population lived in the lands lost at Brest-Litovsk?",
+      "options": [
+        "89 percent",
+        "34 percent",
+        "54 percent",
+        "10 percent"
+      ],
+      "correct_index": 1,
+      "explanation": "Under the Treaty of Brest-Litovsk in 1918, Russia lost lands with 34 percent of the old empire's population.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "lost lands with 34 percent of the old empire's population"
+    },
+    {
+      "id": "russian-revolution.q046",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l10",
+      "prompt": "About how many casualties did the Russian Civil War cause?",
+      "options": [
+        "About 700,000",
+        "An estimated 7 to 12 million",
+        "About 1.7 million",
+        "About 70 million"
+      ],
+      "correct_index": 1,
+      "explanation": "The Russian Civil War caused an estimated 7 to 12 million casualties, most of them civilians.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "an estimated 7 to 12 million casualties"
+    },
+    {
+      "id": "russian-revolution.q047",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l11",
+      "prompt": "When were Nicholas II and his family killed?",
+      "options": [
+        "30 December 1922",
+        "3 March 1918",
+        "The night of 16 to 17 July 1918",
+        "22 January 1905"
+      ],
+      "correct_index": 2,
+      "explanation": "On the night of 16 to 17 July 1918, Nicholas II, his wife and five children were killed at Yekaterinburg.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "It happened on the night of 16 to 17 July 1918"
+    },
+    {
+      "id": "russian-revolution.q048",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l12",
+      "prompt": "When was the USSR created?",
+      "options": [
+        "30 December 1922",
+        "7 November 1917",
+        "3 March 1918",
+        "8 December 1991"
+      ],
+      "correct_index": 0,
+      "explanation": "The USSR was created on 30 December 1922 by four founding republics.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The USSR was created on 30 December 1922"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [

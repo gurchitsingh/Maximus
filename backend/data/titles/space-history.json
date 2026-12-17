@@ -176,7 +176,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The Soviet successes alarmed the United States. Space had become a contest of national prestige and technology. It was also linked to the race to build missiles.\n\nJust weeks after Gagarin's flight, President John F. Kennedy raised the stakes. On 25 May 1961, he asked Congress to commit to a bold goal. America would land a man on the Moon and return him safely to Earth before the end of the decade. Both countries began building giant rockets. The Americans called theirs the Saturn V. The Soviets worked on a rocket called the N1.",
           "blocks": [],
           "names": [],
@@ -187,7 +187,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The American Moon programme was called Apollo. It cost huge sums of money. But it suffered a terrible setback.\n\nOn 27 January 1967, a fire broke out inside an Apollo capsule during a test on the launch pad. All three astronauts inside were killed: Gus Grissom, Ed White and Roger Chaffee. The mission was later named Apollo 1 in their honour. The cabin was filled with pure oxygen, so the fire spread fast. The hatch could not be opened in time.",
           "blocks": [
             {
@@ -265,7 +265,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "By the early 1970s, the United States and the Soviet Union were trying to ease Cold War tensions. This period was called détente.\n\nIn April 1972, the two countries signed an agreement to cooperate in exploring space for peaceful purposes. They planned a joint mission. An American Apollo spacecraft would meet a Soviet Soyuz capsule in orbit. Engineers from both sides had to work together. The Apollo craft carried a docking module specially designed so the two craft could link up. It was used only once.",
           "blocks": [],
           "names": [],
@@ -277,7 +277,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In July 1975, the Apollo and Soyuz spacecraft docked in orbit. It was the first crewed international space mission. American astronaut Thomas Stafford and Soviet cosmonaut Alexei Leonov greeted each other with a handshake.\n\nMillions watched on television. The crews carried out experiments together. The handshake in space became a symbol of détente. It was an early sign that the rivals could work together in space. Years later, that cooperation would grow much larger.",
           "blocks": [
             {
@@ -310,7 +310,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In the late 1970s, the outer planets lined up in a rare way. A spacecraft could use the gravity of one planet to swing on to the next.\n\nNASA built two robot probes to use this chance, Voyager 1 and Voyager 2. Both were launched in 1977. Their mission was to fly past the giant planets Jupiter and Saturn. If all went well, Voyager 2 might also reach Uranus and Neptune. Each probe carried cameras and instruments to send data back to Earth.",
           "blocks": [],
           "names": [],
@@ -321,7 +321,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Both probes flew past Jupiter and Saturn, sending back amazing images. Voyager 1 then headed out of the Solar System. Voyager 2 went on to fly past Uranus and Neptune.\n\nAfter their planet visits, both probes kept going. In August 2012, Voyager 1 became the first human-made object to enter interstellar space. Voyager 2 followed in November 2018. Voyager 1 is the farthest human-made object from Earth.",
           "blocks": [
             {
@@ -354,7 +354,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "After Apollo, NASA wanted a cheaper way to reach orbit. It planned a spacecraft that could be used again and again.\n\nThe Space Shuttle first flew in 1981. It launched like a rocket. On its return, it glided down to land on a runway like a plane. Five orbiters flew a total of 135 missions until 2011. They launched satellites, space probes and the Hubble Space Telescope. They also helped build the International Space Station. But the shuttle was dangerous. Two orbiters were destroyed in accidents.",
           "blocks": [],
           "names": [],
@@ -365,7 +365,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 28 January 1986, the shuttle Challenger broke apart 73 seconds after launch. All seven crew died, including the schoolteacher Christa McAuliffe. Record cold that morning had stiffened rubber seals called O-rings in a booster. The seals failed.\n\nAn inquiry found that engineers had warned about launching in the cold. NASA managers had ignored them. Shuttle flights stopped for 32 months. In 2003, the shuttle Columbia was also lost. In all, the two disasters killed 14 astronauts.",
           "blocks": [
             {
@@ -399,7 +399,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Earth's air blurs the view of telescopes on the ground. A telescope in space could see much more clearly. It could also see kinds of light that the atmosphere blocks.\n\nNASA built the Hubble Space Telescope in the 1970s and 1980s, with help from the European Space Agency. It was named after the astronomer Edwin Hubble. It had a main mirror 2.4 metres wide. Its launch was planned for 1983 but was delayed for years. In 1990, a shuttle finally carried Hubble into orbit.",
           "blocks": [],
           "names": [],
@@ -410,7 +410,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "But Hubble's first images were blurry. Its main mirror had been ground to the wrong shape. In 1993, astronauts flew up on a shuttle and fixed its optics.\n\nHubble is the only telescope designed to be repaired in space by astronauts. Five shuttle missions serviced and upgraded it. Its images have led to many discoveries. They helped scientists measure how fast the universe is expanding. Hubble remains in operation.",
           "blocks": [
             {
@@ -443,7 +443,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The Soviet Union wanted people to live and work in space for long periods. In 1986, it began building a new space station called Mir. The name means peace or world.\n\nMir was the first modular space station. It was put together in orbit, piece by piece, from 1986 to 1996. At the time, it was the largest artificial satellite in orbit. Crews carried out experiments in biology, physics, astronomy and medicine. They studied how humans cope with living in space.",
           "blocks": [],
           "names": [],
@@ -454,7 +454,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Mir was the first space station to be lived in continuously for many years. One cosmonaut, Valeri Polyakov, stayed on board for 437 days in 1994 and 1995. It is still the record for a single spaceflight.\n\nAfter the Soviet Union broke up, Russia ran Mir. American shuttles visited the station in the 1990s. In 2001, Mir was brought down out of orbit. Its experience helped plan a new, bigger station.",
           "blocks": [
             {
@@ -487,7 +487,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In September 1993, the United States and Russia announced an agreement to expand cooperation in space. Old rivals would now build a space station together. They joined Europe, Japan and Canada in the project.\n\nThe first module was launched in 1998. More parts were carried up by Russian rockets and 36 Space Shuttle flights. On 2 November 2000, the first crew, Expedition 1, arrived to live on board. Since then, the station has always had people living on it. It is the longest continuous human presence in space.",
           "blocks": [],
           "names": [],
@@ -498,7 +498,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The International Space Station is the largest spacecraft ever built. It is almost as long as an American football field. It orbits Earth about every 93 minutes, about 400 kilometres up.\n\nFive space agencies run it together, from the United States, Russia, Europe, Japan and Canada. It was the first space station built and crewed through international cooperation. Astronauts carry out experiments in science and medicine. They also study how the human body changes in space.",
           "blocks": [
             {
@@ -531,7 +531,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "When the Space Shuttle retired in 2011, NASA had no spacecraft of its own for people. It had to fly its astronauts on Russian Soyuz rockets.\n\nMeanwhile, private companies were building their own rockets. SpaceX was founded in 2002 by Elon Musk. It aimed to make spaceflight cheaper and one day reach Mars. In 2015, its Falcon 9 rocket became the first orbital-class rocket to land its first stage. In 2017, SpaceX flew a used booster again for the first time. Reusing rockets helped cut costs.",
           "blocks": [],
           "names": [],
@@ -543,7 +543,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 30 May 2020, a Falcon 9 rocket launched the SpaceX Crew Dragon spacecraft from Florida. On board were NASA astronauts Doug Hurley and Bob Behnken. They flew to the International Space Station.\n\nIt was the first crewed orbital flight from the United States since 2011. It was also the first ever operated by a private company. The two astronauts spent 62 days on the station. A new era of commercial spaceflight had begun.",
           "blocks": [
             {
@@ -588,7 +588,968 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "space-history.q001",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l01",
+      "prompt": "In which year did Konstantin Tsiolkovsky publish his key work?",
+      "options": [
+        "1944",
+        "1957",
+        "1926",
+        "1903"
+      ],
+      "correct_index": 3,
+      "explanation": "Tsiolkovsky published his key work on spaceflight in 1903.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Tsiolkovsky published his key work in 1903"
+    },
+    {
+      "id": "space-history.q002",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l01",
+      "prompt": "Which German engineer caught the army's attention in the rocket programme?",
+      "options": [
+        "Robert Goddard",
+        "Hermann Oberth",
+        "Wernher von Braun",
+        "Yuri Gagarin"
+      ],
+      "correct_index": 2,
+      "explanation": "A young engineer named Wernher von Braun caught the German army's attention.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "A young engineer named Wernher von Braun caught the army's attention"
+    },
+    {
+      "id": "space-history.q003",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l01",
+      "prompt": "Roughly how many people were killed by V-2 rockets fired at cities?",
+      "options": [
+        "An estimated 900",
+        "An estimated 90,000",
+        "An estimated 9,000",
+        "An estimated 3,000"
+      ],
+      "correct_index": 2,
+      "explanation": "More than 3,000 V-2s were fired at London, Antwerp and Liège, killing an estimated 9,000 people.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "An estimated 9,000 people were killed by them"
+    },
+    {
+      "id": "space-history.q004",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l02",
+      "prompt": "When did the United States announce it would launch a satellite?",
+      "options": [
+        "October 1957",
+        "April 1961",
+        "May 1961",
+        "July 1955"
+      ],
+      "correct_index": 3,
+      "explanation": "In July 1955, the United States announced it would launch a satellite, and days later the Soviet Union said the same.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In July 1955, the United States announced that it would launch a satellite"
+    },
+    {
+      "id": "space-history.q005",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l02",
+      "prompt": "What was the name of the dog carried into orbit by Sputnik 2?",
+      "options": [
+        "Laika",
+        "Belka",
+        "Strelka",
+        "Rex"
+      ],
+      "correct_index": 0,
+      "explanation": "A month after Sputnik 1, Sputnik 2 carried a dog named Laika into orbit.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Sputnik 2 carried a dog named Laika into orbit"
+    },
+    {
+      "id": "space-history.q006",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l02",
+      "prompt": "How wide was Sputnik 1?",
+      "options": [
+        "5.8 metres",
+        "58 centimetres",
+        "2.4 metres",
+        "15 centimetres"
+      ],
+      "correct_index": 1,
+      "explanation": "Sputnik 1 was a polished metal ball, 58 centimetres wide, with four long antennas.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "a polished metal ball, 58 centimetres wide"
+    },
+    {
+      "id": "space-history.q007",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l03",
+      "prompt": "From which launch site did Gagarin's Vostok 1 lift off?",
+      "options": [
+        "Florida",
+        "Baikonur",
+        "Houston",
+        "Moscow"
+      ],
+      "correct_index": 1,
+      "explanation": "Gagarin climbed into the Vostok 1 capsule at the Baikonur launch site.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the Vostok 1 capsule at the Baikonur launch site"
+    },
+    {
+      "id": "space-history.q008",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l03",
+      "prompt": "Who became the first woman in space?",
+      "options": [
+        "Christa McAuliffe",
+        "Laika",
+        "Sally Ride",
+        "Valentina Tereshkova"
+      ],
+      "correct_index": 3,
+      "explanation": "On 16 June 1963, Valentina Tereshkova flew on Vostok 6 and became the first woman in space.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Valentina Tereshkova flew on Vostok 6"
+    },
+    {
+      "id": "space-history.q009",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l03",
+      "prompt": "How did Gagarin come down at the end of his flight?",
+      "options": [
+        "He landed the capsule on a runway",
+        "He ejected and came down by parachute",
+        "He splashed down in the Pacific",
+        "He stayed in the capsule until it landed"
+      ],
+      "correct_index": 1,
+      "explanation": "Near the end of his flight, Gagarin ejected and came down by parachute, separate from his capsule.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "he ejected and came down by parachute"
+    },
+    {
+      "id": "space-history.q010",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l04",
+      "prompt": "What did the Americans call their giant Moon rocket?",
+      "options": [
+        "The N1",
+        "The V-2",
+        "The Saturn V",
+        "The Falcon 9"
+      ],
+      "correct_index": 2,
+      "explanation": "Both countries built giant rockets; the Americans called theirs the Saturn V.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Americans called theirs the Saturn V"
+    },
+    {
+      "id": "space-history.q011",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l04",
+      "prompt": "What was the American Moon programme called?",
+      "options": [
+        "Vostok",
+        "Apollo",
+        "Mercury",
+        "Soyuz"
+      ],
+      "correct_index": 1,
+      "explanation": "The American Moon programme was called Apollo.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The American Moon programme was called Apollo"
+    },
+    {
+      "id": "space-history.q012",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l04",
+      "prompt": "Why did the Apollo 1 fire spread so fast?",
+      "options": [
+        "The cabin was filled with pure oxygen",
+        "The rocket's fuel tank leaked",
+        "Lightning struck the launch pad",
+        "The astronauts lit a stove"
+      ],
+      "correct_index": 0,
+      "explanation": "The cabin was filled with pure oxygen, so the fire spread fast.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The cabin was filled with pure oxygen, so the fire spread fast"
+    },
+    {
+      "id": "space-history.q013",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l05",
+      "prompt": "Which astronaut stayed in orbit in the command module during the Moon landing?",
+      "options": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Gus Grissom",
+        "Michael Collins"
+      ],
+      "correct_index": 3,
+      "explanation": "Michael Collins stayed in orbit in the command module, Columbia.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Collins stayed in orbit in the command module, Columbia"
+    },
+    {
+      "id": "space-history.q014",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l05",
+      "prompt": "What was the Apollo 11 lunar module called?",
+      "options": [
+        "Columbia",
+        "Falcon",
+        "Challenger",
+        "Eagle"
+      ],
+      "correct_index": 3,
+      "explanation": "Armstrong and Aldrin climbed into the lunar module, Eagle.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "climbed into the lunar module, Eagle"
+    },
+    {
+      "id": "space-history.q015",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l05",
+      "prompt": "How much Moon rock did Armstrong and Aldrin collect?",
+      "options": [
+        "2.15 kilograms",
+        "215 kilograms",
+        "21.5 kilograms",
+        "600 kilograms"
+      ],
+      "correct_index": 2,
+      "explanation": "Armstrong and Aldrin collected 21.5 kilograms of Moon rock.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "collected 21.5 kilograms of Moon rock"
+    },
+    {
+      "id": "space-history.q016",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l06",
+      "prompt": "What was the period of easing Cold War tensions in the early 1970s called?",
+      "options": [
+        "The Space Race",
+        "Glasnost",
+        "The thaw of peace",
+        "Détente"
+      ],
+      "correct_index": 3,
+      "explanation": "In the early 1970s, the two superpowers tried to ease tensions, a period called détente.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "This period was called détente"
+    },
+    {
+      "id": "space-history.q017",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l06",
+      "prompt": "How did Thomas Stafford and Alexei Leonov greet each other in orbit?",
+      "options": [
+        "With a handshake",
+        "With a salute",
+        "With a hug",
+        "With a speech"
+      ],
+      "correct_index": 0,
+      "explanation": "American astronaut Thomas Stafford and Soviet cosmonaut Alexei Leonov greeted each other with a handshake.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "greeted each other with a handshake"
+    },
+    {
+      "id": "space-history.q018",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l06",
+      "prompt": "How many times was the special docking module carried by Apollo used?",
+      "options": [
+        "Twice",
+        "Five times",
+        "Only once",
+        "135 times"
+      ],
+      "correct_index": 2,
+      "explanation": "The Apollo craft carried a docking module designed so the two craft could link up; it was used only once.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It was used only once"
+    },
+    {
+      "id": "space-history.q019",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l07",
+      "prompt": "In which year were Voyager 1 and Voyager 2 launched?",
+      "options": [
+        "1969",
+        "1986",
+        "1977",
+        "2012"
+      ],
+      "correct_index": 2,
+      "explanation": "NASA's two Voyager probes were both launched in 1977.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Both were launched in 1977"
+    },
+    {
+      "id": "space-history.q020",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l07",
+      "prompt": "How could a spacecraft use the rare line-up of the outer planets?",
+      "options": [
+        "Land on each planet in turn",
+        "Refuel at each planet",
+        "Use the planets' light for power",
+        "Use one planet's gravity to swing on to the next"
+      ],
+      "correct_index": 3,
+      "explanation": "A spacecraft could use the gravity of one planet to swing on to the next.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "use the gravity of one planet to swing on to the next"
+    },
+    {
+      "id": "space-history.q021",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l07",
+      "prompt": "Which Voyager probe flew past Uranus and Neptune?",
+      "options": [
+        "Voyager 2",
+        "Voyager 1",
+        "Both probes",
+        "Neither probe"
+      ],
+      "correct_index": 0,
+      "explanation": "Voyager 1 headed out of the Solar System, while Voyager 2 went on to fly past Uranus and Neptune.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Voyager 2 went on to fly past Uranus and Neptune"
+    },
+    {
+      "id": "space-history.q022",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l08",
+      "prompt": "How did the Space Shuttle return to Earth?",
+      "options": [
+        "It glided down to land on a runway",
+        "It splashed down in the ocean",
+        "It came down by parachute",
+        "It was left in orbit"
+      ],
+      "correct_index": 0,
+      "explanation": "On its return, the Space Shuttle glided down to land on a runway like a plane.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "it glided down to land on a runway like a plane"
+    },
+    {
+      "id": "space-history.q023",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l08",
+      "prompt": "How many missions did the five shuttle orbiters fly?",
+      "options": [
+        "135",
+        "50",
+        "36",
+        "73"
+      ],
+      "correct_index": 0,
+      "explanation": "Five orbiters flew a total of 135 missions until 2011.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Five orbiters flew a total of 135 missions until 2011"
+    },
+    {
+      "id": "space-history.q024",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l08",
+      "prompt": "What part failed in the Challenger disaster?",
+      "options": [
+        "Rubber seals called O-rings",
+        "The main mirror",
+        "The heat shield tiles",
+        "The parachutes"
+      ],
+      "correct_index": 0,
+      "explanation": "Record cold had stiffened rubber seals called O-rings in a booster, and the seals failed.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "rubber seals called O-rings in a booster"
+    },
+    {
+      "id": "space-history.q025",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l09",
+      "prompt": "After whom was the Hubble Space Telescope named?",
+      "options": [
+        "The astronomer Edwin Hubble",
+        "A NASA director",
+        "The first astronaut",
+        "A European scientist"
+      ],
+      "correct_index": 0,
+      "explanation": "The Hubble Space Telescope was named after the astronomer Edwin Hubble.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It was named after the astronomer Edwin Hubble"
+    },
+    {
+      "id": "space-history.q026",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l09",
+      "prompt": "How wide is Hubble's main mirror?",
+      "options": [
+        "24 metres",
+        "2.4 metres",
+        "58 centimetres",
+        "10 metres"
+      ],
+      "correct_index": 1,
+      "explanation": "Hubble had a main mirror 2.4 metres wide.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It had a main mirror 2.4 metres wide"
+    },
+    {
+      "id": "space-history.q027",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l09",
+      "prompt": "Why were Hubble's first images blurry?",
+      "options": [
+        "It was too far from Earth",
+        "Earth's air blocked the view",
+        "Its main mirror had been ground to the wrong shape",
+        "Its camera was broken in launch"
+      ],
+      "correct_index": 2,
+      "explanation": "Hubble's first images were blurry because its main mirror had been ground to the wrong shape.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Its main mirror had been ground to the wrong shape"
+    },
+    {
+      "id": "space-history.q028",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l10",
+      "prompt": "What does the name Mir mean?",
+      "options": [
+        "Peace or world",
+        "Star or sky",
+        "Home or house",
+        "Union or friend"
+      ],
+      "correct_index": 0,
+      "explanation": "The name Mir means peace or world.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The name means peace or world"
+    },
+    {
+      "id": "space-history.q029",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l10",
+      "prompt": "What kind of space station was Mir the first of?",
+      "options": [
+        "The first station launched in one piece",
+        "The first modular space station",
+        "The first station run by companies",
+        "The first station on the Moon"
+      ],
+      "correct_index": 1,
+      "explanation": "Mir was the first modular space station, put together in orbit piece by piece.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Mir was the first modular space station"
+    },
+    {
+      "id": "space-history.q030",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l10",
+      "prompt": "When was Mir brought down out of orbit?",
+      "options": [
+        "2001",
+        "1986",
+        "1996",
+        "2011"
+      ],
+      "correct_index": 0,
+      "explanation": "In 2001, Mir was brought down out of orbit.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In 2001, Mir was brought down out of orbit"
+    },
+    {
+      "id": "space-history.q031",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l11",
+      "prompt": "When was the first module of the International Space Station launched?",
+      "options": [
+        "1998",
+        "1986",
+        "2000",
+        "1993"
+      ],
+      "correct_index": 0,
+      "explanation": "The first module of the International Space Station was launched in 1998.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The first module was launched in 1998"
+    },
+    {
+      "id": "space-history.q032",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l11",
+      "prompt": "About how often does the International Space Station orbit Earth?",
+      "options": [
+        "About every 108 minutes",
+        "About once a day",
+        "About once a week",
+        "About every 93 minutes"
+      ],
+      "correct_index": 3,
+      "explanation": "The station orbits Earth about every 93 minutes, about 400 kilometres up.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "It orbits Earth about every 93 minutes"
+    },
+    {
+      "id": "space-history.q033",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l11",
+      "prompt": "How many space agencies run the International Space Station together?",
+      "options": [
+        "Two",
+        "Five",
+        "Three",
+        "Ten"
+      ],
+      "correct_index": 1,
+      "explanation": "Five space agencies run the station together, from the United States, Russia, Europe, Japan and Canada.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Five space agencies run it together"
+    },
+    {
+      "id": "space-history.q034",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l12",
+      "prompt": "Who founded SpaceX?",
+      "options": [
+        "Wernher von Braun",
+        "Neil Armstrong",
+        "Doug Hurley",
+        "Elon Musk"
+      ],
+      "correct_index": 3,
+      "explanation": "SpaceX was founded in 2002 by Elon Musk.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "SpaceX was founded in 2002 by Elon Musk"
+    },
+    {
+      "id": "space-history.q035",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l12",
+      "prompt": "On which rockets did NASA fly its astronauts after the shuttle retired?",
+      "options": [
+        "Saturn V rockets",
+        "European rockets",
+        "Russian Soyuz rockets",
+        "Japanese rockets"
+      ],
+      "correct_index": 2,
+      "explanation": "When the Space Shuttle retired in 2011, NASA had to fly its astronauts on Russian Soyuz rockets.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It had to fly its astronauts on Russian Soyuz rockets"
+    },
+    {
+      "id": "space-history.q036",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l12",
+      "prompt": "Which NASA astronauts flew on the first SpaceX Crew Dragon mission?",
+      "options": [
+        "Neil Armstrong and Buzz Aldrin",
+        "Thomas Stafford and Alexei Leonov",
+        "Doug Hurley and Bob Behnken",
+        "Gus Grissom and Ed White"
+      ],
+      "correct_index": 2,
+      "explanation": "On 30 May 2020, NASA astronauts Doug Hurley and Bob Behnken flew on Crew Dragon.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "NASA astronauts Doug Hurley and Bob Behnken"
+    },
+    {
+      "id": "space-history.q037",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l01",
+      "prompt": "What was the first human-made object to reach space?",
+      "options": [
+        "Sputnik 1",
+        "A German V-2 rocket",
+        "Vostok 1",
+        "Voyager 1"
+      ],
+      "correct_index": 1,
+      "explanation": "On 20 June 1944, a German V-2 rocket became the first human-made object to reach space.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "a German V-2 rocket became the first human-made object to reach space"
+    },
+    {
+      "id": "space-history.q038",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l02",
+      "prompt": "What was Sputnik 1?",
+      "options": [
+        "The first artificial satellite",
+        "The first rocket to the Moon",
+        "The first space station",
+        "The first crewed capsule"
+      ],
+      "correct_index": 0,
+      "explanation": "On 4 October 1957, the Soviet Union launched Sputnik 1, the first artificial satellite.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Sputnik 1, the first artificial satellite"
+    },
+    {
+      "id": "space-history.q039",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l03",
+      "prompt": "How long did Gagarin's flight take from launch to landing?",
+      "options": [
+        "18 minutes",
+        "108 minutes",
+        "Almost three days",
+        "21 hours"
+      ],
+      "correct_index": 1,
+      "explanation": "Gagarin's flight made one full orbit and took 108 minutes from launch to landing.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "took 108 minutes from launch to landing"
+    },
+    {
+      "id": "space-history.q040",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l04",
+      "prompt": "What goal did Kennedy set in May 1961?",
+      "options": [
+        "Building a space station by 1970",
+        "Sending a probe to Mars",
+        "Landing a man on the Moon before the decade ended",
+        "Launching the first satellite"
+      ],
+      "correct_index": 2,
+      "explanation": "In May 1961, Kennedy set the goal of landing a man on the Moon before the decade ended.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "landing a man on the Moon before the decade ended"
+    },
+    {
+      "id": "space-history.q041",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l05",
+      "prompt": "How many people watched the moonwalk live, by estimate?",
+      "options": [
+        "About 60 million",
+        "About 6 billion",
+        "About 600 million",
+        "About 6 million"
+      ],
+      "correct_index": 2,
+      "explanation": "The moonwalk was broadcast live to an estimated 600 million people, about a fifth of the world's population.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "broadcast live to an estimated 600 million people"
+    },
+    {
+      "id": "space-history.q042",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l06",
+      "prompt": "What was special about the 1975 Apollo-Soyuz mission?",
+      "options": [
+        "It was the first landing on Mars",
+        "It was the first space station",
+        "It was the first crewed international space mission",
+        "It was the first flight of the shuttle"
+      ],
+      "correct_index": 2,
+      "explanation": "In July 1975, an American Apollo and a Soviet Soyuz docked in the first crewed international space mission.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "It was the first crewed international space mission"
+    },
+    {
+      "id": "space-history.q043",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l07",
+      "prompt": "When did Voyager 1 enter interstellar space?",
+      "options": [
+        "August 2012",
+        "November 2018",
+        "1977",
+        "1990"
+      ],
+      "correct_index": 0,
+      "explanation": "Voyager 1 entered interstellar space in August 2012, and Voyager 2 followed in November 2018.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Voyager 1 entered interstellar space in August 2012"
+    },
+    {
+      "id": "space-history.q044",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l08",
+      "prompt": "How many crew members died in the Challenger disaster?",
+      "options": [
+        "Three",
+        "Fourteen",
+        "All seven",
+        "Two"
+      ],
+      "correct_index": 2,
+      "explanation": "The Challenger disaster on 28 January 1986 killed all seven crew members.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "killed all seven crew members"
+    },
+    {
+      "id": "space-history.q045",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l09",
+      "prompt": "What makes Hubble unique among telescopes?",
+      "options": [
+        "It is the only telescope on the Moon",
+        "It is the only telescope with a mirror",
+        "It is the only telescope designed to be repaired in space",
+        "It is the only telescope built by Russia"
+      ],
+      "correct_index": 2,
+      "explanation": "Hubble, launched in 1990, is the only telescope designed to be repaired in space by astronauts.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the only telescope designed to be repaired in space by astronauts"
+    },
+    {
+      "id": "space-history.q046",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l10",
+      "prompt": "How long did Valeri Polyakov stay on Mir?",
+      "options": [
+        "108 days",
+        "62 days",
+        "47 days",
+        "437 days"
+      ],
+      "correct_index": 3,
+      "explanation": "Cosmonaut Valeri Polyakov spent 437 days on Mir, the longest single spaceflight on record.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Valeri Polyakov spent 437 days on Mir"
+    },
+    {
+      "id": "space-history.q047",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l11",
+      "prompt": "Since when has the International Space Station been continuously lived on?",
+      "options": [
+        "20 July 1969",
+        "2 November 2000",
+        "12 April 1961",
+        "30 May 2020"
+      ],
+      "correct_index": 1,
+      "explanation": "The International Space Station has been continuously lived on since 2 November 2000.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "continuously lived on since 2 November 2000"
+    },
+    {
+      "id": "space-history.q048",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l12",
+      "prompt": "What was special about the SpaceX mission of May 2020?",
+      "options": [
+        "It was the first landing on Mars",
+        "It was the first flight to the Moon since 1972",
+        "It was the first crewed orbital mission run by a private company",
+        "It was the last shuttle flight"
+      ],
+      "correct_index": 2,
+      "explanation": "In May 2020, SpaceX flew the first crewed orbital mission ever operated by a private company.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the first crewed orbital mission ever operated by a private company"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [

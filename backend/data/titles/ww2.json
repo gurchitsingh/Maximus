@@ -318,7 +318,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "From 1933, the Nazi regime persecuted Germany's Jews. In 1935, the Nuremberg Laws took away their full citizenship. In November 1938, the Nazis organised a nationwide pogrom called Kristallnacht. Jewish shops were looted and synagogues destroyed.\n\nAfter Germany invaded Poland in 1939, Jews were forced into crowded ghettos. After the invasion of the Soviet Union in 1941, death squads carried out mass shootings of Jews. The Nazis then planned to murder all the Jews of Europe. They called it the Final Solution.",
           "blocks": [],
           "names": [],
@@ -329,7 +329,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "On 20 January 1942, Nazi officials met at Wannsee, near Berlin. Reinhard Heydrich explained how Jews across occupied Europe would be sent to extermination camps. Trains carried millions to these camps, mostly in occupied Poland. Auschwitz-Birkenau was the largest. Most people who arrived were murdered in gas chambers.\n\nBetween 1941 and 1945, Nazi Germany and its collaborators murdered around six million Jews. This was about two-thirds of Europe's Jewish population. The Nazis also murdered millions of others, including Roma, Soviet prisoners of war, and Polish and Soviet civilians.",
           "blocks": [
             {
@@ -602,7 +602,968 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "ww2.q001",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l01",
+      "prompt": "Which region did Hitler send troops into in March 1936, breaking the Treaty of Versailles?",
+      "options": [
+        "The Rhineland",
+        "The Sudetenland",
+        "Danzig",
+        "The Ardennes"
+      ],
+      "correct_index": 0,
+      "explanation": "In March 1936, Hitler sent troops into the Rhineland, breaking the Treaty of Versailles.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In March 1936, he sent troops into the Rhineland"
+    },
+    {
+      "id": "ww2.q002",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l01",
+      "prompt": "What was the policy of Britain and France toward Hitler's demands called?",
+      "options": [
+        "Appeasement",
+        "Containment",
+        "Blitzkrieg",
+        "Isolation"
+      ],
+      "correct_index": 0,
+      "explanation": "Britain and France followed appeasement, hoping that giving in to some demands would avoid war.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Britain and France followed a policy called appeasement"
+    },
+    {
+      "id": "ww2.q003",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l01",
+      "prompt": "At which 1938 meeting did Britain and France agree to give the Sudetenland to Germany?",
+      "options": [
+        "Munich",
+        "Versailles",
+        "Wannsee",
+        "Reims"
+      ],
+      "correct_index": 0,
+      "explanation": "At Munich in 1938, Britain and France agreed to give the Sudetenland to Germany.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "At Munich in 1938, Britain and France agreed to give the Sudetenland"
+    },
+    {
+      "id": "ww2.q004",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l02",
+      "prompt": "On what date did Germany invade Poland?",
+      "options": [
+        "3 September 1939",
+        "10 May 1940",
+        "22 June 1941",
+        "1 September 1939"
+      ],
+      "correct_index": 3,
+      "explanation": "At dawn on 1 September 1939, German forces invaded Poland from the north, south and west.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "At dawn on 1 September 1939, German forces invaded Poland"
+    },
+    {
+      "id": "ww2.q005",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l02",
+      "prompt": "Which country invaded Poland from the east on 17 September 1939?",
+      "options": [
+        "Slovakia",
+        "The Soviet Union",
+        "Italy",
+        "Lithuania"
+      ],
+      "correct_index": 1,
+      "explanation": "On 17 September 1939, the Soviet Union invaded Poland from the east, acting on its secret protocol with Germany.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "on 17 September, the Soviet Union invaded Poland from the east"
+    },
+    {
+      "id": "ww2.q006",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l02",
+      "prompt": "What was the quiet period of little fighting in the west called?",
+      "options": [
+        "The Blitz",
+        "The Phoney War",
+        "The Long Wait",
+        "The Sitting War"
+      ],
+      "correct_index": 1,
+      "explanation": "After Poland fell, there was little fighting in the west for months, a period known as the Phoney War.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "This quiet period became known as the Phoney War"
+    },
+    {
+      "id": "ww2.q007",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l03",
+      "prompt": "Through which hilly, wooded region did the main German attack of May 1940 come?",
+      "options": [
+        "The Rhineland",
+        "The Alps",
+        "Normandy",
+        "The Ardennes"
+      ],
+      "correct_index": 3,
+      "explanation": "The main German attack came through the Ardennes, a hilly, wooded region.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the main German attack came through the Ardennes"
+    },
+    {
+      "id": "ww2.q008",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l03",
+      "prompt": "Which port were the trapped Allied armies rescued from in 1940?",
+      "options": [
+        "Dunkirk",
+        "Calais",
+        "Reims",
+        "Le Havre"
+      ],
+      "correct_index": 0,
+      "explanation": "Between 26 May and 4 June 1940, more than 338,000 Allied soldiers were rescued from Dunkirk.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "rescued from Dunkirk"
+    },
+    {
+      "id": "ww2.q009",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l03",
+      "prompt": "When did Paris fall to Germany?",
+      "options": [
+        "10 May 1940",
+        "14 June 1940",
+        "26 May 1940",
+        "22 June 1941"
+      ],
+      "correct_index": 1,
+      "explanation": "The Germans turned south after Dunkirk, and Paris fell on 14 June 1940.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Paris fell on 14 June"
+    },
+    {
+      "id": "ww2.q010",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l04",
+      "prompt": "What was Hitler's planned invasion of Britain called?",
+      "options": [
+        "Operation Barbarossa",
+        "Operation Overlord",
+        "Operation Sea Lion",
+        "Operation Uranus"
+      ],
+      "correct_index": 2,
+      "explanation": "When Britain refused to make peace, Hitler planned an invasion called Operation Sea Lion.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "he planned an invasion called Operation Sea Lion"
+    },
+    {
+      "id": "ww2.q011",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l04",
+      "prompt": "What new technology guided the RAF's fighter pilots?",
+      "options": [
+        "Satellites",
+        "Jet engines",
+        "Radar",
+        "Code breaking"
+      ],
+      "correct_index": 2,
+      "explanation": "The RAF's fighter pilots were guided by radar, a new technology.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Its fighter pilots were guided by radar, a new technology"
+    },
+    {
+      "id": "ww2.q012",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l04",
+      "prompt": "What was the German night bombing of British cities called?",
+      "options": [
+        "The Phoney War",
+        "The Atlantic Wall",
+        "The Blitz",
+        "Sea Lion"
+      ],
+      "correct_index": 2,
+      "explanation": "The Luftwaffe bombed British cities at night, which was called the Blitz.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "This was called the Blitz"
+    },
+    {
+      "id": "ww2.q013",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l05",
+      "prompt": "In which book had Hitler written that he would invade the Soviet Union?",
+      "options": [
+        "The Final Solution",
+        "Sea Lion",
+        "Mein Kampf",
+        "The Atlantic Wall"
+      ],
+      "correct_index": 2,
+      "explanation": "In his book Mein Kampf, Hitler had written that he would invade the Soviet Union.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In his book Mein Kampf"
+    },
+    {
+      "id": "ww2.q014",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l05",
+      "prompt": "What was the German invasion of the Soviet Union called?",
+      "options": [
+        "Operation Barbarossa",
+        "Operation Overlord",
+        "Operation Sea Lion",
+        "Operation Michael"
+      ],
+      "correct_index": 0,
+      "explanation": "The 1941 invasion of the Soviet Union was called Operation Barbarossa.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The plan was called Operation Barbarossa"
+    },
+    {
+      "id": "ww2.q015",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l05",
+      "prompt": "When did Soviet forces counter-attack outside Moscow?",
+      "options": [
+        "22 June 1941",
+        "2 February 1943",
+        "19 November 1942",
+        "5 December 1941"
+      ],
+      "correct_index": 3,
+      "explanation": "The German advance stalled outside Moscow, and on 5 December 1941 Soviet forces counter-attacked.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 5 December 1941, Soviet forces counter-attacked"
+    },
+    {
+      "id": "ww2.q016",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l06",
+      "prompt": "Who planned the surprise attack on Pearl Harbor?",
+      "options": [
+        "Emperor Hirohito",
+        "Admiral Chester Nimitz",
+        "Admiral Isoroku Yamamoto",
+        "Admiral Karl Dönitz"
+      ],
+      "correct_index": 2,
+      "explanation": "Admiral Isoroku Yamamoto planned a surprise attack on the US Pacific Fleet at Pearl Harbor.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Admiral Isoroku Yamamoto planned a surprise attack"
+    },
+    {
+      "id": "ww2.q017",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l06",
+      "prompt": "How many US battleships at Pearl Harbor were sunk?",
+      "options": [
+        "Eight",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "correct_index": 3,
+      "explanation": "All eight US battleships at Pearl Harbor were damaged, and four were sunk.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "All eight US battleships there were damaged, and four were sunk"
+    },
+    {
+      "id": "ww2.q018",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l06",
+      "prompt": "Which president called Pearl Harbor a date which will live in infamy?",
+      "options": [
+        "Dwight D. Eisenhower",
+        "Harry Truman",
+        "Woodrow Wilson",
+        "Franklin D. Roosevelt"
+      ],
+      "correct_index": 3,
+      "explanation": "President Franklin D. Roosevelt called the attack a date which will live in infamy.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "President Franklin D. Roosevelt called it a date which will live in infamy"
+    },
+    {
+      "id": "ww2.q019",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l07",
+      "prompt": "What did the Nuremberg Laws of 1935 take away from Germany's Jews?",
+      "options": [
+        "Their right to travel by train",
+        "Their homes in Berlin",
+        "Their right to vote only in local elections",
+        "Their full citizenship"
+      ],
+      "correct_index": 3,
+      "explanation": "In 1935, the Nuremberg Laws took away the full citizenship of Germany's Jews.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the Nuremberg Laws took away their full citizenship"
+    },
+    {
+      "id": "ww2.q020",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l07",
+      "prompt": "What was the nationwide pogrom organised by the Nazis in November 1938 called?",
+      "options": [
+        "The Blitz",
+        "Barbarossa",
+        "Wannsee",
+        "Kristallnacht"
+      ],
+      "correct_index": 3,
+      "explanation": "In November 1938, the Nazis organised a nationwide pogrom called Kristallnacht.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "a nationwide pogrom called Kristallnacht"
+    },
+    {
+      "id": "ww2.q021",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l07",
+      "prompt": "Who explained at Wannsee how Jews across occupied Europe would be sent to extermination camps?",
+      "options": [
+        "Reinhard Heydrich",
+        "Karl Dönitz",
+        "Isoroku Yamamoto",
+        "Joseph Stalin"
+      ],
+      "correct_index": 0,
+      "explanation": "At Wannsee on 20 January 1942, Reinhard Heydrich explained how Jews would be sent to extermination camps.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Reinhard Heydrich explained how Jews across occupied Europe would be sent"
+    },
+    {
+      "id": "ww2.q022",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l08",
+      "prompt": "How did the Americans learn the date and place of the attack on Midway?",
+      "options": [
+        "Code breakers had cracked parts of the Japanese naval code",
+        "A Japanese officer defected",
+        "Radar spotted the fleet a month early",
+        "A spy in Tokyo sent a telegram"
+      ],
+      "correct_index": 0,
+      "explanation": "American code breakers had cracked parts of the Japanese naval code and learned the date and place of the attack.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "American code breakers had cracked parts of the Japanese naval code"
+    },
+    {
+      "id": "ww2.q023",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l08",
+      "prompt": "Who commanded the US Pacific Fleet at Midway?",
+      "options": [
+        "Admiral Isoroku Yamamoto",
+        "Dwight D. Eisenhower",
+        "Admiral Chester Nimitz",
+        "Franklin D. Roosevelt"
+      ],
+      "correct_index": 2,
+      "explanation": "Admiral Chester Nimitz, commander of the US Pacific Fleet, set up his own ambush at Midway.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Admiral Chester Nimitz, commander of the US Pacific Fleet"
+    },
+    {
+      "id": "ww2.q024",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l08",
+      "prompt": "How many fleet carriers did Japan lose at Midway?",
+      "options": [
+        "One",
+        "Eight",
+        "Six",
+        "Four"
+      ],
+      "correct_index": 3,
+      "explanation": "Japan lost all four of its fleet carriers at Midway, and about 3,000 men.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Japan lost all four of its fleet carriers in the battle"
+    },
+    {
+      "id": "ww2.q025",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l09",
+      "prompt": "On which river does Stalingrad stand?",
+      "options": [
+        "The Meuse",
+        "The Rhine",
+        "The Danube",
+        "The Volga"
+      ],
+      "correct_index": 3,
+      "explanation": "Stalingrad was a large industrial city on the River Volga.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Stalingrad was a large industrial city on the River Volga"
+    },
+    {
+      "id": "ww2.q026",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l09",
+      "prompt": "Why did Germany need the Caucasus in 1942?",
+      "options": [
+        "For its oil fields",
+        "For its gold mines",
+        "For its ports on the Atlantic",
+        "For its wheat to feed Berlin"
+      ],
+      "correct_index": 0,
+      "explanation": "Germany's fuel supplies were running low, and it needed the Soviet oil fields of the Caucasus.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It needed the Soviet oil fields of the Caucasus"
+    },
+    {
+      "id": "ww2.q027",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l09",
+      "prompt": "What was the Red Army's counter-attack at Stalingrad called?",
+      "options": [
+        "Operation Barbarossa",
+        "Operation Overlord",
+        "Operation Uranus",
+        "Operation Sea Lion"
+      ],
+      "correct_index": 2,
+      "explanation": "On 19 November 1942, the Red Army launched a huge counter-attack called Operation Uranus.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "a huge counter-attack called Operation Uranus"
+    },
+    {
+      "id": "ww2.q028",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l10",
+      "prompt": "Who commanded Operation Overlord?",
+      "options": [
+        "Chester Nimitz",
+        "Franklin D. Roosevelt",
+        "Joseph Stalin",
+        "Dwight D. Eisenhower"
+      ],
+      "correct_index": 3,
+      "explanation": "General Dwight D. Eisenhower was placed in command of Operation Overlord.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "General Dwight D. Eisenhower was placed in command"
+    },
+    {
+      "id": "ww2.q029",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l10",
+      "prompt": "What were the German coastal defences in France known as?",
+      "options": [
+        "The Hindenburg Line",
+        "The Maginot Line",
+        "The Iron Curtain",
+        "The Atlantic Wall"
+      ],
+      "correct_index": 3,
+      "explanation": "The Germans had built strong defences along the coast, known as the Atlantic Wall.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "known as the Atlantic Wall"
+    },
+    {
+      "id": "ww2.q030",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l10",
+      "prompt": "How many airborne troops landed behind the beaches shortly after midnight on D-Day?",
+      "options": [
+        "2,400",
+        "240,000",
+        "24,000",
+        "4,414"
+      ],
+      "correct_index": 2,
+      "explanation": "Shortly after midnight on 6 June 1944, 24,000 airborne troops landed behind the beaches.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "24,000 airborne troops landed behind the beaches"
+    },
+    {
+      "id": "ww2.q031",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l11",
+      "prompt": "Which building did Soviet soldiers capture in Berlin on 30 April 1945?",
+      "options": [
+        "The Palace of Versailles",
+        "The Kremlin",
+        "The Reichstag",
+        "The Wannsee villa"
+      ],
+      "correct_index": 2,
+      "explanation": "On 30 April 1945, Soviet soldiers captured the Reichstag, the German parliament building.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Soviet soldiers captured the Reichstag, the German parliament building"
+    },
+    {
+      "id": "ww2.q032",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l11",
+      "prompt": "Who took Hitler's place after his death?",
+      "options": [
+        "Admiral Karl Dönitz",
+        "Reinhard Heydrich",
+        "Erich Ludendorff",
+        "Isoroku Yamamoto"
+      ],
+      "correct_index": 0,
+      "explanation": "After Hitler killed himself on 30 April 1945, Admiral Karl Dönitz took his place.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Admiral Karl Dönitz took his place"
+    },
+    {
+      "id": "ww2.q033",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l11",
+      "prompt": "Why did Germany sign a second surrender in Berlin?",
+      "options": [
+        "Britain wanted a ceremony in London",
+        "The Soviet Union did not accept the surrender at Reims",
+        "The first surrender was signed by mistake",
+        "Hitler had refused to sign at Reims"
+      ],
+      "correct_index": 1,
+      "explanation": "The Soviet Union did not accept the Reims surrender and demanded one in Berlin, signed on 8 May 1945.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The Soviet Union did not accept it"
+    },
+    {
+      "id": "ww2.q034",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l12",
+      "prompt": "What was the secret US effort to build the atomic bomb called?",
+      "options": [
+        "Operation Overlord",
+        "The Final Solution",
+        "Operation Uranus",
+        "The Manhattan Project"
+      ],
+      "correct_index": 3,
+      "explanation": "In a secret effort called the Manhattan Project, the United States had built two types of atomic bomb.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In a secret effort called the Manhattan Project"
+    },
+    {
+      "id": "ww2.q035",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l12",
+      "prompt": "On which city was the first atomic bomb dropped?",
+      "options": [
+        "Hiroshima",
+        "Nagasaki",
+        "Tokyo",
+        "Midway"
+      ],
+      "correct_index": 0,
+      "explanation": "On 6 August 1945, a US plane dropped an atomic bomb on Hiroshima.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "dropped an atomic bomb on Hiroshima"
+    },
+    {
+      "id": "ww2.q036",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l12",
+      "prompt": "Which international body was created to prevent future wars?",
+      "options": [
+        "The League of Nations",
+        "The Warsaw Pact",
+        "The Allied Council",
+        "The United Nations"
+      ],
+      "correct_index": 3,
+      "explanation": "After the war, the United Nations was created to prevent future wars.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The United Nations was created to prevent future wars"
+    },
+    {
+      "id": "ww2.q037",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l01",
+      "prompt": "What did the secret protocol of the August 1939 pact between Germany and the Soviet Union agree?",
+      "options": [
+        "To invade Britain together",
+        "To split Poland between them",
+        "To give Austria back its freedom",
+        "To share the oil of the Caucasus"
+      ],
+      "correct_index": 1,
+      "explanation": "The pact's secret protocol divided Eastern Europe between Germany and the Soviet Union, and they agreed to split Poland.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "They agreed to split Poland"
+    },
+    {
+      "id": "ww2.q038",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l02",
+      "prompt": "When did Britain and France declare war on Germany?",
+      "options": [
+        "1 September 1939",
+        "3 September 1939",
+        "10 May 1940",
+        "7 December 1941"
+      ],
+      "correct_index": 1,
+      "explanation": "Britain and France declared war on Germany on 3 September 1939, two days after Poland was invaded.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "On 3 September, Britain and France declared war on Germany"
+    },
+    {
+      "id": "ww2.q039",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l03",
+      "prompt": "How many Allied soldiers were evacuated from Dunkirk?",
+      "options": [
+        "About 33,000",
+        "About 3,000",
+        "More than 338,000",
+        "More than 3 million"
+      ],
+      "correct_index": 2,
+      "explanation": "More than 338,000 Allied soldiers were evacuated from Dunkirk between 26 May and 4 June 1940.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "More than 338,000 Allied soldiers were evacuated from Dunkirk"
+    },
+    {
+      "id": "ww2.q040",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l04",
+      "prompt": "What did the RAF's victory in 1940 force Hitler to do?",
+      "options": [
+        "Make peace with France",
+        "Cancel his invasion of Britain",
+        "Invade the Soviet Union at once",
+        "Withdraw from Poland"
+      ],
+      "correct_index": 1,
+      "explanation": "The RAF's victory in 1940 forced Hitler to cancel his invasion of Britain.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "forced Hitler to cancel his invasion of Britain"
+    },
+    {
+      "id": "ww2.q041",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l05",
+      "prompt": "How many Axis troops invaded the Soviet Union on 22 June 1941?",
+      "options": [
+        "More than 3.8 million",
+        "About 380,000",
+        "About 38,000",
+        "More than 38 million"
+      ],
+      "correct_index": 0,
+      "explanation": "On 22 June 1941, more than 3.8 million Axis troops invaded the Soviet Union.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "more than 3.8 million Axis troops invaded the Soviet Union"
+    },
+    {
+      "id": "ww2.q042",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l06",
+      "prompt": "How many Americans were killed in the attack on Pearl Harbor?",
+      "options": [
+        "240",
+        "24,030",
+        "2,403",
+        "338,000"
+      ],
+      "correct_index": 2,
+      "explanation": "A total of 2,403 Americans were killed in the attack on Pearl Harbor.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "A total of 2,403 Americans were killed"
+    },
+    {
+      "id": "ww2.q043",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l07",
+      "prompt": "Which was the largest of the extermination camps?",
+      "options": [
+        "Wannsee",
+        "Auschwitz-Birkenau",
+        "Kristallnacht",
+        "Nuremberg"
+      ],
+      "correct_index": 1,
+      "explanation": "Trains carried millions to the camps, mostly in occupied Poland, and Auschwitz-Birkenau was the largest.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Auschwitz-Birkenau was the largest"
+    },
+    {
+      "id": "ww2.q044",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l08",
+      "prompt": "Together with Guadalcanal, what is Midway widely considered?",
+      "options": [
+        "The start of the war in Asia",
+        "Japan's greatest victory",
+        "The turning point in the Pacific War",
+        "The last battle of the war"
+      ],
+      "correct_index": 2,
+      "explanation": "Midway, along with the Guadalcanal campaign, is widely considered the turning point in the Pacific War.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "widely considered the turning point in the Pacific War"
+    },
+    {
+      "id": "ww2.q045",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l09",
+      "prompt": "When did the German 6th Army surrender at Stalingrad?",
+      "options": [
+        "2 February 1943",
+        "19 November 1942",
+        "23 August 1942",
+        "8 May 1945"
+      ],
+      "correct_index": 0,
+      "explanation": "The German 6th Army surrendered at Stalingrad on 2 February 1943, the first of Hitler's armies to do so.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "On 2 February 1943, the 6th Army surrendered"
+    },
+    {
+      "id": "ww2.q046",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l10",
+      "prompt": "What was D-Day, on 6 June 1944?",
+      "options": [
+        "The last battle of the war",
+        "The first use of tanks",
+        "The rescue of troops from Dunkirk",
+        "The largest seaborne invasion in history"
+      ],
+      "correct_index": 3,
+      "explanation": "D-Day, on 6 June 1944, was the largest seaborne invasion in history.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the largest seaborne invasion in history"
+    },
+    {
+      "id": "ww2.q047",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l11",
+      "prompt": "On what date did Germany sign its unconditional surrender in Berlin?",
+      "options": [
+        "7 May 1945",
+        "30 April 1945",
+        "8 May 1945",
+        "2 September 1945"
+      ],
+      "correct_index": 2,
+      "explanation": "Germany signed its unconditional surrender in Berlin on 8 May 1945, ending the war in Europe.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "On 8 May 1945, Germany signed its unconditional surrender in Berlin"
+    },
+    {
+      "id": "ww2.q048",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l12",
+      "prompt": "About how many people did the Second World War kill?",
+      "options": [
+        "An estimated 6 to 7 million",
+        "An estimated 15 to 22 million",
+        "An estimated 60 to 75 million",
+        "An estimated 150 to 246 million"
+      ],
+      "correct_index": 2,
+      "explanation": "The Second World War killed an estimated 60 to 75 million people, most of them civilians.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "an estimated 60 to 75 million people"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [

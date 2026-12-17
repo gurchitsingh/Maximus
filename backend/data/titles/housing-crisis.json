@@ -36,7 +36,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "From 2000 to 2003, the US central bank, the Federal Reserve, cut interest rates. Borrowing money became cheaper. Many more Americans could afford to take out a mortgage to buy a home.\n\nLenders also began offering more subprime loans. These are loans to people who may struggle to keep up repayments. Subprime loans charge higher interest rates to make up for the higher risk. Supporters said such loans let in people who had been excluded from home ownership. They included the young and people without savings for a deposit.",
           "blocks": [],
           "names": [],
@@ -48,7 +48,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Lenders increasingly targeted low-income homebuyers, many of them from racial minority groups, with high-risk subprime loans. Regulators did not step in.\n\nMany of these were adjustable-rate mortgages. They often began with a low teaser rate. After a few years, the rate could reset higher. As long as house prices kept rising, borrowers who got into trouble could sell or refinance. Few people planned for prices to fall. Lenders kept making more of these loans.",
           "blocks": [
             {
@@ -81,7 +81,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "With easy loans available, demand for homes soared. House prices across the United States climbed year after year. In many places, prices rose faster than family incomes.\n\nMany people came to believe that house prices would always go up. Some official reports said people should not be concerned that prices were rising faster than incomes. They said there was virtually no risk of a national housing bubble. Banks and investors around the world wanted a share of the booming American housing market.",
           "blocks": [],
           "names": [],
@@ -93,7 +93,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In early 2006, US house prices peaked. They then began to fall in 2006 and 2007. In many regions, a real estate bubble had driven the boom.\n\nBubbles can only be measured for certain in hindsight. Later, the former Federal Reserve chairman Alan Greenspan admitted, we had a bubble in housing. Prices did not reach their lowest point until 2011. On 30 December 2008, a key index of US home prices reported the largest drop in its history.",
           "blocks": [
             {
@@ -126,7 +126,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "By the 2000s, many lenders did not keep the mortgages they made. They sold them on to be packaged for investors.\n\nBanks bundled thousands of mortgages together into a pool. They then sold investors securities backed by that pool. These were called mortgage-backed securities. The homeowners' monthly payments flowed through to the investors. During the early to mid-2000s, many subprime loans were packaged this way. The securities were often divided into slices, called tranches. Each slice had a different level of risk.",
           "blocks": [],
           "names": [],
@@ -138,7 +138,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Bankers built even more complex products called collateralized debt obligations, or CDOs. If borrowers stopped paying, the lowest slices lost money first. The top slices were thought to be the safest. Many received the highest rating, AAA.\n\nThese products paid more interest than government bonds. Rating agencies gave them good ratings, though many were made of risky subprime mortgages. Investors around the world bought them. When the housing market turned, nobody was sure who held the riskiest loans.",
           "blocks": [
             {
@@ -172,7 +172,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "Another product, the credit default swap, also spread. It works a little like insurance on a debt. The buyer makes regular payments to the seller. If the borrower fails to repay, the seller pays the buyer.\n\nBut unlike insurance, the buyer does not need to own the debt. This meant people could use swaps simply to bet that a borrower would fail. In 2000, US law largely exempted these swaps from regulation. Banks and investors used them to protect themselves against risk. Others used them to speculate. By 2002, speculators dominated the market.",
           "blocks": [],
           "names": [],
@@ -183,7 +183,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "By the end of 2007, the swaps market had a face value of 62.2 trillion dollars. Few people could see who owed what to whom.\n\nA few investors spotted the danger early. In May 2005, the fund manager Michael Burry bought swaps that would pay out if subprime mortgage bonds failed. He expected trouble once the low teaser rates on the mortgages ended. Meanwhile, the insurance giant AIG sold huge amounts of this protection. If the loans went bad, AIG would owe enormous sums.",
           "blocks": [
             {
@@ -353,7 +353,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The next day, 16 September 2008, AIG ran out of cash. It had sold huge amounts of credit default swaps. Now it had to post more money to its trading partners. The swaps market lacked transparency, so no one knew how far the damage would spread.\n\nThe government feared that AIG's collapse would bring down many banks with it. The Federal Reserve Bank of New York lent AIG up to 85 billion dollars to keep it alive. Leaders worried that the whole financial system could seize up. They asked Congress for much more help.",
           "blocks": [],
           "names": [],
@@ -365,7 +365,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "In October 2008, Congress passed a law creating the Troubled Asset Relief Program, or TARP. President George W. Bush signed it. It allowed the government to spend up to 700 billion dollars.\n\nThe money was used to buy troubled assets and stakes in banks. Governments around the world also rescued financial institutions to prevent a collapse of the global financial system. In the end, the government later estimated TARP's total cost at 31.1 billion dollars, mostly for mortgage programmes.",
           "blocks": [
             {
@@ -399,7 +399,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "The financial crisis spread into the wider economy. Businesses could not borrow. Many cut jobs. Families cut their spending. Housing markets suffered, and many families faced eviction and foreclosure.\n\nThe International Monetary Fund called it the most severe economic meltdown since the Great Depression of the 1930s. No known economic model had accurately predicted it. In the United States, the recession lasted from December 2007 to June 2009. Some countries, such as China and India, kept growing. But world trade fell, and many countries suffered deep recessions.",
           "blocks": [],
           "names": [],
@@ -411,7 +411,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "About 8.7 million American jobs were lost. Unemployment rose from 5 percent in 2007 to 10 percent in October 2009. Poverty rose. American households lost trillions of dollars in wealth.\n\nIn February 2009, President Barack Obama signed a stimulus package. It was first estimated to cost 787 billion dollars. Its aim was to save jobs and create new ones. The idea was that government spending should make up for falling private spending during a recession.",
           "blocks": [
             {
@@ -445,7 +445,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "After the crisis, many people demanded new rules for banks. It had been the worst financial crisis since the Great Depression. They wanted to stop another crash and end taxpayer-funded bailouts.\n\nSenator Chris Dodd and Representative Barney Frank led the effort in Congress. Their law aimed to end the problem of banks that were too big to fail. It also aimed to protect consumers from abusive lending. On 21 July 2010, President Obama signed the Dodd-Frank Act. It was the main legal response to the crisis.",
           "blocks": [],
           "names": [],
@@ -457,7 +457,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The law created a new agency, the Consumer Financial Protection Bureau, to protect borrowers from unfair lending. It set up a council to watch for risks to the whole financial system. The Volcker Rule limited banks from making speculative bets with customers' deposits.\n\nMany Republicans opposed the law. In 2018, parts of it were weakened. Across the world, countries also adopted tougher rules for banks. People still debate who was most to blame for the crisis.",
           "blocks": [
             {
@@ -503,7 +503,848 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "housing-crisis.q001",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l01",
+      "prompt": "What did the Federal Reserve do to interest rates from 2000 to 2003?",
+      "options": [
+        "It raised them sharply",
+        "It froze them for ten years",
+        "It cut them",
+        "It abolished them"
+      ],
+      "correct_index": 2,
+      "explanation": "From 2000 to 2003, the Federal Reserve cut interest rates, making borrowing cheaper.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the Federal Reserve, cut interest rates"
+    },
+    {
+      "id": "housing-crisis.q002",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l01",
+      "prompt": "What are subprime loans?",
+      "options": [
+        "Loans to people who may struggle to repay",
+        "Loans only to banks",
+        "Loans with no interest",
+        "Loans backed by the government"
+      ],
+      "correct_index": 0,
+      "explanation": "Subprime loans are loans to people who may struggle to keep up repayments.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "loans to people who may struggle to keep up repayments"
+    },
+    {
+      "id": "housing-crisis.q003",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l01",
+      "prompt": "What did many adjustable-rate mortgages often begin with?",
+      "options": [
+        "A low teaser rate",
+        "A very high starting rate",
+        "No deposit and no interest forever",
+        "A fixed rate for thirty years"
+      ],
+      "correct_index": 0,
+      "explanation": "Many adjustable-rate mortgages began with a low teaser rate that could reset higher after a few years.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "They often began with a low teaser rate"
+    },
+    {
+      "id": "housing-crisis.q004",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l02",
+      "prompt": "What did many people come to believe about house prices?",
+      "options": [
+        "They would always go up",
+        "They would soon crash",
+        "They would stay the same",
+        "They did not matter"
+      ],
+      "correct_index": 0,
+      "explanation": "Many people came to believe that house prices would always go up.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "house prices would always go up"
+    },
+    {
+      "id": "housing-crisis.q005",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l02",
+      "prompt": "When did US house prices peak?",
+      "options": [
+        "Early 2006",
+        "2011",
+        "2000",
+        "December 2008"
+      ],
+      "correct_index": 0,
+      "explanation": "In early 2006, US house prices peaked, then began to fall.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In early 2006, US house prices peaked"
+    },
+    {
+      "id": "housing-crisis.q006",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l02",
+      "prompt": "Which former Federal Reserve chairman later admitted, we had a bubble in housing?",
+      "options": [
+        "Barney Frank",
+        "Michael Burry",
+        "George W. Bush",
+        "Alan Greenspan"
+      ],
+      "correct_index": 3,
+      "explanation": "Later, the former Federal Reserve chairman Alan Greenspan admitted, we had a bubble in housing.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Alan Greenspan admitted, we had a bubble in housing"
+    },
+    {
+      "id": "housing-crisis.q007",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l03",
+      "prompt": "What were securities backed by a pool of mortgages called?",
+      "options": [
+        "Credit default swaps",
+        "Government bonds",
+        "Teaser loans",
+        "Mortgage-backed securities"
+      ],
+      "correct_index": 3,
+      "explanation": "Banks sold investors securities backed by pools of mortgages, called mortgage-backed securities.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "These were called mortgage-backed securities"
+    },
+    {
+      "id": "housing-crisis.q008",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l03",
+      "prompt": "What were the slices of mortgage securities called?",
+      "options": [
+        "Tranches",
+        "Tiers",
+        "Bonds",
+        "Swaps"
+      ],
+      "correct_index": 0,
+      "explanation": "The securities were often divided into slices, called tranches, each with a different level of risk.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "divided into slices, called tranches"
+    },
+    {
+      "id": "housing-crisis.q009",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l03",
+      "prompt": "What rating did many of the top CDO slices receive?",
+      "options": [
+        "BBB",
+        "AAA",
+        "C",
+        "No rating"
+      ],
+      "correct_index": 1,
+      "explanation": "The top slices were thought to be the safest, and many received the highest rating, AAA.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Many received the highest rating, AAA"
+    },
+    {
+      "id": "housing-crisis.q010",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l04",
+      "prompt": "What does a credit default swap work a little like?",
+      "options": [
+        "A savings account",
+        "A mortgage",
+        "A share in a company",
+        "Insurance on a debt"
+      ],
+      "correct_index": 3,
+      "explanation": "A credit default swap works a little like insurance on a debt.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It works a little like insurance on a debt"
+    },
+    {
+      "id": "housing-crisis.q011",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l04",
+      "prompt": "How was a credit default swap different from insurance?",
+      "options": [
+        "The seller never has to pay",
+        "The buyer does not need to own the debt",
+        "It lasts only one day",
+        "Only governments can buy it"
+      ],
+      "correct_index": 1,
+      "explanation": "Unlike insurance, the buyer of a swap does not need to own the debt, so people could use swaps to bet.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the buyer does not need to own the debt"
+    },
+    {
+      "id": "housing-crisis.q012",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l04",
+      "prompt": "Which fund manager bought swaps in May 2005 that would pay out if subprime bonds failed?",
+      "options": [
+        "Alan Greenspan",
+        "Chris Dodd",
+        "Michael Burry",
+        "Barney Frank"
+      ],
+      "correct_index": 2,
+      "explanation": "In May 2005, the fund manager Michael Burry bought swaps that would pay out if subprime mortgage bonds failed.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the fund manager Michael Burry bought swaps"
+    },
+    {
+      "id": "housing-crisis.q013",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l05",
+      "prompt": "What happened to interest rates from 2004 to 2006?",
+      "options": [
+        "They fell to zero",
+        "They stayed the same",
+        "They were abolished",
+        "They rose again"
+      ],
+      "correct_index": 3,
+      "explanation": "From 2004 to 2006, interest rates rose again, and many borrowers' monthly payments jumped.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "From 2004 to 2006, interest rates rose again"
+    },
+    {
+      "id": "housing-crisis.q014",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l05",
+      "prompt": "By when had the crisis spread to credit markets around the world?",
+      "options": [
+        "August 2007",
+        "December 2009",
+        "January 2006",
+        "March 2010"
+      ],
+      "correct_index": 0,
+      "explanation": "By August 2007, the crisis had spread to credit markets around the world.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "By August 2007, the crisis had spread to credit markets around the world"
+    },
+    {
+      "id": "housing-crisis.q015",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l05",
+      "prompt": "What was the recession that began in December 2007 called?",
+      "options": [
+        "The Great Depression",
+        "The Great Recession",
+        "The Dot-com Crash",
+        "The Long Slump"
+      ],
+      "correct_index": 1,
+      "explanation": "In December 2007, the United States entered a recession that became known as the Great Recession.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "It became known as the Great Recession"
+    },
+    {
+      "id": "housing-crisis.q016",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l06",
+      "prompt": "By late 2007, how many dollars of assets did each dollar of Bear Stearns's capital support?",
+      "options": [
+        "About 5",
+        "More than 35",
+        "About 10",
+        "More than 100"
+      ],
+      "correct_index": 1,
+      "explanation": "By late 2007, each dollar of Bear Stearns's capital supported more than 35 dollars of assets.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "each dollar of its own capital supported more than 35 dollars of assets"
+    },
+    {
+      "id": "housing-crisis.q017",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l06",
+      "prompt": "What happened at Bear Stearns in March 2008?",
+      "options": [
+        "It bought Lehman Brothers",
+        "It was given 700 billion dollars",
+        "Its customers rushed to pull out their money",
+        "It merged with AIG"
+      ],
+      "correct_index": 2,
+      "explanation": "In March 2008, Bear Stearns's customers rushed to pull out their money in a run on the bank.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "its customers rushed to pull out their money"
+    },
+    {
+      "id": "housing-crisis.q018",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l06",
+      "prompt": "When did JPMorgan stop using the Bear Stearns name?",
+      "options": [
+        "January 2010",
+        "March 2008",
+        "September 2008",
+        "July 2010"
+      ],
+      "correct_index": 0,
+      "explanation": "In January 2010, JPMorgan stopped using the Bear Stearns name.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In January 2010, JPMorgan stopped using the Bear Stearns name"
+    },
+    {
+      "id": "housing-crisis.q019",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l07",
+      "prompt": "What share of the US housing market did Fannie Mae and Freddie Mac own or guarantee?",
+      "options": [
+        "A tenth",
+        "A quarter",
+        "All of it",
+        "Half"
+      ],
+      "correct_index": 3,
+      "explanation": "Together, Fannie Mae and Freddie Mac owned or guaranteed half of the US housing market.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Together they owned or guaranteed half of the US housing market"
+    },
+    {
+      "id": "housing-crisis.q020",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l07",
+      "prompt": "What did the federal government do to Fannie Mae and Freddie Mac on 7 September 2008?",
+      "options": [
+        "Closed them down",
+        "Took control of them",
+        "Sold them to Barclays",
+        "Let them go bankrupt"
+      ],
+      "correct_index": 1,
+      "explanation": "On 7 September 2008, the federal government took control of Fannie Mae and Freddie Mac.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the federal government took control of them"
+    },
+    {
+      "id": "housing-crisis.q021",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l07",
+      "prompt": "How much did the Dow Jones index fall on the day Lehman Brothers failed?",
+      "options": [
+        "4.5 percent",
+        "45 percent",
+        "15 percent",
+        "78 percent"
+      ],
+      "correct_index": 0,
+      "explanation": "On the day Lehman Brothers filed for bankruptcy, the Dow Jones index fell 4.5 percent.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "That day, the Dow Jones index fell 4.5 percent"
+    },
+    {
+      "id": "housing-crisis.q022",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l08",
+      "prompt": "Which company ran out of cash on 16 September 2008?",
+      "options": [
+        "JPMorgan Chase",
+        "AIG",
+        "Fannie Mae",
+        "Barclays"
+      ],
+      "correct_index": 1,
+      "explanation": "On 16 September 2008, the day after Lehman failed, AIG ran out of cash.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "16 September 2008, AIG ran out of cash"
+    },
+    {
+      "id": "housing-crisis.q023",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l08",
+      "prompt": "How much did the Federal Reserve Bank of New York lend AIG?",
+      "options": [
+        "Up to 700 billion dollars",
+        "Up to 8.5 billion dollars",
+        "Up to 85 billion dollars",
+        "Up to 62.2 trillion dollars"
+      ],
+      "correct_index": 2,
+      "explanation": "The Federal Reserve Bank of New York lent AIG up to 85 billion dollars to keep it alive.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "lent AIG up to 85 billion dollars"
+    },
+    {
+      "id": "housing-crisis.q024",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l08",
+      "prompt": "Which president signed the law creating TARP?",
+      "options": [
+        "Barack Obama",
+        "Bill Clinton",
+        "Ronald Reagan",
+        "George W. Bush"
+      ],
+      "correct_index": 3,
+      "explanation": "In October 2008, Congress passed the law creating TARP, and President George W. Bush signed it.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "President George W. Bush signed it"
+    },
+    {
+      "id": "housing-crisis.q025",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l09",
+      "prompt": "What did the International Monetary Fund call the crisis?",
+      "options": [
+        "The most severe meltdown since the Great Depression",
+        "A small, short slowdown",
+        "A boom for most countries",
+        "A crisis only in Europe"
+      ],
+      "correct_index": 0,
+      "explanation": "The IMF called it the most severe economic meltdown since the Great Depression of the 1930s.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the most severe economic meltdown since the Great Depression"
+    },
+    {
+      "id": "housing-crisis.q026",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l09",
+      "prompt": "How long did the US recession last?",
+      "options": [
+        "December 2007 to June 2009",
+        "2000 to 2003",
+        "2006 to 2011",
+        "2008 to 2010"
+      ],
+      "correct_index": 0,
+      "explanation": "In the United States, the recession lasted from December 2007 to June 2009.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the recession lasted from December 2007 to June 2009"
+    },
+    {
+      "id": "housing-crisis.q027",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l09",
+      "prompt": "Which president signed a stimulus package in February 2009?",
+      "options": [
+        "George W. Bush",
+        "Bill Clinton",
+        "Barack Obama",
+        "Alan Greenspan"
+      ],
+      "correct_index": 2,
+      "explanation": "In February 2009, President Barack Obama signed a stimulus package.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "President Barack Obama signed a stimulus package"
+    },
+    {
+      "id": "housing-crisis.q028",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l10",
+      "prompt": "Which two lawmakers led the effort for new rules in Congress?",
+      "options": [
+        "Chris Dodd and Barney Frank",
+        "Alan Greenspan and Michael Burry",
+        "George W. Bush and Barack Obama",
+        "Fannie Mae and Freddie Mac"
+      ],
+      "correct_index": 0,
+      "explanation": "Senator Chris Dodd and Representative Barney Frank led the effort in Congress.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Senator Chris Dodd and Representative Barney Frank led the effort"
+    },
+    {
+      "id": "housing-crisis.q029",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l10",
+      "prompt": "What new agency did the Dodd-Frank Act create to protect borrowers?",
+      "options": [
+        "The Federal Reserve",
+        "The Consumer Financial Protection Bureau",
+        "The SEC",
+        "The Troubled Asset Relief Program"
+      ],
+      "correct_index": 1,
+      "explanation": "The law created the Consumer Financial Protection Bureau to protect borrowers from unfair lending.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "the Consumer Financial Protection Bureau, to protect borrowers"
+    },
+    {
+      "id": "housing-crisis.q030",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l10",
+      "prompt": "What did the Volcker Rule limit?",
+      "options": [
+        "The size of home mortgages",
+        "The number of banks in each state",
+        "Banks making speculative bets with customers' deposits",
+        "Interest rates on savings"
+      ],
+      "correct_index": 2,
+      "explanation": "The Volcker Rule limited banks from making speculative bets with customers' deposits.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "limited banks from making speculative bets with customers' deposits"
+    },
+    {
+      "id": "housing-crisis.q031",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l01",
+      "prompt": "Why do subprime loans charge higher interest rates?",
+      "options": [
+        "To make up for the higher risk",
+        "Because the government requires it",
+        "To pay for advertising",
+        "Because they are shorter"
+      ],
+      "correct_index": 0,
+      "explanation": "Subprime loans charge higher interest rates to make up for the higher risk.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "to make up for the higher risk"
+    },
+    {
+      "id": "housing-crisis.q032",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l02",
+      "prompt": "When did US house prices hit bottom?",
+      "options": [
+        "2006",
+        "2008",
+        "2011",
+        "2003"
+      ],
+      "correct_index": 2,
+      "explanation": "US house prices peaked in early 2006 and did not hit bottom until 2011.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "did not hit bottom until 2011"
+    },
+    {
+      "id": "housing-crisis.q033",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l03",
+      "prompt": "In a CDO, which slices lost money first when borrowers stopped paying?",
+      "options": [
+        "The top slices",
+        "All slices equally",
+        "The lowest slices",
+        "None of the slices"
+      ],
+      "correct_index": 2,
+      "explanation": "CDOs were sliced into tranches, and the lowest slices lost money first when borrowers stopped paying.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the lowest slices lost money first"
+    },
+    {
+      "id": "housing-crisis.q034",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l04",
+      "prompt": "What was the face value of the credit default swap market by the end of 2007?",
+      "options": [
+        "6.2 billion dollars",
+        "700 billion dollars",
+        "85 billion dollars",
+        "62.2 trillion dollars"
+      ],
+      "correct_index": 3,
+      "explanation": "By the end of 2007, the credit default swap market had a face value of 62.2 trillion dollars.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "had a face value of 62.2 trillion dollars"
+    },
+    {
+      "id": "housing-crisis.q035",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l05",
+      "prompt": "What did rising mortgage payments lead to in early 2007?",
+      "options": [
+        "A new housing boom",
+        "Lower house prices that helped buyers",
+        "Higher bank profits",
+        "A wave of defaults, foreclosures and lender bankruptcies"
+      ],
+      "correct_index": 3,
+      "explanation": "In early 2007, rising mortgage payments led to a wave of defaults, foreclosures and lender bankruptcies.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "a wave of defaults, foreclosures and lender bankruptcies"
+    },
+    {
+      "id": "housing-crisis.q036",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l06",
+      "prompt": "To which bank was Bear Stearns sold in March 2008?",
+      "options": [
+        "JPMorgan Chase",
+        "Bank of America",
+        "Barclays",
+        "Lehman Brothers"
+      ],
+      "correct_index": 0,
+      "explanation": "In March 2008, Bear Stearns was sold to JPMorgan Chase after a run by its customers.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Bear Stearns was sold to JPMorgan Chase"
+    },
+    {
+      "id": "housing-crisis.q037",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l06",
+      "prompt": "What had two Bear Stearns hedge funds invested in?",
+      "options": [
+        "CDOs",
+        "Gold",
+        "Oil",
+        "Technology shares"
+      ],
+      "correct_index": 0,
+      "explanation": "In June 2007, two Bear Stearns hedge funds that had invested in CDOs got into serious trouble.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "two Bear Stearns hedge funds that had invested in CDOs"
+    },
+    {
+      "id": "housing-crisis.q038",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l07",
+      "prompt": "When did Lehman Brothers file for bankruptcy?",
+      "options": [
+        "7 September 2008",
+        "16 September 2008",
+        "15 September 2008",
+        "March 2008"
+      ],
+      "correct_index": 2,
+      "explanation": "Lehman Brothers filed for bankruptcy on 15 September 2008, the largest bankruptcy in US history.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Lehman Brothers filed for bankruptcy on 15 September 2008"
+    },
+    {
+      "id": "housing-crisis.q039",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l08",
+      "prompt": "How much did the TARP programme authorise to rescue the financial system?",
+      "options": [
+        "Up to 85 billion dollars",
+        "Up to 700 billion dollars",
+        "Up to 31.1 billion dollars",
+        "Up to 7 trillion dollars"
+      ],
+      "correct_index": 1,
+      "explanation": "In October 2008, the TARP programme authorised up to 700 billion dollars to rescue the financial system.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "authorised up to 700 billion dollars"
+    },
+    {
+      "id": "housing-crisis.q040",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l08",
+      "prompt": "What did the government later estimate TARP's total cost to be?",
+      "options": [
+        "700 billion dollars",
+        "31.1 billion dollars",
+        "787 billion dollars",
+        "5 trillion dollars"
+      ],
+      "correct_index": 1,
+      "explanation": "The government later estimated TARP's total cost at 31.1 billion dollars, mostly for mortgage programmes.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "estimated TARP's total cost at 31.1 billion dollars"
+    },
+    {
+      "id": "housing-crisis.q041",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l09",
+      "prompt": "How many American jobs were lost in the Great Recession?",
+      "options": [
+        "About 870,000",
+        "About 87 million",
+        "About 8.7 million",
+        "About 1 million"
+      ],
+      "correct_index": 2,
+      "explanation": "About 8.7 million American jobs were lost, and unemployment reached 10 percent in October 2009.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "About 8.7 million American jobs were lost"
+    },
+    {
+      "id": "housing-crisis.q042",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l10",
+      "prompt": "When was the Dodd-Frank Act signed?",
+      "options": [
+        "15 September 2008",
+        "21 July 2010",
+        "February 2009",
+        "7 September 2008"
+      ],
+      "correct_index": 1,
+      "explanation": "The Dodd-Frank Act, signed on 21 July 2010, was the main legal response to the financial crisis.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The Dodd-Frank Act, signed on 21 July 2010"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [

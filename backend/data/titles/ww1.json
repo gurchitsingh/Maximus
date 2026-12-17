@@ -39,7 +39,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "In the early 1900s, Europe's great powers were rivals. Germany had grown into a strong industrial and military power. Its rise upset the long-standing balance of power in Europe.\n\nThe powers competed for colonies and trade around the world. They also raced to build bigger armies and navies. To protect themselves, they formed alliances. Germany and Austria-Hungary stood together. France, Russia and Britain drew closer on the other side. The Balkans in south-eastern Europe were especially tense. Several powers had interests there.",
           "blocks": [
             {
@@ -58,7 +58,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "The two groups would become the two sides in the war. The Allies, also called the Entente, included France, Russia and Britain. Later, Italy, Japan and the United States joined them. The Central Powers were Germany and Austria-Hungary. The Ottoman Empire and Bulgaria joined them.\n\nWhen war came, it became one of the deadliest conflicts in history. It caused an estimated 15 to 22 million deaths. It also helped spread the Spanish flu pandemic. People at the time called it the Great War.",
           "blocks": [
             {
@@ -226,7 +226,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "By 1914, rapid-firing artillery and machine guns gave defenders a huge advantage. Soldiers who attacked across open ground were cut down. Armies began to dig trenches to protect themselves.\n\nThe trenches soon became deep systems of defences, at least 2.5 metres deep. They had shell-proof dugouts. Barbed wire was strung in front of them. Between the two sides lay a strip of open ground called no man's land. Attacking across it was extremely dangerous. Trench warfare led to long stalemates.",
           "blocks": [],
           "names": [],
@@ -237,7 +237,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "At Christmas 1914, something surprising happened. Along parts of the Western Front, soldiers called unofficial truces. Men from both sides met in no man's land. They exchanged food and souvenirs. They held joint burials, sang carols and even played football.\n\nThe Christmas truce did not last. Later in the war, commanders issued strict orders forbidding truces. The war on the Western Front became a grinding struggle. Generals tried again and again to break through the trenches. Each attack cost huge numbers of lives for little ground.",
           "blocks": [
             {
@@ -541,7 +541,7 @@
       "pages": [
         {
           "n": 1,
-          "role": "situation_and_drive",
+          "role": "before_and_cause",
           "body": "After the Armistice, the Allies met at the Paris Peace Conference. They negotiated for six months. Germany was not allowed to take part in the talks.\n\nThe Allies wanted security against Germany and payment for the war's damage. The talks were led by the leaders of Britain, France, Italy and the United States. On 28 June 1919, the treaty was signed in the Palace of Versailles. It was exactly five years after the assassination in Sarajevo. Germany had to disarm, give up territory and pay reparations. A new Polish state was created.",
           "blocks": [],
           "names": [],
@@ -552,7 +552,7 @@
         },
         {
           "n": 2,
-          "role": "deeds_and_result",
+          "role": "event_and_result",
           "body": "Article 231 said Germany and its allies were responsible for the war's losses and damage. It became known as the War Guilt clause. A League of Nations was set up to keep the peace.\n\nPeople argued about the treaty from the start. The economist John Maynard Keynes said it was far too harsh. Marshal Foch thought it too lenient. Bitter resentment of the treaty helped power the rise of the Nazi Party in Germany. Within twenty years, Europe would be at war again.",
           "blocks": [
             {
@@ -597,7 +597,968 @@
       "focal_y": 0.5
     }
   ],
-  "quiz": [],
+  "quiz": [
+    {
+      "id": "ww1.q001",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l01",
+      "prompt": "Which two countries stood together in one alliance before the war?",
+      "options": [
+        "France and Germany",
+        "Britain and Austria-Hungary",
+        "Russia and Germany",
+        "Germany and Austria-Hungary"
+      ],
+      "correct_index": 3,
+      "explanation": "Before the war, Germany and Austria-Hungary stood together, while France, Russia and Britain drew closer.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Germany and Austria-Hungary stood together"
+    },
+    {
+      "id": "ww1.q002",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l01",
+      "prompt": "Which region of Europe was especially tense before the war?",
+      "options": [
+        "Scandinavia",
+        "The Iberian peninsula",
+        "The Low Countries",
+        "The Balkans"
+      ],
+      "correct_index": 3,
+      "explanation": "The Balkans in south-eastern Europe were especially tense, because several powers had interests there.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The Balkans in south-eastern Europe were especially tense"
+    },
+    {
+      "id": "ww1.q003",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l01",
+      "prompt": "What did people at the time call the First World War?",
+      "options": [
+        "The Long War",
+        "The Iron War",
+        "The Last War",
+        "The Great War"
+      ],
+      "correct_index": 3,
+      "explanation": "People at the time called the conflict the Great War.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "People at the time called it the Great War"
+    },
+    {
+      "id": "ww1.q004",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l02",
+      "prompt": "Who was Archduke Franz Ferdinand?",
+      "options": [
+        "King of Serbia",
+        "Emperor of Germany",
+        "Prime minister of Bosnia",
+        "Heir to the Austro-Hungarian throne"
+      ],
+      "correct_index": 3,
+      "explanation": "Archduke Franz Ferdinand was the heir to the Austro-Hungarian throne.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "heir to the Austro-Hungarian throne"
+    },
+    {
+      "id": "ww1.q005",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l02",
+      "prompt": "Which secret Serbian nationalist group helped the assassins?",
+      "options": [
+        "The Black Hand",
+        "The Red Hand",
+        "The Iron Guard",
+        "The Silver Circle"
+      ],
+      "correct_index": 0,
+      "explanation": "The assassins were helped by the Black Hand, a secret Serbian nationalist group.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "helped by the Black Hand, a secret Serbian nationalist group"
+    },
+    {
+      "id": "ww1.q006",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l02",
+      "prompt": "Who shot Archduke Franz Ferdinand in Sarajevo?",
+      "options": [
+        "Gavrilo Princip",
+        "Dragutin Dimitrijević",
+        "Joseph Joffre",
+        "Arthur Zimmermann"
+      ],
+      "correct_index": 0,
+      "explanation": "On 28 June 1914, Gavrilo Princip shot Archduke Franz Ferdinand and his wife Sophie in Sarajevo.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Gavrilo Princip shot Archduke Franz Ferdinand"
+    },
+    {
+      "id": "ww1.q007",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l03",
+      "prompt": "What was Germany's promise to back Austria-Hungary in any conflict called?",
+      "options": [
+        "The blank cheque",
+        "The iron pledge",
+        "The open treaty",
+        "The Berlin promise"
+      ],
+      "correct_index": 0,
+      "explanation": "Germany promised to back Austria-Hungary in any conflict, which came to be known as the blank cheque.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "This came to be known as the blank cheque"
+    },
+    {
+      "id": "ww1.q008",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l03",
+      "prompt": "What did Austria-Hungary send Serbia on 23 July?",
+      "options": [
+        "A peace treaty",
+        "A harsh ultimatum",
+        "A trade offer",
+        "An apology"
+      ],
+      "correct_index": 1,
+      "explanation": "On 23 July, Austria-Hungary sent Serbia a harsh ultimatum that Serbia was certain to reject.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Austria-Hungary sent Serbia a harsh ultimatum"
+    },
+    {
+      "id": "ww1.q009",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l03",
+      "prompt": "Through which neutral country did German armies march to reach France?",
+      "options": [
+        "Switzerland",
+        "The Netherlands",
+        "Luxembourg",
+        "Belgium"
+      ],
+      "correct_index": 3,
+      "explanation": "To reach France, German armies marched through neutral Belgium.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "German armies marched through neutral Belgium"
+    },
+    {
+      "id": "ww1.q010",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l04",
+      "prompt": "In how many days did Germany hope to beat France?",
+      "options": [
+        "10 days",
+        "100 days",
+        "40 days",
+        "One year"
+      ],
+      "correct_index": 2,
+      "explanation": "Germany hoped to win in 40 days by taking Paris and destroying the French and British armies.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It hoped to win in 40 days"
+    },
+    {
+      "id": "ww1.q011",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l04",
+      "prompt": "Which French commander ordered the counter-attack in September 1914?",
+      "options": [
+        "Philippe Pétain",
+        "Ferdinand Foch",
+        "Erich Ludendorff",
+        "Joseph Joffre"
+      ],
+      "correct_index": 3,
+      "explanation": "The French commander Joseph Joffre kept his army in order and ordered a counter-attack on 4 September 1914.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "The French commander, Joseph Joffre"
+    },
+    {
+      "id": "ww1.q012",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l04",
+      "prompt": "What were the attempts by both sides to get around each other's northern flank called?",
+      "options": [
+        "The Flanking March",
+        "The Race to the Sea",
+        "The Northern Dash",
+        "The Channel Sprint"
+      ],
+      "correct_index": 1,
+      "explanation": "Both sides tried to get around each other's northern flank, which was called the Race to the Sea.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "This was called the Race to the Sea"
+    },
+    {
+      "id": "ww1.q013",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l05",
+      "prompt": "How deep were the trench systems, at least?",
+      "options": [
+        "At least 50 centimetres",
+        "At least 10 metres",
+        "At least 1 metre",
+        "At least 2.5 metres"
+      ],
+      "correct_index": 3,
+      "explanation": "The trenches became deep systems of defences, at least 2.5 metres deep.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "at least 2.5 metres deep"
+    },
+    {
+      "id": "ww1.q014",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l05",
+      "prompt": "What was the open ground between the two sides' trenches called?",
+      "options": [
+        "The dead zone",
+        "The front porch",
+        "No man's land",
+        "The open field"
+      ],
+      "correct_index": 2,
+      "explanation": "Between the two sides lay a strip of open ground called no man's land.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "open ground called no man's land"
+    },
+    {
+      "id": "ww1.q015",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l05",
+      "prompt": "What did soldiers do during the Christmas truce of 1914?",
+      "options": [
+        "Launched a surprise attack",
+        "Dug new trenches together",
+        "Swapped prisoners of war",
+        "Sang carols and played football"
+      ],
+      "correct_index": 3,
+      "explanation": "Men from both sides met in no man's land, exchanged food, sang carols and even played football.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "sang carols and even played football"
+    },
+    {
+      "id": "ww1.q016",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l06",
+      "prompt": "Where did many of the troops landed at Gallipoli come from?",
+      "options": [
+        "Canada and India",
+        "Ireland and Scotland",
+        "South Africa and Egypt",
+        "Australia and New Zealand"
+      ],
+      "correct_index": 3,
+      "explanation": "Many of the troops landed at Gallipoli came from Australia and New Zealand.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Many came from Australia and New Zealand"
+    },
+    {
+      "id": "ww1.q017",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l06",
+      "prompt": "Who won the Gallipoli campaign?",
+      "options": [
+        "The Allies",
+        "Neither side, it was a draw",
+        "The Ottoman Empire",
+        "Bulgaria"
+      ],
+      "correct_index": 2,
+      "explanation": "The Allies withdrew in January 1916, and the campaign was a victory for the Ottoman Empire.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "It was a victory for the Ottoman Empire"
+    },
+    {
+      "id": "ww1.q018",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l06",
+      "prompt": "What do Australia and New Zealand call the day that remembers the landings?",
+      "options": [
+        "Remembrance Day",
+        "Gallipoli Day",
+        "Anzac Day",
+        "Armistice Day"
+      ],
+      "correct_index": 2,
+      "explanation": "In Australia and New Zealand, the landings are remembered each year on 25 April, Anzac Day.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "remembered each year on 25 April, Anzac Day"
+    },
+    {
+      "id": "ww1.q019",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l07",
+      "prompt": "What did the German army aim to capture at Verdun?",
+      "options": [
+        "The port of Calais",
+        "The city of Paris",
+        "The Somme bridges",
+        "The Meuse Heights"
+      ],
+      "correct_index": 3,
+      "explanation": "The German attack at Verdun aimed to capture the Meuse Heights, the hills above the town.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "It aimed to capture the Meuse Heights"
+    },
+    {
+      "id": "ww1.q020",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l07",
+      "prompt": "Which key French fortress did the Germans capture four days after the assault began?",
+      "options": [
+        "Fort Vaux",
+        "Fort Liège",
+        "Fort Douaumont",
+        "Fort Belfort"
+      ],
+      "correct_index": 2,
+      "explanation": "Four days after the 21 February 1916 assault began, the Germans captured Fort Douaumont.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the Germans captured Fort Douaumont, a key French fortress"
+    },
+    {
+      "id": "ww1.q021",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l07",
+      "prompt": "Who took charge of the French defence at Verdun?",
+      "options": [
+        "Joseph Joffre",
+        "Ferdinand Foch",
+        "Erich Ludendorff",
+        "Philippe Pétain"
+      ],
+      "correct_index": 3,
+      "explanation": "General Philippe Pétain took charge of the French defence and ordered no retreat.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "General Philippe Pétain took charge of the French defence"
+    },
+    {
+      "id": "ww1.q022",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l08",
+      "prompt": "What did the Somme offensive become, because Verdun drained French strength?",
+      "options": [
+        "A naval attack on Germany's ports",
+        "A plan to march on Berlin",
+        "A limited offensive to relieve pressure on Verdun",
+        "A retreat to the Channel ports"
+      ],
+      "correct_index": 2,
+      "explanation": "Verdun drained French strength, so the Somme plan became a limited offensive to relieve pressure on the French at Verdun.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "a limited offensive to relieve pressure on the French at Verdun"
+    },
+    {
+      "id": "ww1.q023",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l08",
+      "prompt": "What new weapon was first used in war at the Somme in September 1916?",
+      "options": [
+        "Machine guns",
+        "Submarines",
+        "Tanks",
+        "Barbed wire"
+      ],
+      "correct_index": 2,
+      "explanation": "In September 1916, tanks were used for the first time in war, though they were new and unreliable.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "In September, tanks were used for the first time in war"
+    },
+    {
+      "id": "ww1.q024",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l08",
+      "prompt": "How many men fought in the Battle of the Somme?",
+      "options": [
+        "About 300,000",
+        "About 50,000",
+        "More than thirty million",
+        "More than three million"
+      ],
+      "correct_index": 3,
+      "explanation": "More than three million men fought in the Battle of the Somme, and more than one million were killed or wounded.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "More than three million men fought in it"
+    },
+    {
+      "id": "ww1.q025",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l09",
+      "prompt": "What did unrestricted submarine warfare mean?",
+      "options": [
+        "Submarines would attack only warships",
+        "Submarines would guard neutral ships",
+        "Submarines would carry troops to Mexico",
+        "Submarines would sink ships without warning, even neutral ones"
+      ],
+      "correct_index": 3,
+      "explanation": "In unrestricted submarine warfare, German submarines would sink ships without warning, even neutral ones.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Its submarines would sink ships without warning, even neutral ones"
+    },
+    {
+      "id": "ww1.q026",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l09",
+      "prompt": "Who sent the secret telegram to Mexico?",
+      "options": [
+        "Arthur Zimmermann",
+        "Erich Ludendorff",
+        "Kaiser Wilhelm II",
+        "Gavrilo Princip"
+      ],
+      "correct_index": 0,
+      "explanation": "On 17 January 1917, the German foreign secretary Arthur Zimmermann sent a secret telegram to Mexico.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the German foreign secretary, Arthur Zimmermann"
+    },
+    {
+      "id": "ww1.q027",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l09",
+      "prompt": "What did the telegram say Mexico would win back with German help?",
+      "options": [
+        "Texas, Arizona and New Mexico",
+        "California and Oregon",
+        "Cuba and Florida",
+        "Panama and Texas"
+      ],
+      "correct_index": 0,
+      "explanation": "The telegram said that, with German help, Mexico would win back Texas, Arizona and New Mexico.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Mexico would win back Texas, Arizona and New Mexico"
+    },
+    {
+      "id": "ww1.q028",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l10",
+      "prompt": "Which group seized power in Russia in October 1917?",
+      "options": [
+        "The Tsar's generals",
+        "The Young Bosnians",
+        "The Black Hand",
+        "The Bolsheviks"
+      ],
+      "correct_index": 3,
+      "explanation": "In October 1917, the Bolsheviks seized power in Russia after promising peace.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "In October, the Bolsheviks seized power"
+    },
+    {
+      "id": "ww1.q029",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l10",
+      "prompt": "Where did Russia make a separate peace in March 1918?",
+      "options": [
+        "Versailles",
+        "Brest-Litovsk",
+        "Compiègne",
+        "Gallipoli"
+      ],
+      "correct_index": 1,
+      "explanation": "In March 1918, Russia made a separate peace at Brest-Litovsk.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Russia made a separate peace at Brest-Litovsk"
+    },
+    {
+      "id": "ww1.q030",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l10",
+      "prompt": "What was the main attack of Germany's 1918 spring offensive codenamed?",
+      "options": [
+        "Gabriel",
+        "Michael",
+        "Barbarossa",
+        "Overlord"
+      ],
+      "correct_index": 1,
+      "explanation": "On 21 March 1918, Germany launched its spring offensive; the main attack was codenamed Michael.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The main attack was codenamed Michael"
+    },
+    {
+      "id": "ww1.q031",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l11",
+      "prompt": "What did Ludendorff call 8 August 1918, the start of the Battle of Amiens?",
+      "options": [
+        "The black day of the German army",
+        "The last day of the war",
+        "The day of victory",
+        "The red day of Europe"
+      ],
+      "correct_index": 0,
+      "explanation": "At the Battle of Amiens, German morale collapsed and Ludendorff called it the black day of the German army.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "the black day of the German army"
+    },
+    {
+      "id": "ww1.q032",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l11",
+      "prompt": "Which great German defensive line did the Allies break through in late September 1918?",
+      "options": [
+        "The Maginot Line",
+        "The Siegfried Wall",
+        "The Marne Line",
+        "The Hindenburg Line"
+      ],
+      "correct_index": 3,
+      "explanation": "In late September 1918, the Allies broke through the Hindenburg Line.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "they broke through the Hindenburg Line"
+    },
+    {
+      "id": "ww1.q033",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l11",
+      "prompt": "Where was the Armistice signed?",
+      "options": [
+        "In the Palace of Versailles",
+        "In a tent at Verdun",
+        "In a railway carriage in the Compiègne Forest",
+        "On a ship in the English Channel"
+      ],
+      "correct_index": 2,
+      "explanation": "The Armistice was signed in a railway carriage in the Compiègne Forest, in France.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "signed in a railway carriage in the Compiègne Forest"
+    },
+    {
+      "id": "ww1.q034",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l12",
+      "prompt": "Who was not allowed to take part in the Paris peace talks?",
+      "options": [
+        "France",
+        "Italy",
+        "The United States",
+        "Germany"
+      ],
+      "correct_index": 3,
+      "explanation": "Germany was not allowed to take part in the talks at the Paris Peace Conference.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 1,
+      "quote": "Germany was not allowed to take part in the talks"
+    },
+    {
+      "id": "ww1.q035",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l12",
+      "prompt": "What body was set up to keep the peace after the war?",
+      "options": [
+        "The United Nations",
+        "The League of Nations",
+        "The Entente",
+        "The Central Powers"
+      ],
+      "correct_index": 1,
+      "explanation": "A League of Nations was set up to keep the peace.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "A League of Nations was set up to keep the peace"
+    },
+    {
+      "id": "ww1.q036",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l12",
+      "prompt": "Which economist said the treaty was far too harsh?",
+      "options": [
+        "Ferdinand Foch",
+        "John Maynard Keynes",
+        "Arthur Zimmermann",
+        "Joseph Joffre"
+      ],
+      "correct_index": 1,
+      "explanation": "The economist John Maynard Keynes said the treaty was far too harsh, while Foch thought it too lenient.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "The economist John Maynard Keynes said it was far too harsh"
+    },
+    {
+      "id": "ww1.q037",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l01",
+      "prompt": "Roughly how many deaths did the First World War cause?",
+      "options": [
+        "About 2 million",
+        "About 100 million",
+        "About 5 million",
+        "An estimated 15 to 22 million"
+      ],
+      "correct_index": 3,
+      "explanation": "The First World War caused an estimated 15 to 22 million deaths.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "an estimated 15 to 22 million deaths"
+    },
+    {
+      "id": "ww1.q038",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l02",
+      "prompt": "Why did the Archduke's car end up near Gavrilo Princip?",
+      "options": [
+        "The car broke down outside the hospital",
+        "The driver was not told of a change of route",
+        "The Archduke ordered a stop to greet crowds",
+        "Police closed the main road"
+      ],
+      "correct_index": 1,
+      "explanation": "The driver was not told of a change of route, took a wrong turn and stopped near Princip.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Their driver was not told of a change of route"
+    },
+    {
+      "id": "ww1.q039",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l03",
+      "prompt": "On what date did Britain enter the war against Germany?",
+      "options": [
+        "4 August 1914",
+        "28 June 1914",
+        "11 November 1914",
+        "1 July 1914"
+      ],
+      "correct_index": 0,
+      "explanation": "On 4 August 1914, Britain entered the war against Germany, after Germany invaded Belgium.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "On 4 August, Britain entered the war against Germany"
+    },
+    {
+      "id": "ww1.q040",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l04",
+      "prompt": "What did the First Battle of the Marne end?",
+      "options": [
+        "Germany's hope of beating France quickly",
+        "The Russian army's advance into Germany",
+        "Britain's blockade of Germany",
+        "Trench warfare on the Western Front"
+      ],
+      "correct_index": 0,
+      "explanation": "The First Battle of the Marne in September 1914 ended Germany's hope of beating France quickly.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "ended Germany's hope of beating France quickly"
+    },
+    {
+      "id": "ww1.q041",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l05",
+      "prompt": "Why did armies begin to dig trenches?",
+      "options": [
+        "Winter weather made marching impossible",
+        "Machine guns and artillery gave defenders a huge advantage",
+        "Generals wanted to save money",
+        "Tanks could not cross open ground"
+      ],
+      "correct_index": 1,
+      "explanation": "Machine guns and rapid-firing artillery gave defenders a huge advantage, so armies dug in.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "gave defenders a huge advantage, so armies dug in"
+    },
+    {
+      "id": "ww1.q042",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l06",
+      "prompt": "Which commander at Gallipoli later founded the Republic of Turkey?",
+      "options": [
+        "Enver Pasha",
+        "Dragutin Dimitrijević",
+        "Kaiser Wilhelm II",
+        "Mustafa Kemal"
+      ],
+      "correct_index": 3,
+      "explanation": "Mustafa Kemal rose to prominence at Gallipoli and later founded the Republic of Turkey, in 1923.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "Mustafa Kemal rose to prominence as a commander at Gallipoli"
+    },
+    {
+      "id": "ww1.q043",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l07",
+      "prompt": "How long did the Battle of Verdun last?",
+      "options": [
+        "30 days",
+        "102 days",
+        "302 days",
+        "2 years"
+      ],
+      "correct_index": 2,
+      "explanation": "The Battle of Verdun lasted 302 days in 1916, the longest battle of the war.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "It had lasted 302 days, the longest battle of the war"
+    },
+    {
+      "id": "ww1.q044",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l08",
+      "prompt": "How many casualties did the British suffer on the first day of the Somme?",
+      "options": [
+        "5,740",
+        "19,240",
+        "57,470",
+        "714,000"
+      ],
+      "correct_index": 2,
+      "explanation": "On 1 July 1916, the British suffered 57,470 casualties, including 19,240 killed.",
+      "difficulty": "hard",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "the British suffered 57,470 casualties, including 19,240 killed"
+    },
+    {
+      "id": "ww1.q045",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l09",
+      "prompt": "When did the United States declare war on Germany?",
+      "options": [
+        "April 1917",
+        "August 1914",
+        "November 1918",
+        "June 1919"
+      ],
+      "correct_index": 0,
+      "explanation": "The United States declared war on Germany in April 1917.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "The United States declared war on Germany in April 1917"
+    },
+    {
+      "id": "ww1.q046",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l10",
+      "prompt": "How many German divisions did Russia's exit from the war free?",
+      "options": [
+        "Nearly 10",
+        "Nearly 50",
+        "Nearly 200",
+        "Nearly 15"
+      ],
+      "correct_index": 1,
+      "explanation": "Russia's exit from the war freed nearly 50 German divisions for the west.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 1,
+      "quote": "Russia's exit freed nearly 50 German divisions"
+    },
+    {
+      "id": "ww1.q047",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l11",
+      "prompt": "How many men died on the last day of the war?",
+      "options": [
+        "27",
+        "19,240",
+        "250,000",
+        "2,738"
+      ],
+      "correct_index": 3,
+      "explanation": "The fighting went on to the last minute, and 2,738 men died on that last day.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "On that last day, 2,738 men died"
+    },
+    {
+      "id": "ww1.q048",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l12",
+      "prompt": "What was Article 231 of the Treaty of Versailles known as?",
+      "options": [
+        "The blank cheque",
+        "The Race to the Sea",
+        "The War Guilt clause",
+        "The peace clause"
+      ],
+      "correct_index": 2,
+      "explanation": "Article 231 said Germany and its allies were responsible for the war's losses and became known as the War Guilt clause.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "final",
+      "page": 2,
+      "quote": "It became known as the War Guilt clause"
+    }
+  ],
   "feed_facts": [],
   "person": null,
   "sources": [
