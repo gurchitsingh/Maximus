@@ -83,3 +83,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - american-revolution: 1 page lengthened (l06 p1), facts from stored s01.
 - black-death: 1 page lengthened (l03 p2). Quote shortening taken from content/quote-fix 8c244eb (incl. feed f017). Quiz #12 and #16 got one new proving sentence each (l05 p2, l07 p1).
 - ancient-greece: no page under 90 words. Fixed "They they" in l12 p1.
+- ancient-india: no page under 90 words. Kalinga now around 261 BCE, some say 260 (l03 p2). Maurya end around 185 BCE, some say 180 (l04 p2). Two sentences each because semicolons are banned.
