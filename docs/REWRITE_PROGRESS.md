@@ -84,3 +84,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - cleopatra-vii: no pages under 90 words, nothing changed
 - french-revolution: 1 page lengthened (L7p2), from stored s07; L8 vote claim untouched
 - maratha-empire: 3 pages lengthened (L8p1, L8p2, L11p1), facts from the pages' cited live Wikipedia articles
+- indian-independence: 4 pages lengthened (L2p1, L3p1, L6p2, L7p1), facts from the pages' cited live Wikipedia articles
