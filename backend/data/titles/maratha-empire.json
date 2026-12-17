@@ -363,7 +363,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Bajirao I was born on 18 August 1700. He became Peshwa in 1720, after his father's death. Shahu appointed him despite opposition from other chieftains. Bajirao was only about 20 years old.\n\nHis strongest rival in the Deccan was the Nizam of Hyderabad. On 25 February 1728, Bajirao's army faced the Nizam at Palkhed, near Aurangabad. The Marathas surrounded and trapped the Nizam. He was forced to make peace. He recognised the Maratha right to collect taxes in the Deccan. Bajirao now looked north.",
+          "body": "Bajirao I was born on 18 August 1700. He became Peshwa in 1720, after his father's death. Shahu appointed him despite opposition from other chieftains. Bajirao was only about 20 years old. He had gone to Delhi with his father in 1719. That expedition convinced him the Mughal Empire was disintegrating and could not resist Maratha expansion.\n\nHis strongest rival in the Deccan was the Nizam of Hyderabad. On 25 February 1728, Bajirao's army faced the Nizam at Palkhed, near Aurangabad. The Marathas surrounded and trapped the Nizam. He was forced to make peace. He recognised the Maratha right to collect taxes in the Deccan. Bajirao now looked north.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -374,7 +374,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In 1737, Bajirao struck at Delhi itself. He fought a battle at Rikabganj, on the outskirts of the Mughal capital. Later that year, he defeated the combined forces of the Mughals, the Nizam and the Nawab of Awadh at Bhopal.\n\nThe Maratha Empire had now reached its greatest extent yet. It was among the largest powers of the subcontinent. He died on 28 April 1740.",
+          "body": "In 1737, Bajirao struck at Delhi itself. He fought a battle at Rikabganj, on the outskirts of the Mughal capital. Later that year, he defeated the combined forces of the Mughals, the Nizam and the Nawab of Awadh at Bhopal. Unable to hold out any longer, the Nizam signed a peace agreement at Doraha on 7 January 1738. The wars had shown how weak Mughal power had become.\n\nThe Maratha Empire had now reached its greatest extent yet. It was among the largest powers of the subcontinent. He died on 28 April 1740.",
           "blocks": [
             {
               "type": "key",
@@ -506,7 +506,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The great Maratha houses quarrelled among themselves. In October 1802, Yashwantrao Holkar defeated the armies of Peshwa Baji Rao II and Scindia. This was the Battle of Poona.\n\nBaji Rao II fled. He turned to the British East India Company for help. On 31 December 1802, he signed the Treaty of Bassein. A force of about 6,000 Company troops would be stationed with him. He could not make treaties or declare war without consulting the Company. He also had to give up his claims over Surat and Baroda.",
+          "body": "The great Maratha houses quarrelled among themselves. Baji Rao II had provoked the enmity of Holkar by having one of Holkar's relatives killed. In October 1802, Yashwantrao Holkar defeated the armies of Peshwa Baji Rao II and Scindia. This was the Battle of Poona.\n\nBaji Rao II fled. He turned to the British East India Company for help. On 31 December 1802, he signed the Treaty of Bassein. A force of about 6,000 Company troops would be stationed with him. He could not make treaties or declare war without consulting the Company. He also had to give up his claims over Surat and Baroda.",
           "blocks": [],
           "names": [],
           "image": null,
