@@ -81,3 +81,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 ## Lengthen B (branch content/lengthen-b)
 
 - chhatrapati-shivaji-maharaj: no pages under 90 words, nothing changed
+- cleopatra-vii: no pages under 90 words, nothing changed
