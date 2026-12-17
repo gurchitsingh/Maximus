@@ -83,3 +83,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - napoleon: 8 pages lengthened to 107-114 words, insert-only, validator and grounding 0 FAIL.
 - rajput-history: 5 pages lengthened to 108-114 words, insert-only, validator and grounding 0 FAIL.
 - russian-revolution: 4 pages lengthened to 107-113 words, insert-only, validator and grounding 0 FAIL.
+- marcus-aurelius: no pages under 90 words; 1 quiz quote cut under 15 words; validator and grounding 0 FAIL.
