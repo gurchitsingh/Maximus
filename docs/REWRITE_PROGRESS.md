@@ -85,3 +85,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - russian-revolution: 4 pages lengthened to 107-113 words, insert-only, validator and grounding 0 FAIL.
 - marcus-aurelius: no pages under 90 words; 1 quiz quote cut under 15 words; validator and grounding 0 FAIL.
 - mongol-empire: no pages under 90 words; 12 quiz quotes cut under 15 words; validator and grounding 0 FAIL.
+- ottoman-empire: no pages under 90 words; 20 quiz quotes cut under 15 words; validator and grounding 0 FAIL.
