@@ -87,3 +87,4 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - indian-independence: 4 pages lengthened (L2p1, L3p1, L6p2, L7p1), facts from the pages' cited live Wikipedia articles
 - green-revolution: 4 pages lengthened (L4p1, L4p2, L6p1, L6p2), all from stored source text
 - industrial-revolution: 6 pages lengthened (L2p2, L3p1, L4p2, L6p1, L6p2, L7p1), all from stored source text
+- housing-crisis: 9 pages lengthened, facts from live Wikipedia articles already in the title's sources; L3p1 adds s01
