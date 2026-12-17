@@ -94,7 +94,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Hitler made demands about the Free City of Danzig and the strip of Polish land called the Polish corridor. Britain and France then promised to support Polish independence.\n\nAt dawn on 1 September 1939, German forces invaded Poland from the north, south and west. Slovak forces joined them. The Polish army fought back but pulled back to defence lines further east. Polish leaders hoped that Britain and France would come to help. On 3 September, Britain and France declared war on Germany. The war in Europe had begun.",
+          "body": "Hitler made demands about the Free City of Danzig and the strip of Polish land called the Polish corridor. Britain and France then promised to support Polish independence. One week before the invasion, Germany and the Soviet Union had signed the Molotov-Ribbentrop Pact.\n\nAt dawn on 1 September 1939, German forces invaded Poland from the north, south and west. Slovak forces joined them. The Polish army fought back but pulled back to defence lines further east. Polish leaders hoped that Britain and France would come to help. On 3 September, Britain and France declared war on Germany. The war in Europe had begun.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -139,7 +139,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "On 10 May 1940, German armies invaded Belgium, the Netherlands, Luxembourg and France. The Allies sent their best forces north into Belgium to meet them.\n\nBut the main German attack came through the Ardennes, a hilly, wooded region. German armoured units crossed the River Meuse and raced west toward the sea. The British, French and Belgian armies in Belgium were cut off and surrounded. They were trapped around the port of Dunkirk, in northern France. Their only escape was by sea.",
+          "body": "On 10 May 1940, German armies invaded Belgium, the Netherlands, Luxembourg and France. The Allies sent their best forces north into Belgium to meet them.\n\nBut the main German attack came through the Ardennes, a hilly, wooded region. German armoured units crossed the River Meuse and raced west toward the sea. The British, French and Belgian armies in Belgium were cut off and surrounded. They were trapped around the port of Dunkirk, in northern France. Their only escape was by sea. The French had built the Maginot Line to steer a German attack into Belgium. Their high command had expected the Ardennes forest to be impassable for tanks.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -185,7 +185,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Hitler hoped Britain would make peace. When it refused, he planned an invasion called Operation Sea Lion. On 16 July 1940, he ordered preparations to begin.\n\nFirst, Germany needed control of the skies over the English Channel. The German air force, the Luftwaffe, attacked British ships, ports and airfields. The Royal Air Force, or RAF, defended Britain. Its fighter pilots were guided by radar, a new technology. The British count the battle as lasting from 10 July to 31 October 1940.",
+          "body": "Hitler hoped Britain would make peace. When it refused, he planned an invasion called Operation Sea Lion. On 16 July 1940, he ordered preparations to begin.\n\nFirst, Germany needed control of the skies over the English Channel. The German air force, the Luftwaffe, attacked British ships, ports and airfields. The Royal Air Force, or RAF, defended Britain. Its Fighter Command was led by Hugh Dowding. He had argued that radar's early warning could allow bombers to be stopped. Its fighter pilots were guided by radar, a new technology. The British count the battle as lasting from 10 July to 31 October 1940.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -196,7 +196,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The RAF held on. The Luftwaffe failed to win control of the skies. Hitler postponed Operation Sea Lion and later cancelled it. It was Germany's first major defeat of the war.\n\nThe Luftwaffe could not keep up its daylight raids. Instead it bombed British cities at night. This was called the Blitz. It lasted from September 1940 to May 1941. London and other cities were badly damaged. But Britain stayed in the war.",
+          "body": "The RAF held on. The Luftwaffe failed to win control of the skies. Hitler postponed Operation Sea Lion and later cancelled it. It was Germany's first major defeat of the war.\n\nThe Luftwaffe could not keep up its daylight raids. It had also targeted aircraft factories, and later civilians. Instead it bombed British cities at night. This was called the Blitz. It lasted from September 1940 to May 1941. London and other cities were badly damaged. But Britain stayed in the war. Germany had failed to destroy Britain's air defences or force it out of the conflict.",
           "blocks": [
             {
               "type": "key",
@@ -274,7 +274,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Japan was at war in China. The United States had placed sanctions on Japan. In 1941, the two countries held months of talks. Japan wanted the sanctions ended and US aid to China stopped. It also wanted access to the oil and resources of the Dutch East Indies.\n\nThe talks failed. Admiral Isoroku Yamamoto planned a surprise attack on the US Pacific Fleet at Pearl Harbor, in Hawaii. He wanted to stop the fleet from interfering with Japan's plans in Southeast Asia.",
+          "body": "Japan was at war in China. The United States had placed sanctions on Japan. After Japan moved into French Indochina, the Americans stopped oil exports to it in July 1941. Japan relied heavily on that oil. In 1941, the two countries held months of talks. Japan wanted the sanctions ended and US aid to China stopped. It also wanted access to the oil and resources of the Dutch East Indies.\n\nThe talks failed. Admiral Isoroku Yamamoto planned a surprise attack on the US Pacific Fleet at Pearl Harbor, in Hawaii. He wanted to stop the fleet from interfering with Japan's plans in Southeast Asia.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -319,7 +319,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "From 1933, the Nazi regime persecuted Germany's Jews. In 1935, the Nuremberg Laws took away their full citizenship. In November 1938, the Nazis organised a nationwide pogrom called Kristallnacht. Jewish shops were looted and synagogues destroyed.\n\nAfter Germany invaded Poland in 1939, Jews were forced into crowded ghettos. After the invasion of the Soviet Union in 1941, death squads carried out mass shootings of Jews. The Nazis then planned to murder all the Jews of Europe. They called it the Final Solution.",
+          "body": "From 1933, the Nazi regime persecuted Germany's Jews. In 1935, the Nuremberg Laws took away their full citizenship. In November 1938, the Nazis organised a nationwide pogrom called Kristallnacht. Jewish shops were looted and synagogues destroyed. At least 90 Jews were murdered, and as many as 30,000 Jewish men were arrested.\n\nAfter Germany invaded Poland in 1939, Jews were forced into crowded ghettos. After the invasion of the Soviet Union in 1941, death squads carried out mass shootings of Jews. The Nazis then planned to murder all the Jews of Europe. They called it the Final Solution. The murder of Jews across German-occupied Europe became a systematic genocide from 1941.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -364,7 +364,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After Pearl Harbor, Japan won a string of victories across Asia and the Pacific. In June 1942, Yamamoto planned to attack Midway, a small US-held island. He hoped to lure the American carriers into a trap and destroy them.\n\nBut American code breakers had cracked parts of the Japanese naval code. They learned the date and place of the attack. Admiral Chester Nimitz, commander of the US Pacific Fleet, set up his own ambush. Three US carriers waited near Midway.",
+          "body": "After Pearl Harbor, Japan won a string of victories across Asia and the Pacific. Then in April 1942, the American Doolittle Raid bombed Tokyo and other Japanese cities. In June 1942, Yamamoto planned to attack Midway, a small US-held island. He saw the American carriers as the main threat to Japan's war. He hoped to lure the American carriers into a trap and destroy them.\n\nBut American code breakers had cracked parts of the Japanese naval code. They learned the date and place of the attack. Admiral Chester Nimitz, commander of the US Pacific Fleet, set up his own ambush. Three US carriers waited near Midway.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -409,7 +409,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1942, Germany attacked in southern Russia. Its fuel supplies were running low. It needed the Soviet oil fields of the Caucasus.\n\nStalingrad was a large industrial city on the River Volga. Holding it would protect the German advance and cut Soviet shipping on the river. The city also bore the name of the Soviet leader, Joseph Stalin. On 23 August 1942, the German 6th Army attacked. Bombing raids reduced much of the city to rubble. The fighting went on street by street.",
+          "body": "In 1942, Germany attacked in southern Russia. Its fuel supplies were running low. It needed the Soviet oil fields of the Caucasus. The summer offensive was codenamed Case Blue.\n\nStalingrad was a large industrial city on the River Volga. Holding it would protect the German advance and cut Soviet shipping on the river. The city also bore the name of the Soviet leader, Joseph Stalin. On 23 August 1942, the German 6th Army attacked. Bombing raids reduced much of the city to rubble. The fighting went on street by street. Later, winter set in and conditions became extremely harsh. The city was still contested, and the fighting bogged down.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -453,7 +453,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1943, the Allies defeated the Axis in North Africa. In July, they invaded Italy, and its fascist regime fell. The Axis was now in retreat on all fronts.\n\nThe Western Allies planned a huge invasion of France, called Operation Overlord. General Dwight D. Eisenhower was placed in command. The Germans had built strong defences along the coast, known as the Atlantic Wall. The Allies chose to land in Normandy. The coast there was divided into five beaches: Utah, Omaha, Gold, Juno and Sword.",
+          "body": "In 1943, the Allies defeated the Axis in North Africa. In July, they invaded Italy, and its fascist regime fell. The Axis was now in retreat on all fronts. At Tehran in November 1943, the Allied leaders agreed that the West would invade Europe in 1944.\n\nThe Western Allies planned a huge invasion of France, called Operation Overlord. General Dwight D. Eisenhower was placed in command. The Germans had built strong defences along the coast, known as the Atlantic Wall. The Allies chose to land in Normandy. The coast there was divided into five beaches: Utah, Omaha, Gold, Juno and Sword. A large deception campaign tried to mislead the Germans about the date and place.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -465,7 +465,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Shortly after midnight on 6 June 1944, 24,000 airborne troops landed behind the beaches. At about 6:30 in the morning, troops began landing from the sea. It was the largest seaborne invasion in history. Strong winds pushed many landing craft off course.\n\nThe Allies suffered at least 10,000 casualties, with 4,414 confirmed dead. But by nightfall they had a foothold in France. The liberation of Western Europe had begun.",
+          "body": "Shortly after midnight on 6 June 1944, 24,000 airborne troops landed behind the beaches. At about 6:30 in the morning, troops began landing from the sea. It was the largest seaborne invasion in history. Strong winds pushed many landing craft off course. German casualties that day are estimated at between 4,000 and 9,000 men.\n\nThe Allies suffered at least 10,000 casualties, with 4,414 confirmed dead. But by nightfall they had a foothold in France. The five beachheads were not all joined until 12 June. Caen, a major target, held out until July. The liberation of Western Europe had begun.",
           "blocks": [
             {
               "type": "key",
@@ -499,7 +499,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By 1945, Germany was being squeezed from both sides. Its cities had been heavily bombed, and its armies were shrinking. Soviet armies pushed in from the east. American, British and other Allied armies advanced from the west.\n\nIn April 1945, the Red Army reached Berlin. On 28 April, Italian partisans killed Mussolini. On 30 April, Soviet soldiers captured the Reichstag, the German parliament building. That same day, Hitler killed himself in his headquarters in Berlin. Admiral Karl Dönitz took his place. Germany's defeat was now certain.",
+          "body": "By 1945, Germany was being squeezed from both sides. In February, the Soviet, British and American leaders met at Yalta. They agreed on how Germany would be occupied after the war. Its cities had been heavily bombed, and its armies were shrinking. Soviet armies pushed in from the east. American, British and other Allied armies advanced from the west.\n\nIn April 1945, the Red Army reached Berlin. On 28 April, Italian partisans killed Mussolini. On 30 April, Soviet soldiers captured the Reichstag, the German parliament building. That same day, Hitler killed himself in his headquarters in Berlin. Admiral Karl Dönitz took his place. Germany's defeat was now certain.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -510,7 +510,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 7 May, German commanders signed a surrender at Reims, in France. The Soviet Union did not accept it. It demanded a surrender in Berlin. On 8 May 1945, Germany signed its unconditional surrender in Berlin.\n\nThe war in Europe was over. Germany was divided into occupation zones. The Western Allies controlled the west, and the Soviet Union the east. But the war against Japan in the Pacific went on.",
+          "body": "On 7 May, German commanders signed a surrender at Reims, in France. Eisenhower had insisted on an immediate and unconditional surrender on all fronts. The Soviet Union did not accept it. It demanded a surrender in Berlin. Field Marshal Wilhelm Keitel was the highest ranking German at that second signing. On 8 May 1945, Germany signed its unconditional surrender in Berlin.\n\nThe war in Europe was over. Germany was divided into occupation zones. The Western Allies controlled the west, and the Soviet Union the east. But the war against Japan in the Pacific went on.",
           "blocks": [
             {
               "type": "key",
@@ -544,13 +544,14 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By mid-1945, Japan's navy could no longer fight major battles. An Allied invasion of Japan seemed close. In a secret effort called the Manhattan Project, the United States had built two types of atomic bomb.\n\nOn 26 July 1945, the Allies demanded Japan's unconditional surrender. They warned of prompt and utter destruction. Japan's government ignored the demand. On 6 August, a US plane dropped an atomic bomb on Hiroshima. On 9 August, the Soviet Union invaded Manchuria. Hours later, a second bomb hit Nagasaki.",
+          "body": "By mid-1945, Japan's navy could no longer fight major battles. An Allied invasion of Japan seemed close. Fighting on Okinawa from April to June had shown how costly such an invasion could be. In a secret effort called the Manhattan Project, the United States had built two types of atomic bomb.\n\nOn 26 July 1945, the Allies demanded Japan's unconditional surrender. They warned of prompt and utter destruction. Japan's government ignored the demand. On 6 August, a US plane dropped an atomic bomb on Hiroshima. On 9 August, the Soviet Union invaded Manchuria. It had agreed at Yalta to join the war against Japan. Hours later, a second bomb hit Nagasaki.",
           "blocks": [],
           "names": [],
           "image": null,
           "source_ids": [
             "ww2.s11",
-            "ww2.s12"
+            "ww2.s12",
+            "ww2.s01"
           ]
         },
         {

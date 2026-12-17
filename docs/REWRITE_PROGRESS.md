@@ -86,3 +86,4 @@ Pages under 90 words lengthened to 100-115 by inserted sentences only; no existi
 - space-history: 16 pages lengthened from the Wikipedia articles already in its sources; 8 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
 - vikings: no changes, all 18 pages already have 100+ words; validator 0 FAIL, grounding 0 FAIL.
 - ww1: 11 pages lengthened from the Wikipedia articles already in its sources; 8 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
+- ww2: 13 pages lengthened from the Wikipedia articles already in its sources; 6 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
