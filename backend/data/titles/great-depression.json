@@ -183,7 +183,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Panic spread from bank to bank and from state to state. When a bank failed, its customers lost their savings. Banks stopped lending. Businesses closed. Before the New Deal, the government did not guarantee bank deposits, so fear could empty a bank quickly.\n\nBy 1933, about 9,000 of the country's 25,000 banks had gone out of business. Some economists argue that the Federal Reserve failed to stop the bank panics and falling prices. In their view, this turned a downturn into a disaster. By early 1933, many states had shut their banks completely.",
+          "body": "Panic spread from bank to bank and from state to state. When a bank failed, its customers lost their savings. Banks stopped lending. Businesses closed. Before the New Deal, the government did not guarantee bank deposits. Closures cut depositors off from their money.\n\nBy 1933, about 9,000 of the country's 25,000 banks had gone out of business. Some economists argue that the Federal Reserve failed to stop the bank panics and falling prices. In their view, this turned a downturn into a disaster. By early 1933, many states had shut their banks completely.",
           "blocks": [
             {
               "type": "key",
