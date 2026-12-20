@@ -29,10 +29,14 @@ class ReaderScreen extends ConsumerStatefulWidget {
     super.key,
     required this.titleId,
     required this.lessonId,
+    this.page,
   });
 
   final String titleId;
   final String lessonId;
+
+  /// Page of a paged lesson to open on, from 1. Null opens page 1.
+  final int? page;
 
   @override
   ConsumerState<ReaderScreen> createState() => _ReaderScreenState();
@@ -167,6 +171,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
         return _ReaderBody(
           detail: d,
           lesson: lesson,
+          openPage: widget.page,
           onPrevious: lesson.index > 1
               ? () => _goTo(d.lessons[d.lessons.indexOf(lesson) - 1])
               : null,
@@ -183,8 +188,10 @@ class _ReaderBody extends ConsumerStatefulWidget {
     required this.lesson,
     required this.onPrevious,
     required this.onNext,
+    this.openPage,
   });
 
+  final int? openPage;
   final TitleDetail detail;
   final Lesson lesson;
   final VoidCallback? onPrevious;
@@ -195,9 +202,23 @@ class _ReaderBody extends ConsumerStatefulWidget {
 }
 
 class _ReaderBodyState extends ConsumerState<_ReaderBody> {
-  final _pages = PageController();
+  late final PageController _pages;
   int _page = 0;
   Future<void>? _marked;
+
+  @override
+  void initState() {
+    super.initState();
+    final asked = (widget.openPage ?? 1) - 1;
+    if (lesson.paged) _page = asked.clamp(0, lesson.pages.length - 1);
+    _pages = PageController(initialPage: _page);
+    // Opening on the last page reaches it, so the lesson counts as read.
+    if (_page > 0 && _page == lesson.pages.length - 1) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) _onPage(_page);
+      });
+    }
+  }
 
   TitleDetail get detail => widget.detail;
   Lesson get lesson => widget.lesson;

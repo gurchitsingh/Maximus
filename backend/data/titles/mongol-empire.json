@@ -174,11 +174,11 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Khwarazmian Empire ruled large lands in Central Asia and Iran. Its ruler was Muhammad II. In 1218, a Mongol caravan of 450 merchants set off for Khwarazm with a large quantity of goods. At the border town of Otrar, the governor Inalchuq massacred the merchants as spies and seized their goods.\n\nGenghis then sent envoys, and they were executed too. In 1219, Genghis invaded the Khwarazmian Empire. His army besieged Otrar for five months. The town fell in February 1220.",
+          "body": "The Khwarazmian Empire ruled large lands in Central Asia and Iran. Its ruler was Muhammad II. In 1218, a Mongol caravan of about 450 merchants set off for Khwarazm with a large quantity of goods. At the border town of Otrar, the governor Inalchuq massacred the merchants as spies and seized their goods.\n\nGenghis then sent envoys, and they were killed or humiliated. In 1219, Genghis invaded the Khwarazmian Empire. His army besieged Otrar for five months. The town fell in February 1220.",
           "blocks": [
             {
               "type": "context",
-              "text": "Muhammad II had grown suspicious of Genghis's intentions. The Mongol invasion came only after both the merchants and the envoys were killed.",
+              "text": "Muhammad II had grown suspicious of Genghis's intentions. The Mongol invasion came only after the merchants were killed and the envoys killed or humiliated.",
               "source_ids": [
                 "mongol-empire.s02"
               ]
@@ -284,7 +284,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The Mongols attacked Baghdad from all sides. On 17 January 1258, they routed a force from the city by flooding its camp. The assault began at the end of January. Siege engines broke the walls within days.\n\nThe caliph surrendered on 10 February. The Mongols began looting three days later. Hulegu then executed the caliph. Historians do not know how many people died. Later Muslim sources gave figures from 800,000 to two million. Hulegu's own claim of over two million is likely exaggerated. Later, Baghdad recovered and prospered under Hulegu's Ilkhanate.",
+          "body": "The Mongols attacked Baghdad from all sides. On 17 January 1258, they routed a force from the city by flooding its camp. The assault began at the end of January. Siege engines broke the walls within days.\n\nThe caliph surrendered on 10 February. The Mongols began looting three days later. Hulegu then executed the caliph. Historians do not know how many people died. Later Muslim historians said 800,000 to two million died. Hulegu's own 1262 letter to King Louis IX said about 200,000. Later, Baghdad recovered and prospered under Hulegu's Ilkhanate.",
           "blocks": [
             {
               "type": "key",
@@ -407,7 +407,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Mongols had ruled northern China for decades. Genghis's own title had even been written in Chinese as emperor. But no Mongol ruler had yet founded a dynasty in the traditional Chinese style. In the south, the Song dynasty still ruled.\n\nIn 1271, Kublai issued a proclamation. He named a new dynasty, the Great Yuan. He claimed to follow in the line of earlier Chinese dynasties. He named his grandfather Genghis Khan its official founder, with the temple name Taizu. Meanwhile his armies pressed the Song. In 1273 the great Song city of Xiangyang fell. Kublai's siege engineers had built a new kind of trebuchet for that battle.",
+          "body": "The Mongols had ruled northern China for decades. Genghis's own title had even been written in Chinese as emperor. But no Mongol ruler had yet founded a dynasty in the traditional Chinese style. In the south, the Song dynasty still ruled.\n\nIn 1271, Kublai issued a proclamation. He named a new dynasty, the Great Yuan. He claimed to follow in the line of earlier Chinese dynasties. He named his grandfather Genghis Khan its official founder, with the temple name Taizu. Meanwhile his armies pressed the Song. In March 1273 the great Song city of Xiangyang fell. Kublai's army used counterweight trebuchets brought from Persia. The engineers were Ismail of Hilla and Ala al-Din of Mosul.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -1649,7 +1649,7 @@
       "id": "mongol-empire.f008",
       "title_id": "mongol-empire",
       "lesson_id": "mongol-empire.l04",
-      "text": "In 1218, a Mongol caravan of 450 merchants was massacred as spies at the border town of Otrar. When Genghis Khan sent envoys, they were executed too. He invaded in 1219.",
+      "text": "In 1218, a Mongol caravan of about 450 merchants was massacred as spies at the border town of Otrar. Genghis Khan sent envoys, who were killed or humiliated. He invaded in 1219.",
       "image_id": null,
       "status": "needs_check",
       "review_note": "In the lesson text, but not found in stored source_text: 450, 1219. Check against the source."
@@ -1694,7 +1694,7 @@
       "id": "mongol-empire.f013",
       "title_id": "mongol-empire",
       "lesson_id": "mongol-empire.l06",
-      "text": "Nobody knows how many died when Baghdad fell in 1258. Later Muslim sources said 800,000 to two million, and Hulegu's own claim of over two million is likely exaggerated.",
+      "text": "Nobody knows how many died when Baghdad fell in 1258. Later Muslim historians said 800,000 to two million. Hulegu's own letter to King Louis IX said about 200,000.",
       "image_id": null,
       "status": "needs_check",
       "review_note": "In the lesson text, but not found in stored source_text: 800,000. Check against the source."
@@ -1748,7 +1748,7 @@
       "id": "mongol-empire.f019",
       "title_id": "mongol-empire",
       "lesson_id": "mongol-empire.l09",
-      "text": "Kublai Khan's siege engineers had built a new kind of trebuchet for the battle for Xiangyang, the great Song city that fell in 1273.",
+      "text": "Xiangyang, the great Song city, fell in March 1273. Kublai's army used counterweight trebuchets brought from Persia, built by the engineers Ismail of Hilla and Ala al-Din of Mosul.",
       "image_id": null,
       "status": "needs_check",
       "review_note": "In the lesson text, but not found in stored source_text: 1273. Check against the source."

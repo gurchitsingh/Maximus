@@ -237,9 +237,25 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
     }),
   );
 
-  void _read(Lesson l) => context.push(
-    AppRoute.reader.location({'titleId': widget.titleId, 'lessonId': l.id}),
-  );
+  void _read(Lesson l, [int? page]) {
+    final location = AppRoute.reader.location({
+      'titleId': widget.titleId,
+      'lessonId': l.id,
+    });
+    context.push(page == null ? location : '$location?page=$page');
+  }
+
+  /// "Read again": the lesson and page of the first missed question, or
+  /// lesson 1 when nothing was missed.
+  void _readAgain(TitleDetail d, QuizResultRow r) {
+    final byId = {for (final q in d.quiz) q.id: q};
+    for (final id in r.missedIds) {
+      final q = byId[id];
+      final lesson = q?.lessonId == null ? null : d.lesson(q!.lessonId!);
+      if (lesson != null) return _read(lesson, q!.page);
+    }
+    _read(d.lessons.first);
+  }
 
   Widget _finalResult(BuildContext context, TitleDetail d, QuizResultRow r) {
     final c = context.mx;
@@ -290,9 +306,7 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
           const SizedBox(height: 10),
           SecondaryButton(
             label: 'Read again',
-            onPressed: d.lessons.isEmpty
-                ? null
-                : () => _read(reread.isEmpty ? d.lessons.first : reread.first),
+            onPressed: d.lessons.isEmpty ? null : () => _readAgain(d, r),
           ),
         ],
       ),

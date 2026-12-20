@@ -68,7 +68,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Most colonists saw the tax as a violation of their rights as Englishmen to be taxed without their consent. Their slogan was \"No taxation without representation\". Local protest groups formed Committees of Correspondence. Stamp tax distributors were pressured into resigning, so the tax was never effectively collected.\n\nBritish merchants also pressed Parliament, because boycotts threatened their exports. The act was repealed on 18 March 1766. Parliament also passed the Declaratory Act, which affirmed its power to make laws for the colonies in all cases whatsoever.",
+          "body": "Most colonists saw the tax as a violation of their rights as Englishmen to be taxed without their consent. Their slogan was \"No taxation without representation\". Local protest groups formed Committees of Correspondence. Stamp tax distributors were pressured into resigning, so the tax was never effectively collected.\n\nBritish merchants also pressed Parliament, because boycotts threatened their exports. The act was repealed on 18 March 1766. Britannica credits the merchants' lobbying, while PBS argues the act could not be enforced. Parliament also passed the Declaratory Act, which affirmed its power to make laws for the colonies in all cases whatsoever.",
           "blocks": [
             {
               "type": "key",
@@ -102,7 +102,15 @@
           "n": 1,
           "role": "before_and_cause",
           "body": "British troops had been stationed in the Province of Massachusetts Bay since 1768. They were there to support officials appointed by the Crown. They also enforced unpopular laws passed by Parliament, including the Townshend Acts. King George III had sent them in an effort to quiet the mounting rebellion.\n\nRelations between civilians and soldiers were tense. On 5 March 1770, a mob formed around a British sentry in Boston and verbally abused him. Seven more soldiers, led by Captain Thomas Preston, came to support him. The event took place in Boston, in what was then the colony of Massachusetts Bay.",
-          "blocks": [],
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The Sugar Act of 1764 cut the molasses duty from six to three pence a gallon. Over half of it dealt with enforcement, including trials in Halifax without local juries. The Currency Act that April required duties in gold and silver.",
+              "source_ids": [
+                "american-revolution.s10"
+              ]
+            }
+          ],
           "names": [],
           "image": null,
           "source_ids": [
@@ -155,7 +163,15 @@
           "n": 1,
           "role": "before_and_cause",
           "body": "Parliament passed the Tea Act on 10 May 1773. It allowed the East India Company to sell Chinese tea in the colonies. The company paid no taxes except those imposed by the Townshend Acts.\n\nThe Stamp Act had been repealed, but tensions rose again after Parliament passed the Townshend Acts. The Sons of Liberty strongly opposed both the Tea Act and the Townshend Acts. They saw them as a violation of their rights as Englishmen to no taxation without representation. The protest was led by the Sons of Liberty in Boston, the capital of Massachusetts.",
-          "blocks": [],
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Boston's Loyal Nine, forerunners of the Sons of Liberty, organised Stamp Act resistance in 1765. In August, crowds attacked the property of Andrew Oliver and Thomas Hutchinson. Britannica's reading is that Samuel Adams and James Otis, not formal members, kept distance from violence.",
+              "source_ids": [
+                "american-revolution.s11"
+              ]
+            }
+          ],
           "names": [
             {
               "name": "Sons of Liberty",
@@ -208,7 +224,16 @@
           "n": 1,
           "role": "before_and_cause",
           "body": "After the Boston Tea Party in 1773, Parliament passed a series of punitive laws in 1774. Parliament's laws were called the Intolerable Acts. They included the restrictive Massachusetts Government Act. Among other things, they ended local self-government in Massachusetts. They also closed Boston's commercial port.\n\nPatriot leaders in Suffolk County, Massachusetts, adopted the Suffolk Resolves in resistance. They formed a provisional government, the Massachusetts Provincial Congress. They also called for local militias to train for possible hostilities. The Provincial Congress effectively controlled the colony outside Boston. The First Continental Congress would soon endorse the Suffolk Resolves.",
-          "blocks": [],
+          "blocks": [
+            {
+              "type": "context",
+              "text": "In 1763 a royal proclamation banned settlement west of the Appalachians and private purchases of Indian land. Washington, Jefferson and Franklin had invested in western land companies, and investors lost out. Historian Christopher Brown argues these losses fed resentment before the Revolution.",
+              "source_ids": [
+                "american-revolution.s12",
+                "american-revolution.s13"
+              ]
+            }
+          ],
           "names": [],
           "image": null,
           "source_ids": [
@@ -259,7 +284,15 @@
           "n": 1,
           "role": "before_and_cause",
           "body": "After the Intolerable Acts, Patriots in Massachusetts prepared for a fight. On 18 April 1775, about 700 British soldiers in Boston received secret orders. They were to capture and destroy colonial military supplies reportedly stored at Concord. Patriot leaders had been warned weeks earlier and had moved most of the supplies.\n\nThat night, several riders warned the local militias. They included Paul Revere, William Dawes and Samuel Prescott. The British column, under Lieutenant Colonel Francis Smith, marched out from Boston. The Patriot leaders had acted on good intelligence about the plan. Lexington and Concord lie in Middlesex County in the Province of Massachusetts Bay.",
-          "blocks": [],
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Who fired first at Lexington is still unresolved. Militia statements of 25 April 1775 said the British fired first. British officers Sutherland and Pitcairn said a colonist shot from off the Green.",
+              "source_ids": [
+                "american-revolution.s05"
+              ]
+            }
+          ],
           "names": [
             {
               "name": "Paul Revere",
@@ -311,7 +344,15 @@
           "n": 1,
           "role": "before_and_cause",
           "body": "The British had tried to disarm the colonists. That led to the Battles of Lexington and Concord, which started the Revolutionary War. Parliament had already answered colonial resistance with a series of punitive laws, called the Intolerable Acts. Twelve colonies had sent delegates in 1774 to begin coordinating Patriot resistance, and Georgia joined in 1775. The delegates met again as the Second Continental Congress in Philadelphia on 10 May 1775.\n\nThe Congress acted as the provisional government. On 23 August 1775, King George III proclaimed the colonists to be in rebellion. Militias were besieging British forces in Boston. What had begun as a colonial rebellion would grow into a revolution that created the United States.",
-          "blocks": [],
+          "blocks": [
+            {
+              "type": "context",
+              "text": "Historians disagree about the cause. Bernard Bailyn and Edmund Morgan stress ideas and rights, while Charles Beard stressed economics. Exactly what Beard claimed about the Revolution is unclear.",
+              "source_ids": [
+                "american-revolution.s01"
+              ]
+            }
+          ],
           "names": [],
           "image": null,
           "source_ids": [
@@ -518,7 +559,15 @@
           "n": 1,
           "role": "before_and_cause",
           "body": "The surrender at Yorktown was the last major land battle of the war. It led to the collapse of King George's control of Parliament. Consensus in Parliament soon shifted towards ending the war on American terms.\n\nAfter the capture of more than 7,000 British soldiers, negotiations began between the United States and Great Britain. They led to the Treaty of Paris of 1783, one of many treaties collectively called the Peace of Paris. The treaty covered more than the war itself, and it set borders, rights and the fate of property and prisoners. The war itself had lasted from 1775 to 1783.",
-          "blocks": [],
+          "blocks": [
+            {
+              "type": "context",
+              "text": "The old claim that one third stayed loyal is a myth, since John Adams meant the French Revolution. Paul Smith estimated about 16 percent, and Thomas Fleming counted 75,000 to 100,000. Robert Calhoon put it at 15 to 20 percent of adult white men.",
+              "source_ids": [
+                "american-revolution.s14"
+              ]
+            }
+          ],
           "names": [],
           "image": {
             "scene_brief": "Diplomats in dark coats sit at a long table in a grand room signing a treaty beside tall windows",
@@ -1340,6 +1389,51 @@
       "role": "text",
       "license": "CC BY-SA 4.0",
       "confidence": null
+    },
+    {
+      "id": "american-revolution.s10",
+      "title": "The Sugar and Stamp Acts",
+      "url": "https://www.nps.gov/articles/000/sugar-and-stamp-acts.htm",
+      "publisher": "National Park Service",
+      "role": "citation",
+      "license": null,
+      "confidence": "high"
+    },
+    {
+      "id": "american-revolution.s11",
+      "title": "Anger and Opposition to the Stamp Act",
+      "url": "https://www.nps.gov/articles/000/anger-and-opposition-to-the-stamp-act.htm",
+      "publisher": "National Park Service",
+      "role": "citation",
+      "license": null,
+      "confidence": "high"
+    },
+    {
+      "id": "american-revolution.s12",
+      "title": "Proclamation Line of 1763",
+      "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/proclamation-line-of-1763",
+      "publisher": "Mount Vernon",
+      "role": "citation",
+      "license": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "american-revolution.s13",
+      "title": "What Was the Proclamation of 1763?",
+      "url": "https://www.jyfmuseums.org/learn/research-and-collections/essays/what-was-the-proclamation-of-1763",
+      "publisher": "Jamestown-Yorktown Foundation",
+      "role": "citation",
+      "license": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "american-revolution.s14",
+      "title": "Loyalist (American Revolution)",
+      "url": "https://en.wikipedia.org/wiki/Loyalist_(American_Revolution)",
+      "publisher": "Wikipedia",
+      "role": "citation",
+      "license": null,
+      "confidence": "medium"
     }
   ],
   "lesson_format": 2

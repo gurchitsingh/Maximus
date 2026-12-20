@@ -9,6 +9,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart' show Scaffold, Size;
 import 'package:maximus/core/widgets/widgets.dart';
 import 'package:maximus/data/db/app_database.dart';
+import 'package:maximus/data/repositories/content_source.dart';
 import 'package:maximus/data/repositories/on_this_day_repository.dart';
 import 'package:maximus/features/factday/fact_of_the_day.dart';
 import 'package:maximus/features/home/home_screen.dart';
@@ -16,6 +17,7 @@ import 'package:maximus/features/on_this_day/on_this_day_card.dart';
 import 'package:maximus/features/reader/reader_screen.dart';
 
 import '../app_harness.dart';
+import '../fakes/v2_quiz_content.dart';
 import '../helpers.dart';
 
 /// The sample On This Day, re-dated to today so the card shows.
@@ -53,9 +55,9 @@ Future<void> add(WidgetTester tester, AppDatabase db, String id) async {
   await AppHarness.settle(tester);
 }
 
-Future<AppHarness> pump(WidgetTester tester) {
+Future<AppHarness> pump(WidgetTester tester, {ContentSource? source}) {
   usePixel8(tester);
-  return AppHarness.pump(tester);
+  return AppHarness.pump(tester, contentSource: source);
 }
 
 /// Android system back. Returns false when the app would close.
@@ -99,7 +101,8 @@ void main() {
     });
 
     testWidgets('after two lessons the next node is Quiz 1', (tester) async {
-      final h = await pump(tester);
+      // Mini quizzes exist only in the v2 sample.
+      final h = await pump(tester, source: V2QuizDevSource());
       await complete(tester, h.db, 1);
       await complete(tester, h.db, 2);
       expect(

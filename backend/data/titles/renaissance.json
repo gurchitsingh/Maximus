@@ -174,7 +174,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Lorenzo de' Medici was Cosimo's grandson. People called him Lorenzo the Magnificent. He led Florence in the second half of the 15th century, as his family's power peaked. His grandfather Cosimo had first made the Medici the leading power in the city.\n\nNot everyone accepted Medici rule. The Pazzi and Salviati were rival banking families. They wanted to end Medici influence in the city. They found allies in the Archbishop of Pisa and, to some degree, in Pope Sixtus IV. In 1478, they planned to kill Lorenzo and his younger brother Giuliano. They chose to strike during Easter services in the cathedral.",
+          "body": "Lorenzo de' Medici was Cosimo's grandson. People called him Lorenzo the Magnificent. He led Florence in the second half of the 15th century, as his family's power peaked. His grandfather Cosimo had first made the Medici the leading power in the city.\n\nNot everyone accepted Medici rule. The Pazzi and Salviati were rival banking families. They wanted to end Medici influence in the city. They found allies in the Archbishop of Pisa and, to some degree, in Pope Sixtus IV. In 1478, they planned to kill Lorenzo and his younger brother Giuliano. They chose to strike during High Mass in the cathedral.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -185,7 +185,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 26 April 1478, armed men struck during the Easter Mass in Florence Cathedral. The plot to depose the Medici had failed.\n\nLorenzo stayed in charge of Florence. The Medici remained great patrons. Over the years they supported Donatello, Brunelleschi, Botticelli, Leonardo da Vinci, Michelangelo and Raphael. They also backed thinkers and scientists such as Machiavelli and Galileo. They even funded the invention of the piano. The family later produced four popes and two queens of France. The Medici, with families like them, helped inspire the Italian Renaissance.",
+          "body": "On Sunday 26 April 1478, armed men struck during High Mass in Florence Cathedral. Giuliano was killed and Lorenzo was wounded. The plot to depose the Medici had failed.\n\nLorenzo stayed in charge of Florence. The Medici remained great patrons. Over the years they supported Donatello, Brunelleschi, Botticelli, Leonardo da Vinci, Michelangelo and Raphael. They also backed thinkers and scientists such as Machiavelli and Galileo. They even funded the invention of the piano. The family later produced four popes and two queens of France. The Medici, with families like them, helped inspire the Italian Renaissance.",
           "blocks": [
             {
               "type": "key",
@@ -199,7 +199,7 @@
           "image": {
             "scene_brief": "Men drawing daggers in a crowded cathedral during a service as a man in red flees",
             "characters": [],
-            "setting": "Florence Cathedral at Easter, 1478",
+            "setting": "Florence Cathedral, April 1478",
             "image_id": null
           },
           "source_ids": [
@@ -229,7 +229,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "By 1450, Gutenberg's press was working. It was a wooden screw press, like the farm presses of the time. In 1452, he began work on a printed Bible. He completed it in 1455. The Gutenberg Bible was the first printed version of the Bible. It is praised for its beauty and technical quality.\n\nBy the end of the 15th century, printers worked in cities across Europe. Literature spread through Europe on an unheard-of scale. From the later 15th century, printing sped the spread of Renaissance ideas.",
+          "body": "By 1450, Gutenberg's press was working. It was a wooden screw press, like the farm presses of the time. He began his printed Bible about 1452 and finished about 1455. The Gutenberg Bible was the first printed version of the Bible. It is praised for its beauty and technical quality.\n\nBy the end of the 15th century, printers worked in cities across Europe. Literature spread through Europe on an unheard-of scale. From the later 15th century, printing sped the spread of Renaissance ideas.",
           "blocks": [
             {
               "type": "key",
@@ -494,7 +494,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Galileo Galilei was born on 15 February 1564 in Pisa, then in the Duchy of Florence. He became an astronomer, physicist and engineer.\n\nHe studied motion, gravity and falling objects. He also studied inertia and the flight of projectiles. He was one of the earliest developers of the thermoscope, an early heat-measuring device. He described how pendulums behave. He invented military compasses and built an early microscope. In 1609 he built improved telescopes of his own. On 25 August 1609, he showed one to the lawmakers of Venice. It magnified about eight or nine times. Most educated people then believed the Earth was the centre of the universe.",
+          "body": "Galileo Galilei was born on 15 February 1564 in Pisa, then in the Duchy of Florence. He became an astronomer, physicist and engineer.\n\nHe studied motion, gravity and falling objects. He also studied inertia and the flight of projectiles. He was one of the earliest developers of the thermoscope, an early heat-measuring device. He described how pendulums behave. He invented military compasses and built an early microscope. In 1609 he built improved telescopes of his own. On 25 August 1609, he showed one to the lawmakers of Venice. It magnified about eight times. Most educated people then believed the Earth was the centre of the universe.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -846,7 +846,7 @@
       "id": "renaissance.q013",
       "title_id": "renaissance",
       "lesson_id": "renaissance.l05",
-      "prompt": "Between which years did Gutenberg work on and complete his printed Bible?",
+      "prompt": "Between about which years did Gutenberg work on his printed Bible?",
       "options": [
         "1452 and 1455",
         "1470 and 1475",
@@ -854,13 +854,13 @@
         "1440 and 1445"
       ],
       "correct_index": 0,
-      "explanation": "Gutenberg began work on his Bible in 1452 and completed it in 1455.",
+      "explanation": "Gutenberg began his Bible about 1452 and finished about 1455.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "In 1452, he began work on a printed Bible. He completed it in 1455."
+      "quote": "He began his printed Bible about 1452 and finished about 1455."
     },
     {
       "id": "renaissance.q014",
@@ -1671,7 +1671,7 @@
       "id": "renaissance.f008",
       "title_id": "renaissance",
       "lesson_id": "renaissance.l04",
-      "text": "In 1478, conspirators tried to kill Lorenzo de' Medici and his brother Giuliano during Easter Mass in Florence Cathedral. Giuliano was killed. Lorenzo survived and stayed in charge.",
+      "text": "In April 1478, conspirators attacked Lorenzo de' Medici and his brother Giuliano during High Mass in Florence Cathedral. Giuliano was killed. Lorenzo was wounded but survived and stayed in charge.",
       "image_id": null,
       "status": "needs_check",
       "review_note": "In the lesson text, but not found in stored source_text: 1478. Check against the source."
@@ -1698,7 +1698,7 @@
       "id": "renaissance.f011",
       "title_id": "renaissance",
       "lesson_id": "renaissance.l05",
-      "text": "Gutenberg began work on his printed Bible in 1452 and completed it in 1455. His press was a wooden screw press, like the farm presses of the time.",
+      "text": "Gutenberg began his printed Bible about 1452 and finished about 1455. His press was a wooden screw press, like the farm presses of the time.",
       "image_id": null,
       "status": "needs_check",
       "review_note": "In the lesson text, but not found in stored source_text: 1455. Check against the source."
@@ -1797,7 +1797,7 @@
       "id": "renaissance.f022",
       "title_id": "renaissance",
       "lesson_id": "renaissance.l11",
-      "text": "When Galileo showed his telescope to the lawmakers of Venice on 25 August 1609, it magnified only about eight or nine times.",
+      "text": "When Galileo showed his telescope to the lawmakers of Venice on 25 August 1609, it magnified only about eight times.",
       "image_id": null,
       "status": "needs_check",
       "review_note": "In the lesson text, but not found in stored source_text: 1609. Check against the source."
