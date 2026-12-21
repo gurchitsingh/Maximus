@@ -7,7 +7,15 @@ import '../models/title.dart';
 import 'content_source.dart';
 
 class ContentRepository {
-  ContentRepository(this.db, this.source);
+  ContentRepository(
+    this.db,
+    this.source, {
+    this.cachedWait = const Duration(seconds: 8),
+  });
+
+  /// How long a fetch may take before an existing cached copy is used instead,
+  /// so a waking server does not hold up saved content.
+  final Duration cachedWait;
 
   final AppDatabase db;
   final ContentSource source;
@@ -15,8 +23,10 @@ class ContentRepository {
   /// Fresh catalogue from the source, stored in `cached_docs['catalogue']`;
   /// the cached copy when the source fails.
   Future<Catalogue> catalogue() async {
+    final saved = await db.contentCacheDao.doc('catalogue');
     try {
-      final body = await source.catalogueJson();
+      final fetch = source.catalogueJson();
+      final body = await (saved == null ? fetch : fetch.timeout(cachedWait));
       final parsed = Catalogue.fromJson(
         jsonDecode(body) as Map<String, dynamic>,
       );
@@ -42,7 +52,8 @@ class ContentRepository {
       return _parse(cached.payload);
     }
     try {
-      final body = await source.titleJson(id);
+      final fetch = source.titleJson(id);
+      final body = await (cached == null ? fetch : fetch.timeout(cachedWait));
       final detail = _parse(body);
       await db.contentCacheDao.putTitle(
         titleId: id,
