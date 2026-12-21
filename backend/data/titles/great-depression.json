@@ -37,7 +37,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The 1920s in the United States were called the Roaring Twenties. Industry grew fast. Many companies made big profits.\n\nMuch of that money was invested in speculation, including buying stocks. Many ordinary people joined in, hoping to get rich. Some bought shares with borrowed money, known as buying on margin. The stock market had been rising for nine years. The Dow Jones index, a measure of share prices, rose tenfold. It peaked at 381.17 in September 1929. Many people believed prices would keep going up.",
+          "body": "The 1920s in the United States were called the Roaring Twenties. Industry grew fast. Many companies made big profits.\n\nMuch of that money was invested in speculation, including buying stocks. Many ordinary people joined in, hoping to get rich. They were disappointed by the low interest rates that banks paid on savings. So they handed their relatively small sums to stockbrokers. Some bought shares with borrowed money, known as buying on margin. The stock market had been rising for nine years. The Dow Jones index, a measure of share prices, rose tenfold. It peaked at 381.17 in September 1929. Many people believed prices would keep going up.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -48,7 +48,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "But by 1929, there were warning signs. Steel production fell. Construction slowed. Car sales went down. Consumers were building up large debts because credit was easy to get.\n\nShare prices had risen far faster than the real economy. In September 1929, the market began to wobble. Some investors started to sell. Prices stalled and then fell. That made more people want to sell. Confidence was starting to crack.",
+          "body": "But by 1929, there were warning signs. Steel production fell. Construction slowed. Car sales went down. Consumers were building up large debts because credit was easy to get. Farming was depressed by overproduction and falling prices. Low wages left factories with goods they could not sell, so owners cut production.\n\nShare prices had risen far faster than the real economy. In September 1929, the market began to wobble. Some investors started to sell. Prices stalled and then fell. That made more people want to sell. Confidence was starting to crack.",
           "blocks": [
             {
               "type": "key",
@@ -92,7 +92,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 29 October 1929, Black Tuesday, some 16.4 million shares were traded. Prices collapsed.\n\nThe slide continued for almost three years. By 8 July 1932, the stock market had lost about 90 percent of its value before the crash. Scholars disagree about how much the crash itself caused the Great Depression. Some see it as the main trigger. Others see it as one stage of a wider downturn.",
+          "body": "On 29 October 1929, Black Tuesday, some 16.4 million shares were traded. Prices collapsed. Financial giants bought large amounts of stock to show their confidence in the market. Their efforts failed to stop the fall.\n\nThe slide continued for almost three years. By 8 July 1932, the stock market had lost about 90 percent of its value before the crash. Scholars disagree about how much the crash itself caused the Great Depression. Some see it as the main trigger. Others see it as one stage of a wider downturn.",
           "blocks": [
             {
               "type": "key",
@@ -126,7 +126,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The crash was followed by a deep economic downturn. Businesses cut production and laid off workers. People had less money to spend, so businesses sold even less. Incomes, prices, profits and tax revenues all fell. Construction almost stopped.\n\nThe Great Depression lasted from 1929 to 1939. It was the worst economic crisis of the 20th century. In the United States, the economy shrank by 30 percent. By 1933, a quarter of American workers were unemployed. About one-third of farmers had lost their land.",
+          "body": "The crash was followed by a deep economic downturn. Businesses cut production and laid off workers. People had less money to spend, so businesses sold even less. Incomes, prices, profits and tax revenues all fell. Construction almost stopped. Interest rates dropped low by mid-1930. Yet people expected prices to fall and remained reluctant to borrow, so spending stayed weak.\n\nThe Great Depression lasted from 1929 to 1939. It was the worst economic crisis of the 20th century. In the United States, the economy shrank by 30 percent. By 1933, a quarter of American workers were unemployed. About one-third of farmers had lost their land.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -137,7 +137,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Many people lost their homes. Homeless families built shacks from scrap wood, metal and cardboard. These shanty towns were called Hoovervilles, after President Herbert Hoover. Many people blamed him for the crisis.\n\nThere were hundreds of Hoovervilles across the country. The Depression spread around the world. Cities that depended on heavy industry were hit especially hard. Farming and mining areas also suffered badly. International trade fell by more than half. In some countries, unemployment reached 33 percent.",
+          "body": "Many people lost their homes. Homeless families built shacks from scrap wood, metal and cardboard. These shanty towns were called Hoovervilles, after President Herbert Hoover. Many people blamed him for the crisis. They called old newspapers used as bedding Hoover blankets. An empty pocket turned inside out was a Hoover flag.\n\nThere were hundreds of Hoovervilles across the country. The Depression spread around the world. Cities that depended on heavy industry were hit especially hard. Farming and mining areas also suffered badly. International trade fell by more than half. In some countries, unemployment reached 33 percent.",
           "blocks": [
             {
               "type": "key",
@@ -183,7 +183,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Panic spread from bank to bank and from state to state. When a bank failed, its customers lost their savings. Banks stopped lending. Businesses closed.\n\nBy 1933, about 9,000 of the country's 25,000 banks had gone out of business. Some economists argue that the Federal Reserve failed to stop the bank panics and falling prices. In their view, this turned a downturn into a disaster. By early 1933, many states had shut their banks completely.",
+          "body": "Panic spread from bank to bank and from state to state. When a bank failed, its customers lost their savings. Banks stopped lending. Businesses closed. Before the New Deal, the government did not guarantee bank deposits. Closures cut depositors off from their money.\n\nBy 1933, about 9,000 of the country's 25,000 banks had gone out of business. Some economists argue that the Federal Reserve failed to stop the bank panics and falling prices. In their view, this turned a downturn into a disaster. By early 1933, many states had shut their banks completely.",
           "blocks": [
             {
               "type": "key",
@@ -202,7 +202,8 @@
           },
           "source_ids": [
             "great-depression.s01",
-            "great-depression.s08"
+            "great-depression.s08",
+            "great-depression.s07"
           ]
         }
       ]
@@ -217,7 +218,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "As the economy shrank, many Americans wanted to protect their jobs from foreign competition. Some pushed for higher taxes on imports, called tariffs.\n\nIn 1930, Congress passed the Smoot-Hawley Tariff Act. It was named after its sponsors, Senator Reed Smoot and Representative Willis Hawley. It raised tariffs on more than 20,000 imported goods. Many senior economists urged Hoover not to sign it. He gave in to pressure from his party and business leaders. On 17 June 1930, he signed it anyway.",
+          "body": "As the economy shrank, many Americans wanted to protect their jobs from foreign competition. Some pushed for higher taxes on imports, called tariffs. During the 1928 election campaign, Herbert Hoover had promised to help struggling farmers by raising tariffs on imported farm products.\n\nIn 1930, Congress passed the Smoot-Hawley Tariff Act. It was named after its sponsors, Senator Reed Smoot and Representative Willis Hawley. It raised tariffs on more than 20,000 imported goods. Many senior economists urged Hoover not to sign it. He gave in to pressure from his party and business leaders. On 17 June 1930, he signed it anyway.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -228,7 +229,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The tariffs were meant to protect American industry and jobs. Instead, other countries struck back with tariffs of their own. American exports fell. World trade fell sharply.\n\nBy 1933, world trade had dropped to one-third of its level four years earlier. Economists and historians widely regard the tariff as a policy mistake. Some economists argue its effect was modest. Today it is still used as a warning against protectionism.",
+          "body": "The tariffs were meant to protect American industry and jobs. Instead, other countries struck back with tariffs of their own. American exports fell. World trade fell sharply. Canada was among the countries that raised their own tariffs on American goods. American exports to retaliating countries fell by 31 percent.\n\nBy 1933, world trade had dropped to one-third of its level four years earlier. Economists and historians widely regard the tariff as a policy mistake. Some economists argue its effect was modest. Today it is still used as a warning against protectionism.",
           "blocks": [
             {
               "type": "key",
@@ -262,7 +263,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In the decades before, settlers had ploughed up huge areas of the Great Plains. An unusually wet period made them believe the land could support big farms. New machines made it easy to farm large fields.\n\nDeep ploughing destroyed the native grasses. Their deep roots had held the soil in place during dry spells. In the 1930s, severe drought struck the plains. It came in three waves, in 1934, 1936, and 1939 to 1940. The dry, bare soil was left exposed to the wind.",
+          "body": "In the decades before, settlers had ploughed up huge areas of the Great Plains. An unusually wet period made them believe the land could support big farms. New machines made it easy to farm large fields. High crop prices during the First World War had also encouraged farmers to plough much more land.\n\nDeep ploughing destroyed the native grasses. Their deep roots had held the soil in place during dry spells. In the 1930s, severe drought struck the plains. It came in three waves, in 1934, 1936, and 1939 to 1940. The dry, bare soil was left exposed to the wind.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -307,7 +308,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In November 1932, Franklin D. Roosevelt defeated Hoover in a landslide. He had promised Americans a New Deal. He took office on 4 March 1933.\n\nBy then, the banking system was collapsing. Michigan had declared an eight-day bank holiday. Fears of bank closures then spread from state to state. People rushed to withdraw their money. One of Roosevelt's first actions was to declare a national bank holiday. All banks closed. On 9 March, Congress passed the Emergency Banking Act with very little review.",
+          "body": "In November 1932, Franklin D. Roosevelt defeated Hoover in a landslide. He had promised Americans a New Deal. He took office on 4 March 1933.\n\nBy then, the banking system was collapsing. On the eve of his inauguration, 32 of the 48 states had closed their banks. About a quarter of workers were unemployed. Michigan had declared an eight-day bank holiday. Fears of bank closures then spread from state to state. People rushed to withdraw their money. One of Roosevelt's first actions was to declare a national bank holiday. All banks closed. On 9 March, Congress passed the Emergency Banking Act with very little review.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -353,7 +354,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "When Roosevelt took office, a quarter of the workforce had no job. The New Deal aimed at relief for the poor, recovery of the economy, and reform of the system.\n\nNew programmes tried to create jobs. The Civilian Conservation Corps put young men to work on government land. They planted trees, fought erosion and built parks. The Tennessee Valley Authority built dams to bring electricity and development to a poor region. The new agencies were often known by their initials.",
+          "body": "When Roosevelt took office, a quarter of the workforce had no job. The New Deal aimed at relief for the poor, recovery of the economy, and reform of the system. Before this, relief for the poor had been left to families, private charity and local governments. Their resources fell far short as conditions worsened.\n\nNew programmes tried to create jobs. The Civilian Conservation Corps put young men to work on government land. They planted trees, fought erosion and built parks. The Tennessee Valley Authority built dams to bring electricity and development to a poor region. The new agencies were often known by their initials.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -364,7 +365,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Over nine years, three million young men joined the Civilian Conservation Corps. They earned 30 dollars a month, and most of it was sent home to their families.\n\nIn 1935, the Works Progress Administration was set up. It employed millions of jobseekers to build roads, bridges and public buildings. Even so, by 1935, unemployment was still above 20 percent. Stock prices were still below their pre-crash levels.",
+          "body": "Over nine years, three million young men joined the Civilian Conservation Corps. They earned 30 dollars a month, and most of it was sent home to their families.\n\nIn 1935, the Works Progress Administration was set up. It employed millions of jobseekers to build roads, bridges and public buildings. At its peak in 1938, it gave paid jobs to three million unemployed people. Wages were typically kept well below industry standards. Even so, by 1935, unemployment was still above 20 percent. Stock prices were still below their pre-crash levels.",
           "blocks": [
             {
               "type": "key",
@@ -410,7 +411,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 14 August 1935, Roosevelt signed the Social Security Act. It created old-age pensions paid for by taxes on wages. It also set up unemployment insurance and help for dependent children.\n\nThe Supreme Court upheld the law in 1937. Over the following decades, Social Security sharply reduced poverty among older Americans. It became one of the most lasting results of the New Deal. It still exists today.",
+          "body": "On 14 August 1935, Roosevelt signed the Social Security Act. It created old-age pensions paid for by taxes on wages. It also set up unemployment insurance and help for dependent children. The protection was far from universal. Farm workers, domestic servants and government employees were among those left out at the start.\n\nThe Supreme Court upheld the law in 1937. Over the following decades, Social Security sharply reduced poverty among older Americans. It became one of the most lasting results of the New Deal. It still exists today.",
           "blocks": [
             {
               "type": "key",
@@ -443,7 +444,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In the 1920s, Germany's economy had recovered, in large part thanks to loans from the United States. When the Depression struck, those loans dried up.\n\nThe German economy was badly hit. Unemployment rose to nearly 30 percent. Millions of families fell into poverty. The government cut spending instead of increasing it. Many Germans lost faith in their democratic government. Extreme parties on both the left and the right gained support. Unemployed workers often backed the Communists. The Communists and the Nazis fought each other in the streets.",
+          "body": "In the 1920s, Germany's economy had recovered, in large part thanks to loans from the United States. When the Depression struck, those loans dried up. A major Austrian bank, the Creditanstalt, collapsed in May 1931. Nervous investors then pulled their short-term money out of Germany.\n\nThe German economy was badly hit. Unemployment rose to nearly 30 percent. Millions of families fell into poverty. The government cut spending instead of increasing it. Many Germans lost faith in their democratic government. Extreme parties on both the left and the right gained support. Unemployed workers often backed the Communists. The Communists and the Nazis fought each other in the streets.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -500,7 +501,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The outbreak of the Second World War in 1939 ended the Depression. Factories worked hard to make weapons and supplies. Armies took in large numbers of young, unemployed men. Women found new factory jobs.\n\nHistorians still debate how well the New Deal worked. Most agree that full employment returned only when the United States entered the war in 1941. The Depression changed how many governments thought about their role in the economy.",
+          "body": "The outbreak of the Second World War in 1939 ended the Depression. Factories worked hard to make weapons and supplies. Armies took in large numbers of young, unemployed men. Women found new factory jobs. When America mobilised in 1941, about 10 million people left civilian work for the war.\n\nHistorians still debate how well the New Deal worked. Most agree that full employment returned only when the United States entered the war in 1941. The Depression changed how many governments thought about their role in the economy.",
           "blocks": [
             {
               "type": "key",

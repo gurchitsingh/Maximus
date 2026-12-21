@@ -106,3 +106,15 @@ Pages under 90 words lengthened to 100-115 by inserted sentences only; no existi
 - vikings: no changes, all 18 pages already have 100+ words; validator 0 FAIL, grounding 0 FAIL.
 - ww1: 11 pages lengthened from the Wikipedia articles already in its sources; 8 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
 - ww2: 13 pages lengthened from the Wikipedia articles already in its sources; 6 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
+## Lengthen B (branch content/lengthen-b)
+
+- chhatrapati-shivaji-maharaj: no pages under 90 words, nothing changed
+- cleopatra-vii: no pages under 90 words, nothing changed
+- french-revolution: 1 page lengthened (L7p2), from stored s07; L8 vote claim untouched
+- maratha-empire: 3 pages lengthened (L8p1, L8p2, L11p1), facts from the pages' cited live Wikipedia articles
+- indian-independence: 4 pages lengthened (L2p1, L3p1, L6p2, L7p1), facts from the pages' cited live Wikipedia articles
+- green-revolution: 4 pages lengthened (L4p1, L4p2, L6p1, L6p2), all from stored source text
+- industrial-revolution: 6 pages lengthened (L2p2, L3p1, L4p2, L6p1, L6p2, L7p1), all from stored source text
+- housing-crisis: 9 pages lengthened, facts from live Wikipedia articles already in the title's sources; L3p1 adds s01
+- dotcom-bubble: 11 pages lengthened, facts from live Wikipedia articles already in the title's sources; L9p2 adds s01
+- great-depression: 15 pages lengthened, facts from live Wikipedia articles already in the title's sources; L4p2 adds s07

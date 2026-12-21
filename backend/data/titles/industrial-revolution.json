@@ -94,7 +94,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "James Hargreaves invented the spinning jenny in 1764 to 1765 in Stanhill, Oswaldtwistle, Lancashire. It was a multi-spindle spinning frame and a key development in the industrialisation of textile manufacturing. A worker could handle eight or more spools at once. This grew to 120 as the technology advanced.\n\nThe jenny reduced the work needed to produce cloth. Its yarn was not very strong until Richard Arkwright invented the water-powered water frame.",
+          "body": "James Hargreaves invented the spinning jenny in 1764 to 1765 in Stanhill, Oswaldtwistle, Lancashire. It was a multi-spindle spinning frame and a key development in the industrialisation of textile manufacturing. A worker could handle eight or more spools at once. This grew to 120 as the technology advanced.\n\nThe jenny reduced the work needed to produce cloth. Its yarn was not very strong until Richard Arkwright invented the water-powered water frame. Britain adopted mechanised spinning rapidly in the 1780s. Mechanised textile production then spread to continental Europe and the United States in the early 19th century.",
           "blocks": [
             {
               "type": "key",
@@ -120,7 +120,8 @@
             "image_id": null
           },
           "source_ids": [
-            "industrial-revolution.s04"
+            "industrial-revolution.s04",
+            "industrial-revolution.s01"
           ]
         }
       ]
@@ -135,7 +136,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Advances in cast iron technology improved carding and spinning. They led to larger spinning mules and water frames. The machinery sat in water-powered mills on streams.\n\nThe jenny's yarn had been weak. Richard Arkwright's water-powered water frame answered that problem. The scale of production in the mill towns round Manchester called for a cotton exchange and warehousing. The technology was also used in the woollen and worsted mills of West Yorkshire. Mules served the mills of Lancashire from the late 18th century to the early 20th century.",
+          "body": "Advances in cast iron technology improved carding and spinning. They led to larger spinning mules and water frames. The machinery sat in water-powered mills on streams. The need for more power stimulated the building of steam-powered beam engines. Surplus power then encouraged more sophisticated power looms in weaving sheds.\n\nThe jenny's yarn had been weak. Richard Arkwright's water-powered water frame answered that problem. The scale of production in the mill towns round Manchester called for a cotton exchange and warehousing. The technology was also used in the woollen and worsted mills of West Yorkshire. Mules served the mills of Lancashire from the late 18th century to the early 20th century.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -200,7 +201,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "At Coalbrookdale, Abraham Darby first smelted iron ore using coking coal. Because the coal held fewer impurities, the iron it produced was of superior quality.\n\nMany other industrial developments took place elsewhere in the country. Even so, this discovery was a major factor in the growing industrialisation of Britain. Better cast iron also helped textile makers. Advances in cast iron technology made larger spinning mules and water frames possible.",
+          "body": "At Coalbrookdale, Abraham Darby first smelted iron ore using coking coal. Because the coal held fewer impurities, the iron it produced was of superior quality.\n\nMany other industrial developments took place elsewhere in the country. Even so, this discovery was a major factor in the growing industrialisation of Britain. Better cast iron also helped textile makers. Advances in cast iron technology made larger spinning mules and water frames possible. After 1800, Britain saw high rates of growth in iron production and steam power. This was part of a wider shift from hand production to machines.",
           "blocks": [
             {
               "type": "key",
@@ -222,7 +223,8 @@
           "image": null,
           "source_ids": [
             "industrial-revolution.s06",
-            "industrial-revolution.s03"
+            "industrial-revolution.s03",
+            "industrial-revolution.s01"
           ]
         }
       ]
@@ -286,7 +288,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Before the 18th century, individual workers had made cloth in their own homes. Britain adopted mechanised spinning rapidly in the 1780s. Some textile workers feared the new automated machinery. They worried about worker pay, labour savings, child labour, working conditions and the quality of output.\n\nThe Luddites were members of a 19th-century movement of English textile workers. Their name came from Ned Ludd, a legendary weaver. His name was used as a pseudonym in threatening letters to mill owners and government officials. Members called themselves followers of Ned Ludd.",
+          "body": "Before the 18th century, individual workers had made cloth in their own homes. Britain adopted mechanised spinning rapidly in the 1780s. Output greatly increased as machines and factories replaced older hand production methods. Some textile workers feared the new automated machinery. They worried about worker pay, labour savings, child labour, working conditions and the quality of output.\n\nThe Luddites were members of a 19th-century movement of English textile workers. Their name came from Ned Ludd, a legendary weaver. His name was used as a pseudonym in threatening letters to mill owners and government officials. Members called themselves followers of Ned Ludd.",
           "blocks": [],
           "names": [
             {
@@ -306,7 +308,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Luddites protested against certain types of machinery. They sent threatening letters in the name of Ned Ludd. They often destroyed machines in organised raids. The movement began in Nottingham and spread to the North West and Yorkshire. Mill and factory owners took to shooting protesters.\n\nLaw and the army eventually suppressed the Luddites. Some convicted members were executed or sent overseas as convicts. Later, the word Luddite came to describe people who oppose new technologies.",
+          "body": "Luddites protested against certain types of machinery. They sent threatening letters in the name of Ned Ludd. They often destroyed machines in organised raids. The movement began in Nottingham and spread to the North West and Yorkshire. Mill and factory owners took to shooting protesters.\n\nLaw and the army eventually suppressed the Luddites. Some convicted members were executed or sent overseas as convicts. Their struggle came as Britain moved from hand production to a mechanised factory system. Later, the word Luddite came to describe people who oppose new technologies.",
           "blocks": [
             {
               "type": "key",
@@ -319,7 +321,8 @@
           "names": [],
           "image": null,
           "source_ids": [
-            "industrial-revolution.s08"
+            "industrial-revolution.s08",
+            "industrial-revolution.s01"
           ]
         }
       ]
@@ -334,7 +337,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Cotton mills and factories in Manchester needed raw materials and sent out finished goods. The Liverpool and Manchester Railway was built mainly for faster transport of these goods and of passengers. The line ran between the Port of Liverpool and Manchester. George Stephenson designed and built the line.\n\nSteep ground near Liverpool needed special handling. Cables hauled freight trains from Edge Hill junction down the 1.26-mile Wapping Tunnel to Liverpool Docks. Elsewhere, company steam locomotives hauled the trains. Private wagons and carriages were allowed.",
+          "body": "Cotton mills and factories in Manchester needed raw materials and sent out finished goods. The Liverpool and Manchester Railway was built mainly for faster transport of these goods and of passengers. The line ran between the Port of Liverpool and Manchester. George Stephenson designed and built the line. Goods had earlier travelled by packhorse, river navigation or canal. Railways greatly cut the time spent on transport and helped to raise worker productivity.\n\nSteep ground near Liverpool needed special handling. Cables hauled freight trains from Edge Hill junction down the 1.26-mile Wapping Tunnel to Liverpool Docks. Elsewhere, company steam locomotives hauled the trains. Private wagons and carriages were allowed.",
           "blocks": [],
           "names": [
             {
@@ -347,7 +350,8 @@
           ],
           "image": null,
           "source_ids": [
-            "industrial-revolution.s07"
+            "industrial-revolution.s07",
+            "industrial-revolution.s03"
           ]
         },
         {
