@@ -100,9 +100,12 @@ void main() {
       expect(find.text('Lesson 1 of 6'), findsOneWidget);
     });
 
-    testWidgets('after two lessons the next node is Quiz 1', (tester) async {
-      // Mini quizzes exist only in the v2 sample.
-      final h = await pump(tester, source: V2QuizDevSource());
+    testWidgets('after two lessons of a v2 title the next node is Quiz 1', (
+      tester,
+    ) async {
+      // The bundled roman-history is v1, which has no mini quizzes.
+      usePixel8(tester);
+      final h = await AppHarness.pump(tester, contentSource: V2QuizDevSource());
       await complete(tester, h.db, 1);
       await complete(tester, h.db, 2);
       expect(

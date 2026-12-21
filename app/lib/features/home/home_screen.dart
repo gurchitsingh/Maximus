@@ -14,7 +14,6 @@ import '../../domain/match/rows.dart';
 import '../factday/fact_of_the_day_card.dart';
 import '../journey/journey_screen.dart' show journeyProvider;
 import '../on_this_day/on_this_day_card.dart';
-import '../quiz/quiz_providers.dart' show quizBestScoresProvider;
 import '../quiz/quiz_scores.dart';
 import '../shared/catalogue_states.dart';
 import '../shared/title_visuals.dart';
@@ -77,9 +76,7 @@ class _HomeBody extends ConsumerWidget {
     ];
     final forYou = [for (final id in forYouIds(match, studyIds)) c.title(id)!];
 
-    final hasScores = ref
-        .watch(quizBestScoresProvider)
-        .any((s) => c.title(s.titleId) != null);
+    final hasScores = ref.watch(quizTilesProvider).isNotEmpty;
 
     // One job per block, top to bottom: what to do now, where you are, what
     // to try next, then the two daily cards. Scores appear once they exist.

@@ -114,9 +114,13 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
 
   /// "From lesson N": the reader on top of the quiz, so Back returns to
   /// this question.
-  void _openLesson(Lesson l) => context.push(
-    AppRoute.reader.location({'titleId': widget.titleId, 'lessonId': l.id}),
-  );
+  void _openLesson(Lesson l, int? page) {
+    final path = AppRoute.reader.location({
+      'titleId': widget.titleId,
+      'lessonId': l.id,
+    });
+    context.push(page == null ? path : '$path?page=$page');
+  }
 
   void _retry() {
     setState(() => _failed = false);
@@ -314,7 +318,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                     lessonIndex: lesson?.index,
                     onOpenLesson: lesson == null
                         ? null
-                        : () => _openLesson(lesson),
+                        : () => _openLesson(lesson, q.page),
                   ),
                 ],
               ],

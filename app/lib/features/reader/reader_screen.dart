@@ -211,9 +211,11 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
     super.initState();
     final asked = (widget.openPage ?? 1) - 1;
     if (lesson.paged) _page = asked.clamp(0, lesson.pages.length - 1);
-    _pages = PageController(initialPage: _page);
-    // Opening on the last page reaches it, so the lesson counts as read.
-    if (_page > 0 && _page == lesson.pages.length - 1) {
+    // Not kept: a stored scroll position must not override the asked page.
+    _pages = PageController(initialPage: _page, keepPage: false);
+    // onPageChanged does not fire for the initial page. After the frame:
+    // never write to the database during build.
+    if (_page > 0) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) _onPage(_page);
       });
