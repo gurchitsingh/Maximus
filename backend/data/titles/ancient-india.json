@@ -173,11 +173,11 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The Edicts of Ashoka say he conquered Kalinga in his eighth regnal year, around 261 BCE. Some sources say 260. The war was brutal. It is presumed that the fighting took place on the Dhauli hills, on the banks of the Daya River.\n\nAshoka's troops inflicted much violence on the region. The Kalinga War was one of the largest and deadliest battles in Indian history. It was the only major war Ashoka fought after he took the throne. It marked the close of the conquests that began with Chandragupta Maurya.",
+          "body": "The Edicts of Ashoka say he conquered Kalinga in his eighth regnal year, around 261 BCE. The war was brutal. It is presumed that the fighting took place on the Dhauli hills, on the banks of the Daya River.\n\nAshoka's troops inflicted much violence on the region. The Kalinga War was one of the largest and deadliest battles in Indian history. It was the only major war Ashoka fought after he took the throne. It marked the close of the conquests that began with Chandragupta Maurya.",
           "blocks": [
             {
               "type": "key",
-              "text": "The Kalinga War cost nearly 250,000 lives and was one of the deadliest battles in Indian history.",
+              "text": "Ashoka's Edict XIII says about 100,000 were killed and 150,000 deported in the Kalinga War.",
               "source_ids": [
                 "ancient-india.s05"
               ]
@@ -236,7 +236,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The edicts stood in clusters along the well-travelled road networks. Ashoka sponsored Buddhist missionaries to Sri Lanka, northwest India and Central Asia.\n\nHis edicts also forbade the killing of wild animals and the destruction of forests. Some modern environmental historians therefore see him as an early example of that ethos. Ashoka was nearly forgotten until the 19th century, when sources in the Brahmi script were deciphered. The Maurya Empire lasted in loose-knit form until around 185 BCE. Some sources say 180. In December 1947 the Constituent Assembly of India accepted the Lion Capital of Ashoka at Sarnath as the State Emblem. The Ashoka Chakra became the centre of the national flag.",
+          "body": "The edicts stood in clusters along the well-travelled road networks. Ashoka sponsored Buddhist missionaries to Sri Lanka, northwest India and Central Asia.\n\nHis edicts also forbade the killing of wild animals and the destruction of forests. Some modern environmental historians therefore see him as an early example of that ethos. Ashoka was nearly forgotten until the 19th century, when sources in the Brahmi script were deciphered. The Maurya Empire lasted in loose-knit form until c. 185 BCE. In December 1947 the Constituent Assembly of India accepted the Lion Capital of Ashoka at Sarnath as the State Emblem. The Ashoka Chakra became the centre of the national flag.",
           "blocks": [
             {
               "type": "key",
@@ -611,21 +611,21 @@
       "id": "ancient-india.q007",
       "title_id": "ancient-india",
       "lesson_id": "ancient-india.l03",
-      "prompt": "Roughly how many lives did the Kalinga War cost?",
+      "prompt": "According to Edict XIII, roughly how many were killed in the Kalinga War?",
       "options": [
-        "Nearly 250,000",
+        "About 100,000",
         "About 2,500",
         "About 25,000",
         "More than 2 million"
       ],
       "correct_index": 0,
-      "explanation": "The Kalinga War cost nearly 250,000 lives.",
+      "explanation": "Edict XIII says about 100,000 were killed.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "cost nearly 250,000 lives"
+      "quote": "about 100,000 were killed"
     },
     {
       "id": "ancient-india.q008",

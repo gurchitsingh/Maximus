@@ -197,9 +197,15 @@ void main() {
     expect(find.bySemanticsLabel(RegExp(r'^Lesson [1-4]: ')), findsNothing);
     expect(find.byType(Confetti), findsNothing);
 
-    // Read again opens the first lesson to read again; Back returns here.
+    // Read again opens the lesson and page of the first missed question;
+    // Back returns here.
     await _tap(tester, find.text('Read again'));
     expect(find.text('Lesson 5 of 6'), findsOneWidget);
+    expect(shown[9].page, 2);
+    expect(
+      tester.widget<PageView>(find.byType(PageView)).controller!.initialPage,
+      shown[9].page! - 1,
+    );
     await _tap(tester, find.bySemanticsLabel('Back'));
     expect(find.text('Strong'), findsOneWidget);
 

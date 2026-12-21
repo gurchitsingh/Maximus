@@ -149,7 +149,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The two armies met near Ankara in July 1402. Timur's army was far larger and mostly cavalry. It also had war elephants. The battle was a major victory for Timur. Some of Bayezid's troops changed sides during the battle.\n\nThe Ottoman state fell into chaos. Bayezid's sons fought one another for the throne. This period is called the Ottoman Interregnum. It ended when Mehmed I emerged as the sultan. The empire survived and slowly rebuilt its strength. Within fifty years, it would turn again toward Constantinople.",
+          "body": "The two armies met near Ankara in July 1402. Timur's army was far larger and mostly cavalry. Later accounts say it also had war elephants. The battle was a major victory for Timur. Some of Bayezid's troops changed sides during the battle.\n\nThe Ottoman state fell into chaos. Bayezid's sons fought one another for the throne. This period is called the Ottoman Interregnum. It ended when Mehmed I emerged as the sultan. The empire survived and slowly rebuilt its strength. Within fifty years, it would turn again toward Constantinople.",
           "blocks": [
             {
               "type": "key",
@@ -346,7 +346,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The master architect Mimar Sinan served as chief court architect from 1538 until 1588. He designed many great mosques and buildings across the empire. They include the Süleymaniye Mosque in Constantinople, built for the sultan. It is one of the best-known sights of Istanbul.\n\nIn 1566, Suleiman set out on his 13th military campaign. He laid siege to Szigetvár in Hungary. He died there during the siege, far from his capital. After him, scholars once spoke of a long decline. Today, many historians see the following era as one of crisis and adaptation instead. The empire kept growing in places for over a century.",
+          "body": "The master architect Mimar Sinan served as chief court architect from about 1538 until 1588. He designed many great mosques and buildings across the empire. They include the Süleymaniye Mosque in Constantinople, built for the sultan. It is one of the best-known sights of Istanbul.\n\nIn 1566, Suleiman set out on his 13th military campaign. He laid siege to Szigetvár in Hungary. He died there during the siege, far from his capital. After him, scholars once spoke of a long decline. Today, many historians see the following era as one of crisis and adaptation instead. The empire kept growing in places for over a century.",
           "blocks": [],
           "names": [],
           "image": {
@@ -511,7 +511,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After a failed war with Russia ended in 1878, Abdul Hamid II suspended the constitution and closed parliament. He ruled as an absolute monarch for three decades. In the late 19th century, Ottoman thinkers called the Young Turks wanted to reform society and politics along Western lines.\n\nIn 1907, a secret society was founded in Salonica. It became the Committee of Union and Progress, or CUP. Many members were army officers. Among them was a young officer, İsmail Enver. In 1908, the CUP launched a revolution. On 24 July 1908, Abdul Hamid II restored the constitution and called an election. Crowds celebrated in the streets.",
+          "body": "After a failed war with Russia ended in 1878, Abdul Hamid II suspended the constitution and closed parliament. He ruled as an absolute monarch for three decades. In the late 19th century, Ottoman thinkers called the Young Turks wanted to reform society and politics along Western lines.\n\nThe Committee of Union and Progress, or CUP, had roots among Istanbul medical students in 1889. In 1907, it merged with a secret society founded in Salonica in 1906. Many members were army officers. Among them was a young officer, İsmail Enver. In 1908, the CUP launched a revolution. On 24 July 1908, Abdul Hamid II restored the constitution and called an election. Crowds celebrated in the streets.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -1403,13 +1403,13 @@
         "1566 until 1600"
       ],
       "correct_index": 1,
-      "explanation": "Mimar Sinan served as chief court architect from 1538 until 1588.",
+      "explanation": "Mimar Sinan served as chief court architect from about 1538 until 1588.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "The master architect Mimar Sinan served as chief court architect from 1538 until 1588."
+      "quote": "Mimar Sinan served as chief court architect from about 1538 until 1588."
     },
     {
       "id": "ottoman-empire.q041",
@@ -1435,7 +1435,7 @@
       "id": "ottoman-empire.q042",
       "title_id": "ottoman-empire",
       "lesson_id": "ottoman-empire.l11",
-      "prompt": "In which city was the secret society that became the Committee of Union and Progress founded?",
+      "prompt": "In which city was the secret society that merged with the CUP in 1907 founded?",
       "options": [
         "Amasya",
         "Constantinople",
@@ -1443,13 +1443,13 @@
         "Ankara"
       ],
       "correct_index": 2,
-      "explanation": "The secret society that became the CUP was founded in Salonica in 1907.",
+      "explanation": "A secret society founded in Salonica in 1906 merged with the CUP in 1907.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "final",
       "page": 1,
-      "quote": "In 1907, a secret society was founded in Salonica."
+      "quote": "it merged with a secret society founded in Salonica in 1906."
     },
     {
       "id": "ottoman-empire.q043",
@@ -1642,7 +1642,7 @@
       "id": "ottoman-empire.f006",
       "title_id": "ottoman-empire",
       "lesson_id": "ottoman-empire.l03",
-      "text": "At Ankara in 1402, Timur's army had war elephants, and some of Bayezid's troops changed sides mid-battle. The sultan was captured and died in captivity.",
+      "text": "At Ankara in 1402, some of Bayezid's troops changed sides mid-battle. Later accounts say Timur also had war elephants. The sultan was captured and died in captivity.",
       "image_id": null,
       "status": "needs_check",
       "review_note": "In the lesson text, but not found in stored source_text: 1402. Check against the source."
@@ -1723,7 +1723,7 @@
       "id": "ottoman-empire.f015",
       "title_id": "ottoman-empire",
       "lesson_id": "ottoman-empire.l07",
-      "text": "Mimar Sinan served as chief Ottoman court architect from 1538 until 1588. His works include the Suleymaniye Mosque in Istanbul.",
+      "text": "Mimar Sinan served as chief Ottoman court architect from about 1538 until 1588. His works include the Suleymaniye Mosque in Istanbul.",
       "image_id": null,
       "status": "needs_check",
       "review_note": "In the lesson text, but not found in stored source_text: 1538, 1588. Check against the source."
@@ -1786,7 +1786,7 @@
       "id": "ottoman-empire.f022",
       "title_id": "ottoman-empire",
       "lesson_id": "ottoman-empire.l11",
-      "text": "The group behind the Ottoman revolution of 1908, the Committee of Union and Progress, grew out of a secret society founded in Salonica in 1907.",
+      "text": "The Committee of Union and Progress, behind the 1908 revolution, had roots among Istanbul medical students in 1889. In 1907 it merged with a secret society founded in Salonica.",
       "image_id": null,
       "status": "needs_check",
       "review_note": "In the lesson text, but not found in stored source_text: 1907. Check against the source."

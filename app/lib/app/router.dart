@@ -270,6 +270,7 @@ GoRouter buildRouter({
                 key: ValueKey(state.pathParameters['lessonId']),
                 titleId: state.pathParameters['titleId']!,
                 lessonId: state.pathParameters['lessonId']!,
+                page: int.tryParse(state.uri.queryParameters['page'] ?? ''),
               ),
             ),
           ),

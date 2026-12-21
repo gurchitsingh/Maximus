@@ -423,7 +423,7 @@
           "blocks": [
             {
               "type": "key",
-              "text": "The Convention condemned Louis XVI to death by a simple majority of one vote.",
+              "text": "The Convention condemned Louis XVI by a razor-thin majority. By one common count, 361 of 721 voted for immediate death.",
               "source_ids": [
                 "french-revolution.s08"
               ]
@@ -1015,21 +1015,21 @@
       "id": "french-revolution.q018",
       "title_id": "french-revolution",
       "lesson_id": "french-revolution.l08",
-      "prompt": "By how many votes did the Convention condemn Louis XVI to death?",
+      "prompt": "How close was the Convention's vote to condemn Louis XVI to death?",
       "options": [
         "A unanimous vote",
-        "A majority of twenty",
-        "A simple majority of one",
-        "A majority of one hundred"
+        "A very wide majority",
+        "A razor-thin majority",
+        "A tied vote"
       ],
       "correct_index": 2,
-      "explanation": "The Convention condemned him by a simple majority of one vote.",
+      "explanation": "The Convention condemned Louis XVI by a razor-thin majority.",
       "difficulty": "hard",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "condemned Louis XVI to death by a simple majority of one vote"
+      "quote": "condemned Louis XVI by a razor-thin majority"
     },
     {
       "id": "french-revolution.q019",
