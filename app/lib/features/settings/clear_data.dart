@@ -51,14 +51,16 @@ Future<bool> confirmClearData(BuildContext context) async {
                 onPressed: () => Navigator.of(ctx).pop(false),
               ),
               const SizedBox(height: 10),
-              SizedBox(
-                height: 52,
+              ConstrainedBox(
+                constraints: const BoxConstraints(minHeight: 52),
                 child: MxPressable(
                   onPressed: () => Navigator.of(ctx).pop(true),
                   fill: c.error,
                   child: Center(
+                    heightFactor: 1,
                     child: Text(
                       'Clear my data',
+                      textAlign: TextAlign.center,
                       style: MxText.buttonL.copyWith(color: c.onAccent),
                     ),
                   ),

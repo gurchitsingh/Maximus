@@ -165,8 +165,7 @@ class EmptyState extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(36, 0, 36, 60),
+    return _CentredState(
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -198,6 +197,35 @@ class EmptyState extends StatelessWidget {
   }
 }
 
+/// Centres a state in the space it has, and scrolls when large text makes it
+/// taller than that, so its button is always reachable. Inside another
+/// scroll view (no height limit) it is just the padded content.
+class _CentredState extends StatelessWidget {
+  const _CentredState({required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    final content = Padding(
+      padding: const EdgeInsets.fromLTRB(36, 0, 36, 60),
+      child: child,
+    );
+    return LayoutBuilder(
+      builder: (_, box) => box.hasBoundedHeight
+          ? SingleChildScrollView(
+              // Tabs stay alive: never share the primary controller.
+              primary: false,
+              child: ConstrainedBox(
+                constraints: BoxConstraints(minHeight: box.maxHeight),
+                child: Center(heightFactor: 1, child: content),
+              ),
+            )
+          : content,
+    );
+  }
+}
+
 /// Content error with retry. Same layout as the empty state, with an icon
 /// instead of art and an outline retry button.
 class ErrorState extends StatelessWidget {
@@ -219,8 +247,7 @@ class ErrorState extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(36, 0, 36, 60),
+    return _CentredState(
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [

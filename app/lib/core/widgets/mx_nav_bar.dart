@@ -112,11 +112,15 @@ class _NavButton extends StatelessWidget {
               child: MxIcon(item.icon, size: 22, color: color),
             ),
             const SizedBox(height: 4),
-            Text(
-              item.label,
-              maxLines: 1,
-              style: (active ? MxText.navLabelActive : MxText.navLabel)
-                  .copyWith(color: color),
+            // Large text shrinks to the tab's width instead of clipping.
+            FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                item.label,
+                maxLines: 1,
+                style: (active ? MxText.navLabelActive : MxText.navLabel)
+                    .copyWith(color: color),
+              ),
             ),
           ],
         ),

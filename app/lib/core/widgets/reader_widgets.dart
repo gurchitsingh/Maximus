@@ -158,8 +158,11 @@ class CelebrationOverlay extends StatelessWidget {
           IgnorePointer(child: Confetti(extra: tint, shower: true)),
           SafeArea(
             child: Center(
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 32),
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 32,
+                  vertical: 16,
+                ),
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
@@ -191,9 +194,11 @@ class CelebrationOverlay extends StatelessWidget {
                       ),
                       const SizedBox(height: 8),
                     ],
-                    SizedBox(
-                      height: 52,
-                      width: double.infinity,
+                    ConstrainedBox(
+                      constraints: const BoxConstraints(
+                        minHeight: 52,
+                        minWidth: double.infinity,
+                      ),
                       child: MxPressable(
                         onPressed: onDismiss,
                         border: const BorderSide(
@@ -202,6 +207,7 @@ class CelebrationOverlay extends StatelessWidget {
                         ),
                         overlay: MxFixed.textOnArt.withValues(alpha: 0.08),
                         child: Center(
+                          heightFactor: 1,
                           child: Text(
                             offerQuiz ? 'Not now' : 'Done',
                             style: MxText.buttonM.copyWith(

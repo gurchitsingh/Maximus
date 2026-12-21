@@ -116,6 +116,14 @@ class LessonBlockCard extends StatelessWidget {
     final c = context.mx;
     final key = block.isKey;
     final label = block.label ?? '';
+    final heading = Text(
+      key ? label.toUpperCase() : label,
+      style: MxText.caption.copyWith(
+        color: key ? c.accentText : c.textMuted,
+        fontWeight: FontWeight.w800,
+        letterSpacing: key ? 1.2 : null,
+      ),
+    );
     final text = Theme.of(context)
         .extension<MxReading>()!
         .paragraph
@@ -146,14 +154,9 @@ class LessonBlockCard extends StatelessWidget {
                   const SizedBox(width: 6),
                 ],
                 Flexible(
-                  child: Text(
-                    key ? label.toUpperCase() : label,
-                    style: MxText.caption.copyWith(
-                      color: key ? c.accentText : c.textMuted,
-                      fontWeight: FontWeight.w800,
-                      letterSpacing: key ? 1.2 : null,
-                    ),
-                  ),
+                  child: key
+                      ? DrawnUnderline(color: c.accentOnLight, child: heading)
+                      : heading,
                 ),
               ],
             ),

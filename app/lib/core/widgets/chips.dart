@@ -6,7 +6,7 @@ import '../theme/typography.dart';
 import 'buttons.dart';
 import 'mx_icon.dart';
 
-/// Suggested question chip: h44, 2 dp divider border. Null onPressed = the
+/// Suggested question chip: h48 or taller, 2 dp divider border. Null onPressed = the
 /// resting/offline state (opacity 0.4, inert).
 class SuggestionChip extends StatelessWidget {
   const SuggestionChip({super.key, required this.label, this.onPressed});
@@ -17,15 +17,16 @@ class SuggestionChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return SizedBox(
-      height: 44,
+    return ConstrainedBox(
+      constraints: const BoxConstraints(minHeight: MxSpace.minTouch),
       child: MxPressable(
         onPressed: onPressed,
         border: BorderSide(color: c.divider, width: 2),
         child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16),
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
           child: Center(
             widthFactor: 1,
+            heightFactor: 1,
             child: Text(
               label,
               maxLines: 1,
@@ -72,7 +73,8 @@ class SuggestionChipRow extends StatelessWidget {
   }
 }
 
-/// Source chip inside an assistant bubble: "From lesson 4".
+/// Source chip inside an assistant bubble: "From lesson 4". A 28 dp pill
+/// (taller with large text) inside a 48 dp tap area.
 class SourceChip extends StatelessWidget {
   const SourceChip({super.key, required this.label, this.onPressed});
 
@@ -82,21 +84,32 @@ class SourceChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    // 28 tall per spec, below the 48 dp target: S15 should pad the hit area.
     return MxPressable(
       onPressed: onPressed,
-      border: BorderSide(color: c.accentText),
-      child: SizedBox(
-        height: 28,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 10),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              MxIcon(MxIcons.book, size: 14, color: c.accentText),
-              const SizedBox(width: 6),
-              Text(label, style: MxText.tag.copyWith(color: c.accentText)),
-            ],
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: MxSpace.minTouch),
+        child: Center(
+          widthFactor: 1,
+          heightFactor: 1,
+          child: Container(
+            constraints: const BoxConstraints(minHeight: 28),
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+            decoration: ShapeDecoration(
+              shape: StadiumBorder(side: BorderSide(color: c.accentText)),
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                MxIcon(MxIcons.book, size: 14, color: c.accentText),
+                const SizedBox(width: 6),
+                Flexible(
+                  child: Text(
+                    label,
+                    style: MxText.tag.copyWith(color: c.accentText),
+                  ),
+                ),
+              ],
+            ),
           ),
         ),
       ),
@@ -104,7 +117,7 @@ class SourceChip extends StatelessWidget {
   }
 }
 
-/// Topic tag on feed artwork: h30, dark glass, text in the topic tint.
+/// Topic tag on feed artwork: h30 or taller, dark glass, text in the topic tint.
 class TopicTag extends StatelessWidget {
   const TopicTag({super.key, required this.label, required this.tint});
 
@@ -114,14 +127,15 @@ class TopicTag extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 30,
-      padding: const EdgeInsets.symmetric(horizontal: 12),
+      constraints: const BoxConstraints(minHeight: 30),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
       decoration: BoxDecoration(
         color: MxFixed.topicTagBg,
         borderRadius: BorderRadius.circular(MxRadius.navPill),
       ),
       child: Center(
         widthFactor: 1,
+        heightFactor: 1,
         child: Text(
           label,
           style: MxText.feedback.copyWith(color: tint),

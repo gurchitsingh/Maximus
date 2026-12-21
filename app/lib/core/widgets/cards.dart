@@ -25,8 +25,8 @@ class AnswerOption extends StatelessWidget {
   /// "Not quite" (quiz) or "Not this one" (guess the year).
   final String wrongWord;
 
-  /// Null after answering: further taps are ignored, but the option keeps
-  /// full opacity (unlike a disabled button).
+  /// Null after answering: further taps are ignored. The quiz dims the
+  /// options that no longer matter (AnswerMotion).
   final VoidCallback? onPressed;
 
   @override

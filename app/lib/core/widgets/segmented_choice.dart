@@ -20,9 +20,13 @@ class SegmentedChoice<T> extends StatelessWidget {
   final ValueChanged<T>? onChanged;
   final String Function(T) labelOf;
 
-  /// Group toggle style: h44, sized to content (pad 0 18) instead of
-  /// h48 equal-width segments.
+  /// Group toggle style: sized to content (pad 0 18) instead of equal-width
+  /// segments. Both are at least h48.
   final bool compact;
+
+  /// Above this text scale the labels no longer fit side by side without
+  /// breaking inside a word, so the segments wrap or stack instead.
+  static const double _stackAbove = 1.3;
 
   @override
   Widget build(BuildContext context) {
@@ -32,7 +36,7 @@ class SegmentedChoice<T> extends StatelessWidget {
       // Grows with the label (text scale up to 200%); the Row below keeps
       // all segments the same height.
       return ConstrainedBox(
-        constraints: BoxConstraints(minHeight: compact ? 44 : 48),
+        constraints: const BoxConstraints(minHeight: MxSpace.minTouch),
         child: MxPressable(
           onPressed: onChanged == null ? null : () => onChanged!(o),
           toggled: selected,
@@ -60,6 +64,24 @@ class SegmentedChoice<T> extends StatelessWidget {
           ),
         ),
       );
+    }
+
+    if (MediaQuery.textScalerOf(context).scale(1) > _stackAbove) {
+      if (compact) {
+        return Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [for (final o in options) segment(o)],
+        );
+      }
+      if (options.length > 2) {
+        return Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          spacing: 8,
+          children: [for (final o in options) segment(o)],
+        );
+      }
     }
 
     final children = <Widget>[];

@@ -12,6 +12,7 @@ import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
 import '../../core/util/colors.dart';
+import '../../core/util/haptics.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/db/app_database.dart';
 import '../../data/models/title.dart';
@@ -79,6 +80,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     await _tts.stop();
     // A paged lesson is marked read when page 2 is reached, not here.
     if (!lesson.paged) {
+      MxHaptics.lessonDone();
       await ref.read(userStateRepositoryProvider).completeLesson(lesson);
     }
     if (!mounted) return;
@@ -217,7 +219,7 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
     // never write to the database during build.
     if (_page > 0) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) _onPage(_page);
+        if (mounted) _onPage(_page, opened: true);
       });
     }
   }
@@ -231,10 +233,12 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
     super.dispose();
   }
 
-  void _onPage(int i) {
+  /// [opened]: the screen started on this page, so nothing was finished.
+  void _onPage(int i, {bool opened = false}) {
     setState(() => _page = i);
     // Reaching the last page marks the lesson read (LESSON_FORMAT 5.3).
     if (i == lesson.pages.length - 1) {
+      if (_marked == null && !opened) MxHaptics.lessonDone();
       _marked ??= ref.read(userStateRepositoryProvider).completeLesson(lesson);
     }
   }
@@ -501,9 +505,12 @@ class _LessonRow extends StatelessWidget {
                 ),
                 child: done
                     ? MxIcon(MxIcons.check, size: 16, color: c.onAccent)
-                    : Text(
-                        '${lesson.index}',
-                        style: MxText.meta.copyWith(color: c.text),
+                    : FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          '${lesson.index}',
+                          style: MxText.meta.copyWith(color: c.text),
+                        ),
                       ),
               ),
               const SizedBox(width: 14),
