@@ -84,7 +84,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Fort Sumter stood on an island at the entrance to Charleston Harbor, in South Carolina. In December 1860, Major Robert Anderson moved his small United States force there. The fort was strong and easier to defend.\n\nSouth Carolina demanded that the army leave. In January 1861, a supply ship sent to the fort was fired on and turned back. Through early 1861, the fort was under a kind of siege. Confederate General P. G. T. Beauregard strengthened the gun batteries around the harbor. The Confederates demanded that Anderson leave at once. He refused.",
+          "body": "Fort Sumter stood on an island at the entrance to Charleston Harbor, in South Carolina. In December 1860, Major Robert Anderson moved his small United States force there. The fort was strong and easier to defend.\n\nSouth Carolina demanded that the army leave. In January 1861, a supply ship sent to the fort was fired on and turned back. Through early 1861, the fort was under a kind of siege. Confederate General P. G. T. Beauregard strengthened the gun batteries around the harbor. The Confederates demanded that Anderson leave at once. He refused. Anderson had once been Beauregard's artillery instructor at West Point.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -95,7 +95,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "At 4:30 in the morning on 12 April 1861, Confederate guns opened fire on the fort. The garrison fired back but was badly outgunned. After 34 hours, Anderson agreed to leave. No one was killed in the bombardment itself.\n\nThe Civil War had begun. Lincoln called for 75,000 volunteers to put down the rebellion. Four more Southern states then left the Union. The Confederacy grew to eleven states, with a third of the country's population. Both sides were swept by enthusiasm for war.",
+          "body": "At 4:30 in the morning on 12 April 1861, Confederate guns opened fire on the fort. The garrison fired back but was badly outgunned. After 34 hours, Anderson agreed to leave. No one was killed in the bombardment itself.\n\nThe Civil War had begun. Lincoln called for 75,000 volunteers to put down the rebellion. Four more Southern states then left the Union. The Confederacy grew to eleven states, with a third of the country's population. Both sides were swept by enthusiasm for war. Two soldiers died later, during a salute to the flag.",
           "blocks": [
             {
               "type": "key",
@@ -140,7 +140,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "At first, the Union attack went well. But one Confederate brigade, led by Thomas J. Jackson, stood its ground. Jackson earned his famous nickname, Stonewall.\n\nThe Confederates counter-attacked. As Union troops began to pull back, many panicked. The retreat turned into a rout, and men fled toward Washington. Both armies were shocked by the fierce fighting and heavy losses. They realised that the war would be much longer and bloodier than either side had expected.",
+          "body": "At first, the Union attack went well. But one Confederate brigade, led by Thomas J. Jackson, stood its ground. Jackson earned his famous nickname, Stonewall.\n\nThe Confederates counter-attacked. As Union troops began to pull back, many panicked. The retreat turned into a rout, and men fled toward Washington. Both armies were shocked by the fierce fighting and heavy losses. They realised that the war would be much longer and bloodier than either side had expected. Some Washington civilians had come to picnic and watch the battle.",
           "blocks": [
             {
               "type": "key",
@@ -184,7 +184,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The fighting raged all day. McClellan sent in less than three-quarters of his army. Lee fought the Union army to a standstill. By nightfall, 22,726 men were dead, wounded or missing. It remains the bloodiest day in American history.\n\nLee pulled back into Virginia. The result gave Lincoln the confidence to act on slavery. On 22 September 1862, he issued a preliminary Emancipation Proclamation. Britain and France were discouraged from recognising the Confederacy. Neither wanted to appear to support slavery.",
+          "body": "The fighting raged all day. McClellan sent in less than three-quarters of his army. Lee fought the Union army to a standstill. By nightfall, 22,726 men were dead, wounded or missing. It remains the bloodiest day in American history.\n\nLee pulled back into Virginia. The result gave Lincoln the confidence to act on slavery. On 22 September 1862, he issued a preliminary Emancipation Proclamation. Britain and France were discouraged from recognising the Confederacy. Neither wanted to appear to support slavery. Photographers took pictures of the dead on the battlefield.",
           "blocks": [
             {
               "type": "key",
@@ -363,7 +363,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 15 November 1864, Sherman's army left Atlanta and marched toward the sea. His soldiers followed a scorched earth policy. They destroyed factories, railways, farms and property in their path. They lived off the land.\n\nOn 21 December, Sherman captured the port of Savannah. Some historians see his hard war as an early example of total war. Sherman then turned north into the Carolinas. The march through South Carolina was even more destructive. The Confederacy was being torn apart from within.",
+          "body": "On 15 November 1864, Sherman's army left Atlanta and marched toward the sea. His soldiers followed a scorched earth policy. They destroyed factories, railways, farms and property in their path. They lived off the land.\n\nOn 21 December, Sherman captured the port of Savannah. Some historians see his hard war as an early example of total war. Sherman then turned north into the Carolinas. The march through South Carolina was even more destructive. The Confederacy was being torn apart from within. Sherman offered Lincoln the city as a Christmas gift.",
           "blocks": [
             {
               "type": "key",
@@ -408,7 +408,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "That afternoon, Lee surrendered to Grant in the parlour of a house owned by Wilmer McLean. The terms were generous. Nearly 28,000 Confederate soldiers were paroled. They were free to go home.\n\nThey gave up their major weapons. But soldiers could keep their horses, and officers could keep their sidearms. On 12 April, the Confederate army formally stacked its arms. Lee's surrender effectively ended the war. The last fighting ended by 26 May 1865.",
+          "body": "That afternoon, Lee surrendered to Grant in the parlour of a house owned by Wilmer McLean. The terms were generous. Nearly 28,000 Confederate soldiers were paroled. They were free to go home.\n\nThey gave up their major weapons. But soldiers could keep their horses, and officers could keep their sidearms. On 12 April, the Confederate army formally stacked its arms. Lee's surrender effectively ended the war. The last fighting ended by 26 May 1865. Grant also gave food rations to Lee's army, which was starving.",
           "blocks": [
             {
               "type": "key",
@@ -453,7 +453,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "During the play, Booth crept up behind Lincoln and shot him in the head. Lincoln was carried to a house across the street. He died the next morning, 15 April 1865. It was six weeks into his second term.\n\nLewis Powell attacked Seward but only wounded him. George Atzerodt got drunk and never attacked Johnson. Andrew Johnson became president. Lincoln was the first American president to be assassinated. The nation that had just won the war now mourned its leader.",
+          "body": "During the play, Booth crept up behind Lincoln and shot him in the head. Lincoln was carried to a house across the street. He died the next morning, 15 April 1865. It was six weeks into his second term.\n\nLewis Powell attacked Seward but only wounded him. George Atzerodt got drunk and never attacked Johnson. Andrew Johnson became president. Lincoln was the first American president to be assassinated. The nation that had just won the war now mourned its leader. Booth was an actor who sympathized with the Confederacy.",
           "blocks": [
             {
               "type": "key",
@@ -486,7 +486,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Emancipation Proclamation was a war measure. Many feared that courts might one day undo it after the war. To make abolition permanent, a change to the Constitution was needed. Lincoln also encouraged the loyal border states to end slavery themselves. Maryland, Missouri and West Virginia did so during the war.\n\nOn 8 April 1864, the Senate passed an amendment to abolish slavery. The House of Representatives at first failed to pass it. Lincoln's government worked hard to win votes. On 31 January 1865, the House finally passed it. The amendment then went to the states for approval.",
+          "body": "The Emancipation Proclamation was a war measure. Many feared that courts might one day undo it after the war. To make abolition permanent, a change to the Constitution was needed. Lincoln also encouraged the loyal border states to end slavery themselves. Maryland, Missouri and West Virginia did so during the war.\n\nOn 8 April 1864, the Senate passed an amendment to abolish slavery. The House of Representatives at first failed to pass it. Lincoln's government worked hard to win votes. On 31 January 1865, the House finally passed it. The amendment then went to the states for approval. The Proclamation had applied only to states still in rebellion.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -1503,6 +1503,26 @@
       "quiz_set": "final",
       "page": 1,
       "quote": "On 8 April 1864, the Senate passed an amendment to abolish slavery"
+    },
+    {
+      "id": "american-civil-war.q049",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l10",
+      "prompt": "On what date was Abraham Lincoln shot at Ford's Theatre?",
+      "options": [
+        "9 April 1865",
+        "12 April 1861",
+        "14 April 1865",
+        "31 January 1865"
+      ],
+      "correct_index": 2,
+      "explanation": "Lincoln was shot on 14 April 1865 and died the next day.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "shot at Ford's Theatre on 14 April 1865"
     }
   ],
   "feed_facts": [],
