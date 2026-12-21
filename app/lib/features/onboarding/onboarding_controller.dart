@@ -1,11 +1,15 @@
-// Picks made during onboarding. Held in memory while the person moves
-// between steps, and written to the `interests` table (which syncs) when
-// they leave the step, so the matches screen and Home see them at once.
+// Picks made during onboarding, before or after signing in. Every tap is
+// stored on the device, so closing the app loses nothing. Leaving a step
+// writes its picks to the `interests` table, which match % reads and which
+// syncs once there is an account.
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:meta/meta.dart';
 
 import '../../data/db/tables/user_tables.dart' show SettingKeys;
 import '../../data/providers.dart';
+import '../auth/auth_redirect.dart';
 import 'onboarding_data.dart';
 
 @immutable
@@ -26,30 +30,81 @@ class OnboardingPicks {
 }
 
 class OnboardingController extends Notifier<OnboardingPicks> {
+  late Future<void> _restored;
+
   @override
-  OnboardingPicks build() => const OnboardingPicks();
+  OnboardingPicks build() {
+    _restored = _restore();
+    return const OnboardingPicks();
+  }
+
+  /// The taps of an earlier run of the app.
+  Future<void> _restore() async {
+    final s = await ref.read(databaseProvider).settingsDao.readAll();
+    List<String> list(String key) => [
+      for (final v in (s[key] ?? '').split(','))
+        if (v.isNotEmpty) v,
+    ];
+    // A tap that came first wins over the stored copy.
+    if (ref.mounted && state.topics.isEmpty && state.leaders.isEmpty) {
+      state = OnboardingPicks(
+        topics: list(SettingKeys.onboardingTopics),
+        leaders: list(SettingKeys.onboardingLeaders),
+      );
+    }
+  }
+
+  void _set(OnboardingPicks picks) {
+    state = picks;
+    final dao = ref.read(databaseProvider).settingsDao;
+    unawaited(dao.write(SettingKeys.onboardingTopics, picks.topics.join(',')));
+    unawaited(
+      dao.write(SettingKeys.onboardingLeaders, picks.leaders.join(',')),
+    );
+  }
+
+  /// Where "Get started" goes: the step the person was on, or Sign up when
+  /// they had finished.
+  Future<String> resumePath() async {
+    await _restored;
+    final s = await ref.read(databaseProvider).settingsDao.readAll();
+    return s[SettingKeys.onboardingDone] == 'true'
+        ? AuthPaths.signUp
+        : OnboardingStep.byName(s[SettingKeys.onboardingStep]).path;
+  }
+
+  /// Remembers the step on screen, for [resumePath].
+  Future<void> saveStep(OnboardingStep step) => ref
+      .read(databaseProvider)
+      .settingsDao
+      .write(SettingKeys.onboardingStep, step.name);
+
+  Future<void> saveFoundUs(FoundUs answer) => ref
+      .read(databaseProvider)
+      .settingsDao
+      .write(SettingKeys.foundUs, answer.value);
 
   /// Adds or removes [id]. Returns false when it is refused because five
   /// are already picked.
   bool toggleTopic(String id) {
     final t = [...state.topics];
     if (t.remove(id)) {
-      state = state.copyWith(topics: t);
+      _set(state.copyWith(topics: t));
       return true;
     }
     if (t.length >= OnboardingInterests.max) return false;
-    state = state.copyWith(topics: [...t, id]);
+    _set(state.copyWith(topics: [...t, id]));
     return true;
   }
 
   bool toggleLeader(String key) {
     final l = [...state.leaders];
     if (l.remove(key)) {
-      state = state.copyWith(leaders: l);
+      _set(state.copyWith(leaders: l));
       return true;
     }
     if (l.length >= OnboardingLeaders.max) return false;
-    state = state.copyWith(leaders: [...l, key]);
+    _set(state.copyWith(leaders: [...l, key]));
     return true;
   }
 
@@ -63,8 +118,8 @@ class OnboardingController extends Notifier<OnboardingPicks> {
       .userStateDao
       .setInterests('leader_pick', OnboardingLeaders.topicIds(state.leaders));
 
-  /// Marks onboarding done (stored locally, synced). The router then leaves
-  /// the onboarding routes for Home on its own.
+  /// Marks onboarding done (stored locally, synced). Signed in, the router
+  /// then leaves the onboarding routes for Home on its own.
   Future<void> finish() => ref
       .read(databaseProvider)
       .settingsDao

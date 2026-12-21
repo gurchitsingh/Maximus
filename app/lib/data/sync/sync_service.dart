@@ -339,6 +339,8 @@ class SyncService {
     // wipe, e.g. a refused refresh): its rows must not reach this account.
     final owner = await _dao.stateValue(SyncStateKeys.userId);
     if (owner != uid) {
+      // Before the wipe resets onboarding_done, so the router holds still.
+      _setStatus(status.value.copyWith(hydrating: true));
       if (owner != null) await db.wipeUserData();
       await _dao.setStateValue(SyncStateKeys.userId, uid);
     }
@@ -347,6 +349,23 @@ class SyncService {
     // it (fresh device, 14.5). Stays true until a run succeeds.
     final hydrating = await _dao.stateValue(SyncStateKeys.lastSyncAt) == null;
     if (hydrating) _setStatus(status.value.copyWith(hydrating: true));
+
+    // 0. First sign-in with picks made before there was an account: the
+    // account's own picks win, although the local ones are newer.
+    if (hydrating && await _dao.hasLocalPicks()) {
+      final account = <SyncRecord>[];
+      var from = 0;
+      while (true) {
+        final page = await api.pull(from);
+        if (!alive()) return SyncResult.skipped;
+        account.addAll(page.records);
+        from = page.cursor;
+        if (!page.hasMore) break;
+      }
+      if (await _dao.adoptAccountPicks(account)) {
+        onSettingsPulled?.call(await db.settingsDao.readAll());
+      }
+    }
 
     // 1. Push every dirty row, 200 at a time.
     final dirty = await _dao.dirtyRecords();

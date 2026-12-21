@@ -143,7 +143,7 @@ void main() {
     await _tap(tester, find.widgetWithText(PrimaryButton, 'Sign out anyway'));
     expect(await _study(tester, h), isEmpty);
     expect(h.store.values, isEmpty);
-    expect(find.bySemanticsLabel('Continue'), findsOneWidget);
+    expect(find.text('Get started'), findsOneWidget);
   });
 
   testWidgets('sign out and back in: the data comes back from the account', (
@@ -168,8 +168,7 @@ void main() {
       'medium',
     );
 
-    await tester.pump(const Duration(milliseconds: 1600)); // Welcome
-    await AppHarness.settle(tester);
+    await _tap(tester, find.text('I already have an account'));
     await _type(tester, 'Email', AppHarness.email);
     await _type(tester, 'Password', AppHarness.password);
     await _tap(tester, find.text('Sign in'));

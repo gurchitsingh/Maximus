@@ -17,6 +17,7 @@ import 'package:maximus/core/theme/theme_controller.dart';
 import 'package:maximus/data/api/auth_tokens.dart';
 import 'package:maximus/data/db/app_database.dart';
 import 'package:maximus/data/providers.dart';
+import 'package:maximus/data/sync/sync_dao.dart';
 import 'package:maximus/data/sync/sync_providers.dart';
 import 'package:maximus/data/repositories/content_source.dart';
 import 'package:maximus/features/auth/google_auth.dart';
@@ -111,6 +112,10 @@ class AppHarness {
             ),
       );
     }
+    if (signedIn && !onboarded) {
+      // Signed in, onboarding is only decided after a first sync.
+      await run(tester, h.markSynced);
+    }
     final stored = await run(tester, h.db.settingsDao.readAll);
     await tester.pumpWidget(
       ProviderScope(
@@ -155,6 +160,12 @@ class AppHarness {
       TokenKeys.userName: 'Ada',
     });
   }
+
+  /// As if this device had already synced with the account.
+  Future<void> markSynced() => db.syncDao.setStateValue(
+    SyncStateKeys.lastSyncAt,
+    '2026-12-01T10:00:00.000Z',
+  );
 
   /// Runs a drift call to completion. The database lives in the test's
   /// fake-async zone, so its futures finish only while frames are pumped

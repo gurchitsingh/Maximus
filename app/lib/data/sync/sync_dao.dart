@@ -418,6 +418,41 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
     }
   }
 
+  // ---- first sign-in (15.5) ----
+
+  /// Onboarding picks made on this device that no account has yet.
+  Future<bool> hasLocalPicks() async =>
+      (await (select(interests)..where((t) => t.dirty)).get()).isNotEmpty ||
+      (await (select(settings)..where(
+                (t) => t.dirty & t.key.isIn(SettingKeys.onboardingPicks),
+              ))
+              .get())
+          .isNotEmpty;
+
+  /// Lets the picks saved in [account] win over the local ones, which are
+  /// newer but were made before signing in. Interests are replaced as a
+  /// set; an account with none keeps the local ones. Returns whether a
+  /// setting was written.
+  Future<bool> adoptAccountPicks(List<SyncRecord> account) =>
+      transaction(() async {
+        final live = account.where((r) => !r.deleted);
+        final picks = [
+          for (final r in live)
+            if (r.kind == SyncKind.interest) r,
+        ];
+        final look = [
+          for (final r in live)
+            if (r.kind == SyncKind.setting &&
+                SettingKeys.onboardingPicks.contains(r.id))
+              r,
+        ];
+        if (picks.isNotEmpty) await delete(interests).go();
+        for (final r in [...picks, ...look]) {
+          await _write(r);
+        }
+        return look.isNotEmpty;
+      });
+
   // ---- bulk ----
 
   /// "Clear my data" (15.5): every live synced row becomes a dirty

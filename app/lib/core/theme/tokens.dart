@@ -268,7 +268,6 @@ abstract final class MxElevation {
 
 /// Motion (DESIGN_SPEC 6). Reduced motion swaps movement for a fade.
 abstract final class MxMotion {
-  static const splash = Duration(milliseconds: 1500);
   static const addedPop = Duration(milliseconds: 220);
   static const matchCountUp = Duration(milliseconds: 700);
   static const tilePop = Duration(milliseconds: 180);

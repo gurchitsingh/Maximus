@@ -32,10 +32,9 @@ Future<void> _tap(WidgetTester tester, Finder f) async {
   await AppHarness.settle(tester);
 }
 
-/// Waits out Welcome (1.5 s) and lands on Sign in.
+/// Welcome to Sign in.
 Future<void> _toSignIn(WidgetTester tester) async {
-  await tester.pump(const Duration(milliseconds: 1600));
-  await AppHarness.settle(tester);
+  await _tap(tester, find.text('I already have an account'));
   expect(find.text('Welcome back'), findsOneWidget);
 }
 
@@ -63,7 +62,7 @@ void main() {
   ) async {
     usePixel8(tester);
     await AppHarness.pump(tester, signedIn: false, overrides: _voices);
-    expect(find.bySemanticsLabel('Continue'), findsOneWidget);
+    expect(find.text('Get started'), findsOneWidget);
     expect(find.text('Welcome back'), findsNothing);
     await _toSignIn(tester);
     expect(find.text('Continue with Google'), findsOneWidget);
@@ -310,7 +309,7 @@ void main() {
       () => h.db.select(h.db.studyList).get(),
     );
     expect(study, isEmpty);
-    expect(find.bySemanticsLabel('Continue'), findsOneWidget);
+    expect(find.text('Get started'), findsOneWidget);
     await _toSignIn(tester);
   });
 
@@ -343,7 +342,7 @@ void main() {
     );
     expect(study, isEmpty);
     expect(find.text('Delete your account?'), findsNothing);
-    expect(find.bySemanticsLabel('Continue'), findsOneWidget);
+    expect(find.text('Get started'), findsOneWidget);
   });
 
   testWidgets('Google-only account deletes with a fresh token, no password', (
@@ -364,7 +363,7 @@ void main() {
     await _tap(tester, find.widgetWithText(MxPressable, 'Delete my account'));
     expect(backend.calls, ['POST /v1/auth/refresh', 'DELETE /v1/me']);
     expect(h.store.values, isEmpty);
-    expect(find.bySemanticsLabel('Continue'), findsOneWidget);
+    expect(find.text('Get started'), findsOneWidget);
   });
 
   testWidgets('rejected refresh signs out cleanly, keeps local data', (
@@ -381,7 +380,7 @@ void main() {
     // Settings asks /v1/me, which needs a token, which needs a refresh.
     await _openSettings(tester);
     expect(h.store.values, isEmpty);
-    expect(find.bySemanticsLabel('Continue'), findsOneWidget);
+    expect(find.text('Get started'), findsOneWidget);
     final study = await AppHarness.run(
       tester,
       () => h.db.select(h.db.studyList).get(),

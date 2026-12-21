@@ -1,8 +1,7 @@
 // Onboarding (FLOW 2): theme and text size, 3 to 5 interests, 1 to 3 leaders,
-// first matches, then Home. Shown once, skippable, picks stored (and synced)
-// as interests. Runs on a synthetic catalogue, because the bundled dev
-// catalogue has a single topic.
-import 'dart:convert';
+// first matches, how did you find us. Skippable, picks stored as interests.
+// Here the person is signed in (onboarding after "Clear my data"); the
+// signed-out first run is in first_run_flow_test.dart.
 import 'dart:io';
 
 import 'package:drift/native.dart';
@@ -15,52 +14,15 @@ import 'package:maximus/features/home/home_screen.dart';
 import 'package:maximus/features/onboarding/onboarding_data.dart';
 
 import '../app_harness.dart';
+import '../fakes/topics_source.dart';
 import '../helpers.dart';
-
-const _topics = <(String, String, String, String)>[
-  // id, name, era, region
-  ('ancient-greece', 'Ancient Greece', 'ancient', 'europe'),
-  ('roman-history', 'Roman history', 'ancient', 'europe'),
-  ('ancient-india', 'Ancient India', 'ancient', 'asia'),
-  ('mongol-empire', 'Mongol Empire', 'medieval', 'asia'),
-  ('renaissance', 'Renaissance', 'early-modern', 'europe'),
-  ('napoleon', 'Napoleon', 'modern', 'europe'),
-  ('ww2', 'WW2', 'modern', 'global'),
-];
-
-/// The dev catalogue with [_topics] as its titles (same fields as a real
-/// served title, cloned from the first dev topic).
-class _TopicsSource extends SyncDevSource {
-  @override
-  Future<String> catalogueJson() {
-    final j = jsonDecode(
-      File('assets/dev/catalogue.json').readAsStringSync(),
-    ) as Map<String, dynamic>;
-    final base = Map<String, dynamic>.from((j['titles'] as List).first as Map);
-    j['titles'] = [
-      for (final (i, t) in _topics.indexed)
-        {
-          ...base,
-          'id': t.$1,
-          'name': t.$2,
-          'poster_lines': [t.$2.toUpperCase()],
-          'era': t.$3,
-          'region': t.$4,
-          'hero_image_id': null,
-          'linked_title_ids': <String>[],
-          'rank': i + 1,
-        },
-    ];
-    return Future.value(jsonEncode(j));
-  }
-}
 
 Future<AppHarness> _firstRun(WidgetTester tester, {AppDatabase? db}) async {
   usePixel8(tester);
   return AppHarness.pump(
     tester,
     db: db,
-    contentSource: _TopicsSource(),
+    contentSource: TopicsSource(),
     onboarded: false,
   );
 }
@@ -153,11 +115,11 @@ void main() {
     );
   });
 
-  testWidgets('a first run starts on step 1 of 4 with a progress bar', (
+  testWidgets('a first run starts on step 1 of 5 with a progress bar', (
     tester,
   ) async {
     await _firstRun(tester);
-    expect(find.text('Step 1 of 4'), findsOneWidget);
+    expect(find.text('Step 1 of 5'), findsOneWidget);
     expect(find.text('How do you like to read?'), findsOneWidget);
     expect(find.byType(HomeScreen), findsNothing);
   });
@@ -178,7 +140,7 @@ void main() {
     await _tap(tester, find.text('Continue'));
 
     // 2 interests: Continue is closed until 3 are picked.
-    expect(find.text('Step 2 of 4'), findsOneWidget);
+    expect(find.text('Step 2 of 5'), findsOneWidget);
     expect(find.text('What are you into?'), findsOneWidget);
     expect(find.text('Pick 3 more'), findsOneWidget);
     for (final n in ['Ancient Greece', 'Mongol Empire', 'Napoleon']) {
@@ -188,7 +150,7 @@ void main() {
     await _tap(tester, find.text('Continue'));
 
     // 3 leaders: Continue is closed until one is picked.
-    expect(find.text('Step 3 of 4'), findsOneWidget);
+    expect(find.text('Step 3 of 5'), findsOneWidget);
     expect(find.text('Pick one leader'), findsOneWidget);
     await _tap(tester, find.text('Julius Caesar'));
     await _tap(tester, find.text('Marcus Aurelius'));
@@ -212,7 +174,7 @@ void main() {
 
     // 4 first matches: counted up, led by the picked topics.
     await tester.pump(const Duration(seconds: 2));
-    expect(find.text('Step 4 of 4'), findsOneWidget);
+    expect(find.text('Step 4 of 5'), findsOneWidget);
     expect(find.text('Your first matches'), findsOneWidget);
     expect(
       find.text('Because you chose Julius Caesar, Marcus Aurelius.'),
@@ -220,8 +182,10 @@ void main() {
     );
     expect(find.textContaining('%'), findsWidgets);
 
-    // Home, and onboarding never shows again.
-    await _tap(tester, find.text('Go to Home'));
+    // 5 how did you find us, then Home: this person is signed in already.
+    await _tap(tester, find.text('Continue'));
+    expect(find.text('Step 5 of 5'), findsOneWidget);
+    await _tap(tester, find.text('Skip'));
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(
       await AppHarness.run(
@@ -242,14 +206,16 @@ void main() {
   ) async {
     final h = await _firstRun(tester);
     for (var i = 1; i <= 3; i++) {
-      expect(find.text('Step $i of 4'), findsOneWidget);
+      expect(find.text('Step $i of 5'), findsOneWidget);
       await _tap(tester, find.text('Skip'));
     }
     // No signal yet: no badges, an honest sub line, and still a way on.
-    expect(find.text('Step 4 of 4'), findsOneWidget);
+    expect(find.text('Step 4 of 5'), findsOneWidget);
     expect(find.text('Here are some good places to start.'), findsOneWidget);
     expect(find.textContaining('%'), findsNothing);
-    await _tap(tester, find.text('Go to Home'));
+    await _tap(tester, find.text('Continue'));
+    expect(find.text('Step 5 of 5'), findsOneWidget);
+    await _tap(tester, find.text('Skip'));
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(
       await AppHarness.run(tester, () => h.db.select(h.db.interests).get()),
@@ -260,10 +226,10 @@ void main() {
   testWidgets('Back returns to the step before', (tester) async {
     await _firstRun(tester);
     await _tap(tester, find.text('Continue'));
-    expect(find.text('Step 2 of 4'), findsOneWidget);
+    expect(find.text('Step 2 of 5'), findsOneWidget);
     await _tap(tester, find.bySemanticsLabel('Back'));
-    expect(find.text('Step 1 of 4'), findsOneWidget);
-    // No Back on the first step.
+    expect(find.text('Step 1 of 5'), findsOneWidget);
+    // Signed in, there is no Back on the first step.
     expect(find.bySemanticsLabel('Back'), findsNothing);
   });
 
@@ -308,8 +274,8 @@ void main() {
   ) async {
     usePixel8(tester);
     final db = AppDatabase(NativeDatabase.memory());
-    await AppHarness.pump(tester, db: db, contentSource: _TopicsSource());
+    await AppHarness.pump(tester, db: db, contentSource: TopicsSource());
     expect(find.byType(HomeScreen), findsOneWidget);
-    expect(find.text('Step 1 of 4'), findsNothing);
+    expect(find.text('Step 1 of 5'), findsNothing);
   });
 }

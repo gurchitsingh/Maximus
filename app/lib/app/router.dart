@@ -1,7 +1,7 @@
 // go_router config (CONTRACTS 8.3, 19). S6 adds the title sheet, the reader
 // and the topic shell; S7 adds the quiz; the chat is features/chat.
-// S18 adds Welcome, the sign-in routes and the auth redirect; onboarding
-// arrives in S5.
+// S18 adds Welcome, the sign-in routes and the auth redirect. First run:
+// Welcome, onboarding (no account), Sign up, Home.
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -44,6 +44,7 @@ enum AppRoute {
   onboardingInterests('/onboarding/interests'),
   onboardingLeaders('/onboarding/leaders'),
   onboardingMatches('/onboarding/matches'),
+  onboardingSource('/onboarding/source'),
   home('/home'),
   library('/library'),
   feed('/feed'),
@@ -98,20 +99,32 @@ Page<void> _fadePage(GoRouterState state, Widget child) => CustomTransitionPage(
 
 /// Screens reached with `go` have nothing under them, so Android Back would
 /// close the app. This sends Back to [to]; null keeps the default.
-Widget _backTo(String? to, Widget child) => Builder(
-  builder: (context) => PopScope(
-    canPop: to == null,
-    onPopInvokedWithResult: (didPop, _) {
-      if (!didPop && to != null) context.go(to);
-    },
-    child: child,
-  ),
+Widget _backTo(String? Function(WidgetRef ref) to, Widget child) => Consumer(
+  builder: (context, ref, _) {
+    final path = to(ref);
+    return PopScope(
+      canPop: path == null,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop && path != null) context.go(path);
+      },
+      child: child,
+    );
+  },
 );
 
-/// First onboarding step: signed in and not done sends the person here
-/// (CONTRACTS 19). The step paths are [OnboardingStep], matched by the
-/// `onboarding*` entries of [AppRoute].
-final String _onboardingPath = OnboardingStep.theme.path;
+/// Back from the first onboarding step: Welcome when signed out. Signed in
+/// (after "Clear my data") Welcome only redirects here, so close the app.
+String? _beforeOnboarding(WidgetRef ref) =>
+    ref.watch(authControllerProvider) is SignedOut
+    ? AppRoute.splash.path
+    : null;
+
+/// Back from Sign up: the last onboarding step once onboarding is finished,
+/// else Sign in (the way in without onboarding).
+String _beforeSignUp(WidgetRef ref) =>
+    ref.watch(settingsMapProvider).value?[SettingKeys.onboardingDone] == 'true'
+    ? AppRoute.onboardingSource.path
+    : AppRoute.signIn.path;
 
 /// [auth] reads the session for the redirect (CONTRACTS 19) and
 /// [refreshListenable] re-runs it on changes. Without [auth] the router
@@ -120,6 +133,7 @@ GoRouter buildRouter({
   String? initialLocation,
   AuthState Function()? auth,
   bool Function()? onboardingDone,
+  String Function()? onboardingPath,
   Listenable? refreshListenable,
 }) {
   // One key per router, so a second app instance (tests) never shares it.
@@ -137,11 +151,10 @@ GoRouter buildRouter({
       if (auth == null) {
         return path == AppRoute.splash.path ? AppRoute.home.path : null;
       }
-      // Signed out: Welcome, then Sign in. Signed in: onboarding or Home.
       return authRedirect(
         path,
         auth(),
-        onboardingPath: _onboardingPath,
+        onboardingPath: onboardingPath?.call() ?? OnboardingStep.theme.path,
         onboardingDone: onboardingDone?.call() ?? false,
       );
     },
@@ -151,20 +164,22 @@ GoRouter buildRouter({
         name: AppRoute.splash.name,
         pageBuilder: (_, state) => _fadePage(state, const WelcomeScreen()),
       ),
-      for (final (route, screen) in [
-        (AppRoute.signIn, const SignInScreen()),
-        (AppRoute.signUp, const SignInScreen(mode: AuthMode.signUp)),
+      for (final (route, back, screen) in [
+        (
+          AppRoute.signIn,
+          (WidgetRef _) => AppRoute.splash.path,
+          const SignInScreen(),
+        ),
+        (
+          AppRoute.signUp,
+          _beforeSignUp,
+          const SignInScreen(mode: AuthMode.signUp),
+        ),
       ])
         GoRoute(
           path: route.path,
           name: route.name,
-          pageBuilder: (_, state) => _fadePage(
-            state,
-            _backTo(
-              route == AppRoute.signUp ? AppRoute.signIn.path : null,
-              screen,
-            ),
-          ),
+          pageBuilder: (_, state) => _fadePage(state, _backTo(back, screen)),
         ),
       GoRoute(
         path: AppRoute.forgotPassword.path,
@@ -192,12 +207,22 @@ GoRouter buildRouter({
           OnboardingStep.matches,
           const OnboardingMatchesScreen(),
         ),
+        (
+          AppRoute.onboardingSource,
+          OnboardingStep.source,
+          const OnboardingSourceScreen(),
+        ),
       ])
         GoRoute(
           path: route.path,
           name: route.name,
-          pageBuilder: (_, state) =>
-              _fadePage(state, _backTo(step.previous?.path, screen)),
+          pageBuilder: (_, state) => _fadePage(
+            state,
+            _backTo(
+              (ref) => step.previous?.path ?? _beforeOnboarding(ref),
+              screen,
+            ),
+          ),
         ),
       StatefulShellRoute.indexedStack(
         builder: (context, state, shell) => MainShell(shell: shell),
@@ -335,19 +360,33 @@ final routerProvider = Provider<GoRouter>((ref) {
     (_, _) => refresh.value++,
   );
   // S15: keeps sync running while the app is, and re-runs the redirect
-  // when the first pull on a fresh device ends (14.5: onboarding is decided
-  // after it, so an account that has picks skips onboarding).
+  // when the first pull on a fresh device ends.
   ref.listen(
     syncStatusProvider.select((s) => s.hydrating),
     (_, _) => refresh.value++,
   );
+  ref.listen(
+    lastSyncedAtProvider.select((s) => s.value != null),
+    (_, _) => refresh.value++,
+  );
   ref.listen(syncAuthBridgeProvider, (_, _) {});
+  // Only a signed-in user is sent to onboarding, and only once it is known
+  // that they need it: settings read, and the account pulled at least once
+  // (14.5). Until then, Home.
+  bool onboardingDone() {
+    final settings = ref.read(settingsMapProvider).value;
+    return settings == null ||
+        settings[SettingKeys.onboardingDone] == 'true' ||
+        ref.read(syncStatusProvider).hydrating ||
+        ref.read(lastSyncedAtProvider).value == null;
+  }
+
   final router = buildRouter(
     auth: () => ref.read(authControllerProvider),
-    onboardingDone: () =>
-        ref.read(settingsMapProvider).value?[SettingKeys.onboardingDone] ==
-            'true' ||
-        ref.read(syncStatusProvider).hydrating,
+    onboardingDone: onboardingDone,
+    onboardingPath: () => OnboardingStep.byName(
+      ref.read(settingsMapProvider).value?[SettingKeys.onboardingStep],
+    ).path,
     refreshListenable: refresh,
   );
   ref.onDispose(() {

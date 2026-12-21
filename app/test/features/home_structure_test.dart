@@ -278,14 +278,14 @@ void main() {
       usePixel8(tester);
       await AppHarness.pump(tester, onboarded: false);
       await tapAndSettle(tester, find.text('Continue'));
-      expect(find.text('Step 2 of 4'), findsOneWidget);
+      expect(find.text('Step 2 of 5'), findsOneWidget);
       expect(await systemBack(tester), isTrue);
-      expect(find.text('Step 1 of 4'), findsOneWidget);
+      expect(find.text('Step 1 of 5'), findsOneWidget);
     });
 
     testWidgets('Create account goes back to Sign in', (tester) async {
       usePixel8(tester);
-      await AppHarness.pump(tester, signedIn: false);
+      await AppHarness.pump(tester, signedIn: false, onboarded: false);
       final router = GoRouter.of(tester.element(find.byType(Scaffold).first));
       router.go('/sign-up');
       await AppHarness.settle(tester);
@@ -294,10 +294,12 @@ void main() {
       expect(exits, isEmpty);
     });
 
-    testWidgets('onboarding step 1 leaves the app', (tester) async {
+    testWidgets('onboarding step 1 leaves the app when signed in', (
+      tester,
+    ) async {
       usePixel8(tester);
       await AppHarness.pump(tester, onboarded: false);
-      expect(find.text('Step 1 of 4'), findsOneWidget);
+      expect(find.text('Step 1 of 5'), findsOneWidget);
       expect(await systemBack(tester), isFalse);
     });
   });
@@ -308,7 +310,8 @@ void main() {
     for (var i = 1; i <= 3; i++) {
       await tapAndSettle(tester, find.text('Skip'));
     }
-    await tapAndSettle(tester, find.text('Go to Home'));
+    await tapAndSettle(tester, find.text('Continue'));
+    await tapAndSettle(tester, find.text('Skip'));
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(find.byType(ResumeCard), findsOneWidget);
   });

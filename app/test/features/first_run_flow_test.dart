@@ -1,0 +1,439 @@
+// The first-run order (FLOW 1 and 2, CONTRACTS 14.5 and 19) in the whole
+// app: Welcome, onboarding with no account, "How did you find us?", Sign
+// up or Sign in, Home. One group per rule.
+import 'package:drift/native.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:maximus/app/app.dart';
+import 'package:maximus/app/router.dart';
+import 'package:maximus/core/widgets/widgets.dart';
+import 'package:maximus/data/api/auth_tokens.dart';
+import 'package:maximus/data/db/app_database.dart';
+import 'package:maximus/data/sync/sync_record.dart';
+import 'package:maximus/features/home/home_screen.dart';
+import 'package:maximus/features/settings/voices.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../app_harness.dart';
+import '../fakes/fake_auth.dart';
+import '../fakes/topics_source.dart';
+import '../helpers.dart';
+
+const _pass = 'long enough pass';
+
+Future<void> _tap(WidgetTester tester, Finder f) async {
+  await tester.ensureVisible(f);
+  await tester.pump();
+  await tester.tap(f);
+  await AppHarness.settle(tester);
+}
+
+Future<void> _type(WidgetTester tester, String hint, String text) async {
+  final f = find.widgetWithText(TextField, hint);
+  await tester.ensureVisible(f);
+  await tester.enterText(f, text);
+  await tester.pump();
+}
+
+Future<AppHarness> _start(
+  WidgetTester tester, {
+  AppDatabase? db,
+  FakeAuthBackend? backend,
+  bool signedIn = false,
+  bool onboarded = false,
+}) {
+  usePixel8(tester);
+  return AppHarness.pump(
+    tester,
+    db: db,
+    backend: backend,
+    signedIn: signedIn,
+    onboarded: onboarded,
+    sync: true,
+    contentSource: TopicsSource(),
+    overrides: [ttsVoicesProvider.overrideWith((_) async => const [])],
+  );
+}
+
+/// Kills the app: everything in memory is gone, the database stays.
+Future<void> _kill(WidgetTester tester) async {
+  await tester.pumpWidget(const SizedBox.shrink());
+  await AppHarness.settle(tester);
+}
+
+String _path(WidgetTester tester) =>
+    ProviderScope.containerOf(tester.element(find.byType(MaximusApp)))
+        .read(routerProvider)
+        .state
+        .uri
+        .path;
+
+/// Android Back. False when the app would close.
+Future<bool> _back(WidgetTester tester) async {
+  var closed = false;
+  tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+    SystemChannels.platform,
+    (call) async {
+      if (call.method == 'SystemNavigator.pop') closed = true;
+      return null;
+    },
+  );
+  addTearDown(
+    () => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      SystemChannels.platform,
+      null,
+    ),
+  );
+  await tester.binding.handlePopRoute();
+  await AppHarness.settle(tester);
+  return !closed;
+}
+
+Future<void> _pick(WidgetTester tester, List<String> names) async {
+  for (final n in names) {
+    await _tap(tester, find.text(n));
+  }
+}
+
+/// Welcome to the end of the source step, with picks.
+Future<void> _onboard(WidgetTester tester, {String? source}) async {
+  await _tap(tester, find.text('Get started'));
+  await _tap(tester, find.text('Light'));
+  await _tap(tester, find.text('Continue'));
+  await _pick(tester, ['Ancient Greece', 'Mongol Empire', 'WW2']);
+  await _tap(tester, find.text('Continue'));
+  await _pick(tester, ['Napoleon']);
+  await _tap(tester, find.text('See my matches'));
+  await tester.pump(const Duration(seconds: 2));
+  await _tap(tester, find.text('Continue'));
+  expect(find.text('How did you find us?'), findsOneWidget);
+  if (source == null) {
+    await _tap(tester, find.text('Skip'));
+  } else {
+    await _tap(tester, find.text(source));
+    await _tap(tester, find.text('Continue'));
+  }
+}
+
+Future<void> _signUp(WidgetTester tester, String email) async {
+  await _type(tester, 'Email', email);
+  await _type(tester, 'Password', _pass);
+  await _type(tester, 'Confirm password', _pass);
+  await _tap(tester, find.text('Create account'));
+  await AppHarness.settle(tester);
+}
+
+Future<void> _signIn(WidgetTester tester) async {
+  await _type(tester, 'Email', AppHarness.email);
+  await _type(tester, 'Password', AppHarness.password);
+  await _tap(tester, find.text('Sign in'));
+  await AppHarness.settle(tester);
+}
+
+Set<String> _accountPicks(AppHarness h, String email) => {
+  for (final r in h.backend.sync.live(
+    h.backend.users[email]!.id,
+    SyncKind.interest,
+  ))
+    r.id,
+};
+
+Future<String?> _setting(WidgetTester tester, AppHarness h, String key) =>
+    AppHarness.run(tester, () => h.db.settingsDao.read(key));
+
+const _picks = {
+  'topic_pick:ancient-greece',
+  'topic_pick:mongol-empire',
+  'topic_pick:ww2',
+  'leader_pick:napoleon',
+};
+
+/// An account that finished onboarding on another phone.
+FakeAuthBackend _veteran() {
+  final at = DateTime.utc(2026, 12, 1);
+  final b = FakeAuthBackend();
+  final u = b.addUser(AppHarness.email, password: AppHarness.password);
+  b.sync
+    ..put(u.id, SyncKind.setting, 'onboarding_done', {'value': 'true'}, at)
+    ..put(u.id, SyncKind.setting, 'theme', {'value': 'dark'}, at)
+    ..put(u.id, SyncKind.interest, 'topic_pick:roman-history', {
+      'kind': 'topic_pick',
+      'title_id': 'roman-history',
+      'position': 0,
+      'picked_at': zTime(at),
+    }, at);
+  return b;
+}
+
+void main() {
+  group('order', () {
+    testWidgets('Welcome, onboarding, source, Sign up, Home; picks land on '
+        'the account', (tester) async {
+      final h = await _start(tester);
+      expect(find.text('Get started'), findsOneWidget);
+      expect(find.text('I already have an account'), findsOneWidget);
+      // It waits for a choice: no timer moves it on.
+      await tester.pump(const Duration(seconds: 5));
+      expect(_path(tester), '/');
+
+      await _onboard(tester, source: 'Instagram');
+      expect(h.backend.calls, isEmpty, reason: 'no account needed so far');
+      expect(find.text('Create your account'), findsOneWidget);
+      expect(find.text('Continue with Google'), findsOneWidget);
+      expect(find.text('Sign in'), findsOneWidget);
+
+      await _signUp(tester, 'lin@example.com');
+      expect(find.byType(HomeScreen), findsOneWidget);
+      expect(_accountPicks(h, 'lin@example.com'), _picks);
+      final id = h.backend.users['lin@example.com']!.id;
+      expect(
+        h.backend.sync.record(id, SyncKind.setting, 'theme')!.data!['value'],
+        'light',
+      );
+    });
+
+    testWidgets('Google sign-up gets the picks too', (tester) async {
+      final h = await _start(tester);
+      await _onboard(tester);
+      await _tap(tester, find.text('Continue with Google'));
+      await AppHarness.settle(tester);
+      expect(find.byType(HomeScreen), findsOneWidget);
+      expect(_accountPicks(h, 'grace@example.com'), _picks);
+    });
+
+    testWidgets('no guest mode: Home stays closed after onboarding', (
+      tester,
+    ) async {
+      await _start(tester);
+      await _onboard(tester);
+      final router = ProviderScope.containerOf(
+        tester.element(find.byType(MaximusApp)),
+      ).read(routerProvider);
+      for (final p in ['/home', '/library', '/title/ww2/chat']) {
+        router.go(p);
+        await AppHarness.settle(tester);
+        expect(_path(tester), '/', reason: p);
+      }
+      // Finished already: Get started goes on to Sign up.
+      await _tap(tester, find.text('Get started'));
+      expect(_path(tester), '/sign-up');
+    });
+  });
+
+  group('closing the app midway loses nothing', () {
+    testWidgets('mid-step: back on that step with the taps kept', (
+      tester,
+    ) async {
+      final db = AppDatabase(NativeDatabase.memory());
+      await _start(tester, db: db);
+      await _tap(tester, find.text('Get started'));
+      await _tap(tester, find.text('Continue'));
+      await _pick(tester, ['Ancient Greece', 'WW2']);
+      await _kill(tester);
+
+      await _start(tester, db: db);
+      await _tap(tester, find.text('Get started'));
+      expect(find.text('What are you into?'), findsOneWidget);
+      expect(find.textContaining('2 picked'), findsOneWidget);
+      await _pick(tester, ['Napoleon']);
+      await _tap(tester, find.text('Continue'));
+
+      // Both leaders map to Roman history, so the names must be stored.
+      await _pick(tester, ['Julius Caesar', 'Marcus Aurelius']);
+      await _kill(tester);
+      await _start(tester, db: db);
+      await _tap(tester, find.text('Get started'));
+      expect(find.text('Who do you admire?'), findsOneWidget);
+      expect(find.textContaining('2 picked'), findsOneWidget);
+      await _tap(tester, find.text('See my matches'));
+      expect(
+        find.text('Because you chose Julius Caesar, Marcus Aurelius.'),
+        findsOneWidget,
+      );
+    });
+
+    testWidgets('before sign-up: Get started goes to Sign up and the picks '
+        'still reach the account', (tester) async {
+      final db = AppDatabase(NativeDatabase.memory());
+      await _start(tester, db: db);
+      await _onboard(tester, source: 'Friend');
+      await _kill(tester);
+
+      final h = await _start(tester, db: db);
+      await _tap(tester, find.text('Get started'));
+      expect(_path(tester), '/sign-up');
+      await _signUp(tester, 'lin@example.com');
+      expect(find.byType(HomeScreen), findsOneWidget);
+      expect(_accountPicks(h, 'lin@example.com'), _picks);
+    });
+  });
+
+  group('I already have an account', () {
+    testWidgets('Sign in, then Home, with no onboarding', (tester) async {
+      await _start(tester, backend: _veteran());
+      await _tap(tester, find.text('I already have an account'));
+      expect(find.text('Welcome back'), findsOneWidget);
+      await _signIn(tester);
+      expect(find.byType(HomeScreen), findsOneWidget);
+    });
+
+    testWidgets("the account's picks and theme win over local ones", (
+      tester,
+    ) async {
+      final h = await _start(tester, backend: _veteran());
+      await _onboard(tester);
+      await _tap(tester, find.text('Sign in'));
+      await _signIn(tester);
+      expect(find.byType(HomeScreen), findsOneWidget);
+      expect(_accountPicks(h, AppHarness.email), {'topic_pick:roman-history'});
+      final local = await AppHarness.run(
+        tester,
+        () => h.db.select(h.db.interests).get(),
+      );
+      expect(local.map((r) => r.titleId), ['roman-history']);
+      expect(await _setting(tester, h, 'theme'), 'dark');
+    });
+  });
+
+  group('onboarding is shown once', () {
+    testWidgets('a finished account never sees it while the first sync '
+        'fails', (tester) async {
+      final backend = _veteran()..sync.failPulls = true;
+      await _start(tester, backend: backend);
+      final seen = <String>{};
+      final router = ProviderScope.containerOf(
+        tester.element(find.byType(MaximusApp)),
+      ).read(routerProvider);
+      void note() => seen.add(router.state.uri.path);
+      router.routerDelegate.addListener(note);
+      addTearDown(() => router.routerDelegate.removeListener(note));
+
+      await _tap(tester, find.text('I already have an account'));
+      await _signIn(tester);
+      expect(find.byType(HomeScreen), findsOneWidget);
+      backend.sync.failPulls = false;
+      await tester.pump(const Duration(seconds: 31)); // retry
+      await AppHarness.settle(tester);
+      expect(find.byType(HomeScreen), findsOneWidget);
+      expect(seen.where((p) => p.startsWith('/onboarding')), isEmpty);
+    });
+
+    testWidgets('signing out goes to Welcome, never through onboarding', (
+      tester,
+    ) async {
+      final h = await _start(tester, signedIn: true, onboarded: true);
+      final seen = <String>[];
+      final router = ProviderScope.containerOf(
+        tester.element(find.byType(MaximusApp)),
+      ).read(routerProvider);
+      void note() => seen.add(router.state.uri.path);
+      router.routerDelegate.addListener(note);
+      addTearDown(() => router.routerDelegate.removeListener(note));
+
+      await _tap(tester, find.bySemanticsLabel('Settings'));
+      await _tap(tester, find.text('Sign out'));
+      await _tap(tester, find.widgetWithText(PrimaryButton, 'Sign out'));
+      expect(h.store.values, isNot(contains(TokenKeys.refreshToken)));
+      expect(_path(tester), '/');
+      expect(find.text('Get started'), findsOneWidget);
+      expect(seen.where((p) => p.startsWith('/onboarding')), isEmpty);
+    });
+
+    testWidgets('signing out clears the picks for the next person', (
+      tester,
+    ) async {
+      await _start(tester);
+      await _onboard(tester);
+      await _signUp(tester, 'lin@example.com');
+      await _tap(tester, find.bySemanticsLabel('Settings'));
+      await _tap(tester, find.text('Sign out'));
+      await _tap(tester, find.widgetWithText(PrimaryButton, 'Sign out'));
+      await _tap(tester, find.text('Get started'));
+      expect(find.text('How do you like to read?'), findsOneWidget);
+      await _tap(tester, find.text('Continue'));
+      expect(find.textContaining('0 picked'), findsOneWidget);
+    });
+
+    testWidgets('signing up without onboarding asks for it, then Home', (
+      tester,
+    ) async {
+      await _start(tester);
+      await _tap(tester, find.text('I already have an account'));
+      await _tap(tester, find.text('Create an account'));
+      await _signUp(tester, 'lin@example.com');
+      expect(find.text('Step 1 of 5'), findsOneWidget);
+      for (var i = 0; i < 3; i++) {
+        await _tap(tester, find.text('Skip'));
+      }
+      await _tap(tester, find.text('Continue'));
+      await _tap(tester, find.text('Skip'));
+      expect(find.byType(HomeScreen), findsOneWidget);
+    });
+  });
+
+  group('Android Back', () {
+    testWidgets('walks back one step at a time from Sign up to Welcome, '
+        'which closes the app', (tester) async {
+      await _start(tester);
+      await _onboard(tester, source: 'YouTube');
+      for (final p in [
+        '/onboarding/source',
+        '/onboarding/matches',
+        '/onboarding/leaders',
+        '/onboarding/interests',
+        '/onboarding/theme',
+        '/',
+      ]) {
+        expect(await _back(tester), isTrue, reason: p);
+        expect(_path(tester), p);
+      }
+      expect(await _back(tester), isFalse);
+    });
+
+    testWidgets('Sign in goes to Welcome, Forgot password to Sign in', (
+      tester,
+    ) async {
+      await _start(tester);
+      await _tap(tester, find.text('I already have an account'));
+      await _tap(tester, find.text('Forgot password?'));
+      expect(await _back(tester), isTrue);
+      expect(find.text('Welcome back'), findsOneWidget);
+      expect(await _back(tester), isTrue);
+      expect(_path(tester), '/');
+    });
+
+    testWidgets('Home after sign-up never goes back into the flow', (
+      tester,
+    ) async {
+      await _start(tester);
+      await _onboard(tester);
+      await _signUp(tester, 'lin@example.com');
+      expect(await _back(tester), isFalse);
+    });
+  });
+
+  group('How did you find us?', () {
+    testWidgets('five choices, stored on the device, never sent', (
+      tester,
+    ) async {
+      final db = AppDatabase(NativeDatabase.memory());
+      final h = await _start(tester, db: db);
+      await _onboard(tester);
+      expect(await _setting(tester, h, 'found_us'), isNull, reason: 'skipped');
+      await _back(tester);
+      expect(find.text('Step 5 of 5'), findsOneWidget);
+      for (final s in ['Friend', 'Instagram', 'YouTube', 'Other']) {
+        expect(find.text(s), findsOneWidget);
+      }
+      await _tap(tester, find.text('Friend'));
+      await _tap(tester, find.text('Play Store'));
+      expect(await _setting(tester, h, 'found_us'), 'play_store');
+      await _tap(tester, find.text('Continue'));
+      await _signUp(tester, 'lin@example.com');
+      expect(await _setting(tester, h, 'found_us'), 'play_store');
+      final sent = h.backend.sync.pushes.expand((p) => p).map((r) => r['id']);
+      expect(sent, isNot(contains('found_us')));
+    });
+  });
+}
