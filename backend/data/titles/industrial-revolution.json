@@ -1247,7 +1247,233 @@
       "quote": "The electrical telegraph, widely introduced in the 1840s in the UK and US"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "industrial-revolution.f001",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l01",
+      "text": "Turnips and clover helped remake British farming. Grown in place of fallow fields, they fed more livestock, and clover also fixed nitrogen from the air into a form of fertiliser.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f002",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l01",
+      "text": "The population of England and Wales rose from 5.5 million in 1700 to over 9 million by 1801, helped by the extra food from the Agricultural Revolution.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f003",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l01",
+      "text": "From 1700 to 1850, British farm productivity per labourer increased by a factor of 2.5. Fewer people were needed on the land, and the urban workforce grew.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f004",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l02",
+      "text": "James Hargreaves invented the spinning jenny in 1764 to 1765. One worker could handle eight or more spools at once, a number that later grew to 120.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f005",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l02",
+      "text": "The spinning jenny had a weakness: its yarn was not very strong. That changed with Richard Arkwright's water-powered water frame.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f006",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l03",
+      "text": "Samuel Crompton invented the spinning mule between 1775 and 1779. It was the most common spinning machine from 1790 until about 1900.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f007",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l03",
+      "text": "At its peak, Lancashire alone had 5,000,000 mule spindles. A single mule carriage could hold up to 1,320 spindles.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f008",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l03",
+      "text": "Spinning mules were worked by minders in pairs, with the help of two boys called piecers.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f009",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l04",
+      "text": "At Coalbrookdale in Shropshire, Abraham Darby first smelted iron ore using coking coal. The coal had far fewer impurities than normal coal, so the iron was of superior quality.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f010",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l04",
+      "text": "The coking coal used at Coalbrookdale was easy to reach. Miners drew it from drift mines in the sides of the valley.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f011",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l05",
+      "text": "Early mills had to stand by fast-flowing rivers and streams, because they ran on water wheels. Steam engines freed factories to grow up in towns such as Manchester.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f012",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l05",
+      "text": "Manchester and neighbouring Salford had more than 50 mills between them by 1802.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f013",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l06",
+      "text": "The Luddites took their name from Ned Ludd, a legendary weaver. His name was used as a pseudonym in threatening letters to mill owners and government officials.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f014",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l06",
+      "text": "Law and the army eventually suppressed the Luddites. Some convicted members were executed or sent overseas as convicts.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f015",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l06",
+      "text": "Today a Luddite is someone who opposes new technologies. The word comes from a 19th-century movement of English textile workers who often smashed machines in organised raids.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f016",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l07",
+      "text": "The Liverpool and Manchester Railway opened on 15 September 1830. It was the first inter-city railway in the world.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f017",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l07",
+      "text": "The Liverpool and Manchester Railway was the first to rely only on steam locomotives, with no horse-drawn traffic. Even so, cables hauled freight trains through the Wapping Tunnel.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f018",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l08",
+      "text": "Pauper children apprenticed to Lancashire and Derbyshire mills were paid 2d a day and worked 15-hour shifts.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f019",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l08",
+      "text": "Britain passed its first Factory Acts in 1802, but the early laws went unenforced until the 1833 act created a professional Factory Inspectorate.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f020",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l08",
+      "text": "Opponents predicted dire effects from a ten-hour working day. None came, and its apparent success ended objections in principle to factory laws.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f021",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l09",
+      "text": "The Bessemer process made steel by blowing air through molten pig iron. Burning off the excess carbon raised the temperature, which kept the iron molten.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f022",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l09",
+      "text": "Who found the Bessemer process first? Henry Bessemer patented it in 1856, but the American William Kelly said he had discovered it independently in 1851.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f023",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l10",
+      "text": "The Industrial Revolution began in Great Britain around 1760, and by about 1840 it had spread to continental Europe and the United States.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f024",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l10",
+      "text": "Before the Industrial Revolution, most manufacturing took place in China and India. Afterwards, most took place in North America and Western Europe.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "industrial-revolution.f025",
+      "title_id": "industrial-revolution",
+      "lesson_id": "industrial-revolution.l10",
+      "text": "Industrial growth did not rise in a straight line. A recession followed from the late 1830s, and rapid growth returned after 1870 with steel-making, mass production and electrical grids.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

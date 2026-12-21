@@ -1306,7 +1306,233 @@
       "quote": "signed the Treaty of Paris on 3 September 1783"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "american-revolution.f001",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l01",
+      "text": "The Stamp Act of 1765 taxed printed materials such as legal documents, newspapers and playing cards. The tax had to be paid in British currency, not colonial paper money.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f002",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l01",
+      "text": "Britain's Stamp Act was never effectively collected, because the stamp tax distributors were pressured into resigning. The act was repealed on 18 March 1766.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f003",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l01",
+      "text": "Britain gave way on the Stamp Act, but not on the principle. The Declaratory Act affirmed Parliament's power to make laws for the colonies in all cases whatsoever.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f004",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l02",
+      "text": "The crowd at the Boston Massacre on 5 March 1770 hit British soldiers with clubs, stones and snowballs. Five colonists died from the shooting that followed.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f005",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l02",
+      "text": "John Adams defended the British soldiers charged over the Boston Massacre. Six of the soldiers were acquitted and two were convicted of manslaughter.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f006",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l02",
+      "text": "The same event had different names on each side of the Atlantic. Samuel Adams and Paul Revere called it a massacre, while in Britain it was the Incident on King Street.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f007",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l03",
+      "text": "The protesters who boarded the Dartmouth on 16 December 1773 were disguised as Native Americans. Accounts give 340 or 342 chests of tea thrown into Boston Harbor.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f008",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l03",
+      "text": "Nine days after the Boston Tea Party, Patriots in Philadelphia forced another tea ship, the Polly, to sail back to England.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f009",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l04",
+      "text": "The Intolerable Acts of 1774 closed Boston's commercial port and ended local self-government in Massachusetts. Instead of ending resistance, they increased American support for revolution.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f010",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l04",
+      "text": "Only twelve of the Thirteen Colonies sent delegates to the First Continental Congress in 1774. Georgia joined in 1775.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f011",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l05",
+      "text": "When about 700 British soldiers were ordered to destroy military supplies at Concord, Patriot leaders had been warned weeks earlier and had already moved most of the supplies.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f012",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l05",
+      "text": "Paul Revere was not the only rider warning the militias on the night of 18 April 1775. William Dawes and Samuel Prescott rode too.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f013",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l06",
+      "text": "Congress created the Continental Army in 1775 and appointed George Washington its commander-in-chief. By March 1776 its siege had forced the British to leave Boston by sea.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f014",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l06",
+      "text": "King George III formally proclaimed the American colonists to be in rebellion on 23 August 1775, almost a year before the Declaration of Independence.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f015",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l07",
+      "text": "John Adams persuaded the drafting committee to give the job of writing the Declaration of Independence to Thomas Jefferson.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f016",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l07",
+      "text": "The Declaration of Independence was adopted on 4 July 1776, but the delegates signed the handwritten copy mainly on 2 August.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f017",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l07",
+      "text": "The Declaration of Independence lists 27 grievances against the king. Signing it was an act of high treason against the Crown.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f018",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l08",
+      "text": "France was helping the Americans before it was officially their ally. It had been secretly supplying them with guns and ammunition before the victory at Saratoga.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f019",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l08",
+      "text": "General Burgoyne surrendered his entire army to Horatio Gates on 17 October 1777. The victory persuaded France to enter the war as an American ally in 1778.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f020",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l09",
+      "text": "Before marching south to Yorktown, the American and French armies tricked the British into expecting a siege of New York.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f021",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l09",
+      "text": "A French fleet helped seal the trap at Yorktown. Admiral de Grasse defeated a British fleet in the Battle of the Chesapeake, blocking Cornwallis from reinforcement or escape by sea.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f022",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l09",
+      "text": "At Yorktown, an American column under Alexander Hamilton stormed Redoubt No. 10 on 14 October 1781, while a French column took Redoubt No. 9.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f023",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l09",
+      "text": "More than 7,000 British soldiers were captured at Yorktown. Cornwallis did not attend the surrender on 19 October 1781.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f024",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l10",
+      "text": "In the Treaty of Paris, signed on 3 September 1783, Britain gave up nearly all the territory east of the Mississippi River and south of the Great Lakes.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-revolution.f025",
+      "title_id": "american-revolution",
+      "lesson_id": "american-revolution.l10",
+      "text": "Only one article of the 1783 Treaty of Paris remains in force: Article 1, which acknowledges the United States as free, sovereign and independent states.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

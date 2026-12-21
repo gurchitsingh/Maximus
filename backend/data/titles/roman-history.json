@@ -1335,7 +1335,233 @@
       "quote": "survived for about another thousand years"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "roman-history.f001",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l01",
+      "text": "According to tradition, Rome was founded around 753 BCE. It began as a group of settlements around the Palatine Hill, beside the river Tiber.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f002",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l01",
+      "text": "Tradition says seven kings ruled Rome in its first centuries. Modern scholars generally discount this scheme.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f003",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l01",
+      "text": "No records from the time of Rome's kings survive to tell their story. The accounts we have come mainly from later writers such as Livy, Plutarch and Dionysius of Halicarnassus.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f004",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l02",
+      "text": "The Roman Republic held elections every year, but it was an elective oligarchy and not a true democracy. Powerful families largely held the senior offices.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f005",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l02",
+      "text": "Rome's patricians and its far more numerous plebs struggled for so long that the dispute got a name: the Conflict of the Orders. By the 4th century BCE the plebs had won political equality.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f006",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l03",
+      "text": "Nobody is sure of the year the Gauls sacked Rome. Varro gave 390 BCE, while Polybius gave 387 or 386 BCE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f007",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l03",
+      "text": "When Rome faced Carthage, it had a strong army but no navy. Carthage was the leading power of the western Mediterranean, with a large empire at sea.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f008",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l03",
+      "text": "The First Punic War lasted twenty-three years. Under the peace of 241 BCE, Sicily became the first Roman province.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f009",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l04",
+      "text": "Hannibal crossed the Alps in 218 BCE, and his army then campaigned in Italy for fourteen years before the survivors withdrew.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f010",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l04",
+      "text": "Rome drew Hannibal out of Italy by invading Africa in 204 BCE. Carthage recalled him to defend it, and in 202 BCE he was defeated at Zama.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f011",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l04",
+      "text": "After the treaty of 201 BCE, Carthage could not wage war without Rome's express permission. It also lost its overseas lands and had to pay a large indemnity.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f012",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l05",
+      "text": "Carthage tried to defend itself against Numidian encroachments in 151 BCE. Rome used this as a justification for the war that would destroy the city.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f013",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l05",
+      "text": "In 146 BCE the Romans stormed Carthage. Its people were slaughtered or enslaved, and the city was completely demolished.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f014",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l06",
+      "text": "Generals such as Marius, Sulla, Pompey and Julius Caesar built armies that were loyal to them personally, rather than to the Roman state.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f015",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l06",
+      "text": "Mass slavery in the Roman Republic led to three slave revolts, known as the Servile Wars.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f016",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l07",
+      "text": "In 27 BCE the Roman Senate gave Octavian overarching military power and a new title: Augustus. He became the first Roman emperor.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f017",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l07",
+      "text": "Under Augustus, some Roman provinces were run by proconsuls chosen by lot each year. Others belonged to the emperor and were governed by his legates.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f018",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l08",
+      "text": "The earliest known use of the term Pax Romana, the Roman Peace, is by the writer Seneca the Younger in 55 CE.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f019",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l08",
+      "text": "At its peak the Roman Empire held an estimated 70 million people, about a third of the world's population.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f020",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l08",
+      "text": "The historian Cassius Dio wrote that Rome fell \"from a kingdom of gold to one of iron and rust\" after the death of Marcus Aurelius.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f021",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l09",
+      "text": "During Rome's Crisis of the Third Century, at least 26 men claimed the title of emperor. Most of them were Roman generals.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f022",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l09",
+      "text": "By 268 CE the Roman Empire had split into three rival states. Aurelian, who ruled from 270 to 275 CE, defeated both breakaway states and reunited it.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f023",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l10",
+      "text": "Constantine the Great, the first Christian emperor, moved the imperial seat from Rome to Byzantium in 330 CE and renamed the city Constantinople.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f024",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l10",
+      "text": "When the last western emperor was deposed in 476, the Senate sent the imperial insignia east to the emperor Zeno.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "roman-history.f025",
+      "title_id": "roman-history",
+      "lesson_id": "roman-history.l10",
+      "text": "The fall of the west in 476 was not the end of Roman rule. The eastern half survived for about another thousand years, until Constantinople fell in 1453.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {
