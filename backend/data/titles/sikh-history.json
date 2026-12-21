@@ -192,7 +192,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Sikh community had grown large and well organised. In 1605, a new Mughal emperor, Jahangir, came to the throne. His son, Khusrau Mirza, rose in rebellion against him.\n\nIn 1606, Jahangir had Guru Arjan arrested. He accused the Guru of supporting Khusrau's rebellion. Sources differ on the charges. One account says the Guru had blessed Khusrau, who was on the losing side. Another says he was accused of allowing verses in the Adi Granth that offended Muslim orthodoxy. Sikh tradition places his death within a wider Mughal persecution.",
+          "body": "The Sikh community had grown large and well organised. In 1604, Guru Arjan had compiled the Adi Granth, the first edition of Sikh scripture. It joined Sikh hymns with verses by Kabir and Ravidas. In 1605, a new Mughal emperor, Jahangir, came to the throne. His son, Khusrau Mirza, rose in rebellion against him.\n\nIn 1606, Jahangir had Guru Arjan arrested. He accused the Guru of supporting Khusrau's rebellion. Sources differ on the charges. One account says the Guru had blessed Khusrau, who was on the losing side. Another says he was accused of allowing verses in the Adi Granth that offended Muslim orthodoxy. Sikh tradition places his death within a wider Mughal persecution.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -437,7 +437,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Then came the Afghan ruler Ahmad Shah Durrani. In 1757, he attacked Amritsar and desecrated the Golden Temple. In 1762, his forces massacred around 5,000 Sikhs. Sikhs call this the Vadda Ghallughara, the larger massacre.\n\nYet the Sikhs recovered. Six months later, they defeated the Afghans at Amritsar, and the Afghans retreated to Lahore. Over the next years, the misls took control of much of Punjab. No single chief ruled over all of them.",
+          "body": "Then came the Afghan ruler Ahmad Shah Durrani. In 1757, he attacked Amritsar and desecrated the Golden Temple. He was also contending with the Marathas, and he could not hold Punjab firmly. In 1762, his forces massacred around 5,000 Sikhs. Sikhs call this the Vadda Ghallughara, the larger massacre.\n\nYet the Sikhs recovered. Six months later, they defeated the Afghans at Amritsar, and the Afghans retreated to Lahore. Over the next years, the misls took control of much of Punjab. After Sirhind fell in 1764, several misls jointly administered land south of the Sutlej river. No single chief ruled over all of them.",
           "blocks": [
             {
               "type": "key",

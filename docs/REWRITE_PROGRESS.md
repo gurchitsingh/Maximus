@@ -78,7 +78,6 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 | dotcom-bubble | 30 (6 x 5 pairs; pair 5 is L9 alone) | 12 | 24 | 0 FAIL 0 WARN | 0 FAIL |
 | housing-crisis | 30 (6 x 5 pairs) | 12 | 23 | 0 FAIL 0 WARN | 0 FAIL |
 
-<<<<<<< HEAD
 ## Lengthen pages (branch content/lengthen-c)
 
 - napoleon: 8 pages lengthened to 107-114 words, insert-only, validator and grounding 0 FAIL.
@@ -88,7 +87,6 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - mongol-empire: no pages under 90 words; 12 quiz quotes cut under 15 words; validator and grounding 0 FAIL.
 - ottoman-empire: no pages under 90 words; 20 quiz quotes cut under 15 words; validator and grounding 0 FAIL.
 - renaissance: no pages under 90 words; 2 proving sentences added for quiz #23 and #32, 15 quotes cut under 15 words; validator and grounding 0 FAIL.
-=======
 ## Lengthen A (branch content/lengthen-a)
 
 - american-revolution: 1 page lengthened (l06 p1), facts from stored s01.
@@ -99,4 +97,12 @@ question quoting them (validator WARN only); the pool files in backend/data/draf
 - american-civil-war: 10 pages lengthened to 100-115 words from the live Wikipedia articles already cited on each page. No stored source text for this title.
 - british-empire: 11 pages lengthened to 100-115 words from the live Wikipedia articles already cited on each page. No stored source text for this title.
 - cold-war: 13 pages lengthened to 100-115 words from the live Wikipedia articles already cited on each page. No stored source text for this title.
->>>>>>> origin/content/lengthen-a
+## Lengthen D (branch content/lengthen-d)
+
+Pages under 90 words lengthened to 100-115 by inserted sentences only; no existing sentence edited.
+
+- sikh-history: 2 pages lengthened (L4 p1 from the PunjabSaga Sikh source, L9 p2 from Sikh Confederacy); 9 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
+- space-history: 16 pages lengthened from the Wikipedia articles already in its sources; 8 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
+- vikings: no changes, all 18 pages already have 100+ words; validator 0 FAIL, grounding 0 FAIL.
+- ww1: 11 pages lengthened from the Wikipedia articles already in its sources; 8 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
+- ww2: 13 pages lengthened from the Wikipedia articles already in its sources; 6 pages remain at 90-99; validator 0 FAIL, grounding 0 FAIL.
