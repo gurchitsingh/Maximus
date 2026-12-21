@@ -1,30 +1,70 @@
-// S18: the router's auth rules (CONTRACTS 19, All Pages order).
+// The router's session rules (CONTRACTS 19): Welcome, onboarding with no
+// account, Sign up or Sign in, Home.
 import 'package:flutter_test/flutter_test.dart';
 import 'package:maximus/features/auth/auth_models.dart';
 import 'package:maximus/features/auth/auth_redirect.dart';
+import 'package:maximus/features/onboarding/onboarding_data.dart';
 
 void main() {
   const user = AuthUser(id: 'u1', email: 'ada@example.com');
   const signedIn = SignedIn(user);
+  const ob = '/onboarding/theme';
 
   test('loading holds everything on Welcome', () {
     expect(authRedirect('/', const AuthLoading()), isNull);
-    expect(authRedirect('/library', const AuthLoading()), '/');
-    expect(authRedirect('/sign-in', const AuthLoading()), '/');
+    for (final p in ['/library', '/sign-in', '/onboarding/leaders']) {
+      expect(authRedirect(p, const AuthLoading()), '/', reason: p);
+    }
   });
 
-  test('signed out: only Welcome and the sign-in screens', () {
-    for (final p in ['/', '/sign-in', '/sign-up', '/forgot-password']) {
-      expect(authRedirect(p, const SignedOut()), isNull, reason: p);
-    }
+  test(
+    'signed out: Welcome, the sign-in screens and every onboarding step',
+    () {
+      for (final done in [false, true]) {
+        for (final p in [
+          '/',
+          '/sign-in',
+          '/sign-up',
+          '/forgot-password',
+          for (final s in OnboardingStep.values) s.path,
+        ]) {
+          expect(
+            authRedirect(
+              p,
+              const SignedOut(),
+              onboardingPath: ob,
+              onboardingDone: done,
+            ),
+            isNull,
+            reason: '$p done=$done',
+          );
+        }
+      }
+    },
+  );
+
+  test('signed out: no guest mode, even with onboarding finished', () {
     for (final p in [
       '/home',
       '/library',
+      '/feed',
       '/settings',
+      '/settings/credits',
       '/sheet/roman-history',
       '/title/roman-history/lesson/l1',
+      '/title/roman-history/chat',
+      '/onboardingx',
     ]) {
-      expect(authRedirect(p, const SignedOut()), '/', reason: p);
+      expect(
+        authRedirect(
+          p,
+          const SignedOut(),
+          onboardingPath: ob,
+          onboardingDone: true,
+        ),
+        '/',
+        reason: p,
+      );
     }
   });
 
@@ -37,23 +77,29 @@ void main() {
     }
   });
 
-  test('onboarding (once S5 builds it) comes before Home', () {
-    const ob = '/onboarding/theme';
-    expect(authRedirect('/sign-in', signedIn, onboardingPath: ob), ob);
-    expect(authRedirect('/home', signedIn, onboardingPath: ob), ob);
+  test('signed in and not finished: onboarding before Home', () {
+    for (final p in ['/', '/sign-in', '/sign-up', '/home']) {
+      expect(authRedirect(p, signedIn, onboardingPath: ob), ob, reason: p);
+    }
     expect(
-      authRedirect('/onboarding/topics', signedIn, onboardingPath: ob),
+      authRedirect('/onboarding/source', signedIn, onboardingPath: ob),
       isNull,
     );
-    expect(
-      authRedirect(
-        '/sign-in',
-        signedIn,
-        onboardingPath: ob,
-        onboardingDone: true,
-      ),
-      '/home',
-    );
+  });
+
+  test('signed in and finished: onboarding is never shown again', () {
+    for (final p in [
+      '/',
+      '/sign-in',
+      '/sign-up',
+      for (final s in OnboardingStep.values) s.path,
+    ]) {
+      expect(
+        authRedirect(p, signedIn, onboardingPath: ob, onboardingDone: true),
+        '/home',
+        reason: p,
+      );
+    }
     expect(
       authRedirect('/home', signedIn, onboardingPath: ob, onboardingDone: true),
       isNull,

@@ -832,12 +832,14 @@ New codes for the 3.5 table (same body shape; the app shows its own copy keyed b
 | Rule | Detail |
 |---|---|
 | Storage | `flutter_secure_storage` keys `refresh_token`, `user_id`, `user_email`, `user_name`. The access token stays in memory |
-| Router | Signed out → `/sign-in` (except Splash). Signed in and `onboarding_done` false → onboarding. See 19 |
-| Interceptor | `Authorization` added to every call except `/v1/auth/*`, catalogue, titles, feed, on-this-day, credits and `/healthz` (those stay public so a signed-out cold start can still load the catalogue for the sign-in screen's art). On `token_expired` or 401: one single-flight refresh, retry once. Refresh failure → clear storage, keep the drift data, route to Sign in |
+| Router | Signed out: Welcome, onboarding and the sign-in screens only; anything else → `/`. Signed in and `onboarding_done` false → onboarding. See 19 |
+| Interceptor | `Authorization` added to every call except `/v1/auth/*`, catalogue, titles, feed, on-this-day, credits and `/healthz` (those stay public so a signed-out cold start can still load the catalogue for the sign-in screen's art). On `token_expired` or 401: one single-flight refresh, retry once. Refresh failure → clear storage, keep the drift data, route to Welcome |
 | Offline | A device with a stored refresh token is signed in. All offline features keep working. Sign-in, sign-up, Google, chat and sync need a network |
-| First sign-in on a phone | Pull first (15.5), then show onboarding only if the pulled `settings.onboarding_done` is not `true` |
+| Onboarding before the account (21 Dec 2026) | Onboarding runs signed out. Picks are ordinary dirty rows (`interests`, `study_list`, `theme`, `text_size`, `onboarding_done`), so the first sync after sign-up uploads them. Taps and the current step are also kept in device-only settings (`onboarding_topics`, `onboarding_leaders`, `onboarding_step`), so closing the app loses nothing |
+| "How did you find us?" | Device-only setting `found_us`: `friend`, `instagram`, `youtube`, `play_store`, `other`; absent when not answered. **Not synced:** the server accepts only the setting keys of 15.1, so syncing it needs a backend change. Sign-out, account deletion and "Clear my data" remove it |
+| First sign-in on a phone | Home at once. A signed-in user is sent to onboarding only after a first sync has succeeded (15.5), and only if `onboarding_done` is still not `true` |
 | Switching accounts | Sign out keeps nothing personal: it wipes every user table (15.5) but keeps `cached_docs` and `cached_titles`, so the next user starts clean and offline content survives |
-| Sign out | Unsynced changes are pushed first. If some remain (offline) the confirm says "N changes not synced yet will be lost" and the button reads "Sign out anyway" (D51). Then `POST /v1/auth/signout`, best effort, and the local wipe. `sync_state.user_id` records whose data is on the phone; a different account signing in wipes the user tables before its first push |
+| Sign out | Unsynced changes are pushed first. If some remain (offline) the confirm says "N changes not synced yet will be lost" and the button reads "Sign out anyway" (D51). Then `POST /v1/auth/signout`, best effort, and the local wipe. The app then shows Welcome, never onboarding. `sync_state.user_id` records whose data is on the phone; a different account signing in wipes the user tables before its first push |
 | Email verification | None (D48): no banner, no verify screen. Settings shows the email only |
 | Env (backend) | `JWT_SECRET`, `GOOGLE_CLIENT_ID`, `EMAIL_FROM`, `EMAIL_PROVIDER_API_KEY` (or `SMTP_*`), `APP_BASE_URL` (used in email links and the web pages), `CHAT_ACCOUNT_DAILY_CAP`, `CHAT_RETENTION_DAYS`. Names only in `.env.example` |
 
@@ -851,7 +853,7 @@ The phone's drift database is the working copy. The server is the backup and the
 
 | `kind` | Record `id` | `data` (when not deleted) | Replaces local table |
 |---|---|---|---|
-| `setting` | the settings key | `{value: string}`. Synced keys only: `onboarding_done`, `theme`, `text_size`, `voice_speed`, `voice_name`. **Never** `install_id` | `settings` |
+| `setting` | the settings key | `{value: string}`. Synced keys only: `onboarding_done`, `theme`, `text_size`, `voice_speed`, `voice_name`. **Never** `install_id`, `found_us`, `onboarding_step`, `onboarding_topics` or `onboarding_leaders` | `settings` |
 | `interest` | `<kind>:<title_id>` (`topic_pick:roman-history`) | `{kind, title_id, position, picked_at}` | `interests` |
 | `study_item` | `title_id` | `{title_id, added_at}` | `study_list` |
 | `rating` | `title_id` | `{title_id, value (-1, 0, 1), rated_at}` | `ratings` |
@@ -914,7 +916,8 @@ Tombstones are kept **90 days**, then purged by a daily job. A pull whose `since
 | When it runs | After sign-in; at app start; on app resume; when the network returns; 5 s after a local change (debounced, only if something is dirty); every 15 minutes while the app is open; "Sync now" in Settings. One run at a time; a trigger during a run queues one more run (D53). Sign-in, app start, network regained and "Sync now" skip any backoff wait |
 | Order in a run | **Push, then pull.** Push dirty rows in batches of 200. For each `applied` clear `dirty`; for each `superseded` overwrite the local row and clear `dirty`. Then pull from `cursor` until `has_more` is false and apply each record with the same last-write-wins test (newer `updated_at` wins; equal and deleted wins) |
 | Failure | Offline or 5xx: keep `dirty`, retry on the next trigger with backoff 30 s, 2 min, 10 min. A sync failure never blocks the UI and shows nothing unless the user opens Settings (shows "Last synced ...") |
-| First sign-in on an empty phone | Pull everything (`since=0`) before onboarding is decided (14.5). Until the first sync succeeds the router treats onboarding as done; after the pull, an account that has onboarding picks but no `onboarding_done` gets it set to `true` (D52) |
+| First sign-in with picks made before the account (21 Dec 2026) | Until the first sync succeeds, a run that finds unsynced local picks first reads the whole account. If it has any live `interest`, all local interests are replaced by the account's; an account value for `theme` or `text_size` replaces the local one. This overrides last-write-wins, because the local picks are always newer. An account with no picks keeps the local ones. Then push and pull as usual. Study list additions merge |
+| First sign-in on an empty phone | Pull everything (`since=0`) before onboarding is decided (14.5). Until the first sync succeeds, failed runs included, the router treats onboarding as done; after the pull, an account that has onboarding picks but no `onboarding_done` gets it set to `true` (D52) |
 | First sign-in with local data from before accounts | Local rows are `dirty` (settings rows have no time column: they are stamped at the epoch and only non-default values are dirty, so they never overwrite the account, D50); a push uploads them, a pull merges the account's own data by last-write-wins |
 | Clear my data | Becomes: tombstone every synced row (so other devices clear too), then regenerate `install_id`, reseed settings, route to Splash → Sign in stays signed in → onboarding. Content cache stays. Confirm dialog text must say the data is removed from the account and other devices |
 | Sign out | Wipes the synced tables locally (no tombstones: the data stays on the server). The next sign-in pulls it back |
@@ -983,20 +986,21 @@ Replace the route table of 8.3 with these changes:
 
 | `AppRoute` | Path | Change |
 |---|---|---|
-| `splash` | `/` | Then Sign in (signed out), onboarding (signed in, `onboarding_done` false) or Home |
+| `splash` | `/` | Welcome. Signed out: "Get started" (the onboarding step last seen, or `/sign-up` when finished) and "I already have an account" (`/sign-in`). Signed in: Home, or onboarding if not finished |
 | `signIn` | `/sign-in` | New. Sign in, with "Continue with Google", email and password, "Forgot password?" and a toggle to Create account |
-| `signUp` | `/sign-up` | New. Create account (email, password, confirm password; no name field, D54) |
+| `signUp` | `/sign-up` | After onboarding. Create account (email, password, confirm password; no name field, D54) |
 | `forgotPassword` | `/forgot-password` | New. Email field, then "Check your email" |
-| `onboardingTheme` | `/onboarding/theme` | Now **first**: theme and text size. **Onboarding routes are not built yet** |
-| `onboardingTopics` | `/onboarding/topics` | Second: era or region toggle, 3 to 5 topics |
+| `onboardingTheme` | `/onboarding/theme` | First: theme and text size. All onboarding routes work signed out |
+| `onboardingInterests` | `/onboarding/interests` | Second: era or region toggle, 3 to 5 topics |
 | `onboardingLeaders` | `/onboarding/leaders` | Third: 1 to 3 leaders |
-| `onboardingMatches` | `/onboarding/matches` | Fourth: first matches, then Home |
+| `onboardingMatches` | `/onboarding/matches` | Fourth: first matches |
+| `onboardingSource` | `/onboarding/source` | Fifth, skippable: "How did you find us?", then `/sign-up` (Home when signed in) |
 | `home`, `library`, `feed`, `settings` | `/home`, `/library`, `/feed`, `/settings` | The four `StatefulShellRoute` branches |
 | `study` | removed | A deep link to `/study` redirects to `/library` |
 | `titleSheet`, `reader`, `chat`, `quiz`, `quizResult`, `credits`, `gallery` | unchanged | |
 | `deleteAccount` | `/settings/delete-account` | Planned as a screen (17); built as a confirm dialog inside Settings (account section), with no route |
 
-Redirect rules (one `redirect` function, evaluated on auth and onboarding state changes): signed out and not on `/`, `/sign-in`, `/sign-up`, `/forgot-password` → `/sign-in`; signed in and on a sign-in route → `/home` or onboarding; signed in and `onboarding_done` false and not on an onboarding route → `/onboarding/theme`. Guess the year and Mystery card stay out of V1 (DESIGN_SPEC 12.2).
+Redirect rules (one `redirect` function, evaluated on auth and onboarding state changes): session still loading or ending → `/`; signed out and not on `/`, `/sign-in`, `/sign-up`, `/forgot-password` or `/onboarding/*` → `/`; signed in and on a sign-in route → `/home` or onboarding; signed in and finished on an onboarding route → `/home`; signed in, not finished (14.5) and not on an onboarding route → the onboarding step last seen. Android Back: each step → the one before, step 1 → `/` (closes the app when signed in), `/sign-up` → `/onboarding/source` when onboarding is finished, else `/sign-in`, `/sign-in` → `/`. Guess the year and Mystery card stay out of V1 (DESIGN_SPEC 12.2).
 Settings (rows, in order): Profile (name, email), Taste, Theme, Text size, Voice, Clear my data, Delete all chats, Sign out, Delete my account, Credits, Privacy policy, Version.
 
 ---

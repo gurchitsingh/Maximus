@@ -10,6 +10,7 @@ import '../../data/api/api_error.dart';
 import '../../data/api/auth_tokens.dart';
 import '../../data/providers.dart';
 import '../../data/sync/sync_providers.dart';
+import '../onboarding/onboarding_controller.dart';
 import '../reader/read_aloud.dart';
 import 'auth_api.dart';
 import 'auth_models.dart';
@@ -149,13 +150,23 @@ class AuthController extends Notifier<AuthState> {
   }
 
   Future<void> _endSession() async {
-    // No sync may write or push while (or after) the data is wiped.
-    await ref.read(syncServiceProvider).stop();
-    await ref.read(googleAuthProvider).signOut();
-    await ref.read(readAloudProvider.notifier).stop();
-    await ref.read(databaseProvider).wipeUserData();
-    ref.read(themeSettingsProvider.notifier).reset();
-    await _tokens.clear();
+    // Loading holds the router on Welcome: the wipe resets onboarding_done,
+    // which would send a signed-in user back into onboarding.
+    final before = state;
+    state = const AuthLoading();
+    try {
+      // No sync may write or push while (or after) the data is wiped.
+      await ref.read(syncServiceProvider).stop();
+      await ref.read(googleAuthProvider).signOut();
+      await ref.read(readAloudProvider.notifier).stop();
+      await ref.read(databaseProvider).wipeUserData();
+      ref.read(themeSettingsProvider.notifier).reset();
+      ref.invalidate(onboardingProvider);
+      await _tokens.clear();
+    } catch (_) {
+      state = before;
+      rethrow;
+    }
     state = const SignedOut();
   }
 }

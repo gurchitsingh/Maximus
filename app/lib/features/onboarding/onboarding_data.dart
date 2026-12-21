@@ -88,18 +88,36 @@ abstract final class OnboardingGroups {
   };
 }
 
+/// Answers to "How did you find us?", stored as [value].
+enum FoundUs {
+  friend('friend', 'Friend'),
+  instagram('instagram', 'Instagram'),
+  youtube('youtube', 'YouTube'),
+  playStore('play_store', 'Play Store'),
+  other('other', 'Other');
+
+  const FoundUs(this.value, this.label);
+  final String value;
+  final String label;
+}
+
 /// The steps in order; [path] is the route.
 enum OnboardingStep {
   theme('/onboarding/theme'),
   interests('/onboarding/interests'),
   leaders('/onboarding/leaders'),
-  matches('/onboarding/matches');
+  matches('/onboarding/matches'),
+  source('/onboarding/source');
 
   const OnboardingStep(this.path);
   final String path;
 
   int get number => index + 1;
-  static const total = 4;
+  static const total = 5;
+
+  /// The step stored as [name]; the first one when unknown.
+  static OnboardingStep byName(String? name) =>
+      values.asNameMap()[name] ?? theme;
 
   OnboardingStep? get next =>
       index + 1 < values.length ? values[index + 1] : null;

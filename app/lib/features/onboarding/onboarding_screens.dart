@@ -1,6 +1,9 @@
 // Onboarding (FLOW 2, APP_DETAILS 5.11): one question per screen, a progress
-// bar, Back and Skip on every step, so there is never a dead end.
-//   1 theme and text size, 2 interests, 3 favourite leaders, 4 first matches.
+// bar, Back and Skip, so there is never a dead end. Needs no account.
+//   1 theme and text size, 2 interests, 3 favourite leaders, 4 first
+//   matches, 5 how did you find us. Then Sign up (Home when signed in).
+import 'dart:async';
+
 import 'package:flutter/semantics.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -10,14 +13,18 @@ import '../../core/theme/theme_controller.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
 import '../../core/widgets/widgets.dart';
+import '../../data/db/tables/user_tables.dart' show SettingKeys;
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
+import '../auth/auth_controller.dart';
+import '../auth/auth_models.dart';
+import '../auth/auth_redirect.dart';
 import '../shared/title_visuals.dart';
 import 'onboarding_controller.dart';
 import 'onboarding_data.dart';
 
-/// Shared frame: Back, "Step n of 4", progress bar, question, body, buttons.
-class _StepFrame extends StatelessWidget {
+/// Shared frame: Back, "Step n of 5", progress bar, question, body, buttons.
+class _StepFrame extends ConsumerStatefulWidget {
   const _StepFrame({
     required this.step,
     required this.title,
@@ -39,7 +46,28 @@ class _StepFrame extends StatelessWidget {
   final VoidCallback? onBack;
 
   @override
+  ConsumerState<_StepFrame> createState() => _StepFrameState();
+}
+
+class _StepFrameState extends ConsumerState<_StepFrame> {
+  @override
+  void initState() {
+    super.initState();
+    unawaited(ref.read(onboardingProvider.notifier).saveStep(widget.step));
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final _StepFrame(
+      :step,
+      :title,
+      :hint,
+      :body,
+      :primaryLabel,
+      :onPrimary,
+      :onSkip,
+      :onBack,
+    ) = widget;
     final c = context.mx;
     return Scaffold(
       body: SafeArea(
@@ -94,10 +122,7 @@ class _StepFrame extends StatelessWidget {
                   ),
                   if (hint != null) ...[
                     const SizedBox(height: 8),
-                    Text(
-                      hint!,
-                      style: MxText.body.copyWith(color: c.textMuted),
-                    ),
+                    Text(hint, style: MxText.body.copyWith(color: c.textMuted)),
                   ],
                   const SizedBox(height: 20),
                   body,
@@ -140,6 +165,10 @@ class OnboardingThemeScreen extends ConsumerWidget {
       primaryLabel: 'Continue',
       onPrimary: () => _go(context, _step.next),
       onSkip: () => _go(context, _step.next),
+      // Signed in (after "Clear my data") there is no Welcome to return to.
+      onBack: ref.watch(authControllerProvider) is SignedOut
+          ? () => context.go(AuthPaths.welcome)
+          : null,
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -435,8 +464,8 @@ class OnboardingMatchesScreen extends ConsumerWidget {
       step: _step,
       title: 'Your first matches',
       hint: sub,
-      primaryLabel: 'Go to Home',
-      onPrimary: () => ref.read(onboardingProvider.notifier).finish(),
+      primaryLabel: 'Continue',
+      onPrimary: () => _go(context, _step.next),
       onBack: () => _go(context, _step.previous),
       body: catalogue == null
           ? Text(
@@ -476,6 +505,49 @@ class OnboardingMatchesScreen extends ConsumerWidget {
                   ),
               ],
             ),
+    );
+  }
+}
+
+// ---- 5. how did you find us ----
+
+class OnboardingSourceScreen extends ConsumerWidget {
+  const OnboardingSourceScreen({super.key});
+
+  static const _step = OnboardingStep.source;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final answer = ref.watch(settingsMapProvider).value?[SettingKeys.foundUs];
+    final ctrl = ref.read(onboardingProvider.notifier);
+
+    // The last step: Sign up, or Home (the router's job) when signed in.
+    Future<void> finish() async {
+      await ctrl.finish();
+      if (context.mounted && ref.read(authControllerProvider) is SignedOut) {
+        context.go(AuthPaths.signUp);
+      }
+    }
+
+    return _StepFrame(
+      step: _step,
+      title: 'How did you find us?',
+      primaryLabel: 'Continue',
+      onPrimary: answer == null ? null : finish,
+      onSkip: finish,
+      onBack: () => _go(context, _step.previous),
+      body: Wrap(
+        spacing: 10,
+        runSpacing: 10,
+        children: [
+          for (final s in FoundUs.values)
+            _PickTile(
+              label: s.label,
+              selected: answer == s.value,
+              onTap: () => ctrl.saveFoundUs(s),
+            ),
+        ],
+      ),
     );
   }
 }

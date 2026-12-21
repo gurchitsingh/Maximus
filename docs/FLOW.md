@@ -10,7 +10,8 @@ Overrides anything below that conflicts. Rules for the lessons are in `LESSON_FO
 - **Quizzes (Planned).** Mini quiz after every 2 lessons (4 to 5 questions, only from those 2 lessons). Final test at the end (10 to 12 questions from all lessons), with the title rating.
 - **Images (Planned).** A lesson page may have one image (flat paper-puppet style, no text). A page works fine without it, and a page whose image is not made yet shows no gap.
 - **Posters.** Topic posters are flat landmark SVGs with no people. The poster flow itself is Built; redrawing to the landmark rule is Planned.
-- **Onboarding is 4 steps (Built).** See section 2. The 10 leaders there are tags only.
+- **First-run order (21 Dec 2026, Built).** Welcome, onboarding (5 steps, no account needed), Sign up, Home. See sections 1 to 2. This replaces every "sign in first" order in this file and in CONTRACTS.
+- **Onboarding is 5 steps (Built).** See section 2. The 10 leaders there are tags only.
 - **People titles (Think Like...) come later (Planned, not in the first release).** No person sheet and no people row in V1.
 
 ---
@@ -19,9 +20,9 @@ Overrides anything below that conflicts. Rules for the lessons are in `LESSON_FO
 
 These override anything below that conflicts. Source: Claude Design export (Maximus v3 All Pages and v4).
 
-- **Accounts required.** Flow starts: Splash, Sign in (or Create account), then onboarding. No guest mode.
+- **Accounts required.** No guest mode: Home and everything after it need sign-in. Onboarding comes before the account (21 Dec 2026, sections 1 to 2).
 - **Bottom nav: Home, Library, Feed, Settings.** The **study list is inside Library**, the first section under the hero. No separate Study tab. Chat button still appears only inside an open title.
-- **Onboarding order (replaces the old five screens):** theme and text size, interests by era or region (3 to 5 topics), favourite leaders (1 to 3), your first matches, Home. Skippable parts per design.
+- **Onboarding order (replaces the old five screens):** theme and text size, interests by era or region (3 to 5 topics), favourite leaders (1 to 3), your first matches, how did you find us (21 Dec 2026), Sign up, Home. Skippable parts per design.
 - **Home for a new user:** "Your picks" replaces Continue studying; a full-width quiz tile sits over the poster of a topic with Begin and Pick another topic.
 - **Fact of the day:** compact Home card above On This Day, with thumbnail, date and one fact under 25 words, from a bundled list by date. Works offline.
 - **Posters:** day version in light theme, evening version in dark. Roman Empire and Ancient Egypt are redrawn pairs; others use one drawing with a day wash or an evening dusk wash; WW1, WW2, Cold War and American Civil War are fixed.
@@ -30,19 +31,28 @@ These override anything below that conflicts. Source: Claude Design export (Maxi
 
 ---
 
-## 1. Splash
-Logo (split-disc mark) animates, about 1.5 s, then Sign in (first run or signed out) or Home.
+## 1. Splash / Welcome
+Logo (split-disc mark). Signed in: straight on to Home. Signed out, two buttons, and it waits for a choice:
+- **Get started:** onboarding (section 2). If the app was closed midway it resumes on the step it was closed on, with the picks kept. If onboarding was already finished it goes to Create account.
+- **I already have an account:** Sign in, then Home.
 
 ## 1b. Sign in and Create account
-Google button, or email and password. Create account asks email, password and confirm password (no name field); the button is enabled when the email looks valid, the password is 10 to 128 characters and the two passwords match, and the account is then created and the user signed in at once (no email verification, D48, D54). Sign in takes email and password; every rejected attempt says "Wrong email or password". Offline, rate limits and server faults say so instead. Forgot password. If a password account exists and the person later signs in with Google using the same address, the account is linked and the password is removed (D45). Required before anything else.
+Google button, or email and password. Create account asks email, password and confirm password (no name field); the button is enabled when the email looks valid, the password is 10 to 128 characters and the two passwords match, and the account is then created and the user signed in at once (no email verification, D48, D54). Sign in takes email and password; every rejected attempt says "Wrong email or password". Offline, rate limits and server faults say so instead. Forgot password. If a password account exists and the person later signs in with Google using the same address, the account is linked and the password is removed (D45).
 
-## 2. Onboarding (first run only, Built)
-4 steps. Every step shows "Step n of 4" and a progress bar, with Back. Steps 1 to 3 also have Skip, so there is no dead end.
+Required before Home and everything after it. Create account comes after onboarding and links to Sign in. The picks made on the phone are attached to the new account. If the person signs in to an account that already has picks, the account's interests, leaders, theme and text size replace the ones on the phone; titles added to the study list are kept. Creating an account without onboarding (I already have an account, then Create an account) shows onboarding after it, then Home.
+
+## 2. Onboarding (first run only, before the account, Built)
+5 steps. Every step shows "Step n of 5" and a progress bar, with Back. Steps 1 to 3 and 5 also have Skip, so there is no dead end. Every tap is saved on the phone.
 1. **How do you like to read?** Theme (dark default, or light) and text size.
 2. **What are you into?** Interests by era, then by region; pick 3 to 5 topics. Seeds match %. If topics cannot load, skip and pick later.
 3. **Who do you admire?** Pick 1 to 3 of 10 leader tags (names only, no person pages). Each tag seeds the match % of the topic that tells that leader's story.
 4. **Your first matches:** 3 posters with match % counting up, plus "Add to study list".
-Then Home.
+5. **How did you find us?** One of Friend, Instagram, YouTube, Play Store, Other. Stored on the phone only.
+Then Create account, or Home if already signed in (after "Clear my data").
+
+An account that has finished onboarding never sees it again. Signing out goes to Welcome.
+
+**Android Back:** each step goes to the one before; step 1 goes to Welcome; Welcome closes the app. Create account goes to step 5 (to Sign in if onboarding was not done); Sign in goes to Welcome; Forgot password goes to Sign in. Home closes the app and never returns to this flow.
 
 ## 3. Home (dashboard)
 - Greeting + continue-studying card (resume last lesson), or "Your picks" and the quiz tile for a new user.
@@ -103,5 +113,6 @@ Pick country and period, then lens (rulers, middle/working, poor). Shows that gr
 ## Rules
 - Every screen works offline except Chat, On This Day and sign-in. Personal data syncs in the background when online: after sign-in and app start, on resume, when the network returns, 5 s after a change, every 15 minutes, and from "Sync now" in Settings (D53). Failures retry after 30 s, 2 min, then every 10 min and are never shown as errors.
 - Sign out first pushes unsynced changes. If some cannot be pushed (offline) the confirm says "N changes not synced yet will be lost" and the button reads "Sign out anyway". The phone's personal data is then wiped; signing in again pulls it back (D51).
-- On a new phone the app waits on Home until the first sync finishes; onboarding is only decided after that pull (D52).- No notifications in V1.
+- After signing in, the app waits on Home until the first sync succeeds, even if it fails at first; a signed-in person is only sent to onboarding after that pull, and only if neither the account nor the phone has finished it.
+- No notifications in V1.
 - Empty states always have a picture and one action.

@@ -31,12 +31,15 @@ class SettingsDao extends DatabaseAccessor<AppDatabase>
   }
 
   /// "Clear my data" (15.5): every synced key back to its default as a
-  /// change (dirty, stamped now) so other devices reset too, and a new
-  /// install id (never synced).
+  /// change (dirty, stamped now) so other devices reset too, the first-run
+  /// keys removed, and a new install id (never synced).
   Future<void> resetToDefaults() => transaction(() async {
     for (final e in SettingKeys.defaults.entries) {
       await _put(e.key, e.value, force: true);
     }
+    await (delete(
+      settings,
+    )..where((t) => t.key.isIn(SettingKeys.firstRun))).go();
     await into(settings).insertOnConflictUpdate(
       SettingsCompanion.insert(
         key: SettingKeys.installId,

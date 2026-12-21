@@ -11,7 +11,7 @@ void main() {
   ) async {
     usePixel8(tester);
     await AppHarness.pump(tester, signedIn: false);
-    expect(find.bySemanticsLabel('Continue'), findsOneWidget);
+    expect(find.text('Get started'), findsOneWidget);
     final logo = tester.widget<MxLogo>(find.byType(MxLogo));
     expect(logo.size, 118);
     expect(logo.size / 168, closeTo(0.7, 0.01));

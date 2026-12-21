@@ -181,6 +181,30 @@ abstract final class SettingKeys {
   static const voiceSpeed = 'voice_speed';
   static const voiceName = 'voice_name';
 
+  // First run, on this device only (absent until written).
+  /// Name of the onboarding step last shown, to resume on it.
+  static const onboardingStep = 'onboarding_step';
+
+  /// Topic ids and leader keys tapped so far, comma separated.
+  static const onboardingTopics = 'onboarding_topics';
+  static const onboardingLeaders = 'onboarding_leaders';
+
+  /// "How did you find us?". The server refuses unknown setting keys, so
+  /// this cannot sync without a backend change.
+  static const foundUs = 'found_us';
+
+  /// Removed by "Clear my data" (sign-out removes every key).
+  static const firstRun = {
+    onboardingStep,
+    onboardingTopics,
+    onboardingLeaders,
+    foundUs,
+  };
+
+  /// Settings chosen during onboarding: the account's own value wins over
+  /// one chosen before signing in.
+  static const onboardingPicks = {theme, textSize};
+
   /// install_id is generated, so it is not in this map.
   static const defaults = {
     onboardingDone: 'false',

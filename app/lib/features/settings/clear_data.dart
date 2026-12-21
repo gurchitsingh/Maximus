@@ -11,6 +11,7 @@ import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/providers.dart';
+import '../onboarding/onboarding_controller.dart';
 import '../reader/read_aloud.dart';
 
 Future<bool> confirmClearData(BuildContext context) async {
@@ -78,6 +79,7 @@ Future<bool> clearMyDataFlow(BuildContext context, WidgetRef ref) async {
   await ref.read(readAloudProvider.notifier).stop();
   await ref.read(databaseProvider).clearMyData();
   ref.read(themeSettingsProvider.notifier).reset();
+  ref.invalidate(onboardingProvider);
   if (context.mounted) context.go(AppRoute.splash.path);
   return true;
 }
