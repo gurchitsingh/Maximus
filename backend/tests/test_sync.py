@@ -166,6 +166,22 @@ def test_invalid_records_rejected(client, user, bad):
     assert out["applied"] == [] and out["rejected"][0]["reason"] == "invalid_data"
 
 
+@pytest.mark.parametrize("answer", ["friend", "instagram", "youtube", "play_store", "other"])
+def test_found_us_syncs(client, user, answer):
+    assert push(client, user, rec("setting", rid="found_us", data={"value": answer}))["applied"]
+    assert pull(client, user)["records"][0]["data"] == {"value": answer}
+
+
+@pytest.mark.parametrize("answer", ["", "tiktok", "Friend", "play store"])
+def test_found_us_refuses_other_values(client, user, answer):
+    out = push(client, user, rec("setting", rid="found_us", data={"value": answer}))
+    assert out["applied"] == [] and out["rejected"][0]["reason"] == "invalid_data"
+
+
+def test_found_us_can_be_deleted(client, user):
+    assert push(client, user, rec("setting", rid="found_us", deleted=True))["applied"]
+
+
 def test_too_large_data(client, user):
     big = {"value": "x" * 200}
     assert push(client, user, rec("setting", data=big))["applied"]

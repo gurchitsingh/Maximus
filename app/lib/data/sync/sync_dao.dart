@@ -385,14 +385,19 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
   }
 
   /// Physically removes a row once its deletion is settled with the
-  /// server. Settings are never removed: they go back to the default.
+  /// server. A setting with a default goes back to it instead.
   Future<void> _removeRow(String kind, String id, DateTime at) async {
     switch (kind) {
       case SyncKind.setting:
+        final fallback = SettingKeys.defaults[id];
+        if (fallback == null) {
+          await (delete(settings)..where((t) => t.key.equals(id))).go();
+          return;
+        }
         await into(settings).insertOnConflictUpdate(
           SettingsCompanion.insert(
             key: id,
-            value: SettingKeys.defaults[id] ?? '',
+            value: fallback,
             updatedAt: Value(utcMs(at)),
             deleted: const Value(false),
             dirty: const Value(false),
@@ -506,11 +511,12 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
 
   // ---- row to record (15.1 `data` shapes) ----
 
-  SyncRecord _settingRecord(SettingRow r) => SyncRecord(
-    kind: SyncKind.setting,
-    id: r.key,
-    data: {'value': r.value},
-    updatedAt: r.updatedAt,
+  SyncRecord _settingRecord(SettingRow r) => _rec(
+    SyncKind.setting,
+    r.key,
+    r.updatedAt,
+    r.deleted,
+    () => {'value': r.value},
   );
 
   static SyncRecord _rec(
