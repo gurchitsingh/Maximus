@@ -284,6 +284,35 @@ void main() {
       expect(find.byType(PageView), findsOneWidget);
     });
 
+    testWidgets('an empty try pool is fetched again on the next change', (
+      tester,
+    ) async {
+      usePixel8(tester);
+      late _TryCountingRepo repo;
+      final h = await AppHarness.pump(
+        tester,
+        overrides: [
+          feedRepositoryProvider.overrideWith(
+            (ref) => repo = _TryCountingRepo(ref),
+          ),
+        ],
+      );
+      await tester.tap(find.text('Feed'));
+      await AppHarness.settle(tester);
+      expect(repo.calls, 1);
+      expect(find.textContaining('SAMPLE:'), findsNothing);
+
+      // A study-list change rebuilds the pool; the offline miss is retried.
+      repo.offline = false;
+      await AppHarness.run(
+        tester,
+        () => h.db.userStateDao.addToStudyList('roman-history'),
+      );
+      await AppHarness.settle(tester);
+      expect(repo.calls, 2);
+      expect(find.textContaining('SAMPLE:').hitTestable(), findsOneWidget);
+    });
+
     testWidgets('an offline failure says so', (tester) async {
       usePixel8(tester);
       await AppHarness.pump(
@@ -398,5 +427,29 @@ class _FlakyFeedRepo extends FeedRepository {
   ) {
     if (fail()) return Future.error(error ?? StateError('boom'));
     return super.ownEntries(catalogue, studyIds);
+  }
+}
+
+/// The real repository whose try pool is empty (as after a failed fetch)
+/// while [offline].
+class _TryCountingRepo extends FeedRepository {
+  _TryCountingRepo(Ref ref)
+    : super(
+        ref.watch(contentRepositoryProvider),
+        ref.watch(feedSourceProvider),
+      );
+
+  bool offline = true;
+  int calls = 0;
+
+  @override
+  Future<List<FeedEntry>> tryEntries(
+    Catalogue catalogue,
+    List<String> titleIds, {
+    int limit = 10,
+  }) {
+    calls++;
+    if (offline) return Future.value(const []);
+    return super.tryEntries(catalogue, titleIds, limit: limit);
   }
 }
