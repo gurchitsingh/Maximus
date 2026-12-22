@@ -1400,17 +1400,17 @@
       "options": [
         "They razed Athens",
         "They took Sparta",
-        "They were defeated before reaching Athens",
+        "They were defeated",
         "They won Naxos"
       ],
       "correct_index": 2,
-      "explanation": "Before it could reach Athens, the Persians met the Athenians and the Plataeans at Marathon.",
+      "explanation": "The Athenians and the Plataeans defeated the Persians at Marathon in 490 BCE.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "Before it could reach Athens"
+      "quote": "Athenians and the Plataeans defeated the Persians at the Battle of Marathon"
     },
     {
       "id": "ancient-greece.q036",

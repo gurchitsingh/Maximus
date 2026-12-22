@@ -218,7 +218,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "As the economy shrank, many Americans wanted to protect their jobs from foreign competition. Some pushed for higher taxes on imports, called tariffs. During the 1928 election campaign, Herbert Hoover had promised to help struggling farmers by raising tariffs on imported farm products.\n\nIn 1930, Congress passed the Smoot-Hawley Tariff Act. It was named after its sponsors, Senator Reed Smoot and Representative Willis Hawley. It raised tariffs on more than 20,000 imported goods. Many senior economists urged Hoover not to sign it. He gave in to pressure from his party and business leaders. On 17 June 1930, he signed it anyway.",
+          "body": "As the economy shrank, many Americans wanted to protect their jobs from foreign competition. Some pushed for higher taxes on imports, called tariffs. During the 1928 election campaign, Herbert Hoover had promised to help struggling farmers by raising tariffs on imported farm products.\n\nIn 1930, Congress passed the Smoot-Hawley Tariff Act. It was named after its sponsors, Senator Reed Smoot and Representative Willis Hawley. It raised tariffs on more than 20,000 imported goods. Many senior economists urged Hoover not to sign it. He gave in to pressure from his party and business leaders. On 17 June 1930, Hoover signed it anyway.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -825,7 +825,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "On 17 June 1930, he signed it anyway"
+      "quote": "On 17 June 1930, Hoover signed it anyway"
     },
     {
       "id": "great-depression.q015",
@@ -1211,21 +1211,21 @@
       "id": "great-depression.q034",
       "title_id": "great-depression",
       "lesson_id": "great-depression.l11",
-      "prompt": "What ended the Depression?",
+      "prompt": "About how many people left civilian work for the war when America mobilised in 1941?",
       "options": [
-        "The Smoot-Hawley Tariff",
-        "The outbreak of the Second World War",
-        "The 1937 recession",
-        "The end of the New Deal"
+        "About 1 million",
+        "About 10 million",
+        "About 25 million",
+        "About 50 million"
       ],
       "correct_index": 1,
-      "explanation": "The outbreak of the Second World War in 1939 ended the Depression.",
+      "explanation": "When America mobilised in 1941, about 10 million people left civilian work for the war.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "The outbreak of the Second World War in 1939 ended the Depression"
+      "quote": "about 10 million people left civilian work for the war"
     },
     {
       "id": "great-depression.q035",
