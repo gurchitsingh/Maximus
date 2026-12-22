@@ -35,13 +35,15 @@ class QuizTopBar extends ConsumerWidget {
   }
 }
 
-/// Answer bounce (DESIGN_SPEC 6): the picked option hops up when right and
-/// nudges 6 dp sideways when wrong. Reduced motion fades instead.
+/// Answer bounce (DESIGN_SPEC 6): the picked option hops up, and a wrong one
+/// then nudges 6 dp sideways. Options that are neither picked nor right dim,
+/// so the eye goes to the answer. Reduced motion fades instead of moving.
 class AnswerMotion extends StatefulWidget {
   const AnswerMotion({
     super.key,
     required this.state,
     required this.picked,
+    this.dimmed = false,
     required this.child,
   });
 
@@ -49,6 +51,9 @@ class AnswerMotion extends StatefulWidget {
 
   /// Only the option the user tapped moves.
   final bool picked;
+
+  /// Answered, and neither the pick nor the right answer.
+  final bool dimmed;
   final Widget child;
 
   @override
@@ -57,10 +62,8 @@ class AnswerMotion extends StatefulWidget {
 
 class _AnswerMotionState extends State<AnswerMotion>
     with SingleTickerProviderStateMixin {
-  late final _c = AnimationController(
-    vsync: this,
-    duration: const Duration(milliseconds: 280),
-  );
+  static const _nudge = Duration(milliseconds: 240);
+  late final _c = AnimationController(vsync: this, duration: MxMotion.hop);
 
   @override
   void didUpdateWidget(AnswerMotion old) {
@@ -68,6 +71,9 @@ class _AnswerMotionState extends State<AnswerMotion>
     if (old.state == AnswerState.idle &&
         widget.state != AnswerState.idle &&
         widget.picked) {
+      _c.duration = widget.state == AnswerState.right
+          ? MxMotion.hop
+          : MxMotion.hop + _nudge;
       _c.forward(from: 0);
     }
   }
@@ -83,15 +89,21 @@ class _AnswerMotionState extends State<AnswerMotion>
     final reduced = MxMotion.reduced(context);
     return AnimatedBuilder(
       animation: _c,
-      child: widget.child,
+      child: AnimatedOpacity(
+        opacity: widget.dimmed ? MxMotion.dimmed : 1,
+        duration: reduced ? Duration.zero : MxMotion.fade,
+        child: widget.child,
+      ),
       builder: (_, child) {
         final moving = _c.isAnimating;
         final t = _c.value;
         final offset = !moving || reduced
             ? Offset.zero
             : widget.state == AnswerState.right
-            ? Offset(0, -6 * math.sin(math.pi * t))
-            : Offset(6 * math.sin(2 * math.pi * t) * (1 - t), 0);
+            ? Offset(0, SelectionHop.offsetAt(t))
+            : t < 0.5
+            ? Offset(0, SelectionHop.offsetAt(t * 2))
+            : Offset(12 * math.sin(4 * math.pi * t) * (1 - t), 0);
         // One widget shape in every state, so the option keeps its ink.
         return Opacity(
           opacity: moving && reduced ? 0.5 + 0.5 * t : 1,

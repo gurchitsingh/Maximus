@@ -117,6 +117,8 @@ void main() {
     expect(h.tts.spoken.single, startsWith('A village on seven hills.'));
 
     for (var i = 1; i < 6; i++) {
+      await tester.dragFrom(const Offset(200, 500), const Offset(0, -3000));
+      await tester.pumpAndSettle();
       await tapAndSettle(tester, find.bySemanticsLabel('Next lesson'));
       expect(find.text('Lesson ${i + 1} of 6'), findsOneWidget);
     }
@@ -126,6 +128,8 @@ void main() {
     );
     expect(progress.where((r) => r.completedAt != null), hasLength(5));
 
+    await tester.dragFrom(const Offset(200, 500), const Offset(0, -3000));
+    await tester.pumpAndSettle();
     await tapAndSettle(tester, find.bySemanticsLabel('Finish lesson'));
     expect(find.text('Topic finished'), findsOneWidget);
     expect(find.text('Take the final test'), findsOneWidget);

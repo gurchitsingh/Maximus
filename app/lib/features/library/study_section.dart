@@ -1,6 +1,6 @@
 // "Your study list": the first Library section, under the hero (DESIGN_SPEC
 // 15.3, CONTRACTS 19). Row tap opens the reader at the next unfinished lesson
-// and swipe removes (FLOW 5, DESIGN_SPEC 11.12). Empty: picture, text, link.
+// and swipe removes (FLOW 5, DESIGN_SPEC 11.12). Empty: two lines and a button.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -43,7 +43,7 @@ class StudySection extends ConsumerWidget {
         ),
         const SizedBox(height: MxSpace.headingToContent),
         if (items.isEmpty)
-          _empty(context, c)
+          _empty(context)
         else ...[
           _primary(context, ref, [for (final i in items) i.titleId]),
           for (final item in items)
@@ -74,49 +74,23 @@ class StudySection extends ConsumerWidget {
     );
   }
 
-  Widget _empty(BuildContext context, Catalogue c) {
-    final m = context.mx;
-    final greece = c.title('ancient-greece') ?? c.titles.firstOrNull;
-    return Container(
-      margin: const EdgeInsets.symmetric(horizontal: 20),
-      padding: const EdgeInsets.all(14),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: m.divider, width: 2),
-      ),
+  /// Kept short, so the posters stay near the top of Library.
+  Widget _empty(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 20),
       child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Row(
-            children: [
-              if (greece != null) ...[
-                ClipRRect(
-                  borderRadius: BorderRadius.circular(MxRadius.thumb),
-                  child: SizedBox.square(
-                    dimension: 64,
-                    child: TitleArt(data: titleArt(greece, c.image)),
-                  ),
-                ),
-                const SizedBox(width: 14),
-              ],
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'Your study list is empty',
-                      style: MxText.rowTitle.copyWith(color: m.text),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      'Add a topic and it waits here.',
-                      style: MxText.body.copyWith(color: m.textMuted),
-                    ),
-                  ],
-                ),
-              ),
-            ],
+          Text(
+            'Your study list is empty',
+            style: MxText.rowTitle.copyWith(color: context.mx.text),
           ),
-          const SizedBox(height: 14),
+          const SizedBox(height: 2),
+          Text(
+            'Add a topic and it waits here.',
+            style: MxText.body.copyWith(color: context.mx.textMuted),
+          ),
+          const SizedBox(height: 10),
           PrimaryButton(label: 'Browse topics', onPressed: onBrowse),
         ],
       ),

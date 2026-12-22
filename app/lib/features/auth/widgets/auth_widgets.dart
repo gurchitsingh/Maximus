@@ -130,8 +130,8 @@ class AuthField extends StatelessWidget {
       borderRadius: BorderRadius.circular(MxRadius.tile),
       borderSide: BorderSide(color: color, width: 2),
     );
-    return SizedBox(
-      height: 56,
+    return ConstrainedBox(
+      constraints: const BoxConstraints(minHeight: 56),
       child: TextField(
         controller: controller,
         focusNode: focusNode,

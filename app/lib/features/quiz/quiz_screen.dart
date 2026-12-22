@@ -15,6 +15,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
+import '../../core/util/haptics.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
@@ -131,6 +132,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
   void _answer(int option) {
     if (!_attempt!.answer(_index, option)) return;
     final question = _questions[_index];
+    MxHaptics.answer(right: option == question.correctIndex);
     final repo = ref.read(quizRepositoryProvider);
     // A lost seen mark only means this question may come up again.
     _seenWrites = _seenWrites
@@ -302,6 +304,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                     key: ValueKey('${q.id}:$i'),
                     state: stateOf(i),
                     picked: picked == i,
+                    dimmed: answered && picked != i && i != q.correctIndex,
                     child: AnswerOption(
                       label: q.options[i],
                       state: stateOf(i),

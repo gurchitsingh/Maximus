@@ -227,10 +227,13 @@ class JourneyNodeTile extends StatelessWidget {
               size: 18,
               color: current ? c.accentText : c.textMuted,
             )
-          : Text(
-              '${node.lesson?.index ?? ''}',
-              style: MxText.meta.copyWith(
-                color: current ? c.accentText : c.text,
+          : FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                '${node.lesson?.index ?? ''}',
+                style: MxText.meta.copyWith(
+                  color: current ? c.accentText : c.text,
+                ),
               ),
             ),
     );

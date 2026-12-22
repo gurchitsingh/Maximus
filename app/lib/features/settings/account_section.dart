@@ -111,13 +111,7 @@ Future<bool> _confirm(
           onPressed: () => Navigator.pop(ctx, false),
         ),
         const SizedBox(height: 10),
-        SizedBox(
-          height: 52,
-          child: PrimaryButton(
-            label: go,
-            onPressed: () => Navigator.pop(ctx, true),
-          ),
-        ),
+        PrimaryButton(label: go, onPressed: () => Navigator.pop(ctx, true)),
       ],
     ),
   );
@@ -330,12 +324,13 @@ class _DeleteAccountDialogState extends ConsumerState<DeleteAccountDialog> {
           onPressed: _busy ? null : () => Navigator.of(context).pop(),
         ),
         const SizedBox(height: 10),
-        SizedBox(
-          height: 52,
+        ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 52),
           child: MxPressable(
             onPressed: _busy || !ready ? null : _delete,
             fill: c.error,
             child: Center(
+              heightFactor: 1,
               child: _busy
                   ? SizedBox.square(
                       dimension: 22,
@@ -346,6 +341,7 @@ class _DeleteAccountDialogState extends ConsumerState<DeleteAccountDialog> {
                     )
                   : Text(
                       'Delete my account',
+                      textAlign: TextAlign.center,
                       style: MxText.buttonL.copyWith(color: c.onAccent),
                     ),
             ),

@@ -5,10 +5,12 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme/tokens.dart';
 import '../theme/typography.dart';
+import '../util/haptics.dart';
+import 'micro_motion.dart';
 import 'mx_icon.dart';
 
-/// Shared tap surface: stadium-shaped ink, pressed overlay, focus ring,
-/// disabled opacity. Every button below is built on it.
+/// Shared tap surface: stadium-shaped ink, pressed overlay and press-down,
+/// focus ring, disabled opacity. Every button below is built on it.
 class MxPressable extends StatefulWidget {
   const MxPressable({
     super.key,
@@ -45,6 +47,20 @@ class MxPressable extends StatefulWidget {
 
 class _MxPressableState extends State<MxPressable> {
   bool _focused = false;
+  final _pressed = ValueNotifier(false);
+
+  @override
+  void didUpdateWidget(MxPressable old) {
+    super.didUpdateWidget(old);
+    // Disabled mid-press: the ink may report no release.
+    if (widget.onPressed == null) _pressed.value = false;
+  }
+
+  @override
+  void dispose() {
+    _pressed.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -68,6 +84,9 @@ class _MxPressableState extends State<MxPressable> {
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: widget.onPressed,
+        onHighlightChanged: (p) {
+          if (mounted) _pressed.value = p;
+        },
         onFocusChange: (f) => setState(() => _focused = f),
         customBorder: shape,
         overlayColor: WidgetStateProperty.resolveWith(
@@ -103,7 +122,10 @@ class _MxPressableState extends State<MxPressable> {
       toggled: widget.toggled,
       label: widget.semanticLabel,
       excludeSemantics: widget.semanticLabel != null,
-      child: Opacity(opacity: enabled ? 1 : 0.4, child: body),
+      child: Opacity(
+        opacity: enabled ? 1 : 0.4,
+        child: PressDown(pressed: _pressed, child: body),
+      ),
     );
   }
 }
@@ -134,6 +156,9 @@ Widget _labelRow(
   Color color, {
   bool trailingIcon = false,
   double gap = 8,
+
+  // Study list buttons: a plus that turns into a tick, instead of [icon].
+  bool? added,
 }) {
   // No maxLines: at 200% text scale a long label wraps and the button grows.
   final text = Text(
@@ -141,8 +166,10 @@ Widget _labelRow(
     style: style.copyWith(color: color),
     textAlign: TextAlign.center,
   );
-  if (icon == null) return text;
-  final i = MxIcon(icon, size: iconSize, color: color);
+  if (icon == null && added == null) return text;
+  final i = added == null
+      ? MxIcon(icon!, size: iconSize, color: color)
+      : PlusTick(added: added, size: iconSize, color: color);
   return Row(
     mainAxisSize: MainAxisSize.min,
     mainAxisAlignment: MainAxisAlignment.center,
@@ -228,24 +255,33 @@ class AccentOutlineButton extends StatelessWidget {
     required this.onPressed,
     this.icon,
     this.toggled,
-  });
+  }) : _studyList = false;
+
+  const AccentOutlineButton._studyList({
+    super.key,
+    required this.label,
+    required this.onPressed,
+    required this.toggled,
+  }) : icon = null,
+       _studyList = true;
 
   final String label;
   final VoidCallback? onPressed;
   final MxIcons? icon;
   final bool? toggled;
+  final bool _studyList;
 
-  /// The title sheet's study-list toggle.
+  /// The title sheet's study-list toggle: the plus turns into a tick, with
+  /// a light haptic when the title is added.
   factory AccentOutlineButton.studyList({
     Key? key,
     required bool added,
     required VoidCallback? onPressed,
-  }) => AccentOutlineButton(
+  }) => AccentOutlineButton._studyList(
     key: key,
     label: added ? 'Added to study list' : 'Add to study list',
-    icon: added ? MxIcons.check : MxIcons.plus,
     toggled: added,
-    onPressed: onPressed,
+    onPressed: _withAddedHaptic(added, onPressed),
   );
 
   @override
@@ -261,13 +297,29 @@ class AccentOutlineButton extends StatelessWidget {
           heightFactor: 1,
           child: Padding(
             padding: _wrapPad,
-            child: _labelRow(label, MxText.buttonM, icon, 22, c.accentText),
+            child: _labelRow(
+              label,
+              MxText.buttonM,
+              icon,
+              22,
+              c.accentText,
+              added: _studyList ? toggled : null,
+            ),
           ),
         ),
       ),
     );
   }
 }
+
+/// [onPressed] with a light haptic when the tap adds (not removes) a title.
+VoidCallback? _withAddedHaptic(bool added, VoidCallback? onPressed) =>
+    onPressed == null || added
+    ? onPressed
+    : () {
+        MxHaptics.added();
+        onPressed();
+      };
 
 /// Add (match card): filled "Add" ↔ outlined "Added", with the 220 ms pop.
 class AddButton extends StatefulWidget {
@@ -321,7 +373,7 @@ class _AddButtonState extends State<AddButton>
       child: _growingBox(
         minHeight: 48,
         child: MxPressable(
-          onPressed: widget.onPressed,
+          onPressed: _withAddedHaptic(added, widget.onPressed),
           toggled: added,
           fill: added ? null : c.accent,
           border: added ? BorderSide(color: c.accentText, width: 2) : null,
@@ -332,10 +384,11 @@ class _AddButtonState extends State<AddButton>
               child: _labelRow(
                 added ? 'Added' : 'Add',
                 MxText.buttonS,
-                added ? MxIcons.check : MxIcons.plus,
+                null,
                 18,
                 color,
                 gap: 6,
+                added: added,
               ),
             ),
           ),

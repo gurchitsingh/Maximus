@@ -1,5 +1,7 @@
 // Title surfaces for Home, Library and Study: hero banner (DESIGN_SPEC 7.4),
 // resume card (7.5), study rows (7.6) and the poster row (7.3, 3).
+import 'dart:math' as math;
+
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/tokens.dart';
@@ -11,7 +13,8 @@ import 'progress_bars.dart';
 import 'section_header.dart';
 import 'title_art.dart';
 
-/// Library "Featured": full width, h430, art cover, scrim, title + Start.
+/// Library "Featured": full width, h380, 4:3 art at the top (so the whole
+/// subject shows, not a zoomed corner), scrim, title + Start.
 class HeroBanner extends StatelessWidget {
   const HeroBanner({
     super.key,
@@ -32,6 +35,8 @@ class HeroBanner extends StatelessWidget {
   final VoidCallback? onStart;
   final String startLabel;
 
+  static const _height = 380.0;
+
   static const _shadow = [
     Shadow(color: MxFixed.heroShadow, offset: Offset(0, 3)),
   ];
@@ -47,12 +52,23 @@ class HeroBanner extends StatelessWidget {
         behavior: HitTestBehavior.opaque,
         onTap: onTap,
         child: SizedBox(
-          height: 430,
+          height: _height,
           child: Stack(
             fit: StackFit.expand,
             children: [
-              TitleArt(data: art),
-              const ArtScrim(alpha: 0.96, from: 0.06, to: 0.6),
+              ColoredBox(color: art.bg),
+              LayoutBuilder(
+                builder: (context, box) => Align(
+                  alignment: Alignment.topCenter,
+                  child: SizedBox(
+                    width: box.maxWidth,
+                    height: math.min(box.maxWidth * 0.75, _height),
+                    child: TitleArt(data: art),
+                  ),
+                ),
+              ),
+              // Opaque past the art's lower edge, so no seam shows.
+              const ArtScrim(alpha: 0.96, from: 0.23, to: 0.55),
               Positioned(
                 left: 20,
                 right: 20,

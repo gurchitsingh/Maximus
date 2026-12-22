@@ -29,6 +29,8 @@ Future<void> main() async {
   final stored = await db.settingsDao.readAll();
   runApp(
     ProviderScope(
+      // Screens show their own "Try again"; see providers.dart.
+      retry: (_, _) => null,
       overrides: [
         databaseProvider.overrideWithValue(db),
         initialThemeSettingsProvider.overrideWithValue(

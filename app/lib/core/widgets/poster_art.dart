@@ -13,16 +13,54 @@ import 'package:material_ui/material_ui.dart';
 /// App-side crops of the 200 x 300 artboard (DESIGN_SPEC 8.1).
 enum PosterCrop {
   poster(0, 0, 200, 300),
-  banner(0, 50, 200, 100),
+  banner(0, 50, 200, 100, lead: 0.5),
+  hero(0, 50, 200, 150, lead: 0.42),
   square(20, 40, 160, 160);
 
-  const PosterCrop(this.x, this.y, this.width, this.height);
+  const PosterCrop(this.x, this.y, this.width, this.height, {this.lead});
   final double x;
   final double y;
   final double width;
   final double height;
 
+  /// Set on wide crops, which move with the subject: how far down the window
+  /// the subject's centre sits (0 top, 1 bottom).
+  final double? lead;
+
   double get aspectRatio => width / height;
+
+  /// Artboard y of each bundled poster's most recognisable part.
+  static const focusY = <String, double>{
+    'american-civil-war': 150,
+    'american-revolution': 127,
+    'ancient-egypt': 195,
+    'ancient-greece': 125,
+    'ancient-india': 130,
+    'british-empire': 137,
+    'cold-war': 140,
+    'french-revolution': 90,
+    'indian-independence': 140,
+    'industrial-revolution': 140,
+    'mongol-empire': 150,
+    'napoleon': 150,
+    'ottoman-empire': 124,
+    'renaissance': 155,
+    'roman-history': 212,
+    'russian-revolution': 125,
+    'vikings': 140,
+    'ww1': 135,
+    'ww2': 140,
+  };
+
+  /// The part of the artboard this crop shows for [titleId].
+  Rect windowFor(String titleId) {
+    final focus = focusY[titleId];
+    final at = lead;
+    final top = focus == null || at == null
+        ? y
+        : (focus - at * height).clamp(0.0, 300 - height);
+    return Rect.fromLTWH(x, top, width, height);
+  }
 }
 
 enum PosterMode { pair, wash, single }
@@ -156,14 +194,15 @@ class BundledPosterArt extends StatelessWidget {
       aspectRatio: crop.aspectRatio,
       child: LayoutBuilder(
         builder: (context, c) {
-          final scale = c.maxWidth / crop.width;
+          final window = crop.windowFor(titleId);
+          final scale = c.maxWidth / window.width;
           return ClipRect(
             child: Stack(
               fit: StackFit.expand,
               children: [
                 Positioned(
-                  left: -crop.x * scale,
-                  top: -crop.y * scale,
+                  left: -window.left * scale,
+                  top: -window.top * scale,
                   width: 200 * scale,
                   height: 300 * scale,
                   child: SvgPicture.asset(

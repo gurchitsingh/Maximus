@@ -275,6 +275,18 @@ abstract final class MxMotion {
   static const celebration = Duration(milliseconds: 1600);
   static const fade = Duration(milliseconds: 150);
 
+  // Micro-interactions (core/widgets/micro_motion.dart).
+  static const pressDown = Duration(milliseconds: 90);
+  static const pressUp = Duration(milliseconds: 140);
+  static const hop = Duration(milliseconds: 240);
+  static const plusTick = Duration(milliseconds: 240);
+  static const underline = Duration(milliseconds: 700);
+  static const double pressScale = 0.97;
+  static const double hopHeight = 6;
+
+  /// Opacity of quiz options that were neither picked nor right.
+  static const double dimmed = 0.6;
+
   static const double tilePopScale = 1.04;
   static const double ratingScale = 1.08;
   static const double addedPopScale = 1.08;

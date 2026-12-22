@@ -12,6 +12,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/theme/theme_controller.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
+import '../../core/util/haptics.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/db/tables/user_tables.dart' show SettingKeys;
 import '../../data/models/title.dart';
@@ -314,7 +315,9 @@ class _InterestsState extends ConsumerState<OnboardingInterestsScreen> {
   void _toggle(String id) {
     final ok = ref.read(onboardingProvider.notifier).toggleTopic(id);
     setState(() => _full = !ok);
-    if (!ok) {
+    if (ok) {
+      MxHaptics.pick();
+    } else {
       SemanticsService.sendAnnouncement(
         View.of(context),
         'Five picked. Tap one to swap it out.',
@@ -365,11 +368,13 @@ class _LeadersState extends ConsumerState<OnboardingLeadersScreen> {
             _PickTile(
               label: l.name,
               selected: picks.contains(l.key),
-              onTap: () => setState(
-                () => _full = !ref
+              onTap: () {
+                final ok = ref
                     .read(onboardingProvider.notifier)
-                    .toggleLeader(l.key),
-              ),
+                    .toggleLeader(l.key);
+                if (ok) MxHaptics.pick();
+                setState(() => _full = !ok);
+              },
             ),
         ],
       ),
@@ -377,7 +382,7 @@ class _LeadersState extends ConsumerState<OnboardingLeadersScreen> {
   }
 }
 
-/// A choice tile. It pops when picked.
+/// A choice tile. It hops when picked and stays slightly larger.
 class _PickTile extends StatelessWidget {
   const _PickTile({
     required this.label,
@@ -393,34 +398,42 @@ class _PickTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.mx;
     final still = MediaQuery.disableAnimationsOf(context);
-    return AnimatedScale(
-      scale: selected ? 1.04 : 1,
-      duration: still ? Duration.zero : const Duration(milliseconds: 140),
-      curve: Curves.easeOutBack,
-      child: SizedBox(
-        height: 48,
-        child: MxPressable(
-          onPressed: onTap,
-          toggled: selected,
-          semanticLabel: label,
-          fill: selected ? c.accent : null,
-          border: BorderSide(color: selected ? c.accent : c.divider, width: 2),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                if (selected) ...[
-                  MxIcon(MxIcons.check, size: 18, color: c.onAccent),
-                  const SizedBox(width: 6),
-                ],
-                Text(
-                  label,
-                  style: MxText.chip.copyWith(
-                    color: selected ? c.onAccent : c.text,
+    return SelectionHop(
+      selected: selected,
+      child: AnimatedScale(
+        scale: selected ? 1.04 : 1,
+        duration: still ? Duration.zero : const Duration(milliseconds: 140),
+        curve: Curves.easeOutBack,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: MxSpace.minTouch),
+          child: MxPressable(
+            onPressed: onTap,
+            toggled: selected,
+            semanticLabel: label,
+            fill: selected ? c.accent : null,
+            border: BorderSide(
+              color: selected ? c.accent : c.divider,
+              width: 2,
+            ),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  if (selected) ...[
+                    MxIcon(MxIcons.check, size: 18, color: c.onAccent),
+                    const SizedBox(width: 6),
+                  ],
+                  Flexible(
+                    child: Text(
+                      label,
+                      style: MxText.chip.copyWith(
+                        color: selected ? c.onAccent : c.text,
+                      ),
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         ),
@@ -544,7 +557,10 @@ class OnboardingSourceScreen extends ConsumerWidget {
             _PickTile(
               label: s.label,
               selected: answer == s.value,
-              onTap: () => ctrl.saveFoundUs(s),
+              onTap: () {
+                MxHaptics.pick();
+                ctrl.saveFoundUs(s);
+              },
             ),
         ],
       ),

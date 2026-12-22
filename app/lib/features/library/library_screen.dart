@@ -31,7 +31,7 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
     if (ctx == null) return;
     Scrollable.ensureVisible(
       ctx,
-      duration: MxMotion.fade,
+      duration: MxMotion.reduced(context) ? Duration.zero : MxMotion.fade,
       curve: Curves.easeOut,
     );
   }
@@ -91,6 +91,9 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
 
     return ListView(
       primary: false,
+      // Far enough that "Topics for you" is built, so Browse topics can scroll
+      // to it even at 200% text on a small phone.
+      scrollCacheExtent: const ScrollCacheExtent.pixels(800),
       padding: const EdgeInsets.only(bottom: 20),
       children: [
         StudySection(catalogue: c, onBrowse: _browse),
@@ -98,7 +101,7 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
           Padding(
             padding: const EdgeInsets.only(top: MxSpace.sectionGap),
             child: HeroBanner(
-              art: titleArt(featured, c.image, crop: PosterCrop.banner),
+              art: titleArt(featured, c.image, crop: PosterCrop.hero),
               lines: featured.posterLines,
               brief: featured.brief,
               onTap: () => open(featured.id),

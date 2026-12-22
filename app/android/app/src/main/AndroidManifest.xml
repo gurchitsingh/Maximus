@@ -2,7 +2,7 @@
     <!-- The /v1 API and content images (CONTRACTS 3). -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="maximus"
+        android:label="Maximus"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="false">

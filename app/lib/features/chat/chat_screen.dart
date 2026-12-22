@@ -458,7 +458,7 @@ class _LessonTag extends StatelessWidget {
     final c = context.mx;
     final label = 'From lesson ${ref.index}';
     return ConstrainedBox(
-      constraints: const BoxConstraints(minHeight: 44),
+      constraints: const BoxConstraints(minHeight: MxSpace.minTouch),
       child: MxPressable(
         onPressed: onTap,
         semanticLabel: label,

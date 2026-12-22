@@ -3,6 +3,7 @@ export 'buttons.dart';
 export 'cards.dart';
 export 'chips.dart';
 export 'match_badge.dart';
+export 'micro_motion.dart';
 export 'mx_bottom_sheet.dart';
 export 'mx_icon.dart';
 export 'mx_logo.dart';

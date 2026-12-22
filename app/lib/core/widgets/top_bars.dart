@@ -6,7 +6,7 @@ import '../theme/typography.dart';
 import 'buttons.dart';
 import 'mx_icon.dart';
 
-/// Tab screens: h64, pad 0 12 0 20. Optional leading (Home logo) and
+/// Tab screens: h64 (grows with large text), pad 0 12 0 20. Optional leading (Home logo) and
 /// trailing (Settings button).
 class MxTabTopBar extends StatelessWidget {
   const MxTabTopBar({
@@ -22,10 +22,10 @@ class MxTabTopBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      height: MxSpace.topBarHeight,
+    return ConstrainedBox(
+      constraints: const BoxConstraints(minHeight: MxSpace.topBarHeight),
       child: Padding(
-        padding: const EdgeInsets.only(left: 20, right: 12),
+        padding: const EdgeInsets.fromLTRB(20, 4, 12, 4),
         child: Row(
           children: [
             if (leading != null) ...[leading!, const SizedBox(width: 12)],
@@ -34,7 +34,7 @@ class MxTabTopBar extends StatelessWidget {
                 header: true,
                 child: Text(
                   title,
-                  maxLines: 1,
+                  maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: MxText.screenTitle.copyWith(color: context.mx.text),
                 ),
@@ -48,7 +48,7 @@ class MxTabTopBar extends StatelessWidget {
   }
 }
 
-/// Pushed screens: h64, pad 0 12 0 4, Back + title, or Back + kicker and
+/// Pushed screens: h64 (grows with large text), pad 0 12 0 4, Back + title, or Back + kicker and
 /// subtitle (topic screens).
 class MxPushedTopBar extends StatelessWidget {
   const MxPushedTopBar({
@@ -72,10 +72,10 @@ class MxPushedTopBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return SizedBox(
-      height: MxSpace.topBarHeight,
+    return ConstrainedBox(
+      constraints: const BoxConstraints(minHeight: MxSpace.topBarHeight),
       child: Padding(
-        padding: const EdgeInsets.only(left: 4, right: 12),
+        padding: const EdgeInsets.fromLTRB(4, 4, 12, 4),
         child: Row(
           children: [
             MxIconButton(
@@ -88,17 +88,19 @@ class MxPushedTopBar extends StatelessWidget {
               child: kicker == null
                   ? Text(
                       title,
-                      maxLines: 1,
+                      maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                       style: MxText.screenTitle.copyWith(color: c.text),
                     )
                   : Column(
+                      mainAxisSize: MainAxisSize.min,
                       mainAxisAlignment: MainAxisAlignment.center,
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
                           kicker!.toUpperCase(),
-                          maxLines: 1,
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
                           style: MxText.kicker.copyWith(
                             color: kickerColor ?? c.accentText,
                           ),
@@ -106,7 +108,7 @@ class MxPushedTopBar extends StatelessWidget {
                         const SizedBox(height: 4),
                         Text(
                           title,
-                          maxLines: 1,
+                          maxLines: 2,
                           overflow: TextOverflow.ellipsis,
                           style: MxText.rowTitleL.copyWith(color: c.text),
                         ),

@@ -136,10 +136,8 @@ class TitleSheet extends ConsumerWidget {
           ),
         ],
         const SizedBox(height: 12),
-        AccentOutlineButton(
-          label: added ? 'Added to study list' : 'Add to study list',
-          icon: added ? MxIcons.check : MxIcons.plus,
-          toggled: added,
+        AccentOutlineButton.studyList(
+          added: added,
           onPressed: () => repo.setOnStudyList(titleId, !added),
         ),
       ],

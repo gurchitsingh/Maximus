@@ -7,6 +7,9 @@ import '../core/theme/theme_controller.dart';
 import '../core/widgets/mx_logo.dart';
 import 'router.dart';
 
+/// Upper bound for the OS text scale (115%).
+const double kMaxTextScale = 1.15;
+
 class MaximusApp extends ConsumerWidget {
   const MaximusApp({super.key});
 
@@ -21,10 +24,10 @@ class MaximusApp extends ConsumerWidget {
       routerConfig: ref.watch(routerProvider),
       builder: (context, child) => AnnotatedRegion<SystemUiOverlayStyle>(
         value: MxTheme.systemOverlay(settings.variant),
-        // Respect the OS font scale, but cap it so fixed-height controls
-        // (48 to 56 dp) keep their text inside.
+        // Follow the OS font scale only up to kMaxTextScale: larger made
+        // text far too big on real phones.
         child: MediaQuery.withClampedTextScaling(
-          maxScaleFactor: 1.15,
+          maxScaleFactor: kMaxTextScale,
           child: child!,
         ),
       ),

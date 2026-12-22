@@ -12,6 +12,7 @@ import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
 import '../../core/util/colors.dart';
+import '../../core/util/haptics.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/db/app_database.dart';
 import '../../data/models/title.dart';
@@ -77,6 +78,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
 
   Future<void> _next(TitleDetail d, Lesson lesson) async {
     await _tts.stop();
+    if (!mounted) return;
     final i = d.lessons.indexWhere((l) => l.id == lesson.id);
     if (i >= 0 && i < d.lessons.length - 1) {
       _goTo(d.lessons[i + 1]);
@@ -215,7 +217,7 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
     // never write to the database during build.
     if (_page > 0 || lesson.pages.length == 1) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) _onPage(_page);
+        if (mounted) _onPage(_page, opened: true);
       });
     }
   }
@@ -229,13 +231,15 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
     super.dispose();
   }
 
-  void _onPage(int i) {
+  /// [opened]: the screen started on this page, so nothing was finished.
+  void _onPage(int i, {bool opened = false}) {
     setState(() => _page = i);
     // Reaching the last page marks the lesson read (LESSON_FORMAT 5.3).
-    if (i == lesson.pages.length - 1) _markRead();
+    if (i == lesson.pages.length - 1) _markRead(opened: opened);
   }
 
-  void _markRead() {
+  void _markRead({bool opened = false}) {
+    if (_marked == null && !opened) MxHaptics.lessonDone();
     _marked ??= ref.read(userStateRepositoryProvider).completeLesson(lesson);
   }
 
@@ -515,9 +519,12 @@ class _LessonRow extends StatelessWidget {
                 ),
                 child: done
                     ? MxIcon(MxIcons.check, size: 16, color: c.onAccent)
-                    : Text(
-                        '${lesson.index}',
-                        style: MxText.meta.copyWith(color: c.text),
+                    : FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          '${lesson.index}',
+                          style: MxText.meta.copyWith(color: c.text),
+                        ),
                       ),
               ),
               const SizedBox(width: 14),
