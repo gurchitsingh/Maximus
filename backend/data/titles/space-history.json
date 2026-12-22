@@ -52,7 +52,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 20 June 1944, a V-2 test rocket flew straight up, higher than 100 kilometres. Later, 100 kilometres was chosen as the edge of space. So the V-2 became the first human-made object to reach space.\n\nFrom September 1944, more than 3,000 V-2s were fired at London, Antwerp and Liège. An estimated 9,000 people were killed by them. A further 12,000 forced labourers and concentration camp prisoners died building them. After the war, the victors raced to capture German rocket experts and technology.",
+          "body": "On 20 June 1944, a V-2 test rocket flew straight up, higher than 100 kilometres. Later, 100 kilometres was chosen as the edge of space. So the V-2 became the first human-made object to reach space.\n\nFrom September 1944, more than 3,000 V-2s were fired at London, Antwerp and Liège. An estimated 9,000 people were killed by them. A further 12,000 forced labourers and concentration camp prisoners died building them. After the war, the victors raced to capture German rocket experts and technology. The rocket had been developed at the army research centre at Peenemünde.",
           "blocks": [
             {
               "type": "key",
@@ -97,7 +97,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 4 October 1957, the Soviet Union launched Sputnik 1. It was the first artificial satellite to orbit Earth. It was a polished metal ball, 58 centimetres wide, with four long antennas. Its radio beeps could be picked up by amateur radio operators around the world.\n\nAmericans were shocked. The Sputnik crisis began the Space Race. A month later, Sputnik 2 carried a dog named Laika into orbit. She was the first animal to orbit Earth, but she died during the flight.",
+          "body": "On 4 October 1957, the Soviet Union launched Sputnik 1. It was the first artificial satellite to orbit Earth. It was a polished metal ball, 58 centimetres wide, with four long antennas. Its radio beeps could be picked up by amateur radio operators around the world. Sputnik 1 fell back into the atmosphere on 4 January 1958.\n\nAmericans were shocked. The Sputnik crisis began the Space Race. A month later, Sputnik 2 carried a dog named Laika into orbit. She was the first animal to orbit Earth, but she died during the flight.",
           "blocks": [
             {
               "type": "key",
@@ -143,7 +143,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Gagarin became the first human to orbit Earth. His flight made one full orbit and took 108 minutes from launch to landing. Near the end, he ejected and came down by parachute, separate from his capsule. He became a world hero.\n\nTwo years later, on 16 June 1963, Valentina Tereshkova flew on Vostok 6. She became the first woman in space. She orbited Earth 48 times in almost three days. She was just twenty-six years old.",
+          "body": "Gagarin became the first human to orbit Earth. His flight made one full orbit and took 108 minutes from launch to landing. Near the end, he ejected and came down by parachute, separate from his capsule. He became a world hero.\n\nTwo years later, on 16 June 1963, Valentina Tereshkova flew on Vostok 6. She became the first woman in space. She orbited Earth 48 times in almost three days. She was just twenty-six years old. Before joining the space programme, she had been a textile factory worker.",
           "blocks": [
             {
               "type": "key",
@@ -177,7 +177,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Soviet successes alarmed the United States. Space had become a contest of national prestige and technology. It was also linked to the race to build missiles.\n\nJust weeks after Gagarin's flight, President John F. Kennedy raised the stakes. On 25 May 1961, he asked Congress to commit to a bold goal. America would land a man on the Moon and return him safely to Earth before the end of the decade. Both countries began building giant rockets. The Americans called theirs the Saturn V. The Soviets worked on a rocket called the N1.",
+          "body": "The Soviet successes alarmed the United States. Space had become a contest of national prestige and technology. It was also linked to the race to build missiles.\n\nJust weeks after Gagarin's flight, President John F. Kennedy raised the stakes. On 25 May 1961, he asked Congress to commit to a bold goal. America would land a man on the Moon and return him safely to Earth before the end of the decade. In 1962, he declared, We choose to go to the Moon, at Rice University. Both countries began building giant rockets. The Americans called theirs the Saturn V. The Soviets worked on a rocket called the N1.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -188,7 +188,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The American Moon programme was called Apollo. It cost huge sums of money. But it suffered a terrible setback.\n\nOn 27 January 1967, a fire broke out inside an Apollo capsule during a test on the launch pad. All three astronauts inside were killed: Gus Grissom, Ed White and Roger Chaffee. The mission was later named Apollo 1 in their honour. The cabin was filled with pure oxygen, so the fire spread fast. The hatch could not be opened in time.",
+          "body": "The American Moon programme was called Apollo. It cost huge sums of money. But it suffered a terrible setback.\n\nOn 27 January 1967, a fire broke out inside an Apollo capsule during a test on the launch pad. All three astronauts inside were killed: Gus Grissom, Ed White and Roger Chaffee. The mission was later named Apollo 1 in their honour. The cabin was filled with pure oxygen, so the fire spread fast. The hatch could not be opened in time. The first successful crewed Apollo flight, Apollo 7, followed in October 1968.",
           "blocks": [
             {
               "type": "key",
@@ -233,7 +233,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The moonwalk was broadcast live to an estimated 600 million people. That was about a fifth of the world's population. Armstrong spoke of one small step for man and one giant leap for mankind.\n\nThe two men planted a flag, set up science instruments and collected 21.5 kilograms of Moon rock. After more than 21 hours on the surface, they rejoined Collins. On 24 July, they splashed down safely in the Pacific Ocean. Kennedy's goal had been met.",
+          "body": "The lunar module Eagle had landed in the Sea of Tranquility. The moonwalk was broadcast live to an estimated 600 million people. That was about a fifth of the world's population. Armstrong spoke of one small step for man and one giant leap for mankind.\n\nThe two men planted a flag, set up science instruments and collected 21.5 kilograms of Moon rock. After more than 21 hours on the surface, they rejoined Collins. On 24 July, they splashed down safely in the Pacific Ocean. Kennedy's goal had been met.",
           "blocks": [
             {
               "type": "key",
@@ -278,7 +278,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In July 1975, the Apollo and Soyuz spacecraft docked in orbit. It was the first crewed international space mission. American astronaut Thomas Stafford and Soviet cosmonaut Alexei Leonov greeted each other with a handshake.\n\nMillions watched on television. The crews carried out experiments together. The handshake in space became a symbol of détente. It was an early sign that the rivals could work together in space. Years later, that cooperation would grow much larger.",
+          "body": "In July 1975, the Apollo and Soyuz spacecraft docked in orbit. It was the first crewed international space mission. American astronaut Thomas Stafford and Soviet cosmonaut Alexei Leonov greeted each other with a handshake. It was the last crewed American spaceflight for nearly six years.\n\nMillions watched on television. The crews carried out experiments together. The handshake in space became a symbol of détente. It was an early sign that the rivals could work together in space. Years later, that cooperation would grow much larger.",
           "blocks": [
             {
               "type": "key",
@@ -544,7 +544,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 30 May 2020, a Falcon 9 rocket launched the SpaceX Crew Dragon spacecraft from Florida. On board were NASA astronauts Doug Hurley and Bob Behnken. They flew to the International Space Station.\n\nIt was the first crewed orbital flight from the United States since 2011. It was also the first ever operated by a private company. The two astronauts spent 62 days on the station. A new era of commercial spaceflight had begun.",
+          "body": "On 30 May 2020, a Falcon 9 rocket launched the SpaceX Crew Dragon spacecraft from Florida. On board were NASA astronauts Doug Hurley and Bob Behnken. They flew to the International Space Station.\n\nIt was the first crewed orbital flight from the United States since 2011. It was also the first ever operated by a private company. The two astronauts spent 62 days on the station. A new era of commercial spaceflight had begun. The spacecraft, named Endeavour, returned the astronauts to Earth in August 2020.",
           "blocks": [
             {
               "type": "key",
@@ -1367,7 +1367,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "took 108 minutes from launch to landing"
+      "quote": "in a flight of 108 minutes"
     },
     {
       "id": "space-history.q040",
@@ -1427,7 +1427,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "It was the first crewed international space mission"
+      "quote": "docked in the first crewed international space mission"
     },
     {
       "id": "space-history.q043",
@@ -1548,6 +1548,26 @@
       "quiz_set": "final",
       "page": 2,
       "quote": "the first crewed orbital mission ever operated by a private company"
+    },
+    {
+      "id": "space-history.q049",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l05",
+      "prompt": "Who became the first human to walk on the Moon?",
+      "options": [
+        "Buzz Aldrin",
+        "Michael Collins",
+        "Yuri Gagarin",
+        "Neil Armstrong"
+      ],
+      "correct_index": 3,
+      "explanation": "Armstrong walked on the Moon on 20 July 1969.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Neil Armstrong became the first human to walk on the Moon"
     }
   ],
   "feed_facts": [],

@@ -40,7 +40,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Napoleone di Buonaparte was born on 15 August 1769 in Ajaccio, on the island of Corsica. Just one year earlier, the Republic of Genoa had handed Corsica to France. His father, Carlo, had fought for Corsican independence against the French.\n\nNapoleon grew up speaking Corsican and Italian. He had an elder brother, Joseph, and six younger brothers and sisters. In 1779, at the age of nine, he was sent to school in mainland France. He would have to make his way in a country that had just conquered his homeland.",
+          "body": "Napoleone di Buonaparte was born on 15 August 1769 in Ajaccio, on the island of Corsica. Just one year earlier, the Republic of Genoa had handed Corsica to France. His father, Carlo, had fought for Corsican independence against the French.\n\nNapoleon grew up speaking Corsican and Italian. He had an elder brother, Joseph, and six younger brothers and sisters. In 1779, at the age of nine, he was sent to school in mainland France. He would have to make his way in a country that had just conquered his homeland. In 1784, he was admitted to the École militaire in Paris to train in artillery.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -84,7 +84,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1793, revolutionary France was at war with much of Europe. The southern port of Toulon rebelled against the Republic. On 28 August, an Anglo-Spanish fleet arrived with 13,000 troops to help hold the city.\n\nThe French army laid siege to the port. Its artillery chief had been wounded. A young captain, Napoleon Bonaparte, was given command of the guns. He had friends among the officials sent by the Convention, including Augustin Robespierre. Napoleon drew up a plan to capture a key fort above the harbour. From there, French guns could fire on the enemy ships.",
+          "body": "In 1793, revolutionary France was at war with much of Europe. The southern port of Toulon rebelled against the Republic. On 28 August, an Anglo-Spanish fleet arrived with 13,000 troops to help hold the city.\n\nThe French army laid siege to the port. Its artillery chief had been wounded. A young captain, Napoleon Bonaparte, was given command of the guns. He had friends among the officials sent by the Convention, including Augustin Robespierre. Napoleon drew up a plan to capture a key fort above the harbour. From there, French guns could fire on the enemy ships. A new commander, General Dugommier, soon recognised the value of his plan.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -142,7 +142,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "At Arcole, in November 1796, Napoleon won a hard-fought three-day battle. In January 1797, he crushed another Austrian attack at Rivoli. Soon after, Mantua surrendered. The French marched toward Vienna.\n\nAustria asked for peace. In October 1797, the two sides signed the Treaty of Campo Formio. It ended the War of the First Coalition. Napoleon returned to Paris a national hero. Royalists accused him of looting Italy. They warned that he might become a dictator.",
+          "body": "At Arcole, in November 1796, Napoleon won a hard-fought three-day battle. In January 1797, he crushed another Austrian attack at Rivoli. Soon after, Mantua surrendered. The French marched toward Vienna.\n\nAustria asked for peace. Austria sent negotiators to Leoben to ask Bonaparte for peace. In October 1797, the two sides signed the Treaty of Campo Formio. It ended the War of the First Coalition. Napoleon returned to Paris a national hero. Royalists accused him of looting Italy. They warned that he might become a dictator.",
           "blocks": [
             {
               "type": "key",
@@ -187,7 +187,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Then disaster struck. At Aboukir Bay, the British admiral Horatio Nelson destroyed the French fleet. Napoleon's army was cut off from France.\n\nThe scholars studied Egypt's ancient monuments. Their work laid the foundation for modern Egyptology. The Rosetta Stone was found during the campaign. It later allowed scholars to read Egyptian hieroglyphs. Napoleon also invaded Syria. But in October 1799, he left his army in Egypt and returned to France. The government in Paris was weak and unpopular.",
+          "body": "Then disaster struck. At Aboukir Bay, the British admiral Horatio Nelson destroyed the French fleet. Napoleon's army was cut off from France. The expedition carried 167 scientists and scholars, known as savants.\n\nThe scholars studied Egypt's ancient monuments. Their work laid the foundation for modern Egyptology. The Rosetta Stone was found during the campaign. It later allowed scholars to read Egyptian hieroglyphs. Napoleon also invaded Syria. But in October 1799, he left his army in Egypt and returned to France. The government in Paris was weak and unpopular.",
           "blocks": [
             {
               "type": "key",
@@ -233,7 +233,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 13 December 1799, Bonaparte introduced a new constitution. Three consuls were appointed for ten years. Real power lay with Bonaparte as First Consul. A public vote approved the constitution in February 1800. Napoleon's brother Lucien had doubled the yes count.\n\nIn March 1802, France and Britain signed the Treaty of Amiens. It ended the Revolutionary Wars. In May 1802, Bonaparte brought back slavery in recovered French colonies. The Convention had abolished it in 1794. Historians have called his rule a dictatorship by plebiscite.",
+          "body": "On 13 December 1799, Bonaparte introduced a new constitution. Three consuls were appointed for ten years. Real power lay with Bonaparte as First Consul. A public vote approved the constitution in February 1800. Napoleon's brother Lucien had doubled the yes count.\n\nIn March 1802, France and Britain signed the Treaty of Amiens. It ended the Revolutionary Wars. In May 1802, Bonaparte brought back slavery in recovered French colonies. The Convention had abolished it in 1794. Historians have called his rule a dictatorship by plebiscite. The Concordat of 1801 with Pope Pius VII recognised Catholicism as the majority religion.",
           "blocks": [
             {
               "type": "key",
@@ -310,7 +310,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By 1804, Napoleon held supreme power in France. On 18 May 1804, he was proclaimed Emperor of the French.\n\nHe planned a grand coronation in Paris. He brought together traditions from Charlemagne, the old kings of France and the Revolution. Pope Pius VII agreed to come from Rome for the ceremony. French kings had been crowned at Reims Cathedral. Napoleon chose the great cathedral of Notre-Dame de Paris instead. A new crown, made to look medieval, was waiting on the altar. It was called the Crown of Charlemagne. The sceptre was said to have belonged to Charles V.",
+          "body": "By 1804, Napoleon held supreme power in France. On 18 May 1804, he was proclaimed Emperor of the French. A new constitution was approved on the day he was proclaimed.\n\nHe planned a grand coronation in Paris. He brought together traditions from Charlemagne, the old kings of France and the Revolution. Pope Pius VII agreed to come from Rome for the ceremony. French kings had been crowned at Reims Cathedral. Napoleon chose the great cathedral of Notre-Dame de Paris instead. A new crown, made to look medieval, was waiting on the altar. It was called the Crown of Charlemagne. The sceptre was said to have belonged to Charles V.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -322,7 +322,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The coronation took place on 2 December 1804. Napoleon and Joséphine arrived in a carriage drawn by eight horses. The pope blessed them at the altar.\n\nThen Napoleon took the crown and placed it on his own head. Next, he crowned the kneeling Joséphine. The ceremony has been described as a masterminded piece of modern propaganda. His rule brought back a hereditary monarchy and a nobility. The Revolution that had executed a king had now produced an emperor.",
+          "body": "The coronation took place on 2 December 1804. Napoleon and Joséphine arrived in a carriage drawn by eight horses. The pope blessed them at the altar.\n\nThen Napoleon took the crown and placed it on his own head. Next, he crowned the kneeling Joséphine. The ceremony has been described as a masterminded piece of modern propaganda. His rule brought back a hereditary monarchy and a nobility. The Revolution that had executed a king had now produced an emperor. Jacques-Louis David later painted the scene, and a commemorative medal was struck.",
           "blocks": [
             {
               "type": "key",
@@ -401,7 +401,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After Trafalgar, Napoleon could not invade Britain. In May 1806, Britain blockaded the coasts of France. Napoleon decided to strike back at Britain's trade. Britain was a nation of merchants. Its wealth came from trade with Europe and the world.\n\nOn 21 November 1806, he issued the Berlin Decree. It banned the import of British goods into any European country allied with or dependent on France. All links with Britain were to be cut, even the mail. This became known as the Continental System. Napoleon hoped to ruin Britain's economy.",
+          "body": "After Trafalgar, Napoleon could not invade Britain. In May 1806, Britain blockaded the coasts of France. Napoleon decided to strike back at Britain's trade. Britain was a nation of merchants. Its wealth came from trade with Europe and the world.\n\nOn 21 November 1806, he issued the Berlin Decree. It banned the import of British goods into any European country allied with or dependent on France. All links with Britain were to be cut, even the mail. This became known as the Continental System. Napoleon hoped to ruin Britain's economy. Widespread smuggling made the system an ineffective weapon of economic war.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -490,7 +490,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After the disaster in Russia, Napoleon's enemies saw their chance. Prussia, Austria, Sweden and Russia joined forces against him. Napoleon raised a new army.\n\nIn October 1813, the armies met at Leipzig, in Saxony. The Coalition armies were led by Tsar Alexander I, the Austrian Schwarzenberg and the Prussian Blücher. The Swedish Crown Prince also led an army. In 1810, Napoleon had married Marie Louise, the Austrian emperor's daughter. Now Austria fought against him. They closed in on the French from several sides. Napoleon was outnumbered. The battle lasted from 16 to 19 October 1813.",
+          "body": "After the disaster in Russia, Napoleon's enemies saw their chance. Prussia, Austria, Sweden and Russia joined forces against him. Napoleon raised a new army.\n\nIn October 1813, the armies met at Leipzig, in Saxony. The Coalition armies were led by Tsar Alexander I, the Austrian Schwarzenberg and the Prussian Blücher. The Swedish Crown Prince also led an army. In 1810, Napoleon had married Marie Louise, the Austrian emperor's daughter. Now Austria fought against him. They closed in on the French from several sides. Napoleon was outnumbered. The battle lasted from 16 to 19 October 1813. Napoleon's army also contained Polish, Italian and German troops.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -1551,6 +1551,46 @@
       "quiz_set": "final",
       "page": 2,
       "quote": "Wellington's army and Blücher's Prussians defeated Napoleon"
+    },
+    {
+      "id": "napoleon.q049",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l01",
+      "prompt": "In which year was Napoleon born?",
+      "options": [
+        "1789",
+        "1754",
+        "1769",
+        "1804"
+      ],
+      "correct_index": 2,
+      "explanation": "Napoleon was born on 15 August 1769.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "on 15 August 1769"
+    },
+    {
+      "id": "napoleon.q050",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l09",
+      "prompt": "The Berlin Decree of 1806 banned goods from which country?",
+      "options": [
+        "Britain",
+        "Russia",
+        "Spain",
+        "Austria"
+      ],
+      "correct_index": 0,
+      "explanation": "The decree banned British goods and began the Continental System.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "banned British goods from Europe"
     }
   ],
   "feed_facts": [],

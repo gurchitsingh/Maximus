@@ -41,7 +41,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After the Gupta Empire, northern India broke into many smaller states. Large landowners, called thakurs, came to dominate politics and war. Some came from pastoral tribes. Others descended from Central Asian invaders. In time, they came to be known as Rajputs.\n\nThe name Rajput is often explained as rajaputra, meaning son of a king. But historians say this is misleading. Most Rajputs were farmers. Modern scholars see almost all Rajput clans as having peasant or pastoral origins. Families who gained land and power later claimed the high status of Kshatriyas, the warrior caste.",
+          "body": "After the Gupta Empire, northern India broke into many smaller states. Large landowners, called thakurs, came to dominate politics and war. Some came from pastoral tribes. Others descended from Central Asian invaders. In time, they came to be known as Rajputs.\n\nThe name Rajput is often explained as rajaputra, meaning son of a king. But historians say this is misleading. Most Rajputs were farmers. Modern scholars see almost all Rajput clans as having peasant or pastoral origins. Families who gained land and power later claimed the high status of Kshatriyas, the warrior caste. One theory dates their origin to the 6th or 7th century, when invaders were absorbed.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -132,7 +132,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1192, Muhammad of Ghor marched back to Tarain. This time he came better prepared. His army relied on swift Turkish mounted archers. The chronicler Minhaj-i-Siraj claimed he brought 120,000 armoured men. Modern historians see such figures as exaggerated.\n\nPrithviraj again led a large Rajput army. It had elephants, horses and many foot soldiers. The two armies met on the same field as the year before. The Ghurid horsemen used a clever plan. They staged a pretend retreat to wear down the Chauhan elephants, horses and infantry. Then they turned and struck again.",
+          "body": "In 1192, Muhammad of Ghor marched back to Tarain. Tarain lies about 110 kilometres north of Delhi. This time he came better prepared. His army relied on swift Turkish mounted archers. The chronicler Minhaj-i-Siraj claimed he brought 120,000 armoured men. Modern historians see such figures as exaggerated.\n\nPrithviraj again led a large Rajput army. It had elephants, horses and many foot soldiers. The two armies met on the same field as the year before. The Ghurid horsemen used a clever plan. They staged a pretend retreat to wear down the Chauhan elephants, horses and infantry. Then they turned and struck again.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -178,7 +178,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "More than a century later, the Delhi Sultanate was ruled by Alauddin Khalji. He was a powerful and ambitious sultan. In Mewar, the Guhila king Ratnasimha held the great fort of Chittor.\n\nIn 1303, Alauddin marched against Chittor. The fort stood on a high hill and was hard to take. Amir Khusrau, a poet at Alauddin's court, briefly described the siege.",
+          "body": "More than a century later, the Delhi Sultanate was ruled by Alauddin Khalji. He was a powerful and ambitious sultan. In Mewar, the Guhila king Ratnasimha held the great fort of Chittor.\n\nIn 1303, Alauddin marched against Chittor. Alauddin began his march on Chittor on 28 January 1303. The fort stood on a high hill and was hard to take. Amir Khusrau, a poet at Alauddin's court, briefly described the siege.",
           "blocks": [
             {
               "type": "context",
@@ -198,7 +198,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "After an eight-month siege, Chittor fell to Alauddin in 1303. Ratnasimha's rule ended, and with him the main Guhila line. Alauddin ordered a massacre. Amir Khusrau put the dead at 30,000, a figure some historians call exaggerated.\n\nRajasthani tradition links the fall to jauhar. Jauhar was a mass self-immolation by women to avoid capture when defeat seemed certain. The men then marched out to fight to the death, called saka. Bardic poems made Rani Padmini the heroine of this jauhar.",
+          "body": "After an eight-month siege, Chittor fell to Alauddin in 1303. Ratnasimha's rule ended, and with him the main Guhila line. Alauddin ordered a massacre. Amir Khusrau put the dead at 30,000, a figure some historians call exaggerated. Alauddin then gave Chittor to his young son Khizr Khan.\n\nRajasthani tradition links the fall to jauhar. Jauhar was a mass self-immolation by women to avoid capture when defeat seemed certain. The men then marched out to fight to the death, called saka. Bardic poems made Rani Padmini the heroine of this jauhar.",
           "blocks": [
             {
               "type": "key",
@@ -289,7 +289,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Sanga is considered one of the greatest rulers of his time. By 1521, his realm reached from Mandu in the south to near Agra in the northeast. In the west, it reached towards the Indus River.\n\nNearly all the Rajput chiefs of the region owed him allegiance. But a new enemy was about to arrive. In 1526, Babur, a ruler from Central Asia, defeated the Delhi Sultan at the First Battle of Panipat. He founded the Mughal Empire.",
+          "body": "Sanga is considered one of the greatest rulers of his time. By 1521, his realm reached from Mandu in the south to near Agra in the northeast. In the west, it reached towards the Indus River. War had cost Sanga an eye and an arm.\n\nNearly all the Rajput chiefs of the region owed him allegiance. But a new enemy was about to arrive. In 1526, Babur, a ruler from Central Asia, defeated the Delhi Sultan at the First Battle of Panipat. He founded the Mughal Empire.",
           "blocks": [
             {
               "type": "key",
@@ -388,7 +388,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The siege lasted over four months. The fighting swung back and forth, and the Mughals suffered heavy losses. Then Jaimal was killed, and the deadlock broke. On 23 February 1568, Chittor fell.\n\nAs in 1303, the fall of the fort was linked to jauhar and saka. After taking the fort, Akbar ordered a general massacre. Mewar lost Chittor and its fertile eastern lands. Many Rajput rulers now accepted Mughal rule. But the Sisodias of Mewar kept fighting.",
+          "body": "The siege lasted over four months. The fighting swung back and forth, and the Mughals suffered heavy losses. Then Jaimal was killed, and the deadlock broke. On 23 February 1568, Chittor fell.\n\nAs in 1303, the fall of the fort was linked to jauhar and saka. After taking the fort, Akbar ordered a general massacre. Mewar lost Chittor and its fertile eastern lands. Many Rajput rulers now accepted Mughal rule. But the Sisodias of Mewar kept fighting. Udai Singh and the royal family had already left for the west of Mewar.",
           "blocks": [
             {
               "type": "key",
@@ -434,7 +434,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Akbar sent several envoys to Pratap. He asked him to become a vassal, like many other Rajput leaders. Pratap refused each time.\n\nAkbar also wanted Mewar's wooded hills under his control. They guarded his lines of communication with Gujarat. War became certain. Akbar chose a Rajput, Man Singh I of Amber, to lead a Mughal army against Pratap. Rajputs would fight on both sides of the coming battle. Pratap's army included Afghans under Hakim Khan Sur, and Bhil archers from the hills.",
+          "body": "Akbar sent several envoys to Pratap. He asked him to become a vassal, like many other Rajput leaders. Pratap refused each time.\n\nAkbar also wanted Mewar's wooded hills under his control. They guarded his lines of communication with Gujarat. War became certain. Akbar chose a Rajput, Man Singh I of Amber, to lead a Mughal army against Pratap. Rajputs would fight on both sides of the coming battle. Pratap's army included Afghans under Hakim Khan Sur, and Bhil archers from the hills. Both sides had war elephants, but the Rajputs carried no firearms.",
           "blocks": [
             {
               "type": "key",
@@ -513,7 +513,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In the 18th century, Mughal power declined. Mewar fell under the influence of the Maratha Empire. Dynastic quarrels and long struggles against the Mughals and Marathas weakened the Rajput states.\n\nIn 1818, Mewar accepted British suzerainty. Other Rajput states did the same. They became princely states, with their own rulers under British protection. The British grouped them into the Rajputana Agency. It included 26 Rajput states and 2 Jat states, as well as two chiefships. The largest states were Jodhpur, Jaisalmer, Bikaner, Jaipur and Udaipur. Udaipur was the old Kingdom of Mewar.",
+          "body": "In the 18th century, Mughal power declined. Mewar fell under the influence of the Maratha Empire. Dynastic quarrels and long struggles against the Mughals and Marathas weakened the Rajput states.\n\nIn 1818, Mewar accepted British suzerainty. Other Rajput states did the same. They became princely states, with their own rulers under British protection. The British grouped them into the Rajputana Agency. It included 26 Rajput states and 2 Jat states, as well as two chiefships. The largest states were Jodhpur, Jaisalmer, Bikaner, Jaipur and Udaipur. Udaipur was the old Kingdom of Mewar. The name Rajputana means Land of the Rajputs.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -769,7 +769,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "the Vijay Stambha, or Tower of Victory"
+      "quote": "raised the Vijay Stambha, the Tower of Victory, at Chittor"
     },
     {
       "id": "rajput-history.q011",
@@ -889,7 +889,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "On 23 February 1568, Chittor fell"
+      "quote": "Chittor fell to Akbar on 23 February 1568"
     },
     {
       "id": "rajput-history.q017",
@@ -949,7 +949,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "fought on 18 June 1576"
+      "quote": "At Haldighati on 18 June 1576"
     },
     {
       "id": "rajput-history.q020",
@@ -1029,7 +1029,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "Rajputana was replaced by Rajasthan"
+      "quote": "Rajputana was replaced by the new state of Rajasthan"
     },
     {
       "id": "rajput-history.q024",
@@ -1290,6 +1290,26 @@
       "quiz_set": "final",
       "page": 2,
       "quote": "When India became independent in 1947, Mewar joined the Union of India"
+    },
+    {
+      "id": "rajput-history.q037",
+      "title_id": "rajput-history",
+      "lesson_id": "rajput-history.l07",
+      "prompt": "Khanwa was a decisive battle in which conquest of northern India?",
+      "options": [
+        "The Maratha conquest",
+        "The British conquest",
+        "The Mughal conquest",
+        "The Ghurid conquest"
+      ],
+      "correct_index": 2,
+      "explanation": "Khanwa helped the Mughals conquer northern India.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "one of the decisive battles in the Mughal conquest of northern India"
     }
   ],
   "feed_facts": [

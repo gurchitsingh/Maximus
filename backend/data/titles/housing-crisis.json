@@ -49,7 +49,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Lenders increasingly targeted low-income homebuyers, many of them from racial minority groups, with high-risk subprime loans. Regulators did not step in.\n\nMany of these were adjustable-rate mortgages. They often began with a low teaser rate. After a few years, the rate could reset higher. As long as house prices kept rising, borrowers who got into trouble could sell or refinance. Few people planned for prices to fall. Lenders kept making more of these loans.",
+          "body": "Lenders increasingly targeted low-income homebuyers, many of them from racial minority groups, with high-risk subprime loans. Regulators did not step in.\n\nMany of these were adjustable-rate mortgages. They often began with a low teaser rate. After a few years, the rate could reset higher. As long as house prices kept rising, borrowers who got into trouble could sell or refinance. Few people planned for prices to fall. Lenders kept making more of these loans. By 2006, one third of all mortgages were subprime or needed no income documents.",
           "blocks": [
             {
               "type": "key",
@@ -94,7 +94,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In early 2006, US house prices peaked. They then began to fall in 2006 and 2007. In many regions, a real estate bubble had driven the boom.\n\nBubbles can only be measured for certain in hindsight. Later, the former Federal Reserve chairman Alan Greenspan admitted, we had a bubble in housing. Prices did not reach their lowest point until 2011. On 30 December 2008, a key index of US home prices reported the largest drop in its history.",
+          "body": "In early 2006, US house prices peaked. They then began to fall in 2006 and 2007. In many regions, a real estate bubble had driven the boom.\n\nBubbles can only be measured for certain in hindsight. Later, the former Federal Reserve chairman Alan Greenspan admitted, we had a bubble in housing. Prices did not reach their lowest point until 2011. On 30 December 2008, a key index of US home prices reported the largest drop in its history. Greenspan later said he did not grasp the subprime problem until very late.",
           "blocks": [
             {
               "type": "key",
@@ -140,7 +140,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Bankers built even more complex products called collateralized debt obligations, or CDOs. If borrowers stopped paying, the lowest slices lost money first. The top slices were thought to be the safest. Many received the highest rating, AAA.\n\nThese products paid more interest than government bonds. Rating agencies gave them good ratings, though many were made of risky subprime mortgages. Investors around the world bought them. When the housing market turned, nobody was sure who held the riskiest loans.",
+          "body": "Bankers built even more complex products called collateralized debt obligations, or CDOs. If borrowers stopped paying, the lowest slices lost money first. The top slices were thought to be the safest. Many received the highest rating, AAA.\n\nThese products paid more interest than government bonds. Rating agencies gave them good ratings, though many were made of risky subprime mortgages. Investors around the world bought them. When the housing market turned, nobody was sure who held the riskiest loans. By 2005, subprime mortgages had begun to replace other consumer loans inside CDOs.",
           "blocks": [
             {
               "type": "key",
@@ -174,7 +174,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Another product, the credit default swap, also spread. It works a little like insurance on a debt. The buyer makes regular payments to the seller. If the borrower fails to repay, the seller pays the buyer.\n\nBut unlike insurance, the buyer does not need to own the debt. This meant people could use swaps simply to bet that a borrower would fail. In 2000, US law largely exempted these swaps from regulation. Banks and investors used them to protect themselves against risk. Others used them to speculate. By 2002, speculators dominated the market.",
+          "body": "Another product, the credit default swap, also spread. It works a little like insurance on a debt. The buyer makes regular payments to the seller. If the borrower fails to repay, the seller pays the buyer.\n\nBut unlike insurance, the buyer does not need to own the debt. This meant people could use swaps simply to bet that a borrower would fail. In 2000, US law largely exempted these swaps from regulation. Banks and investors used them to protect themselves against risk. Others used them to speculate. By 2002, speculators dominated the market. As of 2009, these swaps were not traded on an exchange.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -275,7 +275,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Bear Stearns quickly ran out of cash. In March 2008, it was sold to the bank JPMorgan Chase in a rushed sale. The Federal Reserve helped finance the deal.\n\nIt was a warning sign. If a giant like Bear Stearns could fail, so could others. Investors grew nervous about banks with large holdings of mortgage securities. In January 2010, JPMorgan stopped using the Bear Stearns name. The worst of the crisis was still to come.",
+          "body": "Bear Stearns quickly ran out of cash. In March 2008, it was sold to the bank JPMorgan Chase in a rushed sale. The Federal Reserve helped finance the deal.\n\nIt was a warning sign. If a giant like Bear Stearns could fail, so could others. Investors grew nervous about banks with large holdings of mortgage securities. In January 2010, JPMorgan stopped using the Bear Stearns name. The worst of the crisis was still to come. Ben Bernanke, the Federal Reserve chairman, said a Bear Stearns bankruptcy would have hurt the economy.",
           "blocks": [
             {
               "type": "key",
@@ -321,7 +321,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 15 September 2008, Lehman Brothers filed for bankruptcy. With more than 600 billion dollars in assets, it is still the largest bankruptcy in US history.\n\nMonths earlier, the Treasury Secretary had warned Lehman's boss that there would be no government bailout. That day, the Dow Jones index fell 4.5 percent. Confidence in the government's handling of the crisis was shaken. Banks stopped lending to one another. Credit markets froze. The crisis had become a full-scale global financial panic.",
+          "body": "On 15 September 2008, Lehman Brothers filed for bankruptcy. With more than 600 billion dollars in assets, it is still the largest bankruptcy in US history.\n\nMonths earlier, the Treasury Secretary had warned Lehman's boss that there would be no government bailout. That day, the Dow Jones index fell 4.5 percent. Confidence in the government's handling of the crisis was shaken. Banks stopped lending to one another. Credit markets froze. The crisis had become a full-scale global financial panic. On 11 September, JPMorgan Chase had stopped the huge daily lending that Lehman relied on.",
           "blocks": [
             {
               "type": "key",
@@ -355,7 +355,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The next day, 16 September 2008, AIG ran out of cash. It had sold huge amounts of credit default swaps. Now it had to post more money to its trading partners. The swaps market lacked transparency, so no one knew how far the damage would spread.\n\nThe government feared that AIG's collapse would bring down many banks with it. The Federal Reserve Bank of New York lent AIG up to 85 billion dollars to keep it alive. Leaders worried that the whole financial system could seize up. They asked Congress for much more help.",
+          "body": "The next day, 16 September 2008, AIG ran out of cash. It had sold huge amounts of credit default swaps. Now it had to post more money to its trading partners. The swaps market lacked transparency, so no one knew how far the damage would spread.\n\nThe government feared that AIG's collapse would bring down many banks with it. The Federal Reserve Bank of New York lent AIG up to 85 billion dollars to keep it alive. Leaders worried that the whole financial system could seize up. They asked Congress for much more help. In total, the government and the Federal Reserve provided AIG with about 182 billion dollars.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -367,7 +367,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In October 2008, Congress passed a law creating the Troubled Asset Relief Program, or TARP. President George W. Bush signed it. It allowed the government to spend up to 700 billion dollars.\n\nThe money was used to buy troubled assets and stakes in banks. Governments around the world also rescued financial institutions to prevent a collapse of the global financial system. In the end, the government later estimated TARP's total cost at 31.1 billion dollars, mostly for mortgage programmes.",
+          "body": "In October 2008, Congress passed a law creating the Troubled Asset Relief Program, or TARP. President George W. Bush signed it. It allowed the government to spend up to 700 billion dollars.\n\nThe money was used to buy troubled assets and stakes in banks. Governments around the world also rescued financial institutions to prevent a collapse of the global financial system. In the end, the government later estimated TARP's total cost at 31.1 billion dollars, mostly for mortgage programmes. The programme's help also reached car makers such as General Motors and Chrysler.",
           "blocks": [
             {
               "type": "key",
@@ -413,7 +413,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "About 8.7 million American jobs were lost. Unemployment rose from 5 percent in 2007 to 10 percent in October 2009. Poverty rose. American households lost trillions of dollars in wealth.\n\nIn February 2009, President Barack Obama signed a stimulus package. It was first estimated to cost 787 billion dollars. Its aim was to save jobs and create new ones. The idea was that government spending should make up for falling private spending during a recession.",
+          "body": "About 8.7 million American jobs were lost. Unemployment rose from 5 percent in 2007 to 10 percent in October 2009. Poverty rose. American households lost trillions of dollars in wealth.\n\nIn February 2009, President Barack Obama signed a stimulus package. It was first estimated to cost 787 billion dollars. Its aim was to save jobs and create new ones. The idea was that government spending should make up for falling private spending during a recession. The cost estimate was later raised to 831 billion dollars.",
           "blocks": [
             {
               "type": "key",
@@ -459,7 +459,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The law created a new agency, the Consumer Financial Protection Bureau, to protect borrowers from unfair lending. It set up a council to watch for risks to the whole financial system. The Volcker Rule limited banks from making speculative bets with customers' deposits.\n\nMany Republicans opposed the law. In 2018, parts of it were weakened. Across the world, countries also adopted tougher rules for banks. People still debate who was most to blame for the crisis.",
+          "body": "The law created a new agency, the Consumer Financial Protection Bureau, to protect borrowers from unfair lending. It set up a council to watch for risks to the whole financial system. The Volcker Rule limited banks from making speculative bets with customers' deposits.\n\nMany Republicans opposed the law. In 2018, parts of it were weakened. Across the world, countries also adopted tougher rules for banks. People still debate who was most to blame for the crisis. The law's stated aim was to promote the financial stability of the United States.",
           "blocks": [
             {
               "type": "key",
@@ -1344,6 +1344,26 @@
       "quiz_set": "final",
       "page": 2,
       "quote": "The Dodd-Frank Act, signed on 21 July 2010"
+    },
+    {
+      "id": "housing-crisis.q043",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l01",
+      "prompt": "Which borrowers do subprime loans go to?",
+      "options": [
+        "Only large banks",
+        "Foreign governments",
+        "The wealthiest homeowners",
+        "People who may struggle to repay"
+      ],
+      "correct_index": 3,
+      "explanation": "Subprime loans go to people who may struggle to repay, at higher interest rates.",
+      "difficulty": "medium",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Subprime loans go to people who may struggle to repay"
     }
   ],
   "feed_facts": [],
