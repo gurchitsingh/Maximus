@@ -53,6 +53,8 @@ flutter:
     - assets/dev/
     # Bundled poster paintings (day and evening) + manifest.json (CONTRACTS 21).
     - assets/posters/
+    # Leader portraits for the "pick leaders" step, one per OnboardingLeaders key.
+    - assets/leaders/
     # Marky the bookmark: looping poses plus a still of each for reduced motion.
     - assets/marky/
 

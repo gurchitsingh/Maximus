@@ -17,6 +17,9 @@ class LeaderTag {
 
   /// The served topic this tag seeds.
   final String topicId;
+
+  /// The bundled portrait, 2:3.
+  String get portrait => 'assets/leaders/$key.webp';
 }
 
 abstract final class OnboardingLeaders {
