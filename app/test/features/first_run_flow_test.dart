@@ -414,7 +414,7 @@ void main() {
   });
 
   group('How did you find us?', () {
-    testWidgets('five choices, stored on the device, never sent', (
+    testWidgets('five choices, stored on the device, sent after sign-up', (
       tester,
     ) async {
       final db = AppDatabase(NativeDatabase.memory());
@@ -433,7 +433,7 @@ void main() {
       await _signUp(tester, 'lin@example.com');
       expect(await _setting(tester, h, 'found_us'), 'play_store');
       final sent = h.backend.sync.pushes.expand((p) => p).map((r) => r['id']);
-      expect(sent, isNot(contains('found_us')));
+      expect(sent, contains('found_us'));
     });
   });
 }
