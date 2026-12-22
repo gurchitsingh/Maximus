@@ -12,7 +12,7 @@ import '../reader/lesson_body.dart' show showImageDetails;
 import '../shared/title_visuals.dart';
 import 'feed_providers.dart';
 
-/// A fact with no picture. Dark in every theme, like the art cards.
+/// Behind a fact whose topic has no painting either. Dark in every theme.
 const _plainCard = Color(0xFF282828);
 
 class FeedCard extends StatelessWidget {
@@ -42,8 +42,15 @@ class FeedCard extends StatelessWidget {
       fit: StackFit.expand,
       children: [
         if (image == null)
-          // Typographic card: words on the app's own card colour.
-          const ColoredBox(color: _plainCard)
+          // No photo of its own: the topic's painting.
+          TitleArt(
+            data: ArtData(
+              bg: _plainCard,
+              tint: _plainCard,
+              titleId: t.id,
+              crop: PosterCrop.poster,
+            ),
+          )
         else
           TitleArt(data: imageArt(t, image)),
         const ArtScrim(alpha: 0.94, from: 0.18, to: 0.58),
