@@ -22,12 +22,14 @@ MAX_RECORDS = 500
 MAX_BODY_BYTES = 512 * 1024
 MAX_DATA_BYTES = 8 * 1024
 MAX_FUTURE = timedelta(minutes=5)
-SYNCED_SETTINGS = frozenset({"onboarding_done", "theme", "text_size", "voice_speed", "voice_name", "found_us"})
+SYNCED_SETTINGS = frozenset({"onboarding_done", "theme", "text_size", "voice_speed", "voice_name", "found_us", "daily_goal"})
 FOUND_US = frozenset({"friend", "instagram", "youtube", "play_store", "other"})
+DAILY_GOALS = frozenset({"1", "2", "3", "4", "5"})  # lessons a day
 
 SLUG = r"^[a-z0-9]+(?:-[a-z0-9]+)*$"
 LESSON = r"^[a-z0-9]+(?:-[a-z0-9]+)*\.l[0-9]{2,3}$"
-FACT = r"^[a-z0-9]+(?:-[a-z0-9]+)*\.f[0-9]{2,4}$"
+# A feed fact, or a lesson whose key idea is saved (".l04"): both are cards the user keeps.
+FACT = r"^[a-z0-9]+(?:-[a-z0-9]+)*\.(?:f[0-9]{2,4}|l[0-9]{2,3})$"
 QUESTION = r"^[a-z0-9]+(?:-[a-z0-9]+)*\.q[0-9]{2,4}$"
 UUID4 = r"^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
 _Z = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d{1,6})?Z$")
@@ -160,6 +162,8 @@ def validate(raw) -> tuple[str, str, dict | None, datetime, bool]:
     except ValidationError:
         raise Rejected("invalid_data")
     if kind == "setting" and rid == "found_us" and parsed.value not in FOUND_US:
+        raise Rejected("invalid_data")
+    if kind == "setting" and rid == "daily_goal" and parsed.value not in DAILY_GOALS:
         raise Rejected("invalid_data")
     if implied_id is not None and implied_id(parsed) != rid:
         raise Rejected("invalid_data")

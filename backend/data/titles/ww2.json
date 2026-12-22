@@ -1625,7 +1625,116 @@
       "quote": "murdered around six million Jews"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "ww2.f001",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l01",
+      "text": "In August 1939, Germany and the Soviet Union signed a pact that secretly agreed to divide Poland.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f002",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l02",
+      "text": "Germany invaded Poland on 1 September 1939, and Britain and France declared war two days later.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f003",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l03",
+      "text": "More than 338,000 Allied soldiers were evacuated from Dunkirk between 26 May and 4 June 1940.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f004",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l04",
+      "text": "The RAF's victory in 1940 forced Hitler to cancel his invasion of Britain.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f005",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l05",
+      "text": "On 22 June 1941, more than 3.8 million Axis troops invaded the Soviet Union.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f006",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l06",
+      "text": "Japan's attack on Pearl Harbor on 7 December 1941 killed 2,403 Americans and brought the US into the war.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f007",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l07",
+      "text": "Nazi Germany and its collaborators murdered around six million Jews, about two-thirds of Europe's Jews.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f008",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l08",
+      "text": "At Midway in June 1942, the US sank all four Japanese fleet carriers present.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f009",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l09",
+      "text": "The German 6th Army surrendered at Stalingrad on 2 February 1943, the first of Hitler's armies to do so.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f010",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l10",
+      "text": "D-Day, on 6 June 1944, was the largest seaborne invasion in history.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f011",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l11",
+      "text": "Germany signed its unconditional surrender on 8 May 1945, ending the war in Europe.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww2.f012",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l12",
+      "text": "The Second World War killed an estimated 60 to 75 million people, most of them civilians.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

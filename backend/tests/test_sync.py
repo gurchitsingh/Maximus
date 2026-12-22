@@ -187,6 +187,23 @@ def test_found_us_can_be_deleted(client, user):
     assert push(client, user, rec("setting", rid="found_us", deleted=True))["applied"]
 
 
+@pytest.mark.parametrize("goal", ["1", "3", "5"])
+def test_daily_goal_syncs(client, user, goal):
+    assert push(client, user, rec("setting", rid="daily_goal", data={"value": goal}))["applied"]
+    assert pull(client, user)["records"][0]["data"] == {"value": goal}
+
+
+@pytest.mark.parametrize("goal", ["", "0", "6", "two"])
+def test_daily_goal_refuses_other_values(client, user, goal):
+    assert push(client, user, rec("setting", rid="daily_goal", data={"value": goal}))["applied"] == []
+
+
+def test_a_saved_lesson_idea_syncs(client, user):
+    data = {"fact_id": "roman-history.l04", "title_id": "roman-history", "saved": True, "reaction": 0, "seen_at": None}
+    assert push(client, user, rec("feed_item", rid="roman-history.l04", data=data))["applied"]
+    assert pull(client, user)["records"][0]["data"] == data
+
+
 def test_too_large_data(client, user):
     big = {"value": "x" * 200}
     assert push(client, user, rec("setting", data=big))["applied"]

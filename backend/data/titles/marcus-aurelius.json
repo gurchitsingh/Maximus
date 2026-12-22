@@ -1172,7 +1172,89 @@
       "quote": "Jurists called him an emperor most skilled in the law"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "marcus-aurelius.f001",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l01",
+      "text": "In April 132, urged on by Diognetus, Marcus took up the dress and habits of a philosopher.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "marcus-aurelius.f002",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l02",
+      "text": "Through this adoption, Marcus became heir to the throne.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "marcus-aurelius.f003",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l03",
+      "text": "In spite of Herodes Atticus, who mocked the Stoics, Marcus became a Stoic philosopher.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "marcus-aurelius.f004",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l04",
+      "text": "The dying emperor's last word was aequanimitas, which means calm of mind. The source calls it the keynote of his life.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "marcus-aurelius.f005",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l05",
+      "text": "It was the first time that Rome was ruled by two emperors.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "marcus-aurelius.f006",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l06",
+      "text": "Cassius's army made it back to Roman territory, but it suffered from a plague caught in Seleucia.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "marcus-aurelius.f007",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l07",
+      "text": "The Antonine Plague devastated the empire and caused the deaths of five to ten million people.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "marcus-aurelius.f008",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l07",
+      "text": "Marcus defeated the Marcomanni, Quadi and Iazyges in the Marcomannic Wars.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "marcus-aurelius.f009",
+      "title_id": "marcus-aurelius",
+      "lesson_id": "marcus-aurelius.l08",
+      "text": "While on campaign between 170 and 180, Marcus wrote his Meditations in Greek for his own guidance.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": {
     "role": "Roman emperor from 161 to 180 and Stoic philosopher",
     "born": {

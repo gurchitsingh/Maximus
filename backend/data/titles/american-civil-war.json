@@ -1525,7 +1525,107 @@
       "quote": "shot at Ford's Theatre on 14 April 1865"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "american-civil-war.f001",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l01",
+      "text": "After Lincoln won the 1860 election, seven slave states seceded and formed the Confederate States of America.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-civil-war.f002",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l02",
+      "text": "The war began when Confederate guns bombarded Fort Sumter on 12 April 1861.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-civil-war.f003",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l03",
+      "text": "After Bull Run on 21 July 1861, both sides realised the war would be longer and bloodier than expected.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-civil-war.f004",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l04",
+      "text": "Antietam, on 17 September 1862, remains the bloodiest day in American history, with 22,726 casualties.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-civil-war.f005",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l05",
+      "text": "The Emancipation Proclamation of 1 January 1863 applied to over 3.5 million of 4 million enslaved people.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-civil-war.f006",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l06",
+      "text": "When Vicksburg surrendered on 4 July 1863, the Union gained control of the Mississippi River.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-civil-war.f007",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l07",
+      "text": "Lincoln's Gettysburg Address of 19 November 1863 had only 271 words and took less than two minutes.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-civil-war.f008",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l08",
+      "text": "Sherman's March to the Sea ran from Atlanta to Savannah, from 15 November to 21 December 1864.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-civil-war.f009",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l09",
+      "text": "Lee surrendered to Grant at Appomattox Court House on 9 April 1865, effectively ending the war.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-civil-war.f010",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l10",
+      "text": "Abraham Lincoln was shot at Ford's Theatre on 14 April 1865 and died the next day.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "american-civil-war.f011",
+      "title_id": "american-civil-war",
+      "lesson_id": "american-civil-war.l11",
+      "text": "The Thirteenth Amendment, ratified on 6 December 1865, abolished slavery in the United States.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

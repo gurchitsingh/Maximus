@@ -1576,7 +1576,116 @@
       "quote": "Europeans controlled only about 10 percent of Africa"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "british-empire.f001",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l01",
+      "text": "In 1600, Queen Elizabeth I granted a charter to the East India Company to trade in the Indian Ocean.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f002",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l02",
+      "text": "British ships carried about 3.5 million Africans across the Atlantic, about a third of all slaves shipped.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f003",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l03",
+      "text": "In 1765, the Mughal emperor gave the East India Company the right to collect taxes in Bengal, Bihar and Orissa.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f004",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l04",
+      "text": "Under the 1763 Treaty of Paris, France lost its North American possessions to Britain.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f005",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l05",
+      "text": "The period of relative peace between the great powers from 1815 to 1914 is called the Pax Britannica.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f006",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l06",
+      "text": "Under the 1833 Act, about 800,000 enslaved people were freed, and £20 million in compensation went to the owners.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f007",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l07",
+      "text": "Under the Treaty of Nanking in 1842, China gave Hong Kong Island to Britain and opened five ports.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f008",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l08",
+      "text": "After the 1857 rebellion, the Government of India Act 1858 put India under direct rule by the British Crown.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f009",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l09",
+      "text": "As late as the 1870s, Europeans controlled only about 10 percent of Africa.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f010",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l10",
+      "text": "By 1920, the British Empire covered 35.5 million square kilometres, 24 percent of the Earth's land.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f011",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l11",
+      "text": "India, Britain's most valuable and populous possession, became independent in 1947.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "british-empire.f012",
+      "title_id": "british-empire",
+      "lesson_id": "british-empire.l12",
+      "text": "The handover of Hong Kong to China on 1 July 1997 ended 156 years of British rule there.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {
