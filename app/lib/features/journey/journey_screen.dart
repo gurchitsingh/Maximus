@@ -64,7 +64,6 @@ class JourneyScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final c = context.mx;
     final summary = ref.watch(catalogueProvider).value?.title(titleId);
     final journey = ref.watch(journeyProvider(titleId));
 

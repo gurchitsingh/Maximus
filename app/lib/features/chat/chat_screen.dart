@@ -91,7 +91,6 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final c = context.mx;
     final id = widget.titleId;
     final s = ref.watch(chatControllerProvider(id));
     final summary = ref.watch(catalogueProvider).value?.title(id);
