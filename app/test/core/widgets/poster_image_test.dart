@@ -34,6 +34,7 @@ void main() {
   const sizes = {
     PosterCrop.poster: Size(160, 240),
     PosterCrop.banner: Size(300, 150),
+    PosterCrop.hero: Size(200, 150),
     PosterCrop.square: Size(64, 64),
   };
   // title id -> [light asset, dark asset]

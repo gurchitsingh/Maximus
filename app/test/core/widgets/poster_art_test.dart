@@ -130,8 +130,9 @@ void main() {
         ),
       );
       final scale = box.width / crop.width;
-      expect(pos.left, closeTo(-crop.x * scale, 1e-6));
-      expect(pos.top, closeTo(-crop.y * scale, 1e-6));
+      final window = crop.windowFor('french-revolution');
+      expect(pos.left, closeTo(-window.left * scale, 1e-6));
+      expect(pos.top, closeTo(-window.top * scale, 1e-6));
       expect(pos.width, closeTo(200 * scale, 1e-6));
     });
   }

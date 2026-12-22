@@ -101,7 +101,7 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
           Padding(
             padding: const EdgeInsets.only(top: MxSpace.sectionGap),
             child: HeroBanner(
-              art: titleArt(featured, c.image, crop: PosterCrop.banner),
+              art: titleArt(featured, c.image, crop: PosterCrop.hero),
               lines: featured.posterLines,
               brief: featured.brief,
               onTap: () => open(featured.id),

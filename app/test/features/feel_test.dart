@@ -239,6 +239,17 @@ void main() {
       expect(find.text('Topics for you').hitTestable(), findsOneWidget);
     });
 
+    testWidgets('the empty study list stays short above the posters', (
+      tester,
+    ) async {
+      await AppHarness.pump(tester);
+      _router(tester).go(AppRoute.library.path);
+      await AppHarness.settle(tester);
+      final top = tester.getTopLeft(find.text('Your study list')).dy;
+      final hero = tester.getTopLeft(find.byType(HeroBanner)).dy;
+      expect(hero - top, lessThan(200));
+    });
+
     testWidgets('empty and error states scroll to their button', (
       tester,
     ) async {
