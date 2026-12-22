@@ -39,6 +39,25 @@ void main() {
     expect(container.read(themeSettingsProvider).variant, MxThemeVariant.sepia);
   });
 
+  testWidgets('system text scale is capped at 1.15, screens still fit', (
+    tester,
+  ) async {
+    usePixel8(tester);
+    tester.platformDispatcher.textScaleFactorTestValue = 2.0;
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    await AppHarness.pump(tester);
+    final ctx = tester.element(find.text('Library'));
+    expect(MediaQuery.textScalerOf(ctx).scale(100), closeTo(115, 1e-9));
+    for (final tab in ['Library', 'Home']) {
+      await tester.tap(find.text(tab));
+      await AppHarness.settle(tester);
+      expect(tester.takeException(), isNull, reason: tab);
+    }
+    await tester.tap(find.bySemanticsLabel('Settings'));
+    await AppHarness.settle(tester);
+    expect(tester.takeException(), isNull, reason: 'Settings');
+  });
+
   testWidgets('a /study deep link lands on Library', (tester) async {
     usePixel8(tester);
     await AppHarness.pump(

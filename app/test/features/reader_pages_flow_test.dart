@@ -185,6 +185,42 @@ void main() {
     expect(find.byType(LessonBody), findsOneWidget);
   });
 
+  testWidgets('single-page lesson: read only once scrolled to the bottom', (
+    tester,
+  ) async {
+    usePixel8(tester);
+    final h = await AppHarness.pump(tester);
+    await openJourney(tester);
+    // Short screen: the lesson cannot fit without scrolling.
+    tester.view.physicalSize = const Size(1080, 1600);
+    await AppHarness.settle(tester);
+    await tapAndSettle(tester, find.text('Continue'));
+    expect(await completed(tester, h), isEmpty);
+
+    await tapAndSettle(tester, find.bySemanticsLabel('Next lesson'));
+    expect(find.text('Lesson 2 of 6'), findsOneWidget);
+    expect(await completed(tester, h), isEmpty);
+
+    await tester.fling(
+      find.byType(SingleChildScrollView).last,
+      const Offset(0, -3000),
+      5000,
+    );
+    await AppHarness.settle(tester);
+    expect(await completed(tester, h), {'roman-history.l02'});
+  });
+
+  testWidgets('single-page lesson that fits the screen counts as read', (
+    tester,
+  ) async {
+    usePixel8(tester);
+    tester.view.physicalSize = const Size(1080, 12000);
+    final h = await AppHarness.pump(tester);
+    await openJourney(tester);
+    await tapAndSettle(tester, find.text('Continue'));
+    expect(await completed(tester, h), {'roman-history.l01'});
+  });
+
   testWidgets(
     'a quiz node without a bank yet says so, back returns to the map',
     (tester) async {
@@ -245,7 +281,10 @@ void main() {
     await tapAndSettle(tester, find.text('Lesson 6'));
     expect(find.text('Lesson 6 of 6'), findsOneWidget);
 
-    // Finish from page 1 shows page 2 first, so the lesson counts as read.
+    // Finish on page 1 only turns to page 2; a second tap finishes.
+    await tapAndSettle(tester, find.bySemanticsLabel('Finish lesson'));
+    expect(find.text('Page 2 of 2'), findsOneWidget);
+    expect(find.text('Topic finished'), findsNothing);
     await tapAndSettle(tester, find.bySemanticsLabel('Finish lesson'));
     expect(find.text('Topic finished'), findsOneWidget);
     expect(find.text('Take the final test'), findsOneWidget);

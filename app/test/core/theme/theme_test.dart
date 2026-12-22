@@ -120,14 +120,14 @@ void main() {
       expect(MxText.display.letterSpacing, closeTo(34 * -0.01, 1e-9));
     });
 
-    test('text size hook drives the reader paragraph (16/18/20)', () {
+    test('text size hook drives the reader paragraph (14/16/18)', () {
       double sizeFor(MxTextSize s) => MxTheme.build(
         MxThemeVariant.dark,
         textSize: s,
       ).extension<MxReading>()!.paragraph.fontSize!;
-      expect(sizeFor(MxTextSize.small), 16);
-      expect(sizeFor(MxTextSize.medium), 18);
-      expect(sizeFor(MxTextSize.large), 20);
+      expect(sizeFor(MxTextSize.small), 14);
+      expect(sizeFor(MxTextSize.medium), 16);
+      expect(sizeFor(MxTextSize.large), 18);
     });
   });
 
