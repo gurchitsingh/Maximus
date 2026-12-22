@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launch splash mark below Android 12. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="118dp"
+    android:height="118dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <group
+        android:scaleX="1"
+        android:scaleY="1"
+        android:translateX="0"
+        android:translateY="0">
+        <path
+            android:pathData="M50,8a42,42 0 1,1 0,84a42,42 0 1,1 0,-84z"
+            android:strokeColor="@color/mx_gold"
+            android:strokeWidth="8" />
+        <path
+            android:fillColor="@color/mx_gold"
+            android:pathData="M50,18A32,32 0 0,0 50,82z" />
+    </group>
+</vector>

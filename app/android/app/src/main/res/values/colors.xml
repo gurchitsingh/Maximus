@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MxFixed.ring and MxFixed.splashBg (core/theme/tokens.dart). -->
+<resources>
+    <color name="mx_gold">#C8933A</color>
+    <color name="mx_splash_bg">#0F0D0A</color>
+</resources>
