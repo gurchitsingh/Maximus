@@ -40,14 +40,14 @@ class TitleSheetBanner extends ConsumerWidget {
                 surface.withValues(alpha: 0.75),
                 surface,
               ],
-              stops: const [0.45, 0.8, 1],
+              stops: const [0.45, 0.8, 0.96],
             ),
           ),
         ),
         Positioned(
           left: 20,
           right: 20,
-          bottom: 0,
+          bottom: 4,
           child: Semantics(
             header: true,
             child: Text(

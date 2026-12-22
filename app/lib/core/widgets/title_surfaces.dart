@@ -12,6 +12,7 @@ import 'poster_card.dart';
 import 'progress_bars.dart';
 import 'section_header.dart';
 import 'title_art.dart';
+import 'title_lettering.dart';
 
 /// Library "Featured": full width, h380, 4:3 art at the top (so the whole
 /// subject shows, not a zoomed corner), scrim, title + Start.
@@ -36,10 +37,6 @@ class HeroBanner extends StatelessWidget {
   final String startLabel;
 
   static const _height = 380.0;
-
-  static const _shadow = [
-    Shadow(color: MxFixed.heroShadow, offset: Offset(0, 3)),
-  ];
 
   @override
   Widget build(BuildContext context) {
@@ -78,34 +75,22 @@ class HeroBanner extends StatelessWidget {
                   children: [
                     ExcludeSemantics(
                       child: Text(
-                        'FEATURED',
-                        style: MxText.kicker.copyWith(
-                          fontSize: 15,
-                          fontWeight: FontWeight.w900,
-                          letterSpacing: 15 * 0.34,
-                          color: MxFixed.heroTitle,
-                          shadows: const [
-                            Shadow(
-                              color: MxFixed.heroShadow,
-                              offset: Offset(0, 2),
-                            ),
-                          ],
-                        ),
+                        'Featured',
+                        style: MxText.hint.copyWith(color: MxFixed.textOnArt),
                       ),
                     ),
-                    const SizedBox(height: 8),
-                    for (final l in lines)
-                      if (l.trim().isNotEmpty)
-                        Text(
-                          l.toUpperCase(),
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          textScaler: TextScaler.noScaling,
-                          style: MxText.heroTitle.copyWith(
-                            color: MxFixed.heroTitle,
-                            shadows: _shadow,
-                          ),
-                        ),
+                    const SizedBox(height: 4),
+                    Text(
+                      PosterData(
+                        lines: lines,
+                        lettering: MxLettering.roman,
+                        bg: art.bg,
+                        tint: art.tint,
+                      ).coverTitle.replaceAll('\n', ' '),
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: MxText.display.copyWith(color: MxFixed.textOnArt),
+                    ),
                     const SizedBox(height: 10),
                     Text(
                       brief,

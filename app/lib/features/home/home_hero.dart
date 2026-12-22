@@ -190,7 +190,12 @@ class TopicOfTheWeek extends StatelessWidget {
               gradient: RadialGradient(
                 center: const Alignment(0, -0.1),
                 radius: 0.9,
-                colors: [deep(tint, 0.30), deep(bg, 0.13)],
+                // Mostly the topic's own bg: a yellow or green tint alone
+                // turns muddy once it is dark enough for white text.
+                colors: [
+                  Color.lerp(deep(bg, 0.36), deep(tint, 0.42), 0.28)!,
+                  deep(bg, 0.12),
+                ],
               ),
             ),
             child: Padding(

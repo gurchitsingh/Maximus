@@ -205,14 +205,14 @@ void main() {
       tester,
     ) async {
       await pumpCard(tester, DateTime(2026, 11, 21, 9));
-      expect(find.text('ON THIS DAY · 21 NOVEMBER'), findsOneWidget);
+      expect(find.text('On this day, 21 November'), findsOneWidget);
       expect(find.text('44 BCE · Roman Republic'), findsOneWidget);
       expect(find.text('From Wikipedia · CC BY-SA 4.0'), findsOneWidget);
     });
 
     testWidgets('is hidden on any other date', (tester) async {
       await pumpCard(tester, DateTime(2026, 11, 23, 9));
-      expect(find.textContaining('ON THIS DAY'), findsNothing);
+      expect(find.textContaining('On this day'), findsNothing);
     });
   });
 }

@@ -58,11 +58,11 @@ abstract final class MxText {
   static final buttonS = _f(14, FontWeight.w700, 1.0);
   static final chip = _f(14, FontWeight.w700, 1.0);
   static final hint = _f(14, FontWeight.w600, 1.3);
-  static final labelCaps = _f(13, FontWeight.w700, 1.0, trackingEm: 0.12);
+  static final labelCaps = _f(14, FontWeight.w600, 1.2);
   static final meta = _f(13, FontWeight.w700, 1.0);
   static final sub = _f(13, FontWeight.w600, 1.3);
   static final feedback = _f(13, FontWeight.w700, 1.0);
-  static final kicker = _f(12, FontWeight.w700, 1.0, trackingEm: 0.12);
+  static final kicker = _f(13, FontWeight.w600, 1.2);
   static final tileLabel = _f(12, FontWeight.w700, 1.15);
   static final caption = _f(12, FontWeight.w600, 1.3);
   static final navLabel = _f(12, FontWeight.w600, 1.0);

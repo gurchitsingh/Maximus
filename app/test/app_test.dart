@@ -20,7 +20,7 @@ void main() {
 
     await tester.tap(find.text('Library'));
     await AppHarness.settle(tester);
-    expect(find.text('FEATURED'), findsOneWidget);
+    expect(find.text('Featured'), findsOneWidget);
 
     // The study list is the first Library section; there is no Study tab.
     expect(find.text('Your study list'), findsOneWidget);
@@ -32,11 +32,11 @@ void main() {
     await AppHarness.settle(tester);
     await tester.tap(find.bySemanticsLabel('Settings'));
     await AppHarness.settle(tester);
-    expect(find.text('THEME'), findsOneWidget);
+    expect(find.text('Theme'), findsOneWidget);
 
     await tester.tap(find.text('Sepia'));
     await AppHarness.settle(tester);
-    final ctx = tester.element(find.text('THEME'));
+    final ctx = tester.element(find.text('Theme'));
     expect(Theme.of(ctx).extension<MxColors>(), MxColors.sepia);
     final container = ProviderScope.containerOf(ctx);
     expect(container.read(themeSettingsProvider).variant, MxThemeVariant.sepia);
@@ -75,7 +75,7 @@ void main() {
         }),
       ],
     );
-    expect(find.text('FEATURED'), findsOneWidget);
+    expect(find.text('Featured'), findsOneWidget);
     expect(find.text('Your study list'), findsOneWidget);
   });
 

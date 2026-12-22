@@ -117,11 +117,10 @@ class LessonBlockCard extends StatelessWidget {
     final key = block.isKey;
     final label = block.label ?? '';
     final heading = Text(
-      key ? label.toUpperCase() : label,
+      label,
       style: MxText.caption.copyWith(
         color: key ? c.accentText : c.textMuted,
         fontWeight: FontWeight.w800,
-        letterSpacing: key ? 1.2 : null,
       ),
     );
     final text = Theme.of(context)

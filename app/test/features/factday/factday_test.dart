@@ -188,7 +188,7 @@ void main() {
         ],
       );
       await _showFact(tester);
-      expect(find.text(factDateLine(DateTime.now()).toUpperCase()), findsOne);
+      expect(find.text(factDateLine(DateTime.now())), findsOne);
       expect(find.text('Only a test fact.'), findsOneWidget);
     });
 
@@ -201,7 +201,7 @@ void main() {
         ],
       );
       expect(find.byType(HomeScreen), findsOneWidget);
-      expect(find.textContaining('FACT OF THE DAY'), findsNothing);
+      expect(find.textContaining('Fact of the day'), findsNothing);
     });
 
     testWidgets('a list that fails to load hides the card', (tester) async {
@@ -215,7 +215,7 @@ void main() {
         ],
       );
       expect(find.byType(HomeScreen), findsOneWidget);
-      expect(find.textContaining('FACT OF THE DAY'), findsNothing);
+      expect(find.textContaining('Fact of the day'), findsNothing);
       expect(tester.takeException(), isNull);
     });
   });
