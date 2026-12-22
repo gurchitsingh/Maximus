@@ -1,5 +1,5 @@
-// Onboarding (FLOW 2): theme and text size, 3 to 5 interests, 1 to 3 leaders,
-// first matches, how did you find us. Skippable, picks stored as interests.
+// Onboarding: the story, 3 to 5 topics, 1 to 3 leaders, a daily goal, look and
+// text size, how did you find us, the first lesson. Skippable.
 // Here the person is signed in (onboarding after "Clear my data"); the
 // signed-out first run is in first_run_flow_test.dart.
 import 'dart:io';
@@ -7,6 +7,7 @@ import 'dart:io';
 import 'package:drift/native.dart';
 import 'package:flutter/widgets.dart' show Key;
 import 'package:flutter_test/flutter_test.dart';
+import 'package:maximus/core/widgets/widgets.dart';
 import 'package:maximus/data/db/app_database.dart';
 import 'package:maximus/features/auth/auth_models.dart';
 import 'package:maximus/features/auth/auth_redirect.dart';
@@ -32,6 +33,8 @@ Future<void> _tap(WidgetTester tester, Finder f) async {
   await tester.tap(f);
   await AppHarness.settle(tester);
 }
+
+Finder _step(int n) => find.bySemanticsLabel('Step $n of 7');
 
 void main() {
   group('leader tags', () {
@@ -99,10 +102,10 @@ void main() {
 
   test('router: onboarding is left for Home once done', () {
     const signedIn = SignedIn(AuthUser(id: 'u', email: 'a@b.co'));
-    const ob = '/onboarding/theme';
+    const ob = '/onboarding/story';
     expect(
       authRedirect(
-        '/onboarding/matches',
+        '/onboarding/ready',
         signedIn,
         onboardingPath: ob,
         onboardingDone: true,
@@ -110,51 +113,40 @@ void main() {
       '/home',
     );
     expect(
-      authRedirect('/onboarding/matches', signedIn, onboardingPath: ob),
+      authRedirect('/onboarding/ready', signedIn, onboardingPath: ob),
       isNull,
     );
   });
 
-  testWidgets('a first run starts on step 1 of 5 with a progress bar', (
+  testWidgets('a first run starts on step 1 of 7 with a progress bar', (
     tester,
   ) async {
     await _firstRun(tester);
-    expect(find.text('Step 1 of 5'), findsOneWidget);
-    expect(find.text('How do you like to read?'), findsOneWidget);
+    expect(_step(1), findsOneWidget);
+    expect(find.byType(StepBar), findsOneWidget);
+    expect(find.textContaining('You pick the topics'), findsOneWidget);
     expect(find.byType(HomeScreen), findsNothing);
   });
 
-  testWidgets('full flow: picks are stored and seed the first matches', (
-    tester,
-  ) async {
+  testWidgets('full flow: picks, goal and look are stored', (tester) async {
     final h = await _firstRun(tester);
-
-    // 1 theme and text size: Light, then the slider to Large.
-    await _tap(tester, find.text('Light'));
-    await tester.drag(
-      find.byKey(const Key('onboarding-text-size')),
-      const Offset(400, 0),
-    );
-    await AppHarness.settle(tester);
-    expect(find.text('Large'), findsWidgets);
     await _tap(tester, find.text('Continue'));
 
-    // 2 interests: Continue is closed until 3 are picked.
-    expect(find.text('Step 2 of 5'), findsOneWidget);
-    expect(find.text('What are you into?'), findsOneWidget);
+    // Topics: Continue is closed until 3 are picked.
+    expect(_step(2), findsOneWidget);
+    expect(find.textContaining('What are you into?'), findsOneWidget);
     expect(find.text('Pick 3 more'), findsOneWidget);
     for (final n in ['Ancient Greece', 'Mongol Empire', 'Napoleon']) {
       await _tap(tester, find.text(n));
     }
-    expect(find.textContaining('3 picked'), findsOneWidget);
-    await _tap(tester, find.text('Continue'));
+    await _tap(tester, find.text('Continue with 3'));
 
-    // 3 leaders: Continue is closed until one is picked.
-    expect(find.text('Step 3 of 5'), findsOneWidget);
+    // Leaders: Continue is closed until one is picked.
+    expect(_step(3), findsOneWidget);
     expect(find.text('Pick one leader'), findsOneWidget);
     await _tap(tester, find.text('Julius Caesar'));
     await _tap(tester, find.text('Marcus Aurelius'));
-    await _tap(tester, find.text('See my matches'));
+    await _tap(tester, find.text('Continue'));
 
     // Both Romans seed Roman history once; picks are in the database.
     final rows = await AppHarness.run(
@@ -172,50 +164,45 @@ void main() {
     );
     expect(rows.every((r) => r.dirty), isTrue, reason: 'queued for sync');
 
-    // 4 first matches: counted up, led by the picked topics.
-    await tester.pump(const Duration(seconds: 2));
-    expect(find.text('Step 4 of 5'), findsOneWidget);
-    expect(find.text('Your first matches'), findsOneWidget);
-    expect(
-      find.text('Because you chose Julius Caesar, Marcus Aurelius.'),
-      findsOneWidget,
-    );
-    expect(find.textContaining('%'), findsWidgets);
-
-    // 5 how did you find us, then Home: this person is signed in already.
+    // Daily goal.
+    expect(_step(4), findsOneWidget);
+    await _tap(tester, find.text('2 lessons'));
     await _tap(tester, find.text('Continue'));
-    expect(find.text('Step 5 of 5'), findsOneWidget);
+
+    // Look and text size: Light, then the slider to Large.
+    expect(_step(5), findsOneWidget);
+    await _tap(tester, find.text('Light'));
+    await tester.drag(
+      find.byKey(const Key('onboarding-text-size')),
+      const Offset(400, 0),
+    );
+    await AppHarness.settle(tester);
+    await _tap(tester, find.text('Continue'));
+
+    expect(_step(6), findsOneWidget);
     await _tap(tester, find.text('Skip'));
+
+    // The first lesson, then Home: this person is signed in already.
+    expect(find.text('Your first lesson of the day'), findsOneWidget);
+    await _tap(tester, find.text('Continue'));
     expect(find.byType(HomeScreen), findsOneWidget);
-    expect(
-      await AppHarness.run(
-        tester,
-        () => h.db.settingsDao.read('onboarding_done'),
-      ),
-      'true',
-    );
-    final theme = await AppHarness.run(
-      tester,
-      () => h.db.settingsDao.read('theme'),
-    );
-    expect(theme, 'light');
+    final s = await AppHarness.run(tester, h.db.settingsDao.readAll);
+    expect(s['onboarding_done'], 'true');
+    expect(s['theme'], 'light');
+    expect(s['text_size'], 'large');
+    expect(s['daily_goal'], '2');
   });
 
   testWidgets('every step can be skipped and nothing is stored', (
     tester,
   ) async {
     final h = await _firstRun(tester);
-    for (var i = 1; i <= 3; i++) {
-      expect(find.text('Step $i of 5'), findsOneWidget);
+    for (var i = 1; i <= 6; i++) {
+      expect(_step(i), findsOneWidget);
       await _tap(tester, find.text('Skip'));
     }
-    // No signal yet: no badges, an honest sub line, and still a way on.
-    expect(find.text('Step 4 of 5'), findsOneWidget);
-    expect(find.text('Here are some good places to start.'), findsOneWidget);
-    expect(find.textContaining('%'), findsNothing);
+    expect(_step(7), findsOneWidget);
     await _tap(tester, find.text('Continue'));
-    expect(find.text('Step 5 of 5'), findsOneWidget);
-    await _tap(tester, find.text('Skip'));
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(
       await AppHarness.run(tester, () => h.db.select(h.db.interests).get()),
@@ -226,14 +213,14 @@ void main() {
   testWidgets('Back returns to the step before', (tester) async {
     await _firstRun(tester);
     await _tap(tester, find.text('Continue'));
-    expect(find.text('Step 2 of 5'), findsOneWidget);
+    expect(_step(2), findsOneWidget);
     await _tap(tester, find.bySemanticsLabel('Back'));
-    expect(find.text('Step 1 of 5'), findsOneWidget);
+    expect(_step(1), findsOneWidget);
     // Signed in, there is no Back on the first step.
     expect(find.bySemanticsLabel('Back'), findsNothing);
   });
 
-  testWidgets('a sixth interest is refused and a pick can be swapped', (
+  testWidgets('a sixth topic is refused and a pick can be swapped', (
     tester,
   ) async {
     await _firstRun(tester);
@@ -249,12 +236,11 @@ void main() {
     }
     await _tap(tester, find.text('Napoleon'));
     expect(find.textContaining('Tap one to swap it out'), findsOneWidget);
-    // Switching to regions keeps the picks; dropping one frees a place.
-    await _tap(tester, find.text('By region'));
+    // Dropping one frees a place.
     await _tap(tester, find.text('Renaissance'));
-    expect(find.textContaining('4 picked'), findsOneWidget);
+    expect(find.text('Continue with 4'), findsOneWidget);
     await _tap(tester, find.text('Napoleon'));
-    expect(find.textContaining('5 picked'), findsOneWidget);
+    expect(find.text('Continue with 5'), findsOneWidget);
   });
 
   testWidgets('a third leader is the last; a fourth is refused', (
@@ -276,6 +262,6 @@ void main() {
     final db = AppDatabase(NativeDatabase.memory());
     await AppHarness.pump(tester, db: db, contentSource: TopicsSource());
     expect(find.byType(HomeScreen), findsOneWidget);
-    expect(find.text('Step 1 of 5'), findsNothing);
+    expect(_step(1), findsNothing);
   });
 }

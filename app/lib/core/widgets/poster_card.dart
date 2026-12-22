@@ -271,3 +271,47 @@ class TintedGradient extends StatelessWidget {
     );
   }
 }
+
+/// Up to three covers fanned like books in a hand, the first in front.
+/// Decoration: the words around it say what they are.
+class CoverFan extends StatelessWidget {
+  const CoverFan(this.covers, {super.key, this.width = 130});
+
+  final List<PosterData> covers;
+
+  /// Width of the front cover; everything else scales with it.
+  final double width;
+
+  @override
+  Widget build(BuildContext context) {
+    final w = width;
+    // Two covers lean on each other; three fan out.
+    final offsets = covers.length == 2
+        ? [Offset(w * 0.24, 0), Offset(-w * 0.3, w * 0.07)]
+        : [Offset.zero, Offset(-w * 0.58, w * 0.1), Offset(w * 0.58, w * 0.1)];
+    final angles = covers.length == 2
+        ? const [0.07, -0.13]
+        : const [0.0, -0.16, 0.16];
+    return ExcludeSemantics(
+      child: SizedBox(
+        height: w * 1.78,
+        child: Stack(
+          alignment: Alignment.center,
+          children: [
+            for (var i = covers.length.clamp(0, 3) - 1; i >= 0; i--)
+              Transform.translate(
+                offset: offsets[i],
+                child: Transform.rotate(
+                  angle: angles[i],
+                  child: PosterCard(
+                    data: covers[i],
+                    width: i == 0 ? w : w * 0.9,
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}

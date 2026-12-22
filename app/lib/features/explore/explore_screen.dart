@@ -8,9 +8,11 @@ import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
 import '../../core/widgets/widgets.dart';
+import '../../data/db/app_database.dart';
 import '../../data/models/catalogue.dart';
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
+import '../../domain/match/rows.dart';
 import '../shared/catalogue_states.dart';
 import '../shared/title_visuals.dart';
 import 'question_of_the_day.dart';
@@ -148,14 +150,23 @@ class _SearchBox extends StatelessWidget {
   }
 }
 
-class _Browse extends StatelessWidget {
+class _Browse extends ConsumerWidget {
   const _Browse({required this.catalogue});
 
   final Catalogue catalogue;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final c = catalogue;
+    // The latest title they liked names a row of its own (6.3).
+    final liked = c.title(
+      (ref.watch(ratingsProvider).value ?? const <RatingRow>[])
+              .where((r) => r.value > 0)
+              .firstOrNull
+              ?.titleId ??
+          '',
+    );
+    final match = ref.watch(matchProvider);
     PosterItem item(TitleSummary t) =>
         PosterItem(id: t.id, data: posterData(t, c), caption: lessonCount(t));
     List<TitleSummary> of(CatalogueGroup g) => [
@@ -175,6 +186,20 @@ class _Browse extends StatelessWidget {
         const SizedBox(height: MxSpace.headingToContent),
         _EraTiles(catalogue: c),
         const QuestionOfTheDay(),
+        if (liked != null)
+          PosterRow(
+            title: 'Because you liked ${liked.name}',
+            posterWidth: 137,
+            items: [
+              for (final id in becauseYouLikedIds(
+                [for (final t in c.titles) t.toMatchTitle()],
+                liked.id,
+                match,
+              ))
+                item(c.title(id)!),
+            ],
+            onTap: (id) => openTitleSheet(context, id),
+          ),
         for (final g in c.groups)
           if (!g.people)
             PosterRow(

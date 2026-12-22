@@ -52,42 +52,9 @@ class EraScreen extends ConsumerWidget {
                         bottom: MediaQuery.paddingOf(context).bottom + 24,
                       ),
                       children: [
-                        ExcludeSemantics(
-                          child: SizedBox(
-                            height: 236,
-                            child: Stack(
-                              alignment: Alignment.center,
-                              children: [
-                                if (titles.length > 1)
-                                  Transform.translate(
-                                    offset: const Offset(-76, 14),
-                                    child: Transform.rotate(
-                                      angle: -0.16,
-                                      child: PosterCard(
-                                        data: posterData(titles[1], cat),
-                                        width: 116,
-                                      ),
-                                    ),
-                                  ),
-                                if (titles.length > 2)
-                                  Transform.translate(
-                                    offset: const Offset(76, 14),
-                                    child: Transform.rotate(
-                                      angle: 0.16,
-                                      child: PosterCard(
-                                        data: posterData(titles[2], cat),
-                                        width: 116,
-                                      ),
-                                    ),
-                                  ),
-                                PosterCard(
-                                  data: posterData(titles.first, cat),
-                                  width: 130,
-                                ),
-                              ],
-                            ),
-                          ),
-                        ),
+                        CoverFan([
+                          for (final t in titles.take(3)) posterData(t, cat),
+                        ]),
                         Padding(
                           padding: const EdgeInsets.fromLTRB(20, 14, 20, 8),
                           child: Text(

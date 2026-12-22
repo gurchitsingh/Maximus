@@ -10,7 +10,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/providers.dart';
 import 'chat_controller.dart';
@@ -92,7 +91,6 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final c = context.mx;
     final id = widget.titleId;
     final s = ref.watch(chatControllerProvider(id));
     final summary = ref.watch(catalogueProvider).value?.title(id);
@@ -118,9 +116,6 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
       children: [
         MxPushedTopBar(
           kicker: name,
-          kickerColor: summary == null
-              ? null
-              : readableTint(hexColor(summary.tint), c.bg),
           title: 'Chat',
           onBack: () => context.pop(),
         ),

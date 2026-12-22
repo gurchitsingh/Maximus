@@ -9,7 +9,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/db/app_database.dart';
 import '../../data/models/title.dart';
@@ -139,7 +138,7 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
           Center(
             child: Marky(
               celebratesQuizScore(r.score) ? MarkyPose.cheer : MarkyPose.nod,
-              height: 170,
+              height: 104,
             ),
           ),
           const SizedBox(height: 8),
@@ -179,7 +178,7 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
       children: [
         content,
         if (celebrate)
-          IgnorePointer(child: Confetti(extra: hexColor(d.summary.tint))),
+          const IgnorePointer(child: Confetti()),
       ],
     );
   }
@@ -286,7 +285,7 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
                 RatingBand.strong => MarkyPose.happy,
                 _ => MarkyPose.nod,
               },
-              height: 170,
+              height: 104,
             ),
           ),
           const SizedBox(height: 8),
@@ -336,7 +335,7 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
       children: [
         content,
         if (celebrate)
-          IgnorePointer(child: Confetti(extra: hexColor(d.summary.tint))),
+          const IgnorePointer(child: Confetti()),
       ],
     );
   }

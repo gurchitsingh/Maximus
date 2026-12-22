@@ -11,14 +11,15 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/util/haptics.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/db/app_database.dart';
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
 import '../../domain/markdown_lite.dart';
-import '../journey/journey.dart' show finalQuizKey;
+import '../ideas/ideas.dart';
+import '../ideas/lesson_end.dart';
+import '../quiz/title_quizzes.dart';
 import '../shared/title_visuals.dart';
 import 'finish_overlay.dart';
 import 'lesson_body.dart';
@@ -82,6 +83,36 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     // Paged lessons buzz on reaching page 2; unpaged ones on leaving.
     if (!lesson.paged) MxHaptics.lessonDone();
     final i = d.lessons.indexWhere((l) => l.id == lesson.id);
+    if (ideaOf(d, lesson) case final idea?) {
+      final pair = d.lessonPairs[lesson.id] ?? 0;
+      final endOfPair =
+          i + 1 == d.lessons.length ||
+          d.lessonPairs[d.lessons[i + 1].id] != pair;
+      final end = await showLessonEnd(
+        context,
+        idea: idea,
+        practice: endOfPair && d.miniBank(pair).isNotEmpty,
+        last: i == d.lessons.length - 1,
+      );
+      if (!mounted || end == null) return;
+      switch (end) {
+        case LessonEnd.practise:
+          context.pushReplacement(
+            AppRoute.journeyQuiz.location({
+              'titleId': d.id,
+              'quiz': miniQuizKey(pair),
+            }),
+          );
+          return;
+        case LessonEnd.journey:
+          context.pushReplacement(
+            AppRoute.journey.location({'titleId': d.id}),
+          );
+          return;
+        case LessonEnd.next:
+          break;
+      }
+    }
     if (i >= 0 && i < d.lessons.length - 1) {
       _goTo(d.lessons[i + 1]);
       return;
@@ -117,7 +148,9 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
       title: 'Topic finished',
       body:
           'You read all $n ${n == 1 ? 'lesson' : 'lessons'} of ${d.summary.name}.',
-      tint: hexColor(d.summary.tint),
+      cover: ref.read(catalogueProvider).value == null
+          ? null
+          : posterData(d.summary, ref.read(catalogueProvider).value!),
     );
     if (!mounted) return;
     switch (choice) {
@@ -282,7 +315,6 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
   Widget build(BuildContext context) {
     final c = context.mx;
     final t = detail.summary;
-    final tint = hexColor(t.tint);
     final n = detail.lessons.length;
     final isLast = lesson.index >= detail.lessons.last.index;
 
@@ -306,8 +338,6 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
       children: [
         MxPushedTopBar(
           kicker: t.name,
-          // Tint as text must stay readable on paper themes (11.9).
-          kickerColor: readableTint(tint, c.bg),
           title: 'Lesson ${lesson.index} of $n',
           onBack: () => context.pop(),
           trailing: MxIconButton(
@@ -321,7 +351,7 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
           child: LessonSegments(
             count: n,
             current: lesson.index,
-            tint: tint,
+            tint: c.accent,
             done: {
               for (final r in ref.watch(titleProgressProvider(t.id)).rows)
                 if (r.completedAt != null) r.lessonIndex,

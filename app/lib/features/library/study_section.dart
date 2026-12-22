@@ -1,5 +1,4 @@
-// "Your study list": the first Library section, under the hero (DESIGN_SPEC
-// 15.3, CONTRACTS 19). Row tap opens the reader at the next unfinished lesson
+// The study list, on the page its Library stack opens (CONTRACTS 19). Row tap opens the reader at the next unfinished lesson
 // and swipe removes (FLOW 5, DESIGN_SPEC 11.12). Empty: two lines and a button.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
@@ -20,28 +19,16 @@ class StudySection extends ConsumerWidget {
 
   final Catalogue catalogue;
 
-  /// Empty-state link: scrolls the Library to the poster rows.
+  /// Where "Browse topics" goes.
   final VoidCallback? onBrowse;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final c = catalogue;
     final items = ref.watch(studyListProvider).value ?? const <StudyItemRow>[];
-    final count = items.length;
     final repo = ref.read(userStateRepositoryProvider);
     return Column(
       children: [
-        const SizedBox(height: MxSpace.sectionGap),
-        SectionHeader(
-          title: 'Your study list',
-          trailing: count == 0
-              ? null
-              : Text(
-                  count == 1 ? '1 topic' : '$count topics',
-                  style: MxText.body.copyWith(color: context.mx.textMuted),
-                ),
-        ),
-        const SizedBox(height: MxSpace.headingToContent),
         if (items.isEmpty)
           _empty(context)
         else ...[

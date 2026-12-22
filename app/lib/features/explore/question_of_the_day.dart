@@ -113,7 +113,7 @@ class QuestionOfTheDay extends ConsumerWidget {
                   ),
                 ),
               ),
-              const Marky(MarkyPose.thinking, height: 168),
+              const Marky(MarkyPose.thinking, height: 132),
             ],
           ),
         ),
@@ -149,21 +149,21 @@ class _QuestionSheetState extends State<QuestionSheet> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Center(
-          child: Marky(
-            picked == null
-                ? MarkyPose.asking
-                : right
-                ? MarkyPose.happy
-                : MarkyPose.nod,
-            height: 130,
+        MarkySays(
+          picked == null
+              ? MarkyPose.thinking
+              : right
+              ? MarkyPose.cheer
+              : MarkyPose.worried,
+          color: c.bg,
+          child: Text(
+            q.prompt,
+            style: MxText.rowTitleL.copyWith(
+              fontSize: 18,
+              height: 1.35,
+              color: c.text,
+            ),
           ),
-        ),
-        const SizedBox(height: 14),
-        Text(
-          q.prompt,
-          textAlign: TextAlign.center,
-          style: MxText.cardTitle.copyWith(height: 1.25, color: c.text),
         ),
         const SizedBox(height: 20),
         for (final (i, o) in q.options.indexed) ...[

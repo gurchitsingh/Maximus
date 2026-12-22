@@ -42,19 +42,53 @@ class Marky extends StatelessWidget {
   }
 }
 
-/// What Marky says: a rounded card with a tail pointing down at him.
-class SpeechBubble extends StatelessWidget {
-  const SpeechBubble({super.key, required this.child});
+/// Marky with his words beside him: small on the left, the bubble's tail
+/// pointing at him. Quiz questions and onboarding use it, so he is part of
+/// the card rather than a picture on the page.
+class MarkySays extends StatelessWidget {
+  const MarkySays(
+    this.pose, {
+    super.key,
+    required this.child,
+    this.height = 92,
+    this.color,
+  });
 
+  final MarkyPose pose;
+  final double height;
+
+  /// The bubble; defaults to the card colour.
+  final Color? color;
   final Widget child;
 
   @override
-  Widget build(BuildContext context) => CustomPaint(
-    painter: _BubblePainter(context.mx.surface),
-    child: Padding(
-      padding: const EdgeInsets.fromLTRB(20, 20, 20, 32),
-      child: child,
-    ),
+  Widget build(BuildContext context) => Row(
+    crossAxisAlignment: CrossAxisAlignment.end,
+    children: [
+      Marky(pose, height: height),
+      const SizedBox(width: 4),
+      Expanded(
+        child: CustomPaint(
+          painter: _BubblePainter(color ?? context.mx.surface),
+          child: ConstrainedBox(
+            constraints: BoxConstraints(minHeight: height),
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(
+                18 + _BubblePainter.tail,
+                16,
+                18,
+                16,
+              ),
+              child: Align(
+                alignment: Alignment.centerLeft,
+                heightFactor: 1,
+                child: child,
+              ),
+            ),
+          ),
+        ),
+      ),
+    ],
   );
 }
 
@@ -62,23 +96,28 @@ class _BubblePainter extends CustomPainter {
   _BubblePainter(this.color);
 
   final Color color;
-  static const _tail = 12.0;
+  static const tail = 9.0;
 
   @override
   void paint(Canvas canvas, Size size) {
     final paint = Paint()..color = color;
-    final foot = size.height - _tail;
     canvas.drawRRect(
-      RRect.fromLTRBR(0, 0, size.width, foot, const Radius.circular(24)),
+      RRect.fromLTRBR(
+        tail,
+        0,
+        size.width,
+        size.height,
+        const Radius.circular(22),
+      ),
       paint,
     );
-    final x = size.width / 2;
+    final y = size.height - 38;
     canvas.drawPath(
       Path()
-        ..moveTo(x - 14, foot - 1)
-        ..lineTo(x - 3, size.height - 2)
-        ..quadraticBezierTo(x, size.height, x + 3, size.height - 2)
-        ..lineTo(x + 14, foot - 1)
+        ..moveTo(tail + 1, y - 11)
+        ..lineTo(1.5, y - 2)
+        ..quadraticBezierTo(0, y, 1.5, y + 2)
+        ..lineTo(tail + 1, y + 11)
         ..close(),
       paint,
     );
