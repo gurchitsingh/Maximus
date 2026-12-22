@@ -52,7 +52,8 @@ class MxProgressBar extends StatelessWidget {
   }
 }
 
-/// Onboarding step bar: [count] equal segments, gap 6, filled up to [current].
+/// Onboarding step bar: [count] segments filled up to [current], which is
+/// the long one.
 class StepBar extends StatelessWidget {
   const StepBar({super.key, required this.current, this.count = 4});
 
@@ -64,11 +65,13 @@ class StepBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.mx;
     return Semantics(
+      container: true,
       label: 'Step $current of $count',
       child: Row(
         children: [
           for (var i = 1; i <= count; i++) ...[
             Expanded(
+              flex: i == current ? 4 : 1,
               child: Container(
                 height: 6,
                 decoration: BoxDecoration(

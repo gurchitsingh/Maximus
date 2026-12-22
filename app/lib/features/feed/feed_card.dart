@@ -5,7 +5,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/models/title.dart';
 import '../../data/repositories/feed_repository.dart';
@@ -13,8 +12,8 @@ import '../reader/lesson_body.dart' show showImageDetails;
 import '../shared/title_visuals.dart';
 import 'feed_providers.dart';
 
-/// The topic tag's glass, opaque, for the tint contrast check.
-const _tagBacking = Color(0xFF121212);
+/// A fact with no picture. Dark in every theme, like the art cards.
+const _plainCard = Color(0xFF282828);
 
 class FeedCard extends StatelessWidget {
   const FeedCard({
@@ -43,8 +42,8 @@ class FeedCard extends StatelessWidget {
       fit: StackFit.expand,
       children: [
         if (image == null)
-          // Typographic card: the title's bg, never a grey placeholder.
-          ColoredBox(color: hexColor(t.bg))
+          // Typographic card: words on the app's own card colour.
+          const ColoredBox(color: _plainCard)
         else
           TitleArt(data: imageArt(t, image)),
         const ArtScrim(alpha: 0.94, from: 0.18, to: 0.58),
@@ -56,7 +55,7 @@ class FeedCard extends StatelessWidget {
             alignment: Alignment.centerLeft,
             child: TopicTag(
               label: t.name,
-              tint: readableTint(hexColor(t.tint), _tagBacking),
+              tint: MxFixed.textOnArt,
             ),
           ),
         ),

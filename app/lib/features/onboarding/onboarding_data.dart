@@ -70,31 +70,24 @@ abstract final class OnboardingInterests {
   static const max = 5;
 }
 
-/// Display order and labels of the two ways to browse interests.
-abstract final class OnboardingGroups {
-  static const eras = <String, String>{
-    'ancient': 'Ancient',
-    'medieval': 'Medieval',
-    'early-modern': 'Early modern',
-    'modern': 'Modern',
+/// Lessons a day, with the time they take.
+abstract final class OnboardingGoals {
+  static const all = <int, String>{
+    1: 'about 3 min',
+    2: 'about 6 min',
+    3: 'about 9 min',
   };
 
-  static const regions = <String, String>{
-    'europe': 'Europe',
-    'asia': 'Asia',
-    'middle-east-africa': 'Middle East and Africa',
-    'americas': 'The Americas',
-    'global': 'Worldwide',
-  };
+  static String label(int n) => n == 1 ? '1 lesson' : '$n lessons';
 }
 
 /// Answers to "How did you find us?", stored as [value].
 enum FoundUs {
-  friend('friend', 'Friend'),
+  friend('friend', 'A friend'),
   instagram('instagram', 'Instagram'),
   youtube('youtube', 'YouTube'),
   playStore('play_store', 'Play Store'),
-  other('other', 'Other');
+  other('other', 'Somewhere else');
 
   const FoundUs(this.value, this.label);
   final String value;
@@ -103,21 +96,23 @@ enum FoundUs {
 
 /// The steps in order; [path] is the route.
 enum OnboardingStep {
-  theme('/onboarding/theme'),
+  story('/onboarding/story'),
   interests('/onboarding/interests'),
   leaders('/onboarding/leaders'),
-  matches('/onboarding/matches'),
-  source('/onboarding/source');
+  goal('/onboarding/goal'),
+  theme('/onboarding/theme'),
+  source('/onboarding/source'),
+  ready('/onboarding/ready');
 
   const OnboardingStep(this.path);
   final String path;
 
   int get number => index + 1;
-  static const total = 5;
+  static const total = 7;
 
   /// The step stored as [name]; the first one when unknown.
   static OnboardingStep byName(String? name) =>
-      values.asNameMap()[name] ?? theme;
+      values.asNameMap()[name] ?? story;
 
   OnboardingStep? get next =>
       index + 1 < values.length ? values[index + 1] : null;

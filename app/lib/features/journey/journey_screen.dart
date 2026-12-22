@@ -9,7 +9,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/api/api_error.dart';
 import '../../data/db/app_database.dart';
@@ -68,13 +67,11 @@ class JourneyScreen extends ConsumerWidget {
     final c = context.mx;
     final summary = ref.watch(catalogueProvider).value?.title(titleId);
     final journey = ref.watch(journeyProvider(titleId));
-    final tint = summary == null ? c.accent : hexColor(summary.tint);
 
     return Column(
       children: [
         MxPushedTopBar(
           kicker: summary?.name,
-          kickerColor: summary == null ? null : readableTint(tint, c.bg),
           title: 'Your journey',
           onBack: () => context.pop(),
         ),
@@ -110,7 +107,7 @@ class JourneyScreen extends ConsumerWidget {
                     actionLabel: 'Go back',
                     onAction: () => context.pop(),
                   )
-                : _JourneyBody(titleId: titleId, journey: j, tint: tint),
+                : _JourneyBody(titleId: titleId, journey: j),
           ),
         ),
       ],
@@ -122,12 +119,10 @@ class _JourneyBody extends StatefulWidget {
   const _JourneyBody({
     required this.titleId,
     required this.journey,
-    required this.tint,
   });
 
   final String titleId;
   final Journey journey;
-  final Color tint;
 
   @override
   State<_JourneyBody> createState() => _JourneyBodyState();
@@ -205,7 +200,7 @@ class _JourneyBodyState extends State<_JourneyBody> {
                 : 'Opens ${next.label}: ${next.description}',
             child: TintButton(
               label: next == null ? 'Read again' : 'Continue',
-              tint: widget.tint,
+              tint: c.accent,
               onPressed: () => open(next ?? first),
             ),
           ),

@@ -11,7 +11,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/util/haptics.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/db/app_database.dart';
@@ -117,7 +116,9 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
       title: 'Topic finished',
       body:
           'You read all $n ${n == 1 ? 'lesson' : 'lessons'} of ${d.summary.name}.',
-      tint: hexColor(d.summary.tint),
+      cover: ref.read(catalogueProvider).value == null
+          ? null
+          : posterData(d.summary, ref.read(catalogueProvider).value!),
     );
     if (!mounted) return;
     switch (choice) {
@@ -282,7 +283,6 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
   Widget build(BuildContext context) {
     final c = context.mx;
     final t = detail.summary;
-    final tint = hexColor(t.tint);
     final n = detail.lessons.length;
     final isLast = lesson.index >= detail.lessons.last.index;
 
@@ -306,8 +306,6 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
       children: [
         MxPushedTopBar(
           kicker: t.name,
-          // Tint as text must stay readable on paper themes (11.9).
-          kickerColor: readableTint(tint, c.bg),
           title: 'Lesson ${lesson.index} of $n',
           onBack: () => context.pop(),
           trailing: MxIconButton(
@@ -321,7 +319,7 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
           child: LessonSegments(
             count: n,
             current: lesson.index,
-            tint: tint,
+            tint: c.accent,
             done: {
               for (final r in ref.watch(titleProgressProvider(t.id)).rows)
                 if (r.completedAt != null) r.lessonIndex,

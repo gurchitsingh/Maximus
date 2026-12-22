@@ -17,7 +17,7 @@ Future<FinishChoice?> showFinish({
   required BuildContext context,
   required String title,
   required String body,
-  required Color tint,
+  PosterData? cover,
 }) {
   final reduced = MxMotion.reduced(context);
   return showGeneralDialog<FinishChoice>(
@@ -29,7 +29,7 @@ Future<FinishChoice?> showFinish({
     pageBuilder: (ctx, _, _) => FinishOverlay(
       title: title,
       body: body,
-      tint: tint,
+      cover: cover,
       onChoice: (c) => Navigator.of(ctx).pop(c),
     ),
     transitionBuilder: (_, a, _, child) =>
@@ -42,13 +42,15 @@ class FinishOverlay extends StatelessWidget {
     super.key,
     required this.title,
     required this.body,
-    required this.tint,
     required this.onChoice,
+    this.cover,
   });
 
   final String title;
   final String body;
-  final Color tint;
+
+  /// The book just finished, shown over the words.
+  final PosterData? cover;
 
   /// Null = Not now.
   final ValueChanged<FinishChoice?> onChoice;
@@ -88,7 +90,7 @@ class FinishOverlay extends StatelessWidget {
               child: const SizedBox.expand(),
             ),
           ),
-          IgnorePointer(child: Confetti(extra: tint, shower: true)),
+          const IgnorePointer(child: Confetti(shower: true)),
           SafeArea(
             child: Center(
               child: SingleChildScrollView(
@@ -99,8 +101,10 @@ class FinishOverlay extends StatelessWidget {
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    const Marky(MarkyPose.cheer, height: 210),
-                    const SizedBox(height: 8),
+                    if (cover case final cover?) ...[
+                      PosterCard(data: cover, width: 140),
+                      const SizedBox(height: 26),
+                    ],
                     Semantics(
                       header: true,
                       child: Text(
@@ -120,10 +124,8 @@ class FinishOverlay extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 22),
-                    TintButton(
+                    PrimaryButton(
                       label: 'Take the final test',
-                      tint: tint,
-                      icon: null,
                       onPressed: () => onChoice(FinishChoice.finalTest),
                     ),
                     const SizedBox(height: 8),

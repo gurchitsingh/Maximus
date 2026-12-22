@@ -105,7 +105,6 @@ class HeroBanner extends StatelessWidget {
                       const SizedBox(height: 14),
                       PillCta(
                         label: startLabel,
-                        tint: art.tint,
                         onPressed: onStart,
                       ),
                     ],
@@ -258,7 +257,7 @@ class StudyRow extends StatelessWidget {
               const SizedBox(height: 2),
               Text(subtitle, style: MxText.sub.copyWith(color: c.textMuted)),
               const SizedBox(height: 8),
-              MxProgressBar(value: progress, fill: art.tint),
+              MxProgressBar(value: progress, fill: c.success),
             ],
           ),
         ),

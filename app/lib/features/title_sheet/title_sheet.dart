@@ -6,7 +6,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/providers.dart';
 import '../journey/journey_screen.dart';
@@ -91,7 +90,6 @@ class TitleSheet extends ConsumerWidget {
     final added = ref.watch(studyIdsProvider).contains(titleId);
     final rating = Rating.of(ref.watch(ratingMapProvider)[titleId]);
     final repo = ref.read(userStateRepositoryProvider);
-    final tint = hexColor(t.tint);
     // Owner rule (S6 follow-up): Start until a lesson is marked read, then
     // Continue; Read again once every lesson is read. Start and Continue
     // open the journey map, the home of a title (FLOW 4); Read again opens
@@ -147,7 +145,7 @@ class TitleSheet extends ConsumerWidget {
         const SizedBox(height: 16),
         TintButton(
           label: startLabel,
-          tint: tint,
+          tint: c.accent,
           onPressed: t.lessonCount == 0
               ? null
               : finished

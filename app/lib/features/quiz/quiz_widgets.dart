@@ -7,7 +7,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
@@ -26,9 +25,6 @@ class QuizTopBar extends ConsumerWidget {
     final t = ref.watch(catalogueProvider).value?.title(titleId);
     return MxPushedTopBar(
       kicker: t?.name ?? '',
-      kickerColor: t == null
-          ? null
-          : readableTint(hexColor(t.tint), context.mx.bg),
       title: title,
       onBack: () => context.pop(),
     );

@@ -4,7 +4,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/models/catalogue.dart';
 import '../../data/models/on_this_day.dart';
@@ -150,7 +149,7 @@ class HomeHero extends StatelessWidget {
   }
 }
 
-/// A band in the topic's own colour: its cover, Marky looking at it, and one
+/// A warm band, the same every week: its cover, Marky looking at it, and one
 /// line about it.
 class TopicOfTheWeek extends StatelessWidget {
   const TopicOfTheWeek({
@@ -166,16 +165,6 @@ class TopicOfTheWeek extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final bg = hexColor(title.bg), tint = hexColor(title.tint);
-    // Dark enough for white text whatever the topic's colours are.
-    Color deep(Color c, double lightness) {
-      final h = HSLColor.fromColor(c);
-      return h
-          .withLightness(lightness)
-          .withSaturation(h.saturation.clamp(0.0, 0.7))
-          .toColor();
-    }
-
     return Semantics(
       container: true,
       button: true,
@@ -186,16 +175,16 @@ class TopicOfTheWeek extends StatelessWidget {
         behavior: HitTestBehavior.opaque,
         child: ExcludeSemantics(
           child: DecoratedBox(
-            decoration: BoxDecoration(
+            decoration: const BoxDecoration(
               gradient: RadialGradient(
-                center: const Alignment(0, -0.1),
+                center: Alignment(0, -0.1),
                 radius: 0.9,
-                // Mostly the topic's own bg: a yellow or green tint alone
-                // turns muddy once it is dark enough for white text.
                 colors: [
-                  Color.lerp(deep(bg, 0.36), deep(tint, 0.42), 0.28)!,
-                  deep(bg, 0.12),
+                  Color(0xFF8A4A1E),
+                  Color(0xFF3A1D12),
+                  Color(0xFF21130F),
                 ],
+                stops: [0, 0.5, 0.9],
               ),
             ),
             child: Padding(

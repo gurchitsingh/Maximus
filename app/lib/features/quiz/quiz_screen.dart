@@ -290,32 +290,25 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                   ],
                 ),
                 const SizedBox(height: 16),
-                SpeechBubble(
+                MarkySays(
+                  !answered
+                      ? MarkyPose.thinking
+                      : picked == q.correctIndex
+                      ? MarkyPose.cheer
+                      : MarkyPose.worried,
                   child: Semantics(
                     header: true,
                     child: Text(
                       q.prompt,
-                      textAlign: TextAlign.center,
-                      style: MxText.cardTitle.copyWith(
-                        height: 1.3,
+                      style: MxText.rowTitleL.copyWith(
+                        fontSize: 18,
+                        height: 1.35,
                         color: c.text,
                       ),
                     ),
                   ),
                 ),
-                const SizedBox(height: 8),
-                Center(
-                  child: Marky(
-                    !answered
-                        ? MarkyPose.asking
-                        : picked == q.correctIndex
-                        ? MarkyPose.happy
-                        : MarkyPose.worried,
-                    // Leaves the answers in view on a short phone.
-                    height: MediaQuery.sizeOf(context).height < 760 ? 84 : 128,
-                  ),
-                ),
-                const SizedBox(height: 4),
+                const SizedBox(height: 22),
                 for (var i = 0; i < q.options.length; i++) ...[
                   if (i > 0) const SizedBox(height: 10),
                   AnswerMotion(

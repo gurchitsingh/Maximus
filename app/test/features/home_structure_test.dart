@@ -283,9 +283,9 @@ void main() {
       usePixel8(tester);
       await AppHarness.pump(tester, onboarded: false);
       await tapAndSettle(tester, find.text('Continue'));
-      expect(find.text('Step 2 of 5'), findsOneWidget);
+      expect(find.bySemanticsLabel('Step 2 of 7'), findsOneWidget);
       expect(await systemBack(tester), isTrue);
-      expect(find.text('Step 1 of 5'), findsOneWidget);
+      expect(find.bySemanticsLabel('Step 1 of 7'), findsOneWidget);
     });
 
     testWidgets('Create account goes back to Sign in', (tester) async {
@@ -304,7 +304,7 @@ void main() {
     ) async {
       usePixel8(tester);
       await AppHarness.pump(tester, onboarded: false);
-      expect(find.text('Step 1 of 5'), findsOneWidget);
+      expect(find.bySemanticsLabel('Step 1 of 7'), findsOneWidget);
       expect(await systemBack(tester), isFalse);
     });
   });
@@ -312,11 +312,10 @@ void main() {
   testWidgets('onboarding ends on Home with Continue visible', (tester) async {
     usePixel8(tester);
     await AppHarness.pump(tester, onboarded: false);
-    for (var i = 1; i <= 3; i++) {
+    for (var i = 1; i <= 6; i++) {
       await tapAndSettle(tester, find.text('Skip'));
     }
     await tapAndSettle(tester, find.text('Continue'));
-    await tapAndSettle(tester, find.text('Skip'));
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(find.byType(ResumeCard), findsOneWidget);
   });

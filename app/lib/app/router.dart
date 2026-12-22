@@ -34,7 +34,6 @@ import '../features/quiz/quiz_result_screen.dart';
 import '../features/quiz/quiz_screen.dart';
 import '../features/reader/reader_screen.dart';
 import '../features/settings/settings_screen.dart';
-import '../features/shared/topic_scope.dart';
 import '../features/title_sheet/title_sheet.dart';
 import '../features/topic/topic_shell.dart';
 import 'shell.dart';
@@ -44,11 +43,13 @@ enum AppRoute {
   signIn('/sign-in'),
   signUp('/sign-up'),
   forgotPassword('/forgot-password'),
-  onboardingTheme('/onboarding/theme'),
+  onboardingStory('/onboarding/story'),
   onboardingInterests('/onboarding/interests'),
   onboardingLeaders('/onboarding/leaders'),
-  onboardingMatches('/onboarding/matches'),
+  onboardingGoal('/onboarding/goal'),
+  onboardingTheme('/onboarding/theme'),
   onboardingSource('/onboarding/source'),
+  onboardingReady('/onboarding/ready'),
   home('/home'),
   explore('/explore'),
   era('/explore/era/:group'),
@@ -130,7 +131,7 @@ String? _beforeOnboarding(WidgetRef ref) =>
 /// else Sign in (the way in without onboarding).
 String _beforeSignUp(WidgetRef ref) =>
     ref.watch(settingsMapProvider).value?[SettingKeys.onboardingDone] == 'true'
-    ? AppRoute.onboardingSource.path
+    ? AppRoute.onboardingReady.path
     : AppRoute.signIn.path;
 
 /// [auth] reads the session for the redirect (CONTRACTS 19) and
@@ -161,7 +162,7 @@ GoRouter buildRouter({
       return authRedirect(
         path,
         auth(),
-        onboardingPath: onboardingPath?.call() ?? OnboardingStep.theme.path,
+        onboardingPath: onboardingPath?.call() ?? OnboardingStep.story.path,
         onboardingDone: onboardingDone?.call() ?? false,
       );
     },
@@ -195,9 +196,9 @@ GoRouter buildRouter({
       ),
       for (final (route, step, screen) in [
         (
-          AppRoute.onboardingTheme,
-          OnboardingStep.theme,
-          const OnboardingThemeScreen(),
+          AppRoute.onboardingStory,
+          OnboardingStep.story,
+          const OnboardingStoryScreen(),
         ),
         (
           AppRoute.onboardingInterests,
@@ -210,14 +211,24 @@ GoRouter buildRouter({
           const OnboardingLeadersScreen(),
         ),
         (
-          AppRoute.onboardingMatches,
-          OnboardingStep.matches,
-          const OnboardingMatchesScreen(),
+          AppRoute.onboardingGoal,
+          OnboardingStep.goal,
+          const OnboardingGoalScreen(),
+        ),
+        (
+          AppRoute.onboardingTheme,
+          OnboardingStep.theme,
+          const OnboardingThemeScreen(),
         ),
         (
           AppRoute.onboardingSource,
           OnboardingStep.source,
           const OnboardingSourceScreen(),
+        ),
+        (
+          AppRoute.onboardingReady,
+          OnboardingStep.ready,
+          const OnboardingReadyScreen(),
         ),
       ])
         GoRoute(
@@ -262,7 +273,6 @@ GoRouter buildRouter({
             key: state.pageKey,
             banner: TitleSheetBanner(titleId: id),
             builder: (_) => TitleSheet(titleId: id),
-            wrap: (sheet) => TopicScope(titleId: id, child: sheet),
           );
         },
       ),
