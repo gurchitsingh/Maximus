@@ -32,11 +32,11 @@ void main() {
     await AppHarness.settle(tester);
     await tester.tap(find.bySemanticsLabel('Settings'));
     await AppHarness.settle(tester);
-    expect(find.text('Theme'), findsOneWidget);
+    expect(find.text('Look'), findsOneWidget);
 
     await tester.tap(find.text('Sepia'));
     await AppHarness.settle(tester);
-    final ctx = tester.element(find.text('Theme'));
+    final ctx = tester.element(find.text('Look'));
     expect(Theme.of(ctx).extension<MxColors>(), MxColors.sepia);
     final container = ProviderScope.containerOf(ctx);
     expect(container.read(themeSettingsProvider).variant, MxThemeVariant.sepia);

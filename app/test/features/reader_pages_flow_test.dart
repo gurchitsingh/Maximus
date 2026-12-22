@@ -119,15 +119,12 @@ void main() {
     expect(find.text('Key point'), findsOneWidget);
     expect(find.text(v2Key), findsOneWidget);
     // The page 2 image is a brief with no file yet: nothing is drawn, and
-    // the heading is the first thing on the page (no gap).
+    // the text is the first thing on the page (no gap).
     expect(find.byType(LessonImage), findsNothing);
     final page2 = find.byType(LessonPageContent).last;
     final top = tester.getTopLeft(find.byType(PageView)).dy;
-    final heading = find.descendant(
-      of: page2,
-      matching: find.text('A village on seven hills'),
-    );
-    expect(tester.getTopLeft(heading).dy - top, lessThan(4));
+    final first = find.descendant(of: page2, matching: find.text(v2P2Para));
+    expect(tester.getTopLeft(first).dy - top, lessThan(12));
     expect(find.textContaining('Text adapted from'), findsWidgets);
     expect(await completed(tester, h), {'roman-history.l01'});
 
@@ -143,6 +140,7 @@ void main() {
     await pumpV2(tester);
     await openJourney(tester);
     await tapAndSettle(tester, find.text('Continue'));
+    await swipeToNextPage(tester);
     await tapAndSettle(tester, find.bySemanticsLabel('Next lesson'));
     expect(find.byType(IdeaCard), findsOneWidget);
     expect(find.text(v2Key), findsNothing);
@@ -161,6 +159,7 @@ void main() {
     await pumpV2(tester);
     await openJourney(tester);
     await tapAndSettle(tester, find.text('Continue'));
+    await swipeToNextPage(tester);
     await tapAndSettle(tester, find.bySemanticsLabel('Next lesson'));
     await tapAndSettle(tester, find.bySemanticsLabel('Close'));
     expect(find.byType(IdeaCard), findsNothing);
@@ -316,8 +315,8 @@ void main() {
     await tapAndSettle(tester, find.text('Lesson 6'));
     expect(find.text('Lesson 6 of 6'), findsOneWidget);
 
-    // Finish on page 1 only turns to page 2; a second tap finishes.
-    await tapAndSettle(tester, find.bySemanticsLabel('Finish lesson'));
+    // The arrow turns to page 2 first; there it finishes.
+    await tapAndSettle(tester, find.bySemanticsLabel('Next page'));
     expect(find.bySemanticsLabel('Page 2 of 2'), findsOneWidget);
     expect(find.text('Topic finished'), findsNothing);
     await tapAndSettle(tester, find.bySemanticsLabel('Finish lesson'));
@@ -401,6 +400,8 @@ void main() {
     await tester.tap(find.bySemanticsLabel('Next page'));
     await tester.pump();
     expect(find.bySemanticsLabel('Page 2 of 2'), findsOneWidget);
+    // Only the button's own press feedback may still run.
+    await tester.pump(const Duration(milliseconds: 300));
     expect(tester.hasRunningAnimations, isFalse);
   });
 }

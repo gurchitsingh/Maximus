@@ -203,7 +203,11 @@ class _Header extends StatelessWidget {
                   maxWidth: 200,
                   maxHeight: 200,
                   alignment: Alignment.topCenter,
-                  child: const Max(MaxPose.wave, height: 172),
+                  // His face, not his middle, in the centre.
+                  child: Transform.translate(
+                    offset: const Offset(11, 2),
+                    child: const Max(MaxPose.wave, height: 172),
+                  ),
                 ),
               ),
               Positioned(

@@ -86,7 +86,10 @@ void main() {
     // Wrong answer: "Not quite", the correct option shows Right, explanation.
     final first = await _answer(tester, d, right: false);
     expect(find.text('Not quite'), findsOneWidget);
-    expect(find.text('Right'), findsOneWidget);
+    expect(
+      find.bySemanticsLabel('${first.options[first.correctIndex]}, Right'),
+      findsOneWidget,
+    );
     expect(find.text(first.explanation), findsOneWidget);
 
     // Further taps are ignored: the answer cannot change.
@@ -102,7 +105,7 @@ void main() {
     for (var i = 1; i < 6; i++) {
       expect(find.text('${i + 1} of 6'), findsOneWidget);
       shown.add(await _answer(tester, d, right: true));
-      expect(find.text('Right'), findsOneWidget);
+      expect(find.text('Correct'), findsOneWidget);
       expect(find.text('Not quite'), findsNothing);
       await _tap(tester, find.text(i == 5 ? 'See result' : 'Continue'));
     }

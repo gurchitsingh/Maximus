@@ -92,7 +92,7 @@ void main() {
     });
   });
 
-  testWidgets('From lesson N opens the page of the proving quote', (
+  testWidgets('Read it again opens the page of the proving quote', (
     tester,
   ) async {
     usePixel8(tester);
@@ -108,7 +108,7 @@ void main() {
         tester,
         find.widgetWithText(AnswerOption, 'Wrong A $_roman.f1$page'),
       );
-      await _tap(tester, find.text('From lesson 1'));
+      await _tap(tester, find.text('Read it again in lesson 1'));
       expect(find.bySemanticsLabel('Page $page of 2'), findsOneWidget);
       await _tap(tester, find.bySemanticsLabel('Back'));
       await _tap(tester, find.text('Continue'));

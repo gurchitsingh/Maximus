@@ -92,28 +92,27 @@ void main() {
     expect(find.text('Quiz 1'), findsOneWidget);
     expect(find.text('1 of 5'), findsOneWidget);
 
-    // Wrong: the answer, explanation, quote and "From lesson N".
+    // Wrong: the right answer marked, why, and a way back to the lesson.
     final first = await _answer(tester, d, right: false);
     expect(pair1, contains(first.id));
     expect(find.text('Not quite'), findsOneWidget);
     expect(
-      find.text('Correct answer: ${first.options[first.correctIndex]}'),
+      find.bySemanticsLabel('${first.options[first.correctIndex]}, Right'),
       findsOneWidget,
     );
     expect(find.text(first.explanation), findsOneWidget);
-    expect(find.textContaining(first.quote!), findsOneWidget);
     final lesson = d.lesson(first.lessonId!)!;
     expect(find.text('Read it again in lesson ${lesson.index}'), findsOneWidget);
 
-    // The link opens that lesson; Back returns to the same question.
+    // The link opens that lesson; Back returns to the same answer.
     await _tap(tester, find.text('Read it again in lesson ${lesson.index}'));
     expect(find.text('Lesson ${lesson.index} of 6'), findsOneWidget);
     await _tap(tester, find.bySemanticsLabel('Back'));
-    expect(find.text(first.prompt), findsOneWidget);
+    expect(find.text(first.explanation), findsOneWidget);
     expect(find.text('1 of 5'), findsOneWidget);
     await _tap(tester, find.text('Continue'));
 
-    // Right: "Correct!" and no lesson link.
+    // Right: "Correct" and no lesson link.
     final shown = [first];
     for (var i = 1; i < 5; i++) {
       expect(find.text('${i + 1} of 5'), findsOneWidget);

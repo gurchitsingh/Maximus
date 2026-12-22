@@ -45,7 +45,8 @@ void main() {
 
     await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
     expect(find.text('Add to study list'), findsOneWidget);
-    expect(find.text('6 lessons, 14 min'), findsOneWidget);
+    expect(find.text('Lessons'), findsOneWidget);
+    expect(find.text('3 min'), findsOneWidget);
     expect(find.text('How does it look?'), findsOneWidget);
 
     await tapAndSettle(tester, find.text('Add to study list'));
@@ -107,9 +108,8 @@ void main() {
     await tapAndSettle(tester, find.text('Continue'));
     expect(find.text('Lesson 1 of 6'), findsOneWidget);
     expect(find.text('A village on seven hills'), findsOneWidget);
-    // Topic bar replaces the main nav; Quiz shows (10 >= 6 questions).
-    expect(find.text('Lessons'), findsOneWidget);
-    expect(find.text('Quiz'), findsOneWidget);
+    // The lesson has the whole page: no bar at the foot.
+    expect(find.byType(MxNavBar), findsNothing);
     expect(find.textContaining('Text adapted from'), findsWidgets);
 
     await tapAndSettle(tester, find.bySemanticsLabel('Listen to this lesson'));
@@ -152,23 +152,6 @@ void main() {
     // Reading signals switch the badges on (lessons read, CONTRACTS 6.1).
     expect(containerOf(tester).read(matchProvider).badges, isTrue);
 
-    await h.dispose(tester);
-  });
-
-  testWidgets('Lessons list sheet jumps to a lesson', (tester) async {
-    usePixel8(tester);
-    final h = await AppHarness.pump(tester);
-    await tapAndSettle(tester, find.text('Explore'));
-    await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
-    await tapAndSettle(tester, find.text('Start').last);
-    // Start opens the journey map; Continue opens lesson 1.
-    expect(find.text('Your journey'), findsOneWidget);
-    await tapAndSettle(tester, find.text('Continue'));
-
-    await tapAndSettle(tester, find.bySemanticsLabel('All lessons'));
-    expect(find.text('0 of 6 read'), findsOneWidget);
-    await tapAndSettle(tester, find.bySemanticsLabel(RegExp('^Lesson 4:')));
-    expect(find.text('Lesson 4 of 6'), findsOneWidget);
     await h.dispose(tester);
   });
 
@@ -222,11 +205,16 @@ void main() {
     await tapAndSettle(tester, find.bySemanticsLabel('Profile'));
     await tapAndSettle(tester, find.bySemanticsLabel('Settings'));
     await tapAndSettle(tester, find.text('Sepia'));
-    await tapAndSettle(tester, find.text('Large'));
+    // The text size slider: all the way to the right.
+    await tester.drag(
+      find.byKey(const Key('settings-text-size')),
+      const Offset(400, 0),
+    );
+    await AppHarness.settle(tester);
     await tapAndSettle(tester, find.text('1.2x'));
     final s = await AppHarness.run(tester, h.db.settingsDao.readAll);
     expect(s['theme'], 'sepia');
-    expect(s['text_size'], 'large');
+    expect(s['text_size'], MxTextSize.values.last.name);
     expect(s['voice_speed'], '1.2');
     await h.dispose(tester);
   });

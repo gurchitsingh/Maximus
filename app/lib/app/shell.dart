@@ -23,8 +23,8 @@ final _goalProvider = Provider<_Goal?>((ref) {
   return (today: s.today, goal: ref.watch(dailyGoalProvider), days: s.current);
 });
 
-void _toast(BuildContext context, int days) {
-  ScaffoldMessenger.of(context)
+void _toast(ScaffoldMessengerState messenger, int days) {
+  messenger
     ..hideCurrentSnackBar()
     ..showSnackBar(
       SnackBar(
@@ -94,6 +94,29 @@ class _MainShellState extends ConsumerState<MainShell> {
     );
   }
 
+  /// Days in a row to announce, until a tab is on screen to do it on: over a
+  /// lesson or a quiz it would cover the buttons.
+  int? _reached;
+
+  /// The tabs' own messenger, so a toast stays behind on the tab when another
+  /// page opens over it.
+  final _messenger = GlobalKey<ScaffoldMessengerState>();
+
+  void _sayReached() {
+    final days = _reached;
+    if (days == null || !TickerMode.valuesOf(context).enabled) return;
+    _reached = null;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (_messenger.currentState case final m?) _toast(m, days);
+    });
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _sayReached();
+  }
+
   @override
   void dispose() {
     _lifecycle.dispose();
@@ -102,12 +125,13 @@ class _MainShellState extends ConsumerState<MainShell> {
 
   @override
   Widget build(BuildContext context) {
-    // Reached today's goal: say so, once the reader is back on a tab. The
-    // first value (progress still loading) never counts.
+    // Reached today's goal. The first value (progress still loading) never
+    // counts.
     ref.listen(_goalProvider, (before, now) {
       if (before == null || now == null) return;
       if (before.today < now.goal && now.today >= now.goal) {
-        _toast(context, now.days);
+        _reached = now.days;
+        _sayReached();
       }
     });
     final shell = widget.shell;
@@ -117,17 +141,20 @@ class _MainShellState extends ConsumerState<MainShell> {
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) shell.goBranch(0);
       },
-      child: Scaffold(
-        backgroundColor: context.mx.bg,
-        // Pages scroll behind the floating bar.
-        extendBody: true,
-        body: shell,
-        bottomNavigationBar: MxNavBar(
-          items: MxNavItem.mainTabs,
-          currentIndex: shell.currentIndex,
-          // Tapping the active tab returns that tab to its first page.
-          onSelected: (i) =>
-              shell.goBranch(i, initialLocation: i == shell.currentIndex),
+      child: ScaffoldMessenger(
+        key: _messenger,
+        child: Scaffold(
+          backgroundColor: context.mx.bg,
+          // Pages scroll behind the floating bar.
+          extendBody: true,
+          body: shell,
+          bottomNavigationBar: MxNavBar(
+            items: MxNavItem.mainTabs,
+            currentIndex: shell.currentIndex,
+            // Tapping the active tab returns that tab to its first page.
+            onSelected: (i) =>
+                shell.goBranch(i, initialLocation: i == shell.currentIndex),
+          ),
         ),
       ),
     );

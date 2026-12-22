@@ -120,7 +120,7 @@ class SettingsScreen extends ConsumerWidget {
                     label: 'About',
                     children: [
                       SettingsRow(
-                        label: 'About',
+                        label: 'About Maximus',
                         value: 'Version 1.0',
                         onTap: () => showAboutSheet(context),
                       ),
