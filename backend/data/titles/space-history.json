@@ -1570,7 +1570,116 @@
       "quote": "Neil Armstrong became the first human to walk on the Moon"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "space-history.f001",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l01",
+      "text": "On 20 June 1944, a German V-2 rocket became the first human-made object to reach space.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f002",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l02",
+      "text": "On 4 October 1957, the Soviet Union launched Sputnik 1, the first artificial satellite.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f003",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l03",
+      "text": "On 12 April 1961, Yuri Gagarin became the first human to orbit Earth, in a flight of 108 minutes.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f004",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l04",
+      "text": "In May 1961, Kennedy set the goal of landing a man on the Moon before the decade ended.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f005",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l05",
+      "text": "On 20 July 1969, Neil Armstrong became the first human to walk on the Moon.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f006",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l06",
+      "text": "In July 1975, an American Apollo and a Soviet Soyuz craft docked in the first crewed international space mission.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f007",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l07",
+      "text": "Voyager 1 entered interstellar space in August 2012, and Voyager 2 followed in November 2018.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f008",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l08",
+      "text": "The Challenger disaster on 28 January 1986 killed all seven crew members.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f009",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l09",
+      "text": "Hubble, launched in 1990, is the only telescope designed to be repaired in space by astronauts.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f010",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l10",
+      "text": "Cosmonaut Valeri Polyakov spent 437 days on Mir, the longest single spaceflight on record.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f011",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l11",
+      "text": "The International Space Station has been continuously lived on since 2 November 2000.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "space-history.f012",
+      "title_id": "space-history",
+      "lesson_id": "space-history.l12",
+      "text": "In May 2020, SpaceX flew the first crewed orbital mission ever operated by a private company.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

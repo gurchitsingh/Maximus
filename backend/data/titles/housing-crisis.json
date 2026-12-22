@@ -1366,7 +1366,98 @@
       "quote": "Subprime loans go to people who may struggle to repay"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "housing-crisis.f001",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l01",
+      "text": "Subprime loans go to people who may struggle to repay, and they charge higher interest rates.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "housing-crisis.f002",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l02",
+      "text": "US house prices peaked in early 2006 and did not hit bottom until 2011.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "housing-crisis.f003",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l03",
+      "text": "CDOs were sliced into tranches, and the lowest slices lost money first when borrowers stopped paying.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "housing-crisis.f004",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l04",
+      "text": "By the end of 2007, the credit default swap market had a face value of 62.2 trillion dollars.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "housing-crisis.f005",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l05",
+      "text": "In early 2007, rising mortgage payments led to a wave of defaults, foreclosures and lender bankruptcies.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "housing-crisis.f006",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l06",
+      "text": "In March 2008, Bear Stearns was sold to JPMorgan Chase after a run by its customers.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "housing-crisis.f007",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l07",
+      "text": "Lehman Brothers filed for bankruptcy on 15 September 2008, the largest bankruptcy in US history.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "housing-crisis.f008",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l08",
+      "text": "In October 2008, the TARP programme authorised up to 700 billion dollars to rescue the financial system.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "housing-crisis.f009",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l09",
+      "text": "About 8.7 million American jobs were lost, and unemployment reached 10 percent in October 2009.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "housing-crisis.f010",
+      "title_id": "housing-crisis",
+      "lesson_id": "housing-crisis.l10",
+      "text": "The Dodd-Frank Act, signed on 21 July 2010, was the main legal response to the financial crisis.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

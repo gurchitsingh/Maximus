@@ -210,6 +210,31 @@ class _Back extends StatelessWidget {
   }
 }
 
+/// The bookmark that keeps an idea at the top of the Library.
+class SaveIdeaButton extends ConsumerWidget {
+  const SaveIdeaButton({super.key, required this.idea});
+
+  final Idea idea;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final c = context.mx;
+    final saved = ref.watch(savedIdeaIdsProvider).contains(idea.lesson.id);
+    return RoundButton(
+      icon: MxIcons.bookmark,
+      label: 'Save this idea',
+      diameter: 56,
+      toggled: saved,
+      fill: saved ? c.accent : c.surfaceRaised,
+      color: saved ? c.onAccent : c.text,
+      onPressed: () => ref
+          .read(databaseProvider)
+          .userStateDao
+          .toggleFactSaved(factId: idea.lesson.id, titleId: idea.title.id),
+    );
+  }
+}
+
 /// One idea from the collection, opened over the Library.
 class IdeaSheet extends StatefulWidget {
   const IdeaSheet({super.key, required this.idea, required this.onRead});
@@ -240,12 +265,20 @@ class _IdeaSheetState extends State<IdeaSheet> {
         ),
       ),
       const SizedBox(height: 16),
-      SecondaryButton(
-        label: 'Read the lesson',
-        onPressed: () {
-          Navigator.of(context).pop();
-          widget.onRead();
-        },
+      Row(
+        spacing: 10,
+        children: [
+          Expanded(
+            child: SecondaryButton(
+              label: 'Read the lesson',
+              onPressed: () {
+                Navigator.of(context).pop();
+                widget.onRead();
+              },
+            ),
+          ),
+          SaveIdeaButton(idea: widget.idea),
+        ],
       ),
     ],
   );

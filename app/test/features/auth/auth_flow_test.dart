@@ -68,7 +68,7 @@ void main() {
     expect(find.text('Welcome back'), findsNothing);
     await _toSignIn(tester);
     expect(find.text('Continue with Google'), findsOneWidget);
-    expect(find.text('or with email'), findsOneWidget);
+    expect(find.text('or use your email'), findsOneWidget);
     expect(find.text('Forgot password?'), findsOneWidget);
     expect(find.textContaining('Apple'), findsNothing);
     expect(_home, findsNothing, reason: 'no tabs while signed out');
@@ -145,7 +145,7 @@ void main() {
     );
     await _toSignIn(tester);
     await _tap(tester, find.text('Create an account'));
-    expect(find.text('Create your account'), findsOneWidget);
+    expect(find.text('Shall I remember all this for you?'), findsOneWidget);
     expect(find.text('Forgot password?'), findsNothing);
     expect(find.widgetWithText(TextField, 'Your name'), findsNothing);
     expect(find.text('10 to 128 characters'), findsOneWidget);
@@ -462,7 +462,7 @@ void main() {
       );
       await _toSignIn(tester);
       await _tap(tester, find.text('Create an account'));
-      expect(find.text('Create your account'), findsOneWidget);
+      expect(find.text('Shall I remember all this for you?'), findsOneWidget);
       await _tap(tester, find.text('Sign in'));
       await _tap(tester, find.text('Forgot password?'));
       expect(find.text('Reset your password'), findsOneWidget);

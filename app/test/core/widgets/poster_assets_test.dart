@@ -1,10 +1,11 @@
-// Validator for app/assets/posters and app/assets/marky. Fails when a picture
+// Validator for app/assets/posters and app/assets/max. Fails when a picture
 // breaks the size rules or the manifest and the files disagree.
 import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' as ui;
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:maximus/core/widgets/max.dart';
 import 'package:maximus/features/onboarding/onboarding_data.dart';
 
 List<File> _webps(String dir) => Directory(
@@ -71,12 +72,9 @@ void main() {
     });
   });
 
-  test('every Marky pose has a still for reduced motion', () {
-    final names = _webps('assets/marky').map(_name).toSet();
-    final poses = names.where((n) => !n.contains('-still'));
-    expect(poses, isNotEmpty);
-    for (final n in poses) {
-      expect(names, contains(n.replaceFirst('.webp', '-still.webp')));
-    }
+  test('every Max pose has its picture, and no strays', () {
+    expect(_webps('assets/max').map(_name).toSet(), {
+      for (final p in MaxPose.values) '${p.name}.webp',
+    });
   });
 }

@@ -1,5 +1,4 @@
-// Floating bottom bar. One widget, two item sets: main tabs (Home, Explore,
-// Feed, Library, Profile) and topic tabs (Lessons, Chat, Quiz).
+// Floating bottom bar of the main tabs: Home, Explore, Feed, Library, Profile.
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/tokens.dart';
@@ -18,12 +17,6 @@ class MxNavItem {
     MxNavItem(MxIcons.cards, 'Feed'),
     MxNavItem(MxIcons.shelf, 'Library'),
     MxNavItem(MxIcons.profile, 'Profile'),
-  ];
-
-  static const topicTabs = [
-    MxNavItem(MxIcons.book, 'Lessons'),
-    MxNavItem(MxIcons.chat, 'Chat'),
-    MxNavItem(MxIcons.quiz, 'Quiz'),
   ];
 }
 

@@ -255,6 +255,11 @@ class FakeAuthBackend implements HttpClientAdapter {
         final json = u.toJson();
         if (meGate case final gate?) await gate;
         return _json(200, json);
+      case 'PATCH /v1/me':
+        final u = _bearer(o, fail);
+        if (u == null) return failed!;
+        u.name = b['display_name'] as String?;
+        return _json(200, u.toJson());
       case 'DELETE /v1/me':
         final u = _bearer(o, fail);
         if (u == null) return failed!;

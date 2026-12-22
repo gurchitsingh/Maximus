@@ -23,10 +23,10 @@ class QuizTopBar extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final t = ref.watch(catalogueProvider).value?.title(titleId);
-    return MxPushedTopBar(
-      kicker: t?.name ?? '',
+    return MxFocusBar(
       title: title,
-      onBack: () => context.pop(),
+      subtitle: t?.name,
+      onClose: () => context.pop(),
     );
   }
 }
@@ -172,89 +172,39 @@ class QuizReviewRow extends StatelessWidget {
   }
 }
 
-/// Feedback after an answer (owner: Duolingo style, no timers or streaks):
-/// a tinted panel with a headline, the explanation, the proving quote of a
-/// v2 question and, after a wrong answer, a link to the lesson it comes
-/// from. Announced to screen readers as it appears.
+/// What Max says once a question is answered: the verdict, then why.
+/// Announced to screen readers as it appears.
 class AnswerFeedback extends StatelessWidget {
-  const AnswerFeedback({
-    super.key,
-    required this.question,
-    required this.right,
-    this.lessonIndex,
-    this.onOpenLesson,
-  });
+  const AnswerFeedback({super.key, required this.question, required this.right});
 
   final QuizQuestion question;
   final bool right;
 
-  /// Index of the question's lesson; with [onOpenLesson], a wrong answer
-  /// shows "From lesson N".
-  final int? lessonIndex;
-  final VoidCallback? onOpenLesson;
-
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    final tone = right ? c.success : c.error;
-    final answer = question.options[question.correctIndex];
-    final quote = question.quote;
-    final link = !right && lessonIndex != null && onOpenLesson != null;
-    return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.fromLTRB(16, 14, 16, 12),
-      decoration: BoxDecoration(
-        color: right ? c.successContainer : c.errorContainer,
-        borderRadius: BorderRadius.circular(MxRadius.tile),
-        border: Border.all(color: tone.withValues(alpha: 0.5)),
-      ),
+    return Semantics(
+      liveRegion: true,
+      container: true,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
         children: [
-          Semantics(
-            liveRegion: true,
-            child: Row(
-              children: [
-                MxIcon(
-                  right ? MxIcons.check : MxIcons.x,
-                  size: 20,
-                  color: tone,
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    right ? 'Correct!' : 'Correct answer: $answer',
-                    style: MxText.rowTitle.copyWith(color: tone),
-                  ),
-                ),
-              ],
+          Text(
+            right ? 'Correct' : 'Not quite',
+            style: MxText.segment.copyWith(
+              height: 1.4,
+              color: right ? c.success : c.error,
             ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 2),
           Text(
             question.explanation,
-            style: MxText.body.copyWith(color: c.text),
+            style: MxText.bodyL.copyWith(
+              fontWeight: FontWeight.w500,
+              color: c.text,
+            ),
           ),
-          if (quote != null && quote.trim().isNotEmpty) ...[
-            const SizedBox(height: 8),
-            Text(
-              'From the lesson: \u201c${quote.trim()}\u201d',
-              style: MxText.hint.copyWith(
-                color: c.textMuted,
-                fontStyle: FontStyle.italic,
-              ),
-            ),
-          ],
-          if (link) ...[
-            const SizedBox(height: 4),
-            Semantics(
-              hint: 'Opens lesson $lessonIndex',
-              child: MxTextButton(
-                label: 'From lesson $lessonIndex',
-                onPressed: onOpenLesson,
-              ),
-            ),
-          ],
         ],
       ),
     );

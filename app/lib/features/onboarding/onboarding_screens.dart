@@ -1,4 +1,4 @@
-// Onboarding: one question per screen, asked by Marky, with a progress bar,
+// Onboarding: one question per screen, asked by Max, with a progress bar,
 // Back and Skip, so there is never a dead end. Needs no account.
 //   1 what the app is, 2 topics, 3 leaders, 4 daily goal, 5 look and text
 //   size, 6 how did you find us, 7 the first lesson of the day. Then Sign up
@@ -26,7 +26,7 @@ import '../streak/streak.dart' show dailyGoalProvider;
 import 'onboarding_controller.dart';
 import 'onboarding_data.dart';
 
-/// Shared frame: Back, progress bar and Skip on one line; Marky asking;
+/// Shared frame: Back, progress bar and Skip on one line; Max asking;
 /// the answers; one button.
 class _StepFrame extends ConsumerStatefulWidget {
   const _StepFrame({
@@ -35,16 +35,16 @@ class _StepFrame extends ConsumerStatefulWidget {
     required this.primaryLabel,
     required this.onPrimary,
     this.ask,
-    this.pose = MarkyPose.asking,
+    this.pose = MaxPose.search,
     this.onSkip,
     this.onBack,
   });
 
   final OnboardingStep step;
 
-  /// Marky's question. Null leaves the whole page to [body].
+  /// Max's question. Null leaves the whole page to [body].
   final String? ask;
-  final MarkyPose pose;
+  final MaxPose pose;
   final Widget body;
   final String primaryLabel;
   final VoidCallback? onPrimary;
@@ -113,7 +113,7 @@ class _StepFrameState extends ConsumerState<_StepFrame> {
             if (ask != null)
               Padding(
                 padding: const EdgeInsets.fromLTRB(12, 8, 20, 4),
-                child: MarkySays(
+                child: MaxSays(
                   pose,
                   height: 104,
                   child: Semantics(
@@ -190,8 +190,8 @@ class OnboardingStoryScreen extends ConsumerWidget {
         .length;
     return _StepFrame(
       step: _step,
-      ask: "I'm Marky. You pick the topics, I bring the stories.",
-      pose: MarkyPose.happy,
+      ask: "I'm Max. You pick the topics, I bring the stories.",
+      pose: MaxPose.wave,
       primaryLabel: 'Continue',
       onPrimary: () => _go(context, _step.next),
       onSkip: () => _go(context, _step.next),
@@ -278,7 +278,7 @@ class _InterestsState extends ConsumerState<OnboardingInterestsScreen> {
           ? 'Good taste. Add more or carry on.'
           : 'What are you into? Pick ${OnboardingInterests.min} to '
                 '${OnboardingInterests.max}.',
-      pose: ready ? MarkyPose.cheer : MarkyPose.asking,
+      pose: ready ? MaxPose.cheer : MaxPose.search,
       primaryLabel: ready
           ? 'Continue with $count'
           : 'Pick ${OnboardingInterests.min - count} more',
@@ -388,7 +388,7 @@ class _LeadersState extends ConsumerState<OnboardingLeadersScreen> {
       ask: _full
           ? 'That is ${OnboardingLeaders.max}. Tap one to swap it out.'
           : 'Whose mind interests you? Pick up to ${OnboardingLeaders.max}.',
-      pose: ready ? MarkyPose.nod : MarkyPose.thinking,
+      pose: ready ? MaxPose.point : MaxPose.think,
       primaryLabel: ready ? 'Continue' : 'Pick one leader',
       onPrimary: ready
           ? () async {
@@ -587,7 +587,7 @@ class OnboardingThemeScreen extends ConsumerWidget {
     return _StepFrame(
       step: _step,
       ask: 'Comfortable to read?',
-      pose: MarkyPose.watching,
+      pose: MaxPose.read,
       primaryLabel: 'Continue',
       onPrimary: () => _go(context, _step.next),
       onSkip: () => _go(context, _step.next),
@@ -744,7 +744,7 @@ class OnboardingReadyScreen extends ConsumerWidget {
                 const Positioned(
                   left: 0,
                   bottom: 0,
-                  child: Marky(MarkyPose.cheer, height: 142),
+                  child: Max(MaxPose.cheer, height: 142),
                 ),
               ],
             ),

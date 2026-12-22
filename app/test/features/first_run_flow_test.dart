@@ -182,7 +182,7 @@ void main() {
 
       await _onboard(tester, source: 'Instagram');
       expect(h.backend.calls, isEmpty, reason: 'no account needed so far');
-      expect(find.text('Create your account'), findsOneWidget);
+      expect(find.text('Shall I remember all this for you?'), findsOneWidget);
       expect(find.text('Continue with Google'), findsOneWidget);
       expect(find.text('Sign in'), findsOneWidget);
 

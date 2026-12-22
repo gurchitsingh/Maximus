@@ -29,10 +29,34 @@ class WelcomeScreen extends ConsumerWidget {
         backgroundColor: MxFixed.splashBg,
         body: signedOut
             ? const _Welcome()
-            : const Center(child: MxLogo(size: 118, color: MxFixed.ring)),
+            : const _Opening(),
       ),
     );
   }
+}
+
+/// While the session loads: the mark and one line.
+class _Opening extends StatelessWidget {
+  const _Opening();
+
+  @override
+  Widget build(BuildContext context) => Center(
+    child: Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 48),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const MxLogo(size: 118, color: MxFixed.ring),
+          const SizedBox(height: 34),
+          Text(
+            'History is made by people who did not know how it would end.',
+            textAlign: TextAlign.center,
+            style: MxText.bodyL.copyWith(color: context.mx.textMuted),
+          ),
+        ],
+      ),
+    ),
+  );
 }
 
 /// A painting that fades into the page, the name, and the two ways in.

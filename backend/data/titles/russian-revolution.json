@@ -1564,7 +1564,116 @@
       "quote": "The USSR was created on 30 December 1922"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "russian-revolution.f001",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l01",
+      "text": "On Bloody Sunday, 22 January 1905, soldiers fired on workers marching to the tsar's palace.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f002",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l02",
+      "text": "In 1905, the tsar's October Manifesto promised Russia an elected legislative assembly, the State Duma.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f003",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l03",
+      "text": "By early 1917, about 1.7 million Russian soldiers had been killed in the war.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f004",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l04",
+      "text": "Nicholas II abdicated in March 1917, ending Romanov rule, after the Petrograd garrison joined the protesters.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f005",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l05",
+      "text": "In his April Theses, Lenin called for all power to the soviets and an end to the war.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f006",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l06",
+      "text": "General Kornilov's march on Petrograd in August 1917 failed, but it strengthened the Bolsheviks.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f007",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l07",
+      "text": "On 7 and 8 November 1917, Bolshevik Red Guards took over Petrograd and captured the Winter Palace.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f008",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l08",
+      "text": "The Constituent Assembly met for 13 hours in January 1918 before the Bolshevik-led government dissolved it.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f009",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l09",
+      "text": "Under the Treaty of Brest-Litovsk in 1918, Russia lost lands with 34 percent of the old empire's population.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f010",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l10",
+      "text": "The Russian Civil War caused an estimated 7 to 12 million casualties, most of them civilians.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f011",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l11",
+      "text": "On 16 to 17 July 1918, Nicholas II, his wife and five children were killed at Yekaterinburg.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "russian-revolution.f012",
+      "title_id": "russian-revolution",
+      "lesson_id": "russian-revolution.l12",
+      "text": "The USSR was created on 30 December 1922 by four founding republics.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

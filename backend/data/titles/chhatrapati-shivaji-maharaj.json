@@ -1180,7 +1180,80 @@
       "quote": "each run by three officers of equal rank"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "chhatrapati-shivaji-maharaj.f001",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l01",
+      "text": "In 1647 the 16-year-old Shivaji captured Torna Fort and seized the large treasure he found there.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.f002",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l02",
+      "text": "The capture of Javali in 1656 opened south and southwest Maharashtra to Shivaji's raids.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.f003",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l03",
+      "text": "What happened inside the hut is not known for certain. Mainly Maratha legends tell the tale.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.f004",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l04",
+      "text": "Baji Prabhu fought on until cannon fire from Vishalgad signalled Shivaji was safe, on 22 September 1660.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.f005",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l05",
+      "text": "The raid on Shaista Khan and the sack of Surat enraged Aurangzeb.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.f006",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l06",
+      "text": "Under the treaty, Shivaji gave up 23 of his forts and kept 12.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.f007",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l07",
+      "text": "At Raigad he took the title Chhatrapati, Lord of the Umbrella.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "chhatrapati-shivaji-maharaj.f008",
+      "title_id": "chhatrapati-shivaji-maharaj",
+      "lesson_id": "chhatrapati-shivaji-maharaj.l08",
+      "text": "His military organisation lasted until the end of the Maratha Empire. Today he is a national hero in India, especially in Maharashtra.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": {
     "role": "Founder and first Chhatrapati of the Maratha kingdom",
     "born": {

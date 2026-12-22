@@ -58,6 +58,7 @@ enum MxIcons {
   ),
   shelf('<path d="M5 4v16M9 4v16M13 4h4v16h-4zM18.500 5.500l2.500 14"/>'),
   cards('<path d="M5 7h14v10H5zM8 3.500h8M8 20.500h8"/>'),
+  list('<path d="M5 5.500h14v4H5zM5 14.500h14v4H5z"/>'),
   search('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'),
   trophy(
     '<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5.500H3.500c0 3 1.500 4.500 3.800 5M17 5.500h3.500c0 3-1.500 4.500-3.800 5M12 14v4M8 20.500h8"/>',

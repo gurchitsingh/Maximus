@@ -25,8 +25,12 @@ class LibraryScreen extends ConsumerStatefulWidget {
 }
 
 class _LibraryScreenState extends ConsumerState<LibraryScreen> {
-  /// Topic whose ideas are shown; null = all.
+  /// Topic whose ideas are shown; null = all, [_savedOnly] = bookmarked.
   String? _topic;
+  bool _list = false;
+  bool _byName = false;
+
+  static const _savedOnly = '*saved';
 
   @override
   Widget build(BuildContext context) {
@@ -44,32 +48,74 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
     }
     final ideas = ref.watch(ideasProvider);
     final topics = {for (final i in ideas) i.title.id: i.title.name};
-    final topic = topics.containsKey(_topic) ? _topic : null;
+    final saved = ref.watch(savedIdeaIdsProvider);
+    final savedCount = ideas.where((i) => saved.contains(i.lesson.id)).length;
+    final topic =
+        topics.containsKey(_topic) || (_topic == _savedOnly && savedCount > 0)
+        ? _topic
+        : null;
     final shown = [
       for (final i in ideas)
-        if (topic == null || i.title.id == topic) i,
+        if (topic == null ||
+            i.title.id == topic ||
+            (topic == _savedOnly && saved.contains(i.lesson.id)))
+          i,
     ];
+    if (_byName) {
+      shown.sort((a, b) => a.lesson.heading.compareTo(b.lesson.heading));
+    }
     return SafeArea(
       bottom: false,
       child: CustomScrollView(
         primary: false,
         slivers: [
-          const SliverToBoxAdapter(child: MxTabTopBar(title: 'Library')),
+          SliverToBoxAdapter(
+            child: MxTabTopBar(
+              title: 'Library',
+              trailing: MxTextButton(
+                label: 'My topics',
+                onPressed: () => context.push(AppRoute.myTopics.path),
+              ),
+            ),
+          ),
           SliverToBoxAdapter(child: _Stacks(catalogue: c)),
-          const SliverToBoxAdapter(
+          SliverToBoxAdapter(
             child: Padding(
-              padding: EdgeInsets.only(top: 24, bottom: 12),
-              child: SectionHeader(title: 'Your ideas'),
+              padding: const EdgeInsets.only(top: 24, bottom: 12),
+              child: SectionHeader(
+                title: 'Your ideas',
+                trailing: ideas.length < 2
+                    ? null
+                    : Row(
+                        mainAxisSize: MainAxisSize.min,
+                        spacing: 8,
+                        children: [
+                          MxTextButton(
+                            label: _byName ? 'A to Z' : 'Newest',
+                            onPressed: () => setState(() => _byName = !_byName),
+                          ),
+                          RoundButton(
+                            icon: _list ? MxIcons.library : MxIcons.list,
+                            label: _list ? 'Show as covers' : 'Show as a list',
+                            onPressed: () => setState(() => _list = !_list),
+                          ),
+                        ],
+                      ),
+              ),
             ),
           ),
           if (ideas.isEmpty)
             SliverToBoxAdapter(child: _NoIdeas())
           else ...[
-            if (topics.length > 1)
+            if (topics.length > 1 || savedCount > 0)
               SliverToBoxAdapter(
                 child: _Filters(
-                  topics: topics,
+                  topics: {
+                    if (savedCount > 0) _savedOnly: 'Saved',
+                    ...topics,
+                  },
                   counts: {
+                    _savedOnly: savedCount,
                     for (final id in topics.keys)
                       id: ideas.where((i) => i.title.id == id).length,
                   },
@@ -78,6 +124,12 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
                   onSelected: (id) => setState(() => _topic = id),
                 ),
               ),
+            if (_list)
+              SliverList.builder(
+                itemCount: shown.length,
+                itemBuilder: (_, i) => _IdeaRow(idea: shown[i], catalogue: c),
+              )
+            else
             SliverPadding(
               padding: const EdgeInsets.symmetric(horizontal: 20),
               sliver: SliverGrid.builder(
@@ -210,8 +262,8 @@ class _NoIdeas extends StatelessWidget {
     padding: const EdgeInsets.symmetric(horizontal: 20),
     child: Column(
       children: [
-        MarkySays(
-          MarkyPose.asking,
+        MaxSays(
+          MaxPose.search,
           child: Text(
             'Finish a lesson and its big idea lands here.',
             style: MxText.rowTitle.copyWith(
@@ -281,6 +333,81 @@ class _Filters extends StatelessWidget {
   }
 }
 
+void _openIdea(BuildContext context, Idea idea) => showMxBottomSheet<void>(
+  context: context,
+  useRootNavigator: true,
+  builder: (_) => IdeaSheet(
+    idea: idea,
+    onRead: () => context.push(
+      AppRoute.reader.location({
+        'titleId': idea.title.id,
+        'lessonId': idea.lesson.id,
+      }),
+    ),
+  ),
+);
+
+/// An idea as a row: its words next to a small cover.
+class _IdeaRow extends StatelessWidget {
+  const _IdeaRow({required this.idea, required this.catalogue});
+
+  final Idea idea;
+  final Catalogue catalogue;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.mx;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(20, 0, 20, 10),
+      child: MxPressable(
+        borderRadius: BorderRadius.circular(MxRadius.resume),
+        fill: c.surface,
+        overlay: c.text.withValues(alpha: 0.08),
+        semanticLabel: 'Idea: ${idea.lesson.heading}, ${idea.title.name}',
+        onPressed: () => _openIdea(context, idea),
+        child: Padding(
+          padding: const EdgeInsets.all(12),
+          child: Row(
+            children: [
+              ClipRRect(
+                borderRadius: BorderRadius.circular(MxRadius.poster(44)),
+                child: SizedBox(
+                  width: 44,
+                  height: 66,
+                  child: PosterArt(data: posterData(idea.title, catalogue)),
+                ),
+              ),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      idea.lesson.heading,
+                      style: MxText.rowTitle.copyWith(
+                        height: 1.3,
+                        color: c.text,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      idea.title.name,
+                      style: MxText.sub.copyWith(
+                        fontWeight: FontWeight.w400,
+                        color: c.textMuted,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 class _IdeaTile extends StatelessWidget {
   const _IdeaTile({required this.idea, required this.catalogue});
 
@@ -293,19 +420,7 @@ class _IdeaTile extends StatelessWidget {
     return MxPressable(
       borderRadius: BorderRadius.circular(MxRadius.emptyArt),
       semanticLabel: 'Idea: ${idea.lesson.heading}, ${idea.title.name}',
-      onPressed: () => showMxBottomSheet<void>(
-        context: context,
-        useRootNavigator: true,
-        builder: (_) => IdeaSheet(
-          idea: idea,
-          onRead: () => context.push(
-            AppRoute.reader.location({
-              'titleId': idea.title.id,
-              'lessonId': idea.lesson.id,
-            }),
-          ),
-        ),
-      ),
+      onPressed: () => _openIdea(context, idea),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

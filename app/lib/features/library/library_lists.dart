@@ -11,6 +11,7 @@ import '../../data/db/app_database.dart';
 import '../../data/models/catalogue.dart';
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
+import '../ideas/ideas.dart' show isIdeaId;
 import '../explore/explore_screen.dart' show TitleRow;
 import '../shared/catalogue_states.dart';
 import '../shared/title_visuals.dart';
@@ -64,7 +65,7 @@ final libraryListProvider =
 final savedFactsProvider = Provider<List<FeedStateRow>>(
   (ref) => [
     for (final f in ref.watch(feedStateProvider).value ?? const <FeedStateRow>[])
-      if (f.saved) f,
+      if (f.saved && !isIdeaId(f.factId)) f,
   ]..sort((a, b) => b.updatedAt.compareTo(a.updatedAt)),
 );
 

@@ -192,15 +192,48 @@ class _JourneyBodyState extends State<_JourneyBody> {
           ),
         ),
         Padding(
-          padding: const EdgeInsets.fromLTRB(20, 10, 20, 12),
-          child: Semantics(
-            hint: next == null
-                ? 'Opens lesson 1'
-                : 'Opens ${next.label}: ${next.description}',
-            child: TintButton(
-              label: next == null ? 'Read again' : 'Continue',
-              tint: c.accent,
-              onPressed: () => open(next ?? first),
+          padding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              color: c.surfaceRaised,
+              borderRadius: BorderRadius.circular(30),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(14),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(6, 0, 6, 12),
+                    child: Text.rich(
+                      TextSpan(
+                        text: next == null ? 'All done' : next.label,
+                        style: MxText.sub.copyWith(color: c.textMuted),
+                        children: [
+                          TextSpan(
+                            text:
+                                '\n${next?.description ?? 'Start over any time'}',
+                            style: MxText.rowTitle.copyWith(
+                              height: 1.35,
+                              color: c.text,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                  Semantics(
+                    hint: next == null
+                        ? 'Opens lesson 1'
+                        : 'Opens ${next.label}: ${next.description}',
+                    child: TintButton(
+                      label: next == null ? 'Read again' : 'Continue',
+                      tint: c.accent,
+                      onPressed: () => open(next ?? first),
+                    ),
+                  ),
+                ],
+              ),
             ),
           ),
         ),

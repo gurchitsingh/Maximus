@@ -41,7 +41,7 @@ class QuizScreen extends ConsumerStatefulWidget {
 }
 
 class _QuizScreenState extends ConsumerState<QuizScreen> {
-  final _explanationKey = GlobalKey();
+  final _scroll = ScrollController();
   TitleDetail? _detail;
   List<QuizQuestion> _questions = const [];
   QuizAttempt? _attempt;
@@ -57,6 +57,12 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
   void initState() {
     super.initState();
     _start();
+  }
+
+  @override
+  void dispose() {
+    _scroll.dispose();
+    super.dispose();
   }
 
   Future<void> _start() async {
@@ -139,18 +145,8 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         .then((_) => repo.markSeen(question))
         .catchError((Object _) {});
     setState(() {});
-    // The explanation can land below the fold at large font sizes.
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      final target = _explanationKey.currentContext;
-      if (target == null || !target.mounted) return;
-      Scrollable.ensureVisible(
-        target,
-        duration: MxMotion.reduced(target)
-            ? Duration.zero
-            : const Duration(milliseconds: 200),
-        alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtEnd,
-      );
-    });
+    // Max's answer takes the question's place at the top.
+    if (_scroll.hasClients) _scroll.jumpTo(0);
   }
 
   Future<void> _next() async {
@@ -275,6 +271,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
           child: SingleChildScrollView(
             // A fresh scroll position for every question.
             key: ValueKey(q.id),
+            controller: _scroll,
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -290,23 +287,28 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                   ],
                 ),
                 const SizedBox(height: 16),
-                MarkySays(
+                MaxSays(
                   !answered
-                      ? MarkyPose.thinking
+                      ? MaxPose.think
                       : picked == q.correctIndex
-                      ? MarkyPose.cheer
-                      : MarkyPose.worried,
-                  child: Semantics(
-                    header: true,
-                    child: Text(
-                      q.prompt,
-                      style: MxText.rowTitleL.copyWith(
-                        fontSize: 18,
-                        height: 1.35,
-                        color: c.text,
-                      ),
-                    ),
-                  ),
+                      ? MaxPose.cheer
+                      : MaxPose.surprised,
+                  child: answered
+                      ? AnswerFeedback(
+                          question: q,
+                          right: picked == q.correctIndex,
+                        )
+                      : Semantics(
+                          header: true,
+                          child: Text(
+                            q.prompt,
+                            style: MxText.rowTitleL.copyWith(
+                              fontSize: 18,
+                              height: 1.35,
+                              color: c.text,
+                            ),
+                          ),
+                        ),
                 ),
                 const SizedBox(height: 22),
                 for (var i = 0; i < q.options.length; i++) ...[
@@ -323,16 +325,14 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                     ),
                   ),
                 ],
-                if (answered) ...[
-                  const SizedBox(height: 14),
-                  AnswerFeedback(
-                    key: _explanationKey,
-                    question: q,
-                    right: picked == q.correctIndex,
-                    lessonIndex: lesson?.index,
-                    onOpenLesson: lesson == null
-                        ? null
-                        : () => _openLesson(lesson, q.page),
+                if (answered && picked != q.correctIndex && lesson != null) ...[
+                  const SizedBox(height: 10),
+                  Center(
+                    child: MxTextButton(
+                      label: 'Read it again in lesson ${lesson.index}',
+                      style: MxTextButtonStyle.plain,
+                      onPressed: () => _openLesson(lesson, q.page),
+                    ),
                   ),
                 ],
               ],
@@ -342,7 +342,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 12, 20, 12),
           child: PrimaryButton(
-            label: isLast ? 'See result' : 'Next',
+            label: isLast ? 'See result' : 'Continue',
             onPressed: answered && !_saving ? _next : null,
           ),
         ),

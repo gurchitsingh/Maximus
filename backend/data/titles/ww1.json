@@ -1600,7 +1600,116 @@
       "quote": "Russia's exit from the war freed nearly 50 German divisions"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "ww1.f001",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l01",
+      "text": "The First World War caused an estimated 15 to 22 million deaths.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f002",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l02",
+      "text": "On 28 June 1914, Gavrilo Princip shot Archduke Franz Ferdinand and his wife Sophie in Sarajevo.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f003",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l03",
+      "text": "Britain entered the war on 4 August 1914, after Germany invaded neutral Belgium.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f004",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l04",
+      "text": "The First Battle of the Marne in September 1914 ended Germany's hope of beating France quickly.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f005",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l05",
+      "text": "Machine guns and rapid-firing artillery gave defenders a huge advantage, so armies dug in.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f006",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l06",
+      "text": "The Gallipoli campaign ended in Allied withdrawal in January 1916, with about 250,000 casualties on each side.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f007",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l07",
+      "text": "The Battle of Verdun lasted 302 days in 1916, the longest battle of the war.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f008",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l08",
+      "text": "On 1 July 1916, the first day of the Somme, the British suffered 57,470 casualties, including 19,240 killed.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f009",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l09",
+      "text": "In April 1917, the United States joined the Allies after Germany resumed unrestricted submarine warfare.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f010",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l10",
+      "text": "Russia's exit from the war freed nearly 50 German divisions for the 1918 spring offensive.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f011",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l11",
+      "text": "The Armistice came into force at 11 a.m. on 11 November 1918, and 2,738 men died on that last day.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "ww1.f012",
+      "title_id": "ww1",
+      "lesson_id": "ww1.l12",
+      "text": "The Treaty of Versailles, signed on 28 June 1919, forced Germany to accept the War Guilt clause, Article 231.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

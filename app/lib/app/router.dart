@@ -28,6 +28,7 @@ import '../features/home/home_screen.dart';
 import '../features/journey/journey_screen.dart';
 import '../features/library/library_lists.dart';
 import '../features/library/library_screen.dart';
+import '../features/library/my_topics.dart';
 import '../features/onboarding/onboarding_data.dart';
 import '../features/onboarding/onboarding_screens.dart';
 import '../features/profile/profile_screen.dart';
@@ -57,6 +58,7 @@ enum AppRoute {
   feed('/feed'),
   library('/library'),
   libraryList('/library/list/:list'),
+  myTopics('/library/topics'),
   profile('/profile'),
   settings('/settings'),
   titleSheet('/sheet/:titleId'),
@@ -273,14 +275,13 @@ GoRouter buildRouter({
           final id = state.pathParameters['titleId']!;
           return MxSheetPage<void>(
             key: state.pageKey,
-            banner: TitleSheetBanner(titleId: id),
             builder: (_) => TitleSheet(titleId: id),
           );
         },
       ),
       ShellRoute(
         parentNavigatorKey: rootKey,
-        builder: (_, state, child) => TopicShell(state: state, child: child),
+        builder: (_, _, child) => TopicShell(child: child),
         routes: [
           GoRoute(
             path: AppRoute.reader.path,
@@ -362,6 +363,12 @@ GoRouter buildRouter({
               LibraryList.values.asNameMap()[state.pathParameters['list']] ??
               LibraryList.study,
         ),
+      ),
+      GoRoute(
+        path: AppRoute.myTopics.path,
+        name: AppRoute.myTopics.name,
+        parentNavigatorKey: rootKey,
+        builder: (_, _) => const MyTopicsScreen(),
       ),
       GoRoute(
         path: AppRoute.settings.path,

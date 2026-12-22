@@ -63,7 +63,7 @@ Future<List<QuizQuestion>> _play(
   for (var i = 0; i < 6; i++) {
     expect(find.text('${i + 1} of 6'), findsOneWidget);
     shown.add(await _answer(tester, d, right: i < rightCount));
-    await _tap(tester, find.text(i == 5 ? 'See result' : 'Next'));
+    await _tap(tester, find.text(i == 5 ? 'See result' : 'Continue'));
   }
   return shown;
 }
@@ -86,7 +86,10 @@ void main() {
     // Wrong answer: "Not quite", the correct option shows Right, explanation.
     final first = await _answer(tester, d, right: false);
     expect(find.text('Not quite'), findsOneWidget);
-    expect(find.text('Right'), findsOneWidget);
+    expect(
+      find.bySemanticsLabel('${first.options[first.correctIndex]}, Right'),
+      findsOneWidget,
+    );
     expect(find.text(first.explanation), findsOneWidget);
 
     // Further taps are ignored: the answer cannot change.
@@ -95,16 +98,16 @@ void main() {
       find.widgetWithText(AnswerOption, first.options[first.correctIndex]),
     );
     expect(find.text('Not quite'), findsOneWidget);
-    await _tap(tester, find.text('Next'));
+    await _tap(tester, find.text('Continue'));
 
     // Questions 2..6, all right: 5 out of 6.
     final shown = [first];
     for (var i = 1; i < 6; i++) {
       expect(find.text('${i + 1} of 6'), findsOneWidget);
       shown.add(await _answer(tester, d, right: true));
-      expect(find.text('Right'), findsOneWidget);
+      expect(find.text('Correct'), findsOneWidget);
       expect(find.text('Not quite'), findsNothing);
-      await _tap(tester, find.text(i == 5 ? 'See result' : 'Next'));
+      await _tap(tester, find.text(i == 5 ? 'See result' : 'Continue'));
     }
     expect(shown.map((q) => q.id).toSet(), hasLength(6));
 

@@ -21,7 +21,7 @@ class AuthPage extends StatelessWidget {
   final List<Widget> content;
   final List<Widget> footer;
 
-  /// Replaces the logo row (Forgot password has a back bar instead).
+  /// A bar above the content (Forgot password has a way back).
   final Widget? top;
 
   @override
@@ -38,14 +38,7 @@ class AuthPage extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    top ??
-                        const SizedBox(
-                          height: 72,
-                          child: Align(
-                            alignment: Alignment.centerLeft,
-                            child: _AccentLogo(),
-                          ),
-                        ),
+                    ?top,
                     ...content,
                     const Spacer(),
                     const SizedBox(height: 16),
@@ -61,15 +54,7 @@ class AuthPage extends StatelessWidget {
   }
 }
 
-class _AccentLogo extends StatelessWidget {
-  const _AccentLogo();
-
-  @override
-  Widget build(BuildContext context) =>
-      MxLogo(size: 40, color: context.mx.accent);
-}
-
-/// "Welcome back" / "Create your account" and the line under it.
+/// A page title and the line under it.
 class AuthHeading extends StatelessWidget {
   const AuthHeading({super.key, required this.title, required this.sub});
 
@@ -127,7 +112,7 @@ class AuthField extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.mx;
     OutlineInputBorder b(Color color) => OutlineInputBorder(
-      borderRadius: BorderRadius.circular(MxRadius.tile),
+      borderRadius: BorderRadius.circular(MxRadius.option),
       borderSide: BorderSide(color: color, width: 2),
     );
     return ConstrainedBox(
@@ -152,13 +137,15 @@ class AuthField extends StatelessWidget {
           hintStyle: MxText.input.copyWith(color: c.textMuted),
           // The hint is the label (design); keep it for TalkBack once typed.
           semanticCounterText: '',
+          filled: true,
+          fillColor: c.surface,
           isDense: true,
           contentPadding: const EdgeInsets.symmetric(
-            horizontal: 16,
+            horizontal: 20,
             vertical: 18,
           ),
-          enabledBorder: b(c.divider),
-          disabledBorder: b(c.divider),
+          enabledBorder: b(c.surface),
+          disabledBorder: b(c.surface),
           focusedBorder: b(c.accentOnLight),
         ),
       ),
@@ -166,7 +153,7 @@ class AuthField extends StatelessWidget {
   }
 }
 
-/// "Continue with Google": 56 dp outline. Disabled with a note when the
+/// "Continue with Google": 56 dp, white in every theme. Disabled with a note when the
 /// build has no GOOGLE_CLIENT_ID.
 class GoogleButton extends StatelessWidget {
   const GoogleButton({
@@ -184,10 +171,19 @@ class GoogleButton extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        SecondaryButton(
-          label: 'Continue with Google',
-          height: 56,
-          onPressed: available ? onPressed : null,
+        ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 56),
+          child: MxPressable(
+            onPressed: available ? onPressed : null,
+            fill: const Color(0xFFFFFFFF),
+            border: BorderSide(color: c.divider),
+            child: Center(
+              child: Text(
+                'Continue with Google',
+                style: MxText.buttonM.copyWith(color: MxFixed.inkOnTint),
+              ),
+            ),
+          ),
         ),
         if (!available) ...[
           const SizedBox(height: 8),
@@ -202,27 +198,22 @@ class GoogleButton extends StatelessWidget {
   }
 }
 
-/// The "or with email" rule.
+/// "or use your email", between the two ways in.
 class OrDivider extends StatelessWidget {
   const OrDivider({super.key});
 
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    Widget line() => Expanded(child: Container(height: 1, color: c.divider));
     return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 18),
-      child: Row(
-        children: [
-          line(),
-          const SizedBox(width: 12),
-          Text(
-            'or with email',
-            style: MxText.meta.copyWith(color: c.textMuted),
-          ),
-          const SizedBox(width: 12),
-          line(),
-        ],
+      padding: const EdgeInsets.symmetric(vertical: 16),
+      child: Text(
+        'or use your email',
+        textAlign: TextAlign.center,
+        style: MxText.sub.copyWith(
+          fontWeight: FontWeight.w400,
+          color: c.textMuted,
+        ),
       ),
     );
   }

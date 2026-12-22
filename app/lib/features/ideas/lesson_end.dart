@@ -1,6 +1,7 @@
 // The end of a lesson: turn the idea card over, then a short "Well done"
 // with practice when a quiz comes next. The last lesson of a topic skips the
 // second part, because the topic's own finish screen follows.
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/tokens.dart';
@@ -31,7 +32,7 @@ Future<LessonEnd?> showLessonEnd(
   );
 }
 
-class LessonEndScreen extends StatefulWidget {
+class LessonEndScreen extends ConsumerStatefulWidget {
   const LessonEndScreen({
     super.key,
     required this.idea,
@@ -48,10 +49,10 @@ class LessonEndScreen extends StatefulWidget {
   final bool last;
 
   @override
-  State<LessonEndScreen> createState() => _LessonEndScreenState();
+  ConsumerState<LessonEndScreen> createState() => _LessonEndScreenState();
 }
 
-class _LessonEndScreenState extends State<LessonEndScreen> {
+class _LessonEndScreenState extends ConsumerState<LessonEndScreen> {
   bool _turned = false;
   bool _done = false;
 
@@ -100,7 +101,7 @@ class _LessonEndScreenState extends State<LessonEndScreen> {
                 ],
               ),
             ),
-            Expanded(child: _done ? const _WellDone() : _card()),
+            Expanded(child: _done ? _WellDone(practice: widget.practice) : _card()),
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
               child: _done
@@ -129,9 +130,17 @@ class _LessonEndScreenState extends State<LessonEndScreen> {
                         ),
                       ],
                     )
-                  : PrimaryButton(
-                      label: _turned ? 'Continue' : 'Turn it over',
-                      onPressed: _continue,
+                  : Row(
+                      spacing: 10,
+                      children: [
+                        Expanded(
+                          child: PrimaryButton(
+                            label: _turned ? 'Continue' : 'Turn it over',
+                            onPressed: _continue,
+                          ),
+                        ),
+                        SaveIdeaButton(idea: widget.idea),
+                      ],
                     ),
             ),
           ],
@@ -156,85 +165,41 @@ class _LessonEndScreenState extends State<LessonEndScreen> {
 }
 
 class _WellDone extends StatelessWidget {
-  const _WellDone();
+  const _WellDone({required this.practice});
+
+  final bool practice;
 
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return Center(
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.symmetric(horizontal: 28),
-        child: Column(
-          children: [
-            const SizedBox(
-              width: 176,
-              height: 170,
-              child: Stack(
-                alignment: Alignment.center,
-                children: [
-                  Positioned.fill(child: CustomPaint(painter: _StarPainter())),
-                  Padding(
-                    padding: EdgeInsets.only(top: 14),
-                    child: Marky(MarkyPose.cheer, height: 124),
-                  ),
-                ],
+    return Stack(
+      alignment: Alignment.center,
+      children: [
+        const Positioned.fill(child: IgnorePointer(child: Confetti())),
+        SingleChildScrollView(
+          padding: const EdgeInsets.symmetric(horizontal: 28),
+          child: Column(
+            children: [
+              Semantics(
+                header: true,
+                child: Text(
+                  'Well done!',
+                  textAlign: TextAlign.center,
+                  style: MxText.display.copyWith(color: c.text),
+                ),
               ),
-            ),
-            const SizedBox(height: 22),
-            Semantics(
-              header: true,
-              child: Text(
-                'Well done!',
+              const SizedBox(height: 10),
+              Text(
+                practice
+                    ? 'That idea is yours now. Ready to try it out?'
+                    : 'That idea is yours now. Find it in your Library.',
                 textAlign: TextAlign.center,
-                style: MxText.display.copyWith(color: c.text),
+                style: MxText.bodyL.copyWith(color: c.textMuted),
               ),
-            ),
-            const SizedBox(height: 10),
-            Text(
-              'That idea is yours now. Find it in your Library.',
-              textAlign: TextAlign.center,
-              style: MxText.bodyL.copyWith(color: c.textMuted),
-            ),
-          ],
+            ],
+          ),
         ),
-      ),
+      ],
     );
   }
-}
-
-/// The gold star behind Marky, with rounded points.
-class _StarPainter extends CustomPainter {
-  const _StarPainter();
-
-  static const _points = [
-    Offset(260, 40),
-    Offset(334, 183),
-    Offset(493, 210),
-    Offset(381, 325),
-    Offset(403, 484),
-    Offset(260, 413),
-    Offset(117, 484),
-    Offset(139, 325),
-    Offset(27, 210),
-    Offset(186, 183),
-  ];
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    canvas.scale(size.width / 520, size.height / 505);
-    final path = Path()..addPolygon(_points, true);
-    final paint = Paint()..color = const Color(0xFFF4C95D);
-    canvas
-      ..drawPath(path, paint)
-      ..drawPath(
-        path,
-        paint
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 26
-          ..strokeJoin = StrokeJoin.round,
-      );
-  }
-
-  @override
-  bool shouldRepaint(_StarPainter old) => false;
 }

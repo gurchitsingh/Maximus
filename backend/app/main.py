@@ -83,7 +83,7 @@ def build_app(s: Settings) -> FastAPI:
     if prod:
         origins = [o for o in origins if o != "*"]  # the app needs no CORS; a wildcard is never right in production
     if origins:
-        app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST", "DELETE"],
+        app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST", "PATCH", "DELETE"],
                            allow_headers=["Authorization", "Content-Type", "If-None-Match"])
 
     app.include_router(health)

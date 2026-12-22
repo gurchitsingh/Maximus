@@ -1133,7 +1133,80 @@
       "quote": "She died on 12 August 30 BC, aged 39"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "cleopatra-vii.f001",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l01",
+      "text": "Cleopatra was the first ruler of her dynasty known to have learned the Egyptian language.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cleopatra-vii.f002",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l02",
+      "text": "Driven out by her brother's party, the young queen raised her own army abroad and marched back towards Egypt.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cleopatra-vii.f003",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l03",
+      "text": "Sources differ on how she reached Caesar: Cassius Dio says she charmed him with her wit. Plutarch says she was smuggled in inside a bed sack.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cleopatra-vii.f004",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l04",
+      "text": "Back in Egypt, Ptolemy XIV soon died, allegedly poisoned by Cleopatra. She made her son Caesarion co-ruler.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cleopatra-vii.f005",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l05",
+      "text": "By 38 BC Cilicia and Cyprus were both under her control. Antony had the power to restore such former Ptolemaic lands.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cleopatra-vii.f006",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l06",
+      "text": "Octavian portrayed the Donations of Alexandria as an act of treason against Rome.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cleopatra-vii.f007",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l07",
+      "text": "Partisan Roman writers later accused her of cowardly deserting Antony. Keeping the sails on board may have been a plan to break the blockade.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cleopatra-vii.f008",
+      "title_id": "cleopatra-vii",
+      "lesson_id": "cleopatra-vii.l08",
+      "text": "According to Livy, she told Octavian bluntly, I will not be led in a triumph.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": {
     "role": "Queen of Ptolemaic Egypt from 51 to 30 BC",
     "born": {

@@ -22,6 +22,8 @@ import 'package:maximus/data/sync/sync_providers.dart';
 import 'package:maximus/data/repositories/content_source.dart';
 import 'package:maximus/features/auth/google_auth.dart';
 import 'package:maximus/features/reader/read_aloud.dart';
+import 'package:maximus/features/reader/reader_screen.dart'
+    show lessonIntroProvider;
 
 import 'fakes/fake_auth.dart';
 
@@ -135,6 +137,7 @@ class AppHarness {
           ),
           googleAuthProvider.overrideWithValue(h.google),
           connectivityProvider.overrideWithValue(h.net.stream),
+          lessonIntroProvider.overrideWithValue(false),
           if (!sync) syncAuthBridgeProvider.overrideWith((_) {}),
           ...overrides,
         ],

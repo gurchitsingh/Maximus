@@ -55,8 +55,8 @@ flutter:
     - assets/posters/
     # Leader portraits for the "pick leaders" step, one per OnboardingLeaders key.
     - assets/leaders/
-    # Marky the bookmark: looping poses plus a still of each for reduced motion.
-    - assets/marky/
+    # Max the guide: one picture per MaxPose, moved in core/widgets/max.dart.
+    - assets/max/
 
   # All fonts are SIL OFL 1.1, bundled so the app works offline (DESIGN_SPEC 2.1).
   # Licence texts are registered with LicenseRegistry in lib/core/theme/font_licenses.dart.

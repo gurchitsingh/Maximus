@@ -149,7 +149,7 @@ class HomeHero extends StatelessWidget {
   }
 }
 
-/// A warm band, the same every week: its cover, Marky looking at it, and one
+/// A warm band, the same every week: its cover, Max looking at it, and one
 /// line about it.
 class TopicOfTheWeek extends StatelessWidget {
   const TopicOfTheWeek({
@@ -209,8 +209,8 @@ class TopicOfTheWeek extends StatelessWidget {
                             top: 36,
                             child: Transform.rotate(
                               angle: -0.14,
-                              child: const Marky(
-                                MarkyPose.watching,
+                              child: const Max(
+                                MaxPose.read,
                                 height: 214,
                               ),
                             ),

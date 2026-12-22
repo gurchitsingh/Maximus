@@ -102,7 +102,7 @@ void main() {
     });
   });
 
-  testWidgets('AnswerOption shows icon and word, not colour alone', (
+  testWidgets('AnswerOption says and draws the result, not colour alone', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -115,8 +115,9 @@ void main() {
         ),
       ),
     );
-    expect(find.text('Right'), findsOneWidget);
-    expect(find.text('Not quite'), findsOneWidget);
+    expect(find.bySemanticsLabel('Carthage, Right'), findsOneWidget);
+    expect(find.bySemanticsLabel('Athens, Not quite'), findsOneWidget);
+    expect(find.byType(MxIcon), findsNWidgets(2));
   });
 
   testWidgets('nav bar marks the active tab and reports taps', (tester) async {

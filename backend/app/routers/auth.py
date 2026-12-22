@@ -66,6 +66,10 @@ class DeleteMe(_Body):
     password: str | None = Field(None, max_length=1024)
 
 
+class UpdateMe(_Body):
+    display_name: str | None = Field(max_length=200)
+
+
 def _send(bg: BackgroundTasks, m: mailer.Mailer, mails: list[mailer.Mail]) -> None:
     for mail in mails:
         bg.add_task(mailer.deliver, m, mail)
@@ -128,6 +132,13 @@ def reset_password(body: ResetBody, db: Session = Depends(get_db)):
 @me.get("/me")
 def get_me(user: User = Depends(current_user)):
     return _json(service.user_json(user))
+
+
+@me.patch("/me")
+def update_me(body: UpdateMe, user: User = Depends(current_user), db: Session = Depends(get_db)):
+    """The name shown in the app. Null or blank removes it."""
+    limits.account_writes.check(str(user.id))
+    return _json(service.rename(db, user, body.display_name))
 
 
 @me.delete("/me", status_code=204)

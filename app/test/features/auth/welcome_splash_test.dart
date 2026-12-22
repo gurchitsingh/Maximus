@@ -15,7 +15,7 @@ void main() {
     expect(find.text('I already have an account'), findsOneWidget);
     expect(find.text('Maximus'), findsOneWidget);
     expect(find.byType(PosterImage), findsOneWidget);
-    // Marky comes in with the first question, not here.
-    expect(find.byType(Marky), findsNothing);
+    // Max comes in with the first question, not here.
+    expect(find.byType(Max), findsNothing);
   });
 }

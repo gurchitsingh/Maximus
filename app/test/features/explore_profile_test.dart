@@ -101,6 +101,6 @@ void main() {
     await _tap(tester, find.bySemanticsLabel('First page, earned'));
     expect(find.text('Read your first lesson'), findsOneWidget);
     await _tap(tester, find.text('Got it'));
-    expect(find.byType(Marky), findsWidgets);
+    expect(find.byType(Max), findsWidgets);
   });
 }

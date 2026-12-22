@@ -114,11 +114,7 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
 
     return Column(
       children: [
-        MxPushedTopBar(
-          kicker: name,
-          title: 'Chat',
-          onBack: () => context.pop(),
-        ),
+        _Header(name: name),
         _NoteRow(
           showClear: s.messages.isNotEmpty && !s.sending,
           onClear: _confirmClear,
@@ -129,18 +125,23 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
               : _Body(
                   state: s,
                   name: name,
-                  kind: summary?.kind ?? 'topic',
                   controller: _scroll,
-                  onSuggestion: s.canSend ? _send : null,
                   onLesson: _openLesson,
                   onRetry: _chat.retry,
                   onSignIn: () => context.go(AppRoute.signIn.location()),
                   onLessons: () => context.pop(),
                 ),
         ),
+        if (s.isEmpty)
+          _Suggestions(
+            questions: chatSuggestions(
+              kind: summary?.kind ?? 'topic',
+              name: name,
+            ),
+            onTap: s.canSend ? _send : null,
+          ),
         _Composer(
           controller: _text,
-          name: name,
           enabled: s.canSend,
           offline: s.notice == ChatNotice.offline,
           onSend: _send,
@@ -241,9 +242,7 @@ class _Body extends StatelessWidget {
   const _Body({
     required this.state,
     required this.name,
-    required this.kind,
     required this.controller,
-    required this.onSuggestion,
     required this.onLesson,
     required this.onRetry,
     required this.onSignIn,
@@ -252,9 +251,7 @@ class _Body extends StatelessWidget {
 
   final ChatState state;
   final String name;
-  final String kind;
   final ScrollController controller;
-  final ValueChanged<String>? onSuggestion;
   final ValueChanged<LessonRef> onLesson;
   final VoidCallback onRetry;
   final VoidCallback onSignIn;
@@ -276,7 +273,7 @@ class _Body extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(MxSpace.gutter, 8, MxSpace.gutter, 12),
       children: [
         if (state.isEmpty)
-          _Greeting(name: name, kind: kind, onTap: onSuggestion),
+          _Greeting(name: name),
         for (final m in state.messages) _Bubble(message: m, onLesson: onLesson),
         if (state.sending) const _TypingBubble(),
         ?notice,
@@ -286,77 +283,149 @@ class _Body extends StatelessWidget {
 }
 
 class _Greeting extends StatelessWidget {
-  const _Greeting({
-    required this.name,
-    required this.kind,
-    required this.onTap,
-  });
+  const _Greeting({required this.name});
 
   final String name;
-  final String kind;
-  final ValueChanged<String>? onTap;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(top: 8, bottom: 10),
+    child: _FromMax(
+      pose: MaxPose.wave,
+      child: Text(
+        'Ask me anything about $name.',
+        style: MxText.bodyL.copyWith(color: context.mx.text),
+      ),
+    ),
+  );
+}
+
+/// Round back button, what this is, and the topic under it.
+class _Header extends StatelessWidget {
+  const _Header({required this.name});
+
+  final String name;
 
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return Padding(
-      padding: const EdgeInsets.only(top: 24),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Center(
-            child: _Picture(icon: MxIcons.chat, color: c.accentText),
-          ),
-          const SizedBox(height: 16),
-          Text(
-            'Ask me anything about $name.',
-            textAlign: TextAlign.center,
-            style: MxText.emptyTitle.copyWith(color: c.text),
-          ),
-          const SizedBox(height: 18),
-          for (final q in chatSuggestions(kind: kind, name: name)) ...[
-            _SuggestionButton(
-              label: q,
-              onPressed: onTap == null ? null : () => onTap!(q),
+    return ConstrainedBox(
+      constraints: const BoxConstraints(minHeight: MxSpace.topBarHeight),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(16, 6, 20, 6),
+        child: Row(
+          children: [
+            RoundButton(
+              icon: MxIcons.chevronLeft,
+              label: 'Back',
+              onPressed: () => context.pop(),
             ),
-            const SizedBox(height: 8),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Semantics(
+                    header: true,
+                    child: Text(
+                      'Ask about this',
+                      style: MxText.rowTitleL.copyWith(color: c.text),
+                    ),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    name,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: MxText.sub.copyWith(
+                      fontWeight: FontWeight.w400,
+                      color: c.textMuted,
+                    ),
+                  ),
+                ],
+              ),
+            ),
           ],
-        ],
+        ),
       ),
     );
   }
 }
 
-/// A suggested question. Wraps instead of scrolling so it reads at the
-/// largest text size; 0.4 opacity and inert when chat is off (4.2).
-class _SuggestionButton extends StatelessWidget {
-  const _SuggestionButton({required this.label, required this.onPressed});
+/// Max with a bubble that hugs its words.
+class _FromMax extends StatelessWidget {
+  const _FromMax({required this.child, this.pose = MaxPose.point});
 
-  final String label;
-  final VoidCallback? onPressed;
+  final MaxPose pose;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => Row(
+    crossAxisAlignment: CrossAxisAlignment.end,
+    children: [
+      Max(pose, height: 58),
+      const SizedBox(width: 6),
+      Flexible(
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+          decoration: BoxDecoration(
+            color: context.mx.surface,
+            borderRadius: const BorderRadius.only(
+              topLeft: Radius.circular(22),
+              topRight: Radius.circular(22),
+              bottomRight: Radius.circular(22),
+              bottomLeft: Radius.circular(6),
+            ),
+          ),
+          child: child,
+        ),
+      ),
+    ],
+  );
+}
+
+/// Three questions to start with, in a row over the text field.
+class _Suggestions extends StatelessWidget {
+  const _Suggestions({required this.questions, required this.onTap});
+
+  final List<String> questions;
+  final ValueChanged<String>? onTap;
 
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return Opacity(
-      opacity: onPressed == null ? 0.4 : 1,
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(minHeight: 48),
-        child: MxPressable(
-          onPressed: onPressed,
-          border: BorderSide(color: c.divider, width: 2),
-          borderRadius: BorderRadius.circular(MxRadius.option),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-            child: Center(
-              child: Text(
-                label,
-                textAlign: TextAlign.center,
-                style: MxText.chip.copyWith(color: c.text),
+    return SingleChildScrollView(
+      scrollDirection: Axis.horizontal,
+      padding: const EdgeInsets.fromLTRB(20, 4, 20, 10),
+      child: Row(
+        spacing: 8,
+        children: [
+          for (final q in questions)
+            Opacity(
+              opacity: onTap == null ? 0.4 : 1,
+              child: MxPressable(
+                onPressed: onTap == null ? null : () => onTap!(q),
+                fill: c.surface,
+                overlay: c.text.withValues(alpha: 0.08),
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    minHeight: MxSpace.minTouch,
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 16),
+                    child: Center(
+                      widthFactor: 1,
+                      child: Text(
+                        q,
+                        style: MxText.hint.copyWith(color: c.text),
+                      ),
+                    ),
+                  ),
+                ),
               ),
             ),
-          ),
-        ),
+        ],
       ),
     );
   }
@@ -395,45 +464,58 @@ class _Bubble extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.mx;
     final mine = message.fromUser;
-    final width = MediaQuery.sizeOf(context).width;
+    final words = Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          message.text,
+          style: MxText.bodyL.copyWith(
+            fontWeight: mine ? FontWeight.w600 : null,
+            color: mine ? c.onAccent : c.text,
+          ),
+        ),
+        if (message.lessonRefs.isNotEmpty) ...[
+          const SizedBox(height: 10),
+          Wrap(
+            spacing: 8,
+            runSpacing: 4,
+            children: [
+              for (final r in message.lessonRefs)
+                _LessonTag(ref: r, onTap: () => onLesson(r)),
+            ],
+          ),
+        ],
+      ],
+    );
     return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
+      padding: const EdgeInsets.only(bottom: 14),
       child: Align(
         alignment: mine ? Alignment.centerRight : Alignment.centerLeft,
         child: ConstrainedBox(
-          constraints: BoxConstraints(maxWidth: width * 0.85),
+          constraints: BoxConstraints(
+            maxWidth: MediaQuery.sizeOf(context).width * (mine ? 0.74 : 0.9),
+          ),
           child: Semantics(
             container: true,
-            label: mine ? 'You said' : 'Chat said',
-            child: Container(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-              decoration: BoxDecoration(
-                color: mine ? c.accent : c.surfaceRaised,
-                borderRadius: BorderRadius.circular(MxRadius.option),
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    message.text,
-                    style: (mine ? MxText.chatUser : MxText.chatAi).copyWith(
-                      color: mine ? c.onAccent : c.text,
+            label: mine ? 'You said' : 'Max said',
+            child: mine
+                ? Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 18,
+                      vertical: 14,
                     ),
-                  ),
-                  if (message.lessonRefs.isNotEmpty) ...[
-                    const SizedBox(height: 8),
-                    Wrap(
-                      spacing: 8,
-                      runSpacing: 4,
-                      children: [
-                        for (final r in message.lessonRefs)
-                          _LessonTag(ref: r, onTap: () => onLesson(r)),
-                      ],
+                    decoration: BoxDecoration(
+                      color: c.accent,
+                      borderRadius: const BorderRadius.only(
+                        topLeft: Radius.circular(22),
+                        topRight: Radius.circular(22),
+                        bottomLeft: Radius.circular(22),
+                        bottomRight: Radius.circular(6),
+                      ),
                     ),
-                  ],
-                ],
-              ),
-            ),
+                    child: words,
+                  )
+                : _FromMax(child: words),
           ),
         ),
       ),
@@ -520,12 +602,8 @@ class _TypingBubbleState extends State<_TypingBubble>
         child: Semantics(
           liveRegion: true,
           label: 'Chat is typing',
-          child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
-            decoration: BoxDecoration(
-              color: c.surfaceRaised,
-              borderRadius: BorderRadius.circular(MxRadius.option),
-            ),
+          child: _FromMax(
+            pose: MaxPose.think,
             child: ExcludeSemantics(
               child: AnimatedBuilder(
                 animation: _a,
@@ -534,7 +612,7 @@ class _TypingBubbleState extends State<_TypingBubble>
                   children: [
                     for (var i = 0; i < 3; i++)
                       Padding(
-                        padding: EdgeInsets.only(right: i == 2 ? 0 : 6),
+                        padding: EdgeInsets.fromLTRB(0, 6, i == 2 ? 0 : 6, 6),
                         child: Opacity(
                           opacity: 0.35 + 0.65 * _pulse(i),
                           child: Container(
@@ -681,14 +759,12 @@ class _NoticeCard extends StatelessWidget {
 class _Composer extends StatelessWidget {
   const _Composer({
     required this.controller,
-    required this.name,
     required this.enabled,
     required this.offline,
     required this.onSend,
   });
 
   final TextEditingController controller;
-  final String name;
   final bool enabled;
   final bool offline;
   final VoidCallback onSend;
@@ -696,46 +772,57 @@ class _Composer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return Opacity(
-      opacity: enabled ? 1 : 0.4,
-      child: Container(
-        decoration: BoxDecoration(
-          color: c.bg,
-          border: Border(top: BorderSide(color: c.divider)),
-        ),
-        padding: const EdgeInsets.fromLTRB(MxSpace.gutter, 8, 4, 8),
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.end,
-          children: [
-            Expanded(
-              child: TextField(
-                controller: controller,
-                enabled: enabled,
-                minLines: 1,
-                maxLines: 4,
-                maxLength: 500,
-                maxLengthEnforcement: MaxLengthEnforcement.enforced,
-                textInputAction: TextInputAction.send,
-                onSubmitted: (_) => onSend(),
-                style: MxText.input.copyWith(color: c.text),
-                decoration: InputDecoration(
-                  counterText: '',
-                  border: InputBorder.none,
-                  hintText: offline ? 'Chat needs internet' : 'Ask about $name',
-                  hintStyle: MxText.input.copyWith(color: c.textMuted),
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+      child: Opacity(
+        opacity: enabled ? 1 : 0.4,
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            color: c.surface,
+            borderRadius: BorderRadius.circular(28),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 4, 5, 4),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.end,
+              children: [
+                Expanded(
+                  child: TextField(
+                    controller: controller,
+                    enabled: enabled,
+                    minLines: 1,
+                    maxLines: 4,
+                    maxLength: 500,
+                    maxLengthEnforcement: MaxLengthEnforcement.enforced,
+                    textInputAction: TextInputAction.send,
+                    onSubmitted: (_) => onSend(),
+                    style: MxText.input.copyWith(color: c.text),
+                    decoration: InputDecoration(
+                      counterText: '',
+                      border: InputBorder.none,
+                      hintText: offline
+                          ? 'Chat needs internet'
+                          : 'Type a question',
+                      hintStyle: MxText.input.copyWith(color: c.textMuted),
+                    ),
+                  ),
                 ),
-              ),
+                ValueListenableBuilder<TextEditingValue>(
+                  valueListenable: controller,
+                  builder: (_, v, _) {
+                    final ready = enabled && v.text.trim().isNotEmpty;
+                    return RoundButton(
+                      icon: MxIcons.send,
+                      label: 'Send',
+                      fill: ready ? c.accent : c.surfaceRaised,
+                      color: ready ? c.onAccent : c.textMuted,
+                      onPressed: ready ? onSend : null,
+                    );
+                  },
+                ),
+              ],
             ),
-            ValueListenableBuilder<TextEditingValue>(
-              valueListenable: controller,
-              builder: (_, v, _) => MxIconButton(
-                icon: MxIcons.send,
-                label: 'Send',
-                color: c.accentText,
-                onPressed: enabled && v.text.trim().isNotEmpty ? onSend : null,
-              ),
-            ),
-          ],
+          ),
         ),
       ),
     );
