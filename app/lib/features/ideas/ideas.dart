@@ -24,6 +24,19 @@ class Idea {
   final String text;
 }
 
+/// A saved idea is stored like a saved feed fact, under its lesson's id
+/// ("ancient-greece.l04" next to "ancient-greece.f012"), so it syncs the same.
+bool isIdeaId(String id) => RegExp(r'\.l\d+$').hasMatch(id);
+
+/// Lesson ids whose idea is bookmarked.
+final savedIdeaIdsProvider = Provider<Set<String>>(
+  (ref) => {
+    for (final r
+        in ref.watch(feedStateProvider).value ?? const <FeedStateRow>[])
+      if (r.saved && isIdeaId(r.factId)) r.factId,
+  },
+);
+
 /// The key point of [lesson]; null in an old single-page lesson.
 String? keyIdea(Lesson lesson) {
   for (final p in lesson.pages) {

@@ -48,6 +48,76 @@ class MxTabTopBar extends StatelessWidget {
   }
 }
 
+/// Lesson, quiz and result screens: what this is on the left, a way out on
+/// the right.
+class MxFocusBar extends StatelessWidget {
+  const MxFocusBar({
+    super.key,
+    required this.title,
+    this.subtitle,
+    this.onClose,
+    this.actions = const [],
+  });
+
+  final String title;
+  final String? subtitle;
+  final VoidCallback? onClose;
+
+  /// Round buttons before the close button.
+  final List<Widget> actions;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.mx;
+    return ConstrainedBox(
+      constraints: const BoxConstraints(minHeight: MxSpace.topBarHeight),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(20, 6, 16, 6),
+        child: Row(
+          spacing: 8,
+          children: [
+            Expanded(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Semantics(
+                    header: true,
+                    child: Text(
+                      title,
+                      maxLines: subtitle == null ? 2 : 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: MxText.rowTitle.copyWith(color: c.text),
+                    ),
+                  ),
+                  if (subtitle case final s?) ...[
+                    const SizedBox(height: 2),
+                    Text(
+                      s,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: MxText.sub.copyWith(
+                        fontWeight: FontWeight.w400,
+                        color: c.textMuted,
+                      ),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+            ...actions,
+            RoundButton(
+              icon: MxIcons.x,
+              label: 'Back',
+              onPressed: onClose ?? () => Navigator.of(context).maybePop(),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 /// Pushed screens: h64 (grows with large text), pad 0 12 0 4, Back + title, or Back + kicker and
 /// subtitle (topic screens).
 class MxPushedTopBar extends StatelessWidget {

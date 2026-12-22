@@ -369,7 +369,7 @@ class _Results extends ConsumerWidget {
         padding: padding,
         children: [
           const SizedBox(height: 20),
-          const Center(child: Marky(MarkyPose.worried, height: 170)),
+          const Center(child: Max(MaxPose.shrug, height: 170)),
           const SizedBox(height: 14),
           Text(
             'Nothing on “${query.trim()}” yet',

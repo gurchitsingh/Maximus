@@ -2,8 +2,8 @@
 export 'buttons.dart';
 export 'cards.dart';
 export 'chips.dart';
-export 'marky.dart';
 export 'match_badge.dart';
+export 'max.dart';
 export 'micro_motion.dart';
 export 'mx_bottom_sheet.dart';
 export 'mx_icon.dart';

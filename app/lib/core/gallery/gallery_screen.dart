@@ -77,7 +77,6 @@ class _GalleryBodyState extends State<_GalleryBody> {
   String _segment = 'Medium';
   String _group = 'By era';
   int _mainTab = 0;
-  int _topicTab = 0;
   int? _picked;
 
   @override
@@ -424,12 +423,6 @@ class _GalleryBodyState extends State<_GalleryBody> {
                   currentIndex: _mainTab,
                   onSelected: (i) => setState(() => _mainTab = i),
                 ),
-                const SizedBox(height: 12),
-                MxNavBar(
-                  items: MxNavItem.topicTabs,
-                  currentIndex: _topicTab,
-                  onSelected: (i) => setState(() => _topicTab = i),
-                ),
               ],
             ),
           ),
@@ -555,7 +548,6 @@ class _GalleryBodyState extends State<_GalleryBody> {
               SettingsRow(
                 label: 'Credits',
                 showArrow: true,
-                isLast: true,
                 onTap: () {},
               ),
               const SizedBox(height: 16),

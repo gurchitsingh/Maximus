@@ -88,6 +88,53 @@ class StepBar extends StatelessWidget {
   }
 }
 
+/// Where you are in a lesson: one segment per page and one for its idea card.
+/// The current one is wide.
+class PagesBar extends StatelessWidget {
+  const PagesBar({super.key, required this.page, required this.count});
+
+  /// 0-based.
+  final int page;
+
+  /// Pages of text; the idea card adds one more segment.
+  final int count;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.mx;
+    final moved = MxMotion.reduced(context)
+        ? Duration.zero
+        : const Duration(milliseconds: 300);
+    return Semantics(
+      container: true,
+      liveRegion: true,
+      label: 'Page ${page + 1} of $count',
+      child: LayoutBuilder(
+        builder: (context, box) {
+          final n = count + 1;
+          final unit = (box.maxWidth - 5 * (n - 1)) / (n + 3);
+          return Row(
+            spacing: 5,
+            children: [
+              for (var i = 0; i < n; i++)
+                AnimatedContainer(
+                  duration: moved,
+                  curve: MxMotion.standard,
+                  width: i == page ? unit * 4 : unit,
+                  height: 5,
+                  decoration: BoxDecoration(
+                    color: i <= page ? c.accentOnLight : c.surfaceRaised,
+                    borderRadius: BorderRadius.circular(MxRadius.bar),
+                  ),
+                ),
+            ],
+          );
+        },
+      ),
+    );
+  }
+}
+
 /// Reader lesson bar: one segment per lesson. Done = tint, current = half
 /// tint (hard stop), future = surfaceRaised.
 class LessonSegments extends StatelessWidget {

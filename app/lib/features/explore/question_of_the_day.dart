@@ -113,7 +113,7 @@ class QuestionOfTheDay extends ConsumerWidget {
                   ),
                 ),
               ),
-              const Marky(MarkyPose.thinking, height: 132),
+              const Max(MaxPose.think, height: 132),
             ],
           ),
         ),
@@ -149,12 +149,12 @@ class _QuestionSheetState extends State<QuestionSheet> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        MarkySays(
+        MaxSays(
           picked == null
-              ? MarkyPose.thinking
+              ? MaxPose.think
               : right
-              ? MarkyPose.cheer
-              : MarkyPose.worried,
+              ? MaxPose.cheer
+              : MaxPose.surprised,
           color: c.bg,
           child: Text(
             q.prompt,

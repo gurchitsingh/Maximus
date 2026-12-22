@@ -80,7 +80,7 @@ void main() {
 
     await tapAndSettle(tester, find.text('Continue'));
     expect(find.text('Lesson 1 of 6'), findsOneWidget);
-    expect(find.text('Page 1 of 2'), findsOneWidget);
+    expect(find.bySemanticsLabel('Page 1 of 2'), findsOneWidget);
     semantics.dispose();
   });
 
@@ -114,7 +114,7 @@ void main() {
     expect(await completed(tester, h), isEmpty);
 
     await swipeToNextPage(tester);
-    expect(find.text('Page 2 of 2'), findsOneWidget);
+    expect(find.bySemanticsLabel('Page 2 of 2'), findsOneWidget);
     expect(find.text(v2P2Para), findsOneWidget);
     expect(find.text('Key point'), findsOneWidget);
     expect(find.text(v2Key), findsOneWidget);
@@ -133,7 +133,7 @@ void main() {
 
     // The page buttons work without a swipe.
     await tapAndSettle(tester, find.bySemanticsLabel('Previous page'));
-    expect(find.text('Page 1 of 2'), findsOneWidget);
+    expect(find.bySemanticsLabel('Page 1 of 2'), findsOneWidget);
   });
 
   testWidgets('Next shows the idea card, then Well done, then lesson 2', (
@@ -318,7 +318,7 @@ void main() {
 
     // Finish on page 1 only turns to page 2; a second tap finishes.
     await tapAndSettle(tester, find.bySemanticsLabel('Finish lesson'));
-    expect(find.text('Page 2 of 2'), findsOneWidget);
+    expect(find.bySemanticsLabel('Page 2 of 2'), findsOneWidget);
     expect(find.text('Topic finished'), findsNothing);
     await tapAndSettle(tester, find.bySemanticsLabel('Finish lesson'));
     // The idea card first; the last lesson skips "Well done".
@@ -400,7 +400,7 @@ void main() {
     await tapAndSettle(tester, find.text('Continue'));
     await tester.tap(find.bySemanticsLabel('Next page'));
     await tester.pump();
-    expect(find.text('Page 2 of 2'), findsOneWidget);
+    expect(find.bySemanticsLabel('Page 2 of 2'), findsOneWidget);
     expect(tester.hasRunningAnimations, isFalse);
   });
 }

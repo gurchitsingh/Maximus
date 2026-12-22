@@ -102,7 +102,7 @@ class FinishOverlay extends StatelessWidget {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     if (cover case final cover?) ...[
-                      PosterCard(data: cover, width: 140),
+                      IdeaDeck(cover: cover),
                       const SizedBox(height: 26),
                     ],
                     Semantics(

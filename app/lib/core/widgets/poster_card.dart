@@ -170,6 +170,51 @@ double coverFont(String title) {
   return longest <= 8 ? 0.112 : 0.112 * 8 / longest;
 }
 
+/// The finished book on a fan of its idea cards.
+class IdeaDeck extends StatelessWidget {
+  const IdeaDeck({super.key, required this.cover, this.width = 128});
+
+  final PosterData cover;
+  final double width;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.mx;
+    final w = width;
+    const n = 7;
+    return ExcludeSemantics(
+      child: SizedBox(
+        height: w * 1.95,
+        width: w * 2.7,
+        child: Stack(
+          alignment: Alignment.bottomCenter,
+          children: [
+            for (var i = 0; i < n; i++)
+              Positioned(
+                bottom: w * 0.72,
+                child: Transform.rotate(
+                  // Fanned like a hand of cards held below the cover.
+                  angle: (i - (n - 1) / 2) * 0.24,
+                  alignment: const Alignment(0, 2.4),
+                  child: Container(
+                    width: w * 0.66,
+                    height: w * 0.95,
+                    decoration: BoxDecoration(
+                      color: c.surface,
+                      borderRadius: BorderRadius.circular(14),
+                      border: Border.all(color: c.accent, width: 3),
+                    ),
+                  ),
+                ),
+              ),
+            PosterCard(data: cover, width: w),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 /// The lit left edge that makes a cover read as a book.
 class BookSpine extends StatelessWidget {
   const BookSpine({super.key});

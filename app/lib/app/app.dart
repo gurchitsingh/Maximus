@@ -4,7 +4,10 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/theme/app_theme.dart';
 import '../core/theme/theme_controller.dart';
+import '../core/util/haptics.dart';
 import '../core/widgets/mx_logo.dart';
+import '../data/db/tables/user_tables.dart' show SettingKeys;
+import '../data/providers.dart' show settingsMapProvider;
 import 'router.dart';
 
 /// Upper bound for the OS text scale (115%).
@@ -16,6 +19,13 @@ class MaximusApp extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final settings = ref.watch(themeSettingsProvider);
+    ref.listen(
+      settingsMapProvider.select(
+        (s) => s.value?[SettingKeys.vibration] != 'off',
+      ),
+      (_, on) => MxHaptics.enabled = on,
+      fireImmediately: true,
+    );
     final theme = MxTheme.build(settings.variant, textSize: settings.textSize);
     return MaterialApp.router(
       title: kAppName,

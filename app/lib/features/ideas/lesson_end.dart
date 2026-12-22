@@ -1,6 +1,7 @@
 // The end of a lesson: turn the idea card over, then a short "Well done"
 // with practice when a quiz comes next. The last lesson of a topic skips the
 // second part, because the topic's own finish screen follows.
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/tokens.dart';
@@ -31,7 +32,7 @@ Future<LessonEnd?> showLessonEnd(
   );
 }
 
-class LessonEndScreen extends StatefulWidget {
+class LessonEndScreen extends ConsumerStatefulWidget {
   const LessonEndScreen({
     super.key,
     required this.idea,
@@ -48,10 +49,10 @@ class LessonEndScreen extends StatefulWidget {
   final bool last;
 
   @override
-  State<LessonEndScreen> createState() => _LessonEndScreenState();
+  ConsumerState<LessonEndScreen> createState() => _LessonEndScreenState();
 }
 
-class _LessonEndScreenState extends State<LessonEndScreen> {
+class _LessonEndScreenState extends ConsumerState<LessonEndScreen> {
   bool _turned = false;
   bool _done = false;
 
@@ -100,7 +101,7 @@ class _LessonEndScreenState extends State<LessonEndScreen> {
                 ],
               ),
             ),
-            Expanded(child: _done ? const _WellDone() : _card()),
+            Expanded(child: _done ? _WellDone(practice: widget.practice) : _card()),
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
               child: _done
@@ -129,9 +130,17 @@ class _LessonEndScreenState extends State<LessonEndScreen> {
                         ),
                       ],
                     )
-                  : PrimaryButton(
-                      label: _turned ? 'Continue' : 'Turn it over',
-                      onPressed: _continue,
+                  : Row(
+                      spacing: 10,
+                      children: [
+                        Expanded(
+                          child: PrimaryButton(
+                            label: _turned ? 'Continue' : 'Turn it over',
+                            onPressed: _continue,
+                          ),
+                        ),
+                        SaveIdeaButton(idea: widget.idea),
+                      ],
                     ),
             ),
           ],
@@ -156,7 +165,9 @@ class _LessonEndScreenState extends State<LessonEndScreen> {
 }
 
 class _WellDone extends StatelessWidget {
-  const _WellDone();
+  const _WellDone({required this.practice});
+
+  final bool practice;
 
   @override
   Widget build(BuildContext context) {
@@ -179,7 +190,9 @@ class _WellDone extends StatelessWidget {
               ),
               const SizedBox(height: 10),
               Text(
-                'That idea is yours now. Find it in your Library.',
+                practice
+                    ? 'That idea is yours now. Ready to try it out?'
+                    : 'That idea is yours now. Find it in your Library.',
                 textAlign: TextAlign.center,
                 style: MxText.bodyL.copyWith(color: c.textMuted),
               ),

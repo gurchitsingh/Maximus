@@ -193,8 +193,11 @@ abstract final class SettingKeys {
   /// takes only the five answers (15.1).
   static const foundUs = 'found_us';
 
-  /// Lessons a day ("1", "2", "3"...). This device only.
+  /// Lessons a day ("1" to "5"). Synced, absent until chosen.
   static const dailyGoal = 'daily_goal';
+
+  /// "off" turns touch feedback off. This device only.
+  static const vibration = 'vibration';
 
   /// Removed by "Clear my data" (sign-out removes every key).
   static const firstRun = {
@@ -203,11 +206,12 @@ abstract final class SettingKeys {
     onboardingLeaders,
     foundUs,
     dailyGoal,
+    vibration,
   };
 
   /// Settings chosen during onboarding: the account's own value wins over
   /// one chosen before signing in.
-  static const onboardingPicks = {theme, textSize, foundUs};
+  static const onboardingPicks = {theme, textSize, foundUs, dailyGoal};
 
   /// install_id is generated, so it is not in this map.
   static const defaults = {
@@ -226,5 +230,6 @@ abstract final class SettingKeys {
     voiceSpeed,
     voiceName,
     foundUs,
+    dailyGoal,
   };
 }

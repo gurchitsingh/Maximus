@@ -97,7 +97,7 @@ void main() {
           for (var i = 0; i < 4; i++)
             i == pick || i == q.correctIndex ? 1.0 : MxMotion.dimmed,
         ]);
-        await _tap(tester, find.text('Next'));
+        await _tap(tester, find.text('Continue'));
       }
     });
 
@@ -158,7 +158,7 @@ void main() {
       final calls = _recordHaptics(tester);
       await AppHarness.pump(tester, contentSource: V2DevSource());
       await _openLesson(tester, '$_roman.l01', page: 2);
-      expect(find.text('Page 2 of 2'), findsOneWidget);
+      expect(find.bySemanticsLabel('Page 2 of 2'), findsOneWidget);
       expect(calls, isEmpty);
     });
   });

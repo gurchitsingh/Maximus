@@ -12,6 +12,7 @@ import '../../data/db/app_database.dart';
 import '../../data/providers.dart';
 import '../../domain/achievements/achievements.dart';
 import '../auth/auth_controller.dart' show currentUserProvider;
+import '../ideas/ideas.dart' show isIdeaId;
 import '../quiz/quiz_providers.dart';
 import '../quiz/quiz_scores.dart';
 import '../shared/title_visuals.dart';
@@ -50,7 +51,7 @@ final readingStatsProvider = Provider<ReadingStats>((ref) {
     perfectQuizzes: quizzes
         .where((q) => q.total > 0 && q.score == q.total)
         .length,
-    savedFacts: facts.where((f) => f.saved).length,
+    savedFacts: facts.where((f) => f.saved && !isIdeaId(f.factId)).length,
     bestStreak: ref.watch(streakProvider).best,
   );
 });
@@ -90,7 +91,12 @@ class ProfileScreen extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              _Collected(lessons: stats.lessons),
+              MxPressable(
+                onPressed: () => context.push(AppRoute.myTopics.path),
+                semanticLabel: 'My topics, ${stats.lessons} ideas collected',
+                borderRadius: BorderRadius.circular(MxRadius.sheet),
+                child: _Collected(lessons: stats.lessons),
+              ),
               const SizedBox(height: 14),
               Row(
                 children: [
@@ -144,7 +150,7 @@ class ProfileScreen extends ConsumerWidget {
   }
 }
 
-/// A shallow dome with Marky at its foot, like a stage.
+/// A shallow dome with Max at its foot, like a stage.
 class _Header extends StatelessWidget {
   const _Header({required this.name, required this.line});
 
@@ -197,7 +203,7 @@ class _Header extends StatelessWidget {
                   maxWidth: 200,
                   maxHeight: 200,
                   alignment: Alignment.topCenter,
-                  child: const Marky(MarkyPose.happy, height: 172),
+                  child: const Max(MaxPose.wave, height: 172),
                 ),
               ),
               Positioned(
@@ -291,7 +297,7 @@ class _Collected extends ConsumerWidget {
                           ),
                       ],
                     )
-                  : const Center(child: Marky(MarkyPose.asking, height: 126)),
+                  : const Center(child: Max(MaxPose.search, height: 126)),
             ),
           ),
           Container(

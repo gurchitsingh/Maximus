@@ -74,7 +74,7 @@ class UserStateDao extends DatabaseAccessor<AppDatabase>
             ]))
           .watch();
 
-  /// [value] -1, 0 or 1; null removes the rating (re-tap of the chosen
+  /// [value] 2 (love), 1 (like) or -1; null removes the rating (re-tap of the chosen
   /// thumb) as a tombstone.
   Future<void> setRating(String titleId, int? value) => transaction(() async {
     final old = await (select(
@@ -91,7 +91,7 @@ class UserStateDao extends DatabaseAccessor<AppDatabase>
       );
       return;
     }
-    assert(value >= -1 && value <= 1);
+    assert(value >= -1 && value <= 2);
     // Delete then insert so the newest rating also has the newest rowid
     // ("most recent rating up" in CONTRACTS 6.3 ties on equal seconds).
     await (delete(ratings)..where((t) => t.titleId.equals(titleId))).go();

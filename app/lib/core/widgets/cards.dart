@@ -39,7 +39,7 @@ class AnswerOption extends StatelessWidget {
       MxIcons? icon,
       String? word,
     ) = switch (state) {
-      AnswerState.idle => (c.surface, c.divider, null, null, null),
+      AnswerState.idle => (c.surface, c.surface, null, null, null),
       AnswerState.right => (
         c.successContainer,
         c.success,
@@ -81,14 +81,30 @@ class AnswerOption extends StatelessWidget {
                   Expanded(
                     child: Text(
                       label,
-                      style: MxText.option.copyWith(color: c.text),
+                      style: MxText.rowTitle.copyWith(
+                        fontWeight: FontWeight.w500,
+                        height: 1.35,
+                        color: c.text,
+                      ),
                     ),
                   ),
                   if (icon != null) ...[
                     const SizedBox(width: 12),
-                    MxIcon(icon, size: 20, color: fg),
-                    const SizedBox(width: 6),
-                    Text(word!, style: MxText.feedback.copyWith(color: fg)),
+                    Container(
+                      width: 26,
+                      height: 26,
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        color: fg,
+                      ),
+                      child: MxIcon(
+                        icon,
+                        size: 15,
+                        strokeWidth: 3.2,
+                        color: c.bg,
+                      ),
+                    ),
                   ],
                 ],
               ),
@@ -128,7 +144,6 @@ class SettingsRow extends StatelessWidget {
     this.value,
     this.showArrow = false,
     this.destructive = false,
-    this.isLast = false,
     this.onTap,
   });
 
@@ -138,13 +153,11 @@ class SettingsRow extends StatelessWidget {
 
   /// "Clear my data": label in error colour, 800 16; value as a 13 hint.
   final bool destructive;
-  final bool isLast;
   final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    final side = BorderSide(color: c.divider);
     return Semantics(
       container: true,
       button: onTap != null,
@@ -153,9 +166,7 @@ class SettingsRow extends StatelessWidget {
         overlayColor: WidgetStatePropertyAll(c.text.withValues(alpha: 0.08)),
         child: Container(
           constraints: const BoxConstraints(minHeight: 60),
-          decoration: BoxDecoration(
-            border: Border(top: side, bottom: isLast ? side : BorderSide.none),
-          ),
+          padding: const EdgeInsets.symmetric(horizontal: 18),
           child: Row(
             children: [
               Expanded(
@@ -183,10 +194,59 @@ class SettingsRow extends StatelessWidget {
                 ),
               ],
               if (showArrow)
-                MxIcon(MxIcons.arrowRight, size: 20, color: c.textMuted),
+                Padding(
+                  padding: const EdgeInsets.only(left: 6),
+                  child: MxIcon(
+                    MxIcons.chevronRight,
+                    size: 18,
+                    color: c.textMuted,
+                  ),
+                ),
             ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Settings rows on one card, under a small heading.
+class SettingsGroup extends StatelessWidget {
+  const SettingsGroup({super.key, this.label, required this.children});
+
+  final String? label;
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.mx;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(20, 24, 20, 0),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (label case final l?) ...[
+            Padding(
+              padding: const EdgeInsets.only(left: 4, bottom: 10),
+              child: Semantics(
+                header: true,
+                child: Text(l, style: MxText.hint.copyWith(color: c.textMuted)),
+              ),
+            ),
+          ],
+          Material(
+            color: c.surface,
+            borderRadius: BorderRadius.circular(MxRadius.emptyArt),
+            clipBehavior: Clip.antiAlias,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 4),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: children,
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }

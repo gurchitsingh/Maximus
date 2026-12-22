@@ -63,7 +63,7 @@ Future<List<QuizQuestion>> _play(
   for (var i = 0; i < 6; i++) {
     expect(find.text('${i + 1} of 6'), findsOneWidget);
     shown.add(await _answer(tester, d, right: i < rightCount));
-    await _tap(tester, find.text(i == 5 ? 'See result' : 'Next'));
+    await _tap(tester, find.text(i == 5 ? 'See result' : 'Continue'));
   }
   return shown;
 }
@@ -95,7 +95,7 @@ void main() {
       find.widgetWithText(AnswerOption, first.options[first.correctIndex]),
     );
     expect(find.text('Not quite'), findsOneWidget);
-    await _tap(tester, find.text('Next'));
+    await _tap(tester, find.text('Continue'));
 
     // Questions 2..6, all right: 5 out of 6.
     final shown = [first];
@@ -104,7 +104,7 @@ void main() {
       shown.add(await _answer(tester, d, right: true));
       expect(find.text('Right'), findsOneWidget);
       expect(find.text('Not quite'), findsNothing);
-      await _tap(tester, find.text(i == 5 ? 'See result' : 'Next'));
+      await _tap(tester, find.text(i == 5 ? 'See result' : 'Continue'));
     }
     expect(shown.map((q) => q.id).toSet(), hasLength(6));
 

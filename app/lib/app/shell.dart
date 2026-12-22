@@ -4,8 +4,73 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/theme/tokens.dart';
+import '../core/theme/typography.dart';
+import '../core/widgets/mx_icon.dart';
 import '../core/widgets/mx_nav_bar.dart';
-import '../features/streak/streak.dart' show nowProvider;
+import '../data/providers.dart';
+import '../features/quiz/quiz_providers.dart' show quizResultsProvider;
+import '../features/streak/streak.dart';
+
+typedef _Goal = ({int today, int goal, int days});
+
+/// Null until progress has loaded.
+final _goalProvider = Provider<_Goal?>((ref) {
+  if (!ref.watch(progressProvider).hasValue ||
+      !ref.watch(quizResultsProvider).hasValue) {
+    return null;
+  }
+  final s = ref.watch(streakProvider);
+  return (today: s.today, goal: ref.watch(dailyGoalProvider), days: s.current);
+});
+
+void _toast(BuildContext context, int days) {
+  ScaffoldMessenger.of(context)
+    ..hideCurrentSnackBar()
+    ..showSnackBar(
+      SnackBar(
+        behavior: SnackBarBehavior.floating,
+        backgroundColor: const Color(0xFFFFFFFF),
+        shape: const StadiumBorder(),
+        margin: const EdgeInsets.fromLTRB(44, 0, 44, 14),
+        padding: const EdgeInsets.fromLTRB(10, 10, 20, 10),
+        duration: const Duration(seconds: 3),
+        content: Row(
+          children: [
+            Container(
+              width: 44,
+              height: 44,
+              alignment: Alignment.center,
+              decoration: const BoxDecoration(
+                shape: BoxShape.circle,
+                color: Color(0xFFFBE8D6),
+              ),
+              child: const MxIcon(MxIcons.flame, size: 22, color: flameColor),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '$days ${daysInARow(days)}',
+                    style: MxText.rowTitle.copyWith(color: MxFixed.inkOnTint),
+                  ),
+                  Text(
+                    'Daily goal reached',
+                    style: MxText.sub.copyWith(
+                      fontWeight: FontWeight.w400,
+                      color: const Color(0xFF62656B),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+}
 
 class MainShell extends ConsumerStatefulWidget {
   const MainShell({super.key, required this.shell});
@@ -37,6 +102,14 @@ class _MainShellState extends ConsumerState<MainShell> {
 
   @override
   Widget build(BuildContext context) {
+    // Reached today's goal: say so, once the reader is back on a tab. The
+    // first value (progress still loading) never counts.
+    ref.listen(_goalProvider, (before, now) {
+      if (before == null || now == null) return;
+      if (before.today < now.goal && now.today >= now.goal) {
+        _toast(context, now.days);
+      }
+    });
     final shell = widget.shell;
     // Android Back: any other tab returns to Home; Home leaves the app.
     return PopScope(

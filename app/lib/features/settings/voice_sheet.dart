@@ -51,13 +51,12 @@ class _VoiceList extends ConsumerWidget {
       tts.speak(voiceSample, speed: speed, voiceName: name).ignore();
     }
 
-    Widget option(String label, String name, {required bool last}) {
+    Widget option(String label, String name) {
       final selected = stored == name;
       return Semantics(
         selected: selected,
         child: SettingsRow(
           label: label,
-          isLast: last,
           value: selected ? 'Selected' : null,
           onTap: () => pick(name),
         ),
@@ -76,11 +75,11 @@ class _VoiceList extends ConsumerWidget {
           style: MxText.body.copyWith(color: c.textMuted),
         ),
         const SizedBox(height: 12),
-        option('Device default', '', last: list.isEmpty && !voices.isLoading),
+        option('Device default', ''),
         if (voices.isLoading)
           const Padding(padding: EdgeInsets.all(24), child: LoadingState()),
         for (var i = 0; i < list.length; i++)
-          option(list[i].label, list[i].name, last: i == list.length - 1),
+          option(list[i].label, list[i].name),
       ],
     );
   }
