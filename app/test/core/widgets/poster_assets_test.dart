@@ -5,6 +5,7 @@ import 'dart:io';
 import 'dart:ui' as ui;
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:maximus/features/onboarding/onboarding_data.dart';
 
 List<File> _webps(String dir) => Directory(
   dir,
@@ -40,6 +41,16 @@ void main() {
     final actual = _webps('assets/posters').map(_name).toSet();
     expect(expected.difference(actual), isEmpty, reason: 'missing files');
     expect(actual.difference(expected), isEmpty, reason: 'unlisted files');
+  });
+
+  test('every leader has a portrait, small, and no strays', () {
+    final files = _webps('assets/leaders');
+    expect(files.map(_name).toSet(), {
+      for (final l in OnboardingLeaders.all) '${l.key}.webp',
+    });
+    for (final f in files) {
+      expect(f.lengthSync(), lessThanOrEqualTo(120 * 1024), reason: _name(f));
+    }
   });
 
   test('paintings stay small', () {

@@ -259,12 +259,12 @@ class _InterestsState extends ConsumerState<OnboardingInterestsScreen> {
         runSpacing: 18,
         children: [
           for (final t in topics)
-            _PickCover(
-              data: posterData(t, cat!),
+            _PickBox(
               name: t.name,
               width: w,
               selected: picks.contains(t.id),
               onTap: () => _toggle(t.id),
+              child: PosterCard(data: posterData(t, cat!), width: w),
             ),
         ],
       );
@@ -309,17 +309,17 @@ class _InterestsState extends ConsumerState<OnboardingInterestsScreen> {
   }
 }
 
-/// A topic cover that hops when picked and wears a gold tick.
-class _PickCover extends StatelessWidget {
-  const _PickCover({
-    required this.data,
+/// A cover or portrait that hops when picked and wears a gold tick.
+class _PickBox extends StatelessWidget {
+  const _PickBox({
+    required this.child,
     required this.name,
     required this.width,
     required this.selected,
     required this.onTap,
   });
 
-  final PosterData data;
+  final Widget child;
   final String name;
   final double width;
   final bool selected;
@@ -337,7 +337,7 @@ class _PickCover extends StatelessWidget {
         borderRadius: BorderRadius.circular(MxRadius.poster(width)),
         child: Stack(
           children: [
-            PosterCard(data: data, width: width),
+            child,
             if (selected)
               Positioned(
                 right: 10,
@@ -382,8 +382,7 @@ class _LeadersState extends ConsumerState<OnboardingLeadersScreen> {
   Widget build(BuildContext context) {
     final picks = ref.watch(onboardingProvider).leaders;
     final ready = picks.length >= OnboardingLeaders.min;
-    final cat = ref.watch(catalogueProvider).value;
-    final w = (MediaQuery.sizeOf(context).width - 40 - 16) / 3;
+    final w = (MediaQuery.sizeOf(context).width - 40 - 14) / 2;
     return _StepFrame(
       step: _step,
       ask: _full
@@ -400,33 +399,22 @@ class _LeadersState extends ConsumerState<OnboardingLeadersScreen> {
       onSkip: () => _go(context, _step.next),
       onBack: () => _go(context, _step.previous),
       body: Wrap(
-        spacing: 8,
+        spacing: 14,
         runSpacing: 18,
         children: [
           for (final l in OnboardingLeaders.all)
-            SizedBox(
+            _PickBox(
+              name: l.name,
               width: w,
-              child: _PickLeader(
-                name: l.name,
-                // Their topic's picture until portraits exist.
-                art: switch (cat?.title(l.topicId)) {
-                  final t? => titleArt(t, cat!.image, crop: PosterCrop.square),
-                  null => ArtData(
-                    bg: context.mx.surfaceRaised,
-                    tint: context.mx.textMuted,
-                    titleId: l.topicId,
-                    crop: PosterCrop.square,
-                  ),
-                },
-                selected: picks.contains(l.key),
-                onTap: () {
-                  final ok = ref
-                      .read(onboardingProvider.notifier)
-                      .toggleLeader(l.key);
-                  if (ok) MxHaptics.pick();
-                  setState(() => _full = !ok);
-                },
-              ),
+              selected: picks.contains(l.key),
+              onTap: () {
+                final ok = ref
+                    .read(onboardingProvider.notifier)
+                    .toggleLeader(l.key);
+                if (ok) MxHaptics.pick();
+                setState(() => _full = !ok);
+              },
+              child: _LeaderPortrait(leader: l, width: w),
             ),
         ],
       ),
@@ -434,55 +422,59 @@ class _LeadersState extends ConsumerState<OnboardingLeadersScreen> {
   }
 }
 
-class _PickLeader extends StatelessWidget {
-  const _PickLeader({
-    required this.name,
-    required this.art,
-    required this.selected,
-    required this.onTap,
-  });
+/// A leader's portrait, the size of a topic cover, with the name on the dark
+/// foot of the painting.
+class _LeaderPortrait extends StatelessWidget {
+  const _LeaderPortrait({required this.leader, required this.width});
 
-  final String name;
-  final ArtData art;
-  final bool selected;
-  final VoidCallback onTap;
+  final LeaderTag leader;
+  final double width;
 
   @override
   Widget build(BuildContext context) {
-    final c = context.mx;
-    return SelectionHop(
-      selected: selected,
-      child: MxPressable(
-        onPressed: onTap,
-        toggled: selected,
-        semanticLabel: name,
-        borderRadius: BorderRadius.circular(MxRadius.card),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: 4),
-          child: Column(
-            children: [
-              Container(
-                width: 88,
-                height: 88,
-                padding: const EdgeInsets.all(6),
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  border: Border.all(
-                    color: selected ? c.accent : c.surfaceRaised,
-                    width: 3,
-                  ),
+    final dpr = MediaQuery.devicePixelRatioOf(context);
+    return SizedBox(
+      width: width,
+      height: width * 1.5,
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(MxRadius.poster(width)),
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            Image.asset(
+              leader.portrait,
+              fit: BoxFit.cover,
+              cacheWidth: (width * dpr).round(),
+              excludeFromSemantics: true,
+            ),
+            DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.bottomCenter,
+                  end: Alignment.topCenter,
+                  colors: [MxFixed.scrimA(0.6), MxFixed.scrimA(0)],
+                  stops: const [0, 0.45],
                 ),
-                child: ClipOval(child: TitleArt(data: art)),
               ),
-              const SizedBox(height: 8),
-              Text(
-                name,
-                maxLines: 3,
+            ),
+            Positioned(
+              left: 0.06 * width,
+              right: 0.06 * width,
+              bottom: 0.08 * width,
+              child: Text(
+                leader.name,
                 textAlign: TextAlign.center,
-                style: MxText.sub.copyWith(height: 1.25, color: c.text),
+                maxLines: 3,
+                textScaler: TextScaler.noScaling,
+                style: MxText.cardTitle.copyWith(
+                  fontSize: width * 0.105,
+                  fontWeight: FontWeight.w800,
+                  height: 1.12,
+                  color: MxFixed.textOnArt,
+                ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );
