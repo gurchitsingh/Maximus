@@ -38,7 +38,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1905, Russia was ruled by Tsar Nicholas II. He held almost unlimited power. Many workers in the cities had come from peasant villages. They were mostly unskilled, earned low wages and worked in unsafe factories, sometimes up to fifteen hours a day.\n\nFather Georgy Gapon was a priest who led a workers' organisation in Saint Petersburg. He planned a peaceful march to the Winter Palace. The workers would hand the tsar a petition asking for better conditions. Women, children and elderly workers were meant to lead the march. Estimates of the crowd range from 3,000 to 50,000.",
+          "body": "In 1905, Russia was ruled by Tsar Nicholas II. He held almost unlimited power. Many workers in the cities had come from peasant villages. They were mostly unskilled, earned low wages and worked in unsafe factories, sometimes up to fifteen hours a day.\n\nFather Georgy Gapon was a priest who led a workers' organisation in Saint Petersburg. Gapon's organisation was called the Assembly of Russian Factory and Mill Workers. He planned a peaceful march to the Winter Palace. The workers would hand the tsar a petition asking for better conditions. Women, children and elderly workers were meant to lead the march. Estimates of the crowd range from 3,000 to 50,000.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -49,7 +49,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On Sunday, 22 January 1905, the marchers set out in columns. Soldiers of the Imperial Guard opened fire on them. Gapon's own column was fired upon near the Narva Gate.\n\nThe number of dead is uncertain. Officials recorded 96 dead and 333 injured. Opponents of the government claimed more than 4,000 dead. Moderate estimates are around 1,000 killed or wounded. The day became known as Bloody Sunday. Many workers lost their faith in the tsar. Strikes spread across the empire.",
+          "body": "On Sunday, 22 January 1905, the marchers set out in columns. Soldiers of the Imperial Guard opened fire on them. Gapon's own column was fired upon near the Narva Gate. The tsar had left for Tsarskoye Selo the day before the march.\n\nThe number of dead is uncertain. Officials recorded 96 dead and 333 injured. Opponents of the government claimed more than 4,000 dead. Moderate estimates are around 1,000 killed or wounded. The day became known as Bloody Sunday. Many workers lost their faith in the tsar. Strikes spread across the empire.",
           "blocks": [
             {
               "type": "key",
@@ -94,7 +94,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The tsar issued the October Manifesto. It promised a legislative assembly, called the State Duma. It promised to end censorship, allow freedom of association and widen the right to vote.\n\nThe promises calmed some of the unrest. But the Duma had no power to make laws of its own. It soon clashed with the tsar. In July 1906, Nicholas dissolved the first Duma. He appointed Pyotr Stolypin as prime minister to restore order. Many of the rights granted in 1905 were later undermined.",
+          "body": "The tsar issued the October Manifesto. It promised a legislative assembly, called the State Duma. It promised to end censorship, allow freedom of association and widen the right to vote.\n\nThe promises calmed some of the unrest. But the Duma had no power to make laws of its own. It soon clashed with the tsar. In July 1906, Nicholas dissolved the first Duma. He appointed Pyotr Stolypin as prime minister to restore order. Many of the rights granted in 1905 were later undermined. A new constitution followed in 1906, making Russia a constitutional monarchy.",
           "blocks": [
             {
               "type": "key",
@@ -127,7 +127,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1914, Russia went to war against Germany and Austria-Hungary. The army won some early victories. But it also suffered major defeats, including Tannenberg in August 1914. In 1915, Russia lost its Polish lands.\n\nIn the summer of 1915, Nicholas announced that he would take personal command of the army. He hoped to boost morale and repair his reputation. He did this against almost universal advice. Wikipedia describes the result as disastrous. It tied the monarchy to an unpopular war. The tsar was also away from the capital for long periods.",
+          "body": "In 1914, Russia went to war against Germany and Austria-Hungary. The army won some early victories. But it also suffered major defeats, including Tannenberg in August 1914. In 1915, Russia lost its Polish lands. The army also had a success with the Brusilov Offensive in 1916.\n\nIn the summer of 1915, Nicholas announced that he would take personal command of the army. He hoped to boost morale and repair his reputation. He did this against almost universal advice. Wikipedia describes the result as disastrous. It tied the monarchy to an unpopular war. The tsar was also away from the capital for long periods.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -138,7 +138,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "While the tsar was at the front, the empress Alexandra had great influence in the capital. She relied on Grigori Rasputin. He was a holy man who acted as a healer for her only son, Alexei. Alexei suffered from haemophilia, a bleeding disorder.\n\nRasputin was a divisive figure. Some saw him as a prophet, others as a fraud. In December 1916, a group of nobles murdered him. By early 1917, about 1.7 million Russian soldiers had been killed. Millions more were wounded, missing or captured.",
+          "body": "While the tsar was at the front, the empress Alexandra had great influence in the capital. She relied on Grigori Rasputin. He was a holy man who acted as a healer for her only son, Alexei. Alexei suffered from haemophilia, a bleeding disorder.\n\nRasputin was a divisive figure. Rasputin was a mystic and faith healer born in 1869. Some saw him as a prophet, others as a fraud. In December 1916, a group of nobles murdered him. By early 1917, about 1.7 million Russian soldiers had been killed. Millions more were wounded, missing or captured.",
           "blocks": [
             {
               "type": "key",
@@ -244,7 +244,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Lenin quickly set out his plans in the April Theses. He called for the soviets, the workers' councils, to take power. His slogan was all power to the soviets.\n\nHe attacked the Provisional Government and the liberals in it. He told the Bolsheviks not to cooperate with it. He called for an end to the war. The theses were published in the Bolshevik newspaper Pravda. His call for peace set the Bolsheviks apart from the other parties.",
+          "body": "Lenin quickly set out his plans in the April Theses. He called for the soviets, the workers' councils, to take power. His slogan was all power to the soviets.\n\nHe attacked the Provisional Government and the liberals in it. He told the Bolsheviks not to cooperate with it. He called for an end to the war. The theses were published in the Bolshevik newspaper Pravda. His call for peace set the Bolsheviks apart from the other parties. Germany let Lenin travel home by rail, hoping his return would cause political unrest.",
           "blocks": [
             {
               "type": "key",
@@ -324,7 +324,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By autumn 1917, Trotsky was president of the Petrograd Soviet. Under him, a Military-Revolutionary Committee was formed. It included armed workers, sailors and soldiers. It worked from its headquarters in the Smolny building. It made sure the capital's garrison would support it or stay neutral.\n\nOn 23 October 1917, by the Western calendar, the Petrograd Soviet voted to back an armed uprising. The committee planned to seize key places in the city. On 6 November, the government closed newspapers and tried to block the uprising. Minor clashes broke out on the bridges. The Bolsheviks were ready to act.",
+          "body": "By autumn 1917, Trotsky was president of the Petrograd Soviet. Under him, a Military-Revolutionary Committee was formed. It included armed workers, sailors and soldiers. It worked from its headquarters in the Smolny building. It made sure the capital's garrison would support it or stay neutral. The Provisional Government was then led by Alexander Kerensky.\n\nOn 23 October 1917, by the Western calendar, the Petrograd Soviet voted to back an armed uprising. The committee planned to seize key places in the city. On 6 November, the government closed newspapers and tried to block the uprising. Minor clashes broke out on the bridges. The Bolsheviks were ready to act.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -380,7 +380,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 18 January 1918, a large crowd marched in support of the Assembly. Soldiers loyal to the government fired on them and broke up the march. The Assembly met that afternoon. It sat for 13 hours, until the early morning.\n\nThe next day, the deputies found the building locked. The government declared the Assembly dissolved. It called a Congress of Soviets instead, which had a large Bolshevik majority. The Bolsheviks were soon ruling as a one-party state.",
+          "body": "On 18 January 1918, a large crowd marched in support of the Assembly. Soldiers loyal to the government fired on them and broke up the march. The Assembly met that afternoon. It sat for 13 hours, until the early morning. The Socialist Revolutionary leader Victor Chernov had been elected the Assembly's chairman.\n\nThe next day, the deputies found the building locked. The government declared the Assembly dissolved. It called a Congress of Soviets instead, which had a large Bolshevik majority. The Bolsheviks were soon ruling as a one-party state.",
           "blocks": [
             {
               "type": "key",
@@ -413,7 +413,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Bolsheviks had promised peace. In December 1917, they agreed an armistice with the Central Powers. Peace talks began at the town of Brest-Litovsk. Trotsky, now in charge of foreign affairs, led the Soviet delegation. He tried to stall the talks. He hoped revolutions would soon break out in Central Europe. Germany lost patience.\n\nOn 18 February 1918, Germany and its allies launched a new offensive. They captured large areas in the Baltic region, Belarus and Ukraine. The Russian army could not stop them. The Bolshevik government was forced to ask for peace on harsh terms.",
+          "body": "The Bolsheviks had promised peace. In December 1917, they agreed an armistice with the Central Powers. Peace talks began at the town of Brest-Litovsk. Trotsky, now in charge of foreign affairs, led the Soviet delegation. Before Trotsky, Adolph Joffe had headed the Soviet delegation. He tried to stall the talks. He hoped revolutions would soon break out in Central Europe. Germany lost patience.\n\nOn 18 February 1918, Germany and its allies launched a new offensive. They captured large areas in the Baltic region, Belarus and Ukraine. The Russian army could not stop them. The Bolshevik government was forced to ask for peace on harsh terms.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -424,7 +424,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 3 March 1918, Russia signed the Treaty of Brest-Litovsk with Germany, Austria-Hungary, the Ottoman Empire and Bulgaria. Russia left the First World War.\n\nThe price was huge. Russia lost Ukraine, Poland, Belarus, Lithuania, Latvia and Estonia, and land in the Caucasus. These lands held 34 percent of the old empire's population. They held 89 percent of its coalfields and 54 percent of its industrial land. Many Russians were outraged. The Left Socialist Revolutionaries left the government in protest.",
+          "body": "On 3 March 1918, Russia signed the Treaty of Brest-Litovsk with Germany, Austria-Hungary, the Ottoman Empire and Bulgaria. Russia left the First World War.\n\nThe price was huge. Russia lost Ukraine, Poland, Belarus, Lithuania, Latvia and Estonia, and land in the Caucasus. These lands held 34 percent of the old empire's population. They held 89 percent of its coalfields and 54 percent of its industrial land. Many Russians were outraged. The Left Socialist Revolutionaries left the government in protest. The treaty was annulled by the Armistice of 11 November 1918.",
           "blocks": [
             {
               "type": "key",
@@ -457,7 +457,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Many groups in Russia opposed the Bolsheviks. In May 1918, a force of Czechoslovak soldiers, the Czechoslovak Legion, revolted in Siberia. The Allies sent troops into northern Russia and Siberia. By May to June 1918, Russia was in a full-scale civil war.\n\nThe two largest sides were the Reds and the Whites. The Red Army fought for a Bolshevik state led by Lenin. Leon Trotsky rebuilt it into a powerful force. The White armies were led mainly by right-wing officers of the old empire. Many rallied around Admiral Alexander Kolchak.",
+          "body": "Many groups in Russia opposed the Bolsheviks. In May 1918, a force of Czechoslovak soldiers, the Czechoslovak Legion, revolted in Siberia. The Allies sent troops into northern Russia and Siberia. By May to June 1918, Russia was in a full-scale civil war.\n\nThe two largest sides were the Reds and the Whites. The Red Army fought for a Bolshevik state led by Lenin. Leon Trotsky rebuilt it into a powerful force. The White armies were led mainly by right-wing officers of the old empire. Many rallied around Admiral Alexander Kolchak. At first, White armies under Denikin, Kolchak and Yudenich advanced successfully.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -468,7 +468,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Thirteen foreign states intervened against the Reds. Anarchists, other socialists and peasant green armies fought against both sides. The Cheka, the Bolshevik secret police, carried out mass repression.\n\nBy 1920, the Reds had defeated the main White armies. In November 1920, they took Crimea. Fighting went on until the Reds captured Vladivostok in October 1922. There were an estimated 7 to 12 million casualties in the war. Most were civilians. Russia was left in ruins.",
+          "body": "Thirteen foreign states intervened against the Reds. Anarchists, other socialists and peasant green armies fought against both sides. The Cheka, the Bolshevik secret police, carried out mass repression.\n\nBy 1920, the Reds had defeated the main White armies. General Wrangel had gathered the remnants of Denikin's armies in Crimea. In November 1920, they took Crimea. Fighting went on until the Reds captured Vladivostok in October 1922. There were an estimated 7 to 12 million casualties in the war. Most were civilians. Russia was left in ruins.",
           "blocks": [
             {
               "type": "key",
@@ -501,7 +501,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After he gave up the throne, Nicholas II and his family were held prisoner. At first, they were kept at the Alexander Palace near Petrograd. Then they were moved to Tobolsk, in Siberia.\n\nIn 1918, the family was moved again, to Yekaterinburg in the Ural Mountains. They were held in the Ipatiev House, which their guards called the House of Special Purpose. In mid-July 1918, the Czechoslovak Legion was closing in on the city. According to historian David Bullock, the Bolsheviks wrongly believed it had come to rescue the family.",
+          "body": "After he gave up the throne, Nicholas II and his family were held prisoner. At first, they were kept at the Alexander Palace near Petrograd. Then they were moved to Tobolsk, in Siberia.\n\nIn 1918, the family was moved again, to Yekaterinburg in the Ural Mountains. They were held in the Ipatiev House, which their guards called the House of Special Purpose. In mid-July 1918, the Czechoslovak Legion was closing in on the city. According to historian David Bullock, the Bolsheviks wrongly believed it had come to rescue the family. Yakov Yurovsky was the commandant in charge of guarding them there.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -557,7 +557,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "On 30 December 1922, the treaty was approved. The Union of Soviet Socialist Republics, or USSR, was born. It began with four founding republics. By 1940, it had grown to 16 republics.\n\nThe revolutions of 1917 had swept away the tsars. In their place stood the world's first communist state. Lenin did not live long to lead it. The Soviet Union would last for almost seventy years. On 8 December 1991, the leaders of Russia, Ukraine and Belarus signed an agreement dissolving it.",
+          "body": "On 30 December 1922, the treaty was approved. The Union of Soviet Socialist Republics, or USSR, was born. It began with four founding republics. By 1940, it had grown to 16 republics.\n\nThe revolutions of 1917 had swept away the tsars. In their place stood the world's first communist state. Lenin did not live long to lead it. He had already suffered a first stroke in the spring of 1922. The Soviet Union would last for almost seventy years. On 8 December 1991, the leaders of Russia, Ukraine and Belarus signed an agreement dissolving it.",
           "blocks": [
             {
               "type": "key",
@@ -1341,7 +1341,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "The day became known as Bloody Sunday"
+      "quote": "On Bloody Sunday, 22 January 1905, soldiers fired on workers"
     },
     {
       "id": "russian-revolution.q038",
@@ -1421,7 +1421,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "His slogan was all power to the soviets"
+      "quote": "Lenin called for all power to the soviets"
     },
     {
       "id": "russian-revolution.q042",
@@ -1461,7 +1461,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "they captured the Winter Palace, the seat of the Provisional Government"
+      "quote": "captured the Winter Palace"
     },
     {
       "id": "russian-revolution.q044",
@@ -1481,7 +1481,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "It sat for 13 hours, until the early morning"
+      "quote": "The Constituent Assembly met for 13 hours"
     },
     {
       "id": "russian-revolution.q045",
@@ -1541,7 +1541,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "It happened on the night of 16 to 17 July 1918"
+      "quote": "On 16 to 17 July 1918, Nicholas II, his wife and five children were killed"
     },
     {
       "id": "russian-revolution.q048",

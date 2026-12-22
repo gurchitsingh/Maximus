@@ -60,7 +60,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "At Munich in 1938, Britain and France agreed to give the Sudetenland to Germany. Czechoslovakia's government was not consulted. Hitler promised to make no further demands. In March 1939, Germany invaded the rest of Czechoslovakia anyway.\n\nOn 23 August 1939, Germany and the Soviet Union signed a non-aggression pact. Each promised not to attack the other. A secret protocol divided Eastern Europe between them. They agreed to split Poland. Hitler was now free to attack Poland without fearing a Soviet response.",
+          "body": "At Munich in 1938, Britain and France agreed to give the Sudetenland to Germany. Czechoslovakia's government was not consulted. Hitler promised to make no further demands. In March 1939, Germany invaded the rest of Czechoslovakia anyway.\n\nOn 23 August 1939, Germany and the Soviet Union signed a non-aggression pact. Each promised not to attack the other. A secret protocol divided Eastern Europe between them. They agreed to split Poland. Hitler was now free to attack Poland without fearing a Soviet response. This agreement is known as the Molotov-Ribbentrop Pact.",
           "blocks": [
             {
               "type": "key",
@@ -105,7 +105,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Britain and France sent little real help to Poland. Then, on 17 September, the Soviet Union invaded Poland from the east. It was acting on the secret protocol of its pact with Germany.\n\nBy 6 October, the fighting was over. Germany and the Soviet Union divided Poland between them. Poland never formally surrendered. The Germans began a brutal occupation. In the west, there was little fighting for months. This quiet period became known as the Phoney War.",
+          "body": "German troops reached the suburbs of Warsaw on 8 September. Britain and France sent little real help to Poland. Then, on 17 September, the Soviet Union invaded Poland from the east. It was acting on the secret protocol of its pact with Germany.\n\nBy 6 October, the fighting was over. Germany and the Soviet Union divided Poland between them. Poland never formally surrendered. The Germans began a brutal occupation. In the west, there was little fighting for months. This quiet period became known as the Phoney War.",
           "blocks": [
             {
               "type": "key",
@@ -150,7 +150,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Between 26 May and 4 June 1940, more than 338,000 Allied soldiers were rescued from Dunkirk. Some waited for hours in shoulder-deep water. Hundreds of small boats from Britain, including fishing boats and yachts, helped ferry them out.\n\nThe Germans then turned south. Italy entered the war on Germany's side on 10 June. Paris fell on 14 June. France signed an armistice eight days later and was divided into zones. Britain and its empire now faced Germany largely alone.",
+          "body": "Between 26 May and 4 June 1940, more than 338,000 Allied soldiers were rescued from Dunkirk. Some waited for hours in shoulder-deep water. Hundreds of small boats from Britain, including fishing boats and yachts, helped ferry them out. The rescue from Dunkirk was codenamed Operation Dynamo.\n\nThe Germans then turned south. Italy entered the war on Germany's side on 10 June. Paris fell on 14 June. France signed an armistice eight days later and was divided into zones. Britain and its empire now faced Germany largely alone.",
           "blocks": [
             {
               "type": "key",
@@ -229,7 +229,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In his book Mein Kampf, Hitler had written that he would invade the Soviet Union. He said the German people needed living space in the east. His pact with Stalin did not change this aim.\n\nOn 22 June 1941, more than 3.8 million Axis troops invaded the Soviet Union. They attacked along a front of 2,900 kilometres. The plan was called Operation Barbarossa. It became the largest military invasion in history. At first, the Germans advanced quickly and captured huge numbers of Soviet soldiers. By the autumn, they were closing in on Moscow.",
+          "body": "In his book Mein Kampf, Hitler had written that he would invade the Soviet Union. He said the German people needed living space in the east. His pact with Stalin did not change this aim.\n\nOn 22 June 1941, more than 3.8 million Axis troops invaded the Soviet Union. They attacked along a front of 2,900 kilometres. The plan was called Operation Barbarossa. It became the largest military invasion in history. They aimed to seize farmland and minerals in Ukraine and oil in the Caucasus. At first, the Germans advanced quickly and captured huge numbers of Soviet soldiers. By the autumn, they were closing in on Moscow.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -241,7 +241,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "But the Soviet Union did not collapse. The Red Army kept fighting, and winter set in. The German advance stalled outside Moscow. On 5 December 1941, Soviet forces counter-attacked.\n\nBarbarossa opened the Eastern Front, the largest and deadliest land war in history. It brought the Soviet Union into the war on the Allied side. Behind the front, Germany waged a war of terror. German forces killed millions of Soviet prisoners and civilians. Death squads murdered over a million Soviet Jews.",
+          "body": "But the Soviet Union did not collapse. The Red Army kept fighting, and winter set in. Operation Typhoon, the German drive on Moscow, had begun on 30 September 1941. The German advance stalled outside Moscow. On 5 December 1941, Soviet forces counter-attacked.\n\nBarbarossa opened the Eastern Front, the largest and deadliest land war in history. It brought the Soviet Union into the war on the Allied side. Behind the front, Germany waged a war of terror. German forces killed millions of Soviet prisoners and civilians. Death squads murdered over a million Soviet Jews.",
           "blocks": [
             {
               "type": "key",
@@ -376,7 +376,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The battle was fought from 4 to 7 June 1942. American planes found the Japanese carriers while their aircraft were being refuelled and rearmed. American dive bombers set three carriers on fire. A fourth was sunk later that day.\n\nJapan lost all four of its fleet carriers in the battle, and about 3,000 men. Many were skilled pilots who were hard to replace. Midway, along with the Guadalcanal campaign, is widely considered the turning point in the Pacific War.",
+          "body": "The battle was fought from 4 to 7 June 1942. American planes found the Japanese carriers while their aircraft were being refuelled and rearmed. American dive bombers set three carriers on fire. A fourth was sunk later that day. The Japanese fleet was commanded by Isoroku Yamamoto.\n\nJapan lost all four of its fleet carriers in the battle, and about 3,000 men. Many were skilled pilots who were hard to replace. Midway, along with the Guadalcanal campaign, is widely considered the turning point in the Pacific War.",
           "blocks": [
             {
               "type": "key",
@@ -1082,7 +1082,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "Japan lost all four of its fleet carriers in the battle"
+      "quote": "the US sank all four Japanese fleet carriers"
     },
     {
       "id": "ww2.q025",
@@ -1342,7 +1342,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "They agreed to split Poland"
+      "quote": "secretly agreed to divide Poland"
     },
     {
       "id": "ww2.q038",
@@ -1442,7 +1442,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "A total of 2,403 Americans were killed"
+      "quote": "killed 2,403 Americans"
     },
     {
       "id": "ww2.q043",
@@ -1502,7 +1502,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "On 2 February 1943, the 6th Army surrendered"
+      "quote": "surrendered at Stalingrad on 2 February 1943"
     },
     {
       "id": "ww2.q046",
@@ -1542,7 +1542,7 @@
       "review_note": null,
       "quiz_set": "final",
       "page": 2,
-      "quote": "On 8 May 1945, Germany signed its unconditional surrender in Berlin"
+      "quote": "Germany signed its unconditional surrender on 8 May 1945"
     },
     {
       "id": "ww2.q048",
@@ -1563,6 +1563,66 @@
       "quiz_set": "final",
       "page": 2,
       "quote": "an estimated 60 to 75 million people"
+    },
+    {
+      "id": "ww2.q049",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l02",
+      "prompt": "Which two countries declared war on Germany after it invaded Poland?",
+      "options": [
+        "Britain and France",
+        "Italy and Japan",
+        "The US and Canada",
+        "Spain and Portugal"
+      ],
+      "correct_index": 0,
+      "explanation": "Britain and France declared war two days after the invasion.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "Britain and France declared war two days later"
+    },
+    {
+      "id": "ww2.q050",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l05",
+      "prompt": "In which year did Germany invade the Soviet Union?",
+      "options": [
+        "1939",
+        "1940",
+        "1941",
+        "1943"
+      ],
+      "correct_index": 2,
+      "explanation": "The invasion began on 22 June 1941.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 22 June 1941"
+    },
+    {
+      "id": "ww2.q051",
+      "title_id": "ww2",
+      "lesson_id": "ww2.l07",
+      "prompt": "About how many Jews did Nazi Germany and its collaborators murder?",
+      "options": [
+        "About 600,000",
+        "About one million",
+        "About twelve million",
+        "About six million"
+      ],
+      "correct_index": 3,
+      "explanation": "Around six million Jews, about two-thirds of Europe's Jews, were murdered.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "murdered around six million Jews"
     }
   ],
   "feed_facts": [],

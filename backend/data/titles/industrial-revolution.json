@@ -184,7 +184,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By the mid-18th century Britain was the leading commercial nation. Its income per person was considerably over the world average. The Industrial Revolution moved work from hand production to machines. It also brought new iron production processes and more use of water and steam power.\n\nCoalbrookdale lies in the Ironbridge Gorge in Shropshire, England. It is of great importance in the history of smelting iron ore. Miners drew easy-to-mine coking coal from drift mines in the sides of the valley. This coal had far fewer impurities than normal coal. The settlement lies in the borough of Telford and Wrekin.",
+          "body": "By the mid-18th century Britain was the leading commercial nation. Its income per person was considerably over the world average. The Industrial Revolution moved work from hand production to machines. It also brought new iron production processes and more use of water and steam power.\n\nCoalbrookdale lies in the Ironbridge Gorge in Shropshire, England. It is of great importance in the history of smelting iron ore. Miners drew easy-to-mine coking coal from drift mines in the sides of the valley. This coal had far fewer impurities than normal coal. The settlement lies in the borough of Telford and Wrekin. Abraham Darby first smelted iron ore there using coking coal.",
           "blocks": [],
           "names": [],
           "image": {
@@ -239,7 +239,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Early mills stood in rural areas at fast-flowing rivers and streams. They used water wheels for power, and a few used animal power. This limited where factories could stand. The need for more power stimulated steam-powered beam engines. Rotative mill engines then turned shafts on each floor of the mill. Surplus power encouraged the building of power looms in weaving sheds.\n\nJames Watt improved the steam engine. According to Britannica, it was the first truly efficient steam engine. Boulton and Watt produced viable steam engines from 1781. The Watt steam engine was a driving force of the Industrial Revolution.",
+          "body": "Early mills stood in rural areas at fast-flowing rivers and streams. They used water wheels for power, and a few used animal power. This limited where factories could stand. The need for more power stimulated steam-powered beam engines. Rotative mill engines then turned shafts on each floor of the mill. Surplus power encouraged the building of power looms in weaving sheds.\n\nJames Watt improved the steam engine. According to Britannica, it was the first truly efficient steam engine. Boulton and Watt produced viable steam engines from 1781. The Watt steam engine was a driving force of the Industrial Revolution. Alongside textiles and iron founding, steam power drove the change.",
           "blocks": [],
           "names": [
             {
@@ -260,7 +260,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Steam engines freed mills from fast-flowing rivers. Larger steam-powered mills grew up in concentrated urban mill towns such as Manchester. Mills created demand for workers and drew people from rural areas. They provided incomes for girls and women. Limited companies were set up to build mills.\n\nTogether with neighbouring Salford, Manchester had more than 50 mills by 1802. Mechanised spinning also fed the machine tool industry, which helped build larger cotton mills. A vast commercial city grew around the cotton exchange.",
+          "body": "Steam engines freed mills from fast-flowing rivers. Larger steam-powered mills grew up in concentrated urban mill towns such as Manchester. Mills created demand for workers and drew people from rural areas. They provided incomes for girls and women. Limited companies were set up to build mills.\n\nTogether with neighbouring Salford, Manchester had more than 50 mills by 1802. Mechanised spinning also fed the machine tool industry, which helped build larger cotton mills. A vast commercial city grew around the cotton exchange. The cotton mill began in Lancashire and was later copied in New England.",
           "blocks": [
             {
               "type": "key",
@@ -390,7 +390,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Lancashire and Derbyshire mills needed a pool of cheap labour. Pauper children were boys and girls between the ages of 7 and 21 who depended on Poor Law guardians. Mill owners made contracts with guardians in London and the southern counties. They asked for batches of 50 or more children to be apprenticed.\n\nLiving conditions in the apprentice houses were poor. The children were paid 2d a day and worked 15-hour shifts. Poor conditions in mills became the subject of exposés. Mills also gave girls and women an income. The factory system led to organised labour.",
+          "body": "The Lancashire and Derbyshire mills needed a pool of cheap labour. Pauper children were boys and girls between the ages of 7 and 21 who depended on Poor Law guardians. Mill owners made contracts with guardians in London and the southern counties. They asked for batches of 50 or more children to be apprenticed.\n\nLiving conditions in the apprentice houses were poor. The children were paid 2d a day and worked 15-hour shifts. Poor conditions in mills became the subject of exposés. Mills also gave girls and women an income. The factory system led to organised labour. In England, the Factory Acts were written to regulate the mills.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -437,7 +437,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Bessemer process came before the open hearth furnace. Steel was made by treating molten pig iron. The pig iron held excess carbon and other unwanted elements. The key idea was to remove those impurities. Air was blown through the molten iron, and the oxygen burned the excess carbon away.\n\nThis burning also raised the temperature of the iron. That kept the iron molten. Because the process removed almost all of the carbon, some carbon had to be added at the end. A typical low-carbon steel held 0.25 percent carbon.",
+          "body": "The Bessemer process came before the open hearth furnace. Steel was made by treating molten pig iron. The pig iron held excess carbon and other unwanted elements. The key idea was to remove those impurities. Air was blown through the molten iron, and the oxygen burned the excess carbon away.\n\nThis burning also raised the temperature of the iron. That kept the iron molten. Because the process removed almost all of the carbon, some carbon had to be added at the end. A typical low-carbon steel held 0.25 percent carbon. Such steel was used in construction and other low-stress work.",
           "blocks": [],
           "names": [],
           "image": {
@@ -490,7 +490,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Economic historians agree that the start of the Industrial Revolution was the most important event in human history. Only the adoption of agriculture compares with it. By the mid-18th century Britain was the leading commercial nation. The textile industry was the first to use modern production methods. Textiles became the dominant industry in employment, value of output and capital invested.\n\nThe Industrial Revolution began in Great Britain around 1760. Mechanised spinning was adopted rapidly in the 1780s. Growth in steam power and iron production was high after 1800. Output rose greatly, and population grew faster than ever before.",
+          "body": "Economic historians agree that the start of the Industrial Revolution was the most important event in human history. Only the adoption of agriculture compares with it. By the mid-18th century Britain was the leading commercial nation. The textile industry was the first to use modern production methods. Textiles became the dominant industry in employment, value of output and capital invested.\n\nThe Industrial Revolution began in Great Britain around 1760. Mechanised spinning was adopted rapidly in the 1780s. Growth in steam power and iron production was high after 1800. Output rose greatly, and population grew faster than ever before. Historians still debate exactly when it started and ended.",
           "blocks": [],
           "names": [],
           "image": null,

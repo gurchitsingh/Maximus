@@ -109,7 +109,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The third Guru, Guru Amar Das, led from 1552 to 1574. He was based at Goindwal, on the river Beas. He organised 22 centres across Punjab to spread the teachings. He spoke out against sati, the practice of widows burning themselves on their husbands' funeral pyres.\n\nThe fourth Guru, Guru Ram Das, led from 1574 to 1581. He founded a new town, Ramdaspur. He dug a sacred pool at its centre and completed it in 1577. The town grew around the pool. It later became the city of Amritsar. Amritsar became the heart of the Sikh faith.",
+          "body": "The third Guru, Guru Amar Das, led from 1552 to 1574. He was based at Goindwal, on the river Beas. He organised 22 centres across Punjab to spread the teachings. He spoke out against sati, the practice of widows burning themselves on their husbands' funeral pyres.\n\nThe fourth Guru, Guru Ram Das, led from 1574 to 1581. He founded a new town, Ramdaspur. He dug a sacred pool at its centre and completed it in 1577. The town grew around the pool. It later became the city of Amritsar. Amritsar became the heart of the Sikh faith. In 1604, Guru Arjan, the fifth Guru, placed the Adi Granth in the Golden Temple.",
           "blocks": [],
           "names": [],
           "image": {
@@ -239,7 +239,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Guru Tegh Bahadur was the ninth Sikh Guru. He led the Sikhs from 1664. In his time, the Mughal emperor was Aurangzeb.\n\nIn the traditional Sikh account, a group of Kashmiri Pandits came to the Guru at Anandpur. They asked for his help against forced conversions. The Guru chose to stand up for them. In 1675, he was arrested.",
+          "body": "Guru Tegh Bahadur was the ninth Sikh Guru. He led the Sikhs from 1664. In his time, the Mughal emperor was Aurangzeb.\n\nIn the traditional Sikh account, a group of Kashmiri Pandits came to the Guru at Anandpur. They asked for his help against forced conversions. The Guru chose to stand up for them. In 1675, he was arrested. Today the Gurdwara Sis Ganj Sahib in Delhi marks the place of his execution.",
           "blocks": [
             {
               "type": "context",
@@ -289,7 +289,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Sikhs faced religious persecution under Mughal rule. Guru Gobind Singh Ji had lost his father to it. He prepared his followers to defend themselves.\n\nSikh tradition holds that he called Sikhs to Anandpur Sahib on 13 April 1699. It was the day of Vaisakhi, the harvest festival. He drew his sword and asked for a volunteer willing to give his head. He took the man into a tent and came back alone with a bloody sword. He did this five times. Then he came out with all five men, alive and safe.",
+          "body": "The Sikhs faced religious persecution under Mughal rule. Guru Gobind Singh Ji had lost his father to it. He prepared his followers to defend themselves.\n\nSikh tradition holds that he called Sikhs to Anandpur Sahib on 13 April 1699. It was the day of Vaisakhi, the harvest festival. He drew his sword and asked for a volunteer willing to give his head. He took the man into a tent and came back alone with a bloody sword. He did this five times. Then he came out with all five men, alive and safe. After baptism, a new Singh or Kaur must follow four restrictions.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -425,7 +425,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After Banda Singh's death, Sikhs faced years of attack. Bands of Sikh fighters, called jathas, gathered in the forests and hills. Between 1733 and 1735, they formed a joint army, the Dal Khalsa. In 1746, Lakhpat Rai, the diwan of Lahore, had thousands of Sikhs killed. Sikhs call this the Chhota Ghallughara, the smaller massacre.\n\nIn 1748, the Sarbat Khalsa met at Amritsar. This was the assembly of the whole Sikh community. It passed a resolution, called a gurmata. The jathas were reorganised into new groups called misls. They were first formed to defend the Darbar Sahib at Amritsar.",
+          "body": "After Banda Singh's death, Sikhs faced years of attack. Bands of Sikh fighters, called jathas, gathered in the forests and hills. Between 1733 and 1735, they formed a joint army, the Dal Khalsa. In 1746, Lakhpat Rai, the diwan of Lahore, had thousands of Sikhs killed. Sikhs call this the Chhota Ghallughara, the smaller massacre.\n\nIn 1748, the Sarbat Khalsa met at Amritsar. This was the assembly of the whole Sikh community. It passed a resolution, called a gurmata. The jathas were reorganised into new groups called misls. They were first formed to defend the Darbar Sahib at Amritsar. The Sikh Confederacy grew into twelve sovereign states, each known as a misl.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -471,7 +471,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Ranjit Singh was born on 13 November 1780. His father led the Sukerchakia misl. As a child, he caught smallpox and lost the sight of one eye. He fought his first battle beside his father at the age of ten.\n\nZaman Shah, the Durrani ruler, invaded Punjab a third time. Ranjit Singh was the most prominent Sikh leader to oppose him. His standing among the Sikh chiefs grew.",
+          "body": "Ranjit Singh was born on 13 November 1780. His father led the Sukerchakia misl. He was born at Gujranwala, in Punjab, to Maha Singh. As a child, he caught smallpox and lost the sight of one eye. He fought his first battle beside his father at the age of ten.\n\nZaman Shah, the Durrani ruler, invaded Punjab a third time. Ranjit Singh was the most prominent Sikh leader to oppose him. His standing among the Sikh chiefs grew.",
           "blocks": [
             {
               "type": "context",
@@ -491,7 +491,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In 1799, Ranjit Singh captured Lahore. A Sikh triumvirate had ruled the city since 1765. On 12 April 1801, he was formally crowned Maharaja at Lahore. The ceremony was carried out by Baba Sahib Singh Bedi, a descendant of Guru Nanak.\n\nHis coronation marked the formal start of the Sikh Empire. In 1809, he rebuilt the Harmandir Sahib in marble and copper. By 1813, he had annexed all the remaining misls. Much of Punjab was now united under one ruler.",
+          "body": "In 1799, Ranjit Singh captured Lahore. A Sikh triumvirate had ruled the city since 1765. On 12 April 1801, he was formally crowned Maharaja at Lahore. The ceremony was carried out by Baba Sahib Singh Bedi, a descendant of Guru Nanak.\n\nHis coronation marked the formal start of the Sikh Empire. In 1809, he rebuilt the Harmandir Sahib in marble and copper. By 1813, he had annexed all the remaining misls. Much of Punjab was now united under one ruler. He ordered new coins to be issued in the name of Guru Nanak.",
           "blocks": [
             {
               "type": "key",
@@ -525,7 +525,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Maharaja Ranjit Singh now turned to the Afghans. In 1818, his forces under Kharak Singh and Misr Dewan Chand took Multan. This ended Afghan influence in Punjab. Kashmir and Peshawar later came under Sikh rule too. From 1819, the rulers of Ladakh paid a yearly tribute to the Sikh Empire.\n\nHe modernised his army along European lines. His army and government included Sikhs, Muslims, Hindus and Europeans. To the east, the British East India Company was the other great power. The Sutlej river formed the empire's eastern border with the British.",
+          "body": "Maharaja Ranjit Singh now turned to the Afghans. In 1818, his forces under Kharak Singh and Misr Dewan Chand took Multan. This ended Afghan influence in Punjab. Kashmir and Peshawar later came under Sikh rule too. From 1819, the rulers of Ladakh paid a yearly tribute to the Sikh Empire.\n\nHe modernised his army along European lines. His army and government included Sikhs, Muslims, Hindus and Europeans. To the east, the British East India Company was the other great power. The Sutlej river formed the empire's eastern border with the British. The British and other Europeans called his state the Kingdom of Lahore.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -537,7 +537,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "At its height, the Sikh Empire stretched from the Khyber Pass to the Sutlej. It was divided into eight provinces. One estimate puts its population at 12 million people, of many faiths.\n\nIn 1830, Ranjit Singh had the Harmandir Sahib covered in gold leaf. From then on, it became known as the Golden Temple. Ranjit Singh died on 27 June 1839. He had ruled for almost four decades. After him, no ruler could hold it together for long.",
+          "body": "At its height, the Sikh Empire stretched from the Khyber Pass to the Sutlej. It was divided into eight provinces. One estimate puts its population at 12 million people, of many faiths.\n\nIn 1830, Ranjit Singh had the Harmandir Sahib covered in gold leaf. From then on, it became known as the Golden Temple. He also donated gold to plate the dome of the Kashi Vishwanath Temple. Ranjit Singh died on 27 June 1839. He had ruled for almost four decades. After him, no ruler could hold it together for long.",
           "blocks": [
             {
               "type": "key",
@@ -572,7 +572,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "After Ranjit Singh's death, the throne passed quickly between rulers. Kharak Singh and then Sher Singh ruled for short periods. Internal divisions weakened the state.\n\nIn December 1845, war broke out with the British East India Company. The First Anglo-Sikh War began with the Battle of Mudki on 18 December 1845. The last battle was fought at Sobraon on 10 February 1846. The Sikhs lost. By the Treaty of Lahore on 9 March 1846, the boy Maharaja Duleep Singh kept his throne. But a British Resident now had full control of the state.",
+          "body": "After Ranjit Singh's death, the throne passed quickly between rulers. Kharak Singh and then Sher Singh ruled for short periods. Internal divisions weakened the state. Several of these rulers were assassinated, and none could rule for long.\n\nIn December 1845, war broke out with the British East India Company. The First Anglo-Sikh War began with the Battle of Mudki on 18 December 1845. The last battle was fought at Sobraon on 10 February 1846. The Sikhs lost. By the Treaty of Lahore on 9 March 1846, the boy Maharaja Duleep Singh kept his throne. But a British Resident now had full control of the state.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -687,7 +687,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "Sikh tradition credits Guru Angad with the Gurmukhi script"
+      "quote": "Gurmukhi became the script in which Sikh scripture was written"
     },
     {
       "id": "sikh-history.q004",
@@ -727,7 +727,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "In 1604, Guru Arjan placed a copy of the Adi Granth"
+      "quote": "In 1604, Guru Arjan placed the Adi Granth"
     },
     {
       "id": "sikh-history.q006",
@@ -927,7 +927,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "He abolished the zamindari system of landlords"
+      "quote": "Banda Singh Bahadur abolished the zamindari system"
     },
     {
       "id": "sikh-history.q016",
@@ -1007,7 +1007,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "On 12 April 1801, he was formally crowned Maharaja"
+      "quote": "Ranjit Singh was crowned Maharaja at Lahore on 12 April 1801"
     },
     {
       "id": "sikh-history.q020",
@@ -1087,7 +1087,7 @@
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "Lord Dalhousie, then annexed the Punjab"
+      "quote": "Lord Dalhousie annexed the Punjab"
     },
     {
       "id": "sikh-history.q024",
@@ -1348,6 +1348,46 @@
       "quiz_set": "final",
       "page": 2,
       "quote": "a complete victory at the Battle of Gujrat"
+    },
+    {
+      "id": "sikh-history.q037",
+      "title_id": "sikh-history",
+      "lesson_id": "sikh-history.l05",
+      "prompt": "On whose orders was Guru Tegh Bahadur beheaded?",
+      "options": [
+        "Akbar",
+        "Aurangzeb",
+        "Jahangir",
+        "Babur"
+      ],
+      "correct_index": 1,
+      "explanation": "He was beheaded in Delhi on Aurangzeb's orders.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "on the orders of Aurangzeb"
+    },
+    {
+      "id": "sikh-history.q038",
+      "title_id": "sikh-history",
+      "lesson_id": "sikh-history.l06",
+      "prompt": "What duty did the warriors of the Khalsa have?",
+      "options": [
+        "To protect the innocent from religious persecution",
+        "To collect taxes for the Mughals",
+        "To guard the trade routes to Kabul",
+        "To serve in the Mughal army"
+      ],
+      "correct_index": 0,
+      "explanation": "The Khalsa had a duty to protect the innocent from persecution.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "duty to protect the innocent from religious persecution"
     }
   ],
   "feed_facts": [
