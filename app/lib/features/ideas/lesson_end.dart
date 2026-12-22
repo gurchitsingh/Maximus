@@ -161,80 +161,32 @@ class _WellDone extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
-    return Center(
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.symmetric(horizontal: 28),
-        child: Column(
-          children: [
-            const SizedBox(
-              width: 176,
-              height: 170,
-              child: Stack(
-                alignment: Alignment.center,
-                children: [
-                  Positioned.fill(child: CustomPaint(painter: _StarPainter())),
-                  Padding(
-                    padding: EdgeInsets.only(top: 14),
-                    child: Marky(MarkyPose.cheer, height: 124),
-                  ),
-                ],
+    return Stack(
+      alignment: Alignment.center,
+      children: [
+        const Positioned.fill(child: IgnorePointer(child: Confetti())),
+        SingleChildScrollView(
+          padding: const EdgeInsets.symmetric(horizontal: 28),
+          child: Column(
+            children: [
+              Semantics(
+                header: true,
+                child: Text(
+                  'Well done!',
+                  textAlign: TextAlign.center,
+                  style: MxText.display.copyWith(color: c.text),
+                ),
               ),
-            ),
-            const SizedBox(height: 22),
-            Semantics(
-              header: true,
-              child: Text(
-                'Well done!',
+              const SizedBox(height: 10),
+              Text(
+                'That idea is yours now. Find it in your Library.',
                 textAlign: TextAlign.center,
-                style: MxText.display.copyWith(color: c.text),
+                style: MxText.bodyL.copyWith(color: c.textMuted),
               ),
-            ),
-            const SizedBox(height: 10),
-            Text(
-              'That idea is yours now. Find it in your Library.',
-              textAlign: TextAlign.center,
-              style: MxText.bodyL.copyWith(color: c.textMuted),
-            ),
-          ],
+            ],
+          ),
         ),
-      ),
+      ],
     );
   }
-}
-
-/// The gold star behind Marky, with rounded points.
-class _StarPainter extends CustomPainter {
-  const _StarPainter();
-
-  static const _points = [
-    Offset(260, 40),
-    Offset(334, 183),
-    Offset(493, 210),
-    Offset(381, 325),
-    Offset(403, 484),
-    Offset(260, 413),
-    Offset(117, 484),
-    Offset(139, 325),
-    Offset(27, 210),
-    Offset(186, 183),
-  ];
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    canvas.scale(size.width / 520, size.height / 505);
-    final path = Path()..addPolygon(_points, true);
-    final paint = Paint()..color = const Color(0xFFF4C95D);
-    canvas
-      ..drawPath(path, paint)
-      ..drawPath(
-        path,
-        paint
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 26
-          ..strokeJoin = StrokeJoin.round,
-      );
-  }
-
-  @override
-  bool shouldRepaint(_StarPainter old) => false;
 }
