@@ -10,6 +10,7 @@ import 'package:maximus/features/factday/fact_of_the_day.dart';
 import 'package:maximus/features/factday/fact_of_the_day_card.dart';
 import 'package:maximus/features/home/home_screen.dart';
 import 'package:maximus/features/on_this_day/on_this_day_card.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../app_harness.dart';
 import '../../helpers.dart';
@@ -88,7 +89,75 @@ void main() {
     });
   });
 
+  group('chosen topics', () {
+    const facts = [
+      Fact(id: 'a', titleId: 'dotcom-bubble', text: 'A.'),
+      Fact(id: 'b', titleId: 'roman-history', text: 'B.'),
+      Fact(id: 'c', titleId: 'ancient-greece', text: 'C.'),
+    ];
+    const groups = {
+      'dotcom-bubble': 'economy',
+      'roman-history': 'ancient',
+      'ancient-greece': 'ancient',
+      'chanakya': 'thinkers',
+    };
+    List<String> ids(Set<String> chosen) => [
+      for (final f in preferredFacts(facts, chosen, (id) => groups[id])) f.id,
+    ];
+
+    test('only the chosen topics when they have facts', () {
+      expect(ids({'ancient-greece'}), ['c']);
+    });
+
+    test('else facts from the same group', () {
+      expect(
+        preferredFacts(
+          facts,
+          {'ancient-egypt'},
+          (id) => id == 'ancient-egypt' ? 'ancient' : groups[id],
+        ).map((f) => f.id),
+        ['b', 'c'],
+      );
+    });
+
+    test('else every fact, so the card never disappears', () {
+      expect(ids({'chanakya'}), ['a', 'b', 'c']);
+      expect(ids({}), ['a', 'b', 'c']);
+    });
+  });
+
   group('Home card', () {
+    testWidgets('shows a fact from the picked topic, in full', (tester) async {
+      usePixel8(tester);
+      final long = 'Rome ${'was not built in a day ' * 8}.';
+      final h = await AppHarness.pump(
+        tester,
+        overrides: [
+          factsSourceProvider.overrideWithValue(
+            () async => jsonEncode({
+              'version': 1,
+              'facts': [
+                // Every day of the year would pick one of these five unless
+                // the topic filter works.
+                for (var i = 0; i < 5; i++)
+                  {'id': 'd$i', 'title_id': 'dotcom-bubble', 'text': 'Webvan.'},
+                {'id': 'r', 'title_id': 'roman-history', 'text': long},
+              ],
+            }),
+          ),
+        ],
+      );
+      await AppHarness.run(
+        tester,
+        () => h.db.userStateDao.setInterests('topic_pick', ['roman-history']),
+      );
+      await AppHarness.settle(tester);
+      expect(find.text('Webvan.'), findsNothing);
+      final text = tester.widget<Text>(find.text(long));
+      expect(text.maxLines, isNull);
+      expect(text.overflow, isNull);
+    });
+
     testWidgets('shows the fact above On This Day', (tester) async {
       usePixel8(tester);
       await AppHarness.pump(

@@ -154,12 +154,20 @@ class _ContinueSlot extends ConsumerWidget {
         ref.watch(progressProvider).value ?? const <LessonProgressRow>[];
     final study = ref.watch(studyListProvider).value ?? const <StudyItemRow>[];
     // Opened titles first, then the study list, then the best matches.
-    final id = continueTitleId(ref, [
+    final ids = [
       for (final r in rows) r.titleId,
       for (final r in study) r.titleId,
       ...ref.watch(matchProvider).order,
       for (final t in c.titles) t.id,
-    ]);
+    ];
+    if (continuePending(ref, ids)) {
+      return const Padding(
+        key: ValueKey('continue-placeholder'),
+        padding: EdgeInsets.fromLTRB(20, 4, 20, 0),
+        child: Skeleton(height: 210, radius: MxRadius.resume),
+      );
+    }
+    final id = continueTitleId(ref, ids);
     if (id == null) {
       return Padding(
         padding: const EdgeInsets.only(top: 24),

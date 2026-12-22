@@ -5,6 +5,9 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../data/db/app_database.dart';
+import '../../data/providers.dart';
+
 /// Day 0 of the pick rule (CONTRACTS 20).
 final factEpoch = DateTime.utc(2026, 1, 1);
 
@@ -66,7 +69,46 @@ final factsProvider = FutureProvider<List<Fact>>((ref) async {
   }
 });
 
-/// Keyed by the local calendar day, so a new day picks the next fact.
-final todayFactProvider = Provider.family<Fact?, DateTime>(
-  (ref, day) => pickFact(ref.watch(factsProvider).value ?? const [], day),
-);
+/// The facts to pick from for someone who [chosen] these titles: facts about
+/// them, else about titles of the same group, else all of them.
+List<Fact> preferredFacts(
+  List<Fact> facts,
+  Set<String> chosen,
+  String? Function(String titleId) groupOf,
+) {
+  final own = [
+    for (final f in facts)
+      if (chosen.contains(f.titleId)) f,
+  ];
+  if (own.isNotEmpty) return own;
+  final groups = {for (final id in chosen) ?groupOf(id)};
+  final near = [
+    for (final f in facts)
+      if (groups.contains(groupOf(f.titleId))) f,
+  ];
+  return near.isEmpty ? facts : near;
+}
+
+/// Keyed by the local calendar day, so a new day picks the next fact. Null
+/// until the person's picks are known, so the card never swaps its fact.
+final todayFactProvider = Provider.family<Fact?, DateTime>((ref, day) {
+  final facts = ref.watch(factsProvider).value;
+  final interests = ref.watch(interestsProvider);
+  final study = ref.watch(studyListProvider);
+  final catalogue = ref.watch(catalogueProvider);
+  bool loading(AsyncValue<Object?> v) => !v.hasValue && !v.hasError;
+  if (facts == null ||
+      loading(interests) ||
+      loading(study) ||
+      loading(catalogue)) {
+    return null;
+  }
+  final chosen = {
+    for (final i in interests.value ?? const <InterestRow>[]) i.titleId,
+    for (final r in study.value ?? const <StudyItemRow>[]) r.titleId,
+  };
+  return pickFact(
+    preferredFacts(facts, chosen, (id) => catalogue.value?.title(id)?.group),
+    day,
+  );
+});
