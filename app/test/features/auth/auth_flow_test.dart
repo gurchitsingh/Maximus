@@ -291,7 +291,7 @@ void main() {
     );
     final refresh = h.store.values[TokenKeys.refreshToken]!;
     await _openSettings(tester);
-    expect(find.text('ACCOUNT'), findsOneWidget);
+    expect(find.text('Account'), findsOneWidget);
     expect(find.text(AppHarness.email), findsOneWidget);
 
     await _tap(tester, find.text('Sign out'));

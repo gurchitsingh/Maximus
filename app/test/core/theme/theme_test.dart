@@ -116,7 +116,6 @@ void main() {
     });
 
     test('tracking is converted from em to logical pixels', () {
-      expect(MxText.kicker.letterSpacing, closeTo(12 * 0.12, 1e-9));
       expect(MxText.display.letterSpacing, closeTo(34 * -0.01, 1e-9));
     });
 

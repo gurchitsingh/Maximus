@@ -25,9 +25,9 @@ const _monthNames = [
   'December',
 ];
 
-/// "Fact of the day · 24 November".
+/// "Fact of the day, 24 November".
 String factDateLine(DateTime d) =>
-    'Fact of the day · ${d.day} ${_monthNames[d.month - 1]}';
+    'Fact of the day, ${d.day} ${_monthNames[d.month - 1]}';
 
 class FactOfTheDayCard extends ConsumerWidget {
   const FactOfTheDayCard({super.key, this.now});
@@ -73,9 +73,8 @@ class FactOfTheDayCard extends ConsumerWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  factDateLine(day).toUpperCase(),
+                  factDateLine(day),
                   style: MxText.kicker.copyWith(
-                    fontSize: 11,
                     color: c.accentText,
                   ),
                 ),

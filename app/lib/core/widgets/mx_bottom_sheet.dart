@@ -95,7 +95,6 @@ class MxSheetFrame extends StatelessWidget {
         decoration: BoxDecoration(
           color: c.surface,
           borderRadius: radius,
-          border: Border.all(color: c.divider),
           boxShadow: MxElevation.l2,
         ),
         child: ClipRRect(

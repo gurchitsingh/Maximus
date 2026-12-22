@@ -63,7 +63,7 @@ class MxPushedTopBar extends StatelessWidget {
   /// Screen title, or the subtitle when [kicker] is set.
   final String title;
 
-  /// Topic name in caps, coloured with the topic tint.
+  /// Topic name, coloured with the topic tint.
   final String? kicker;
   final Color? kickerColor;
   final VoidCallback? onBack;
@@ -98,7 +98,7 @@ class MxPushedTopBar extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          kicker!.toUpperCase(),
+                          kicker!,
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
                           style: MxText.kicker.copyWith(

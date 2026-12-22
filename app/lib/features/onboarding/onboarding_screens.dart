@@ -268,7 +268,7 @@ class _InterestsState extends ConsumerState<OnboardingInterestsScreen> {
             if (topics.any((t) => keyOf(t) == g.key)) ...[
               const SizedBox(height: 20),
               Text(
-                g.value.toUpperCase(),
+                g.value,
                 style: MxText.labelCaps.copyWith(color: c.textMuted),
               ),
               const SizedBox(height: 10),

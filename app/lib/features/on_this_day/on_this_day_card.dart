@@ -28,23 +28,23 @@ final onThisDayProvider = FutureProvider.family<OnThisDay?, DateTime>(
 );
 
 const _months = [
-  'JANUARY',
-  'FEBRUARY',
-  'MARCH',
-  'APRIL',
-  'MAY',
-  'JUNE',
-  'JULY',
-  'AUGUST',
-  'SEPTEMBER',
-  'OCTOBER',
-  'NOVEMBER',
-  'DECEMBER',
+  'January',
+  'February',
+  'March',
+  'April',
+  'May',
+  'June',
+  'July',
+  'August',
+  'September',
+  'October',
+  'November',
+  'December',
 ];
 
-/// "ON THIS DAY · 21 NOVEMBER" (local date).
+/// "On this day, 21 November" (local date).
 String onThisDayKicker(DateTime d) =>
-    'ON THIS DAY · ${d.day} ${_months[d.month - 1]}';
+    'On this day, ${d.day} ${_months[d.month - 1]}';
 
 class OnThisDayCard extends ConsumerWidget {
   const OnThisDayCard({super.key, this.now});

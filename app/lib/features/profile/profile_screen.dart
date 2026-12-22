@@ -158,6 +158,7 @@ class _Header extends StatelessWidget {
     return Column(
       children: [
         SizedBox(
+          width: double.infinity,
           height: top + 176,
           child: Stack(
             alignment: Alignment.bottomCenter,
@@ -266,7 +267,7 @@ class _Collected extends ConsumerWidget {
         children: [
           ExcludeSemantics(
             child: SizedBox(
-              height: has ? 226 : 150,
+              height: has ? 250 : 150,
               child: has
                   ? Stack(
                       alignment: Alignment.center,
@@ -274,8 +275,11 @@ class _Collected extends ConsumerWidget {
                         for (final (i, d) in covers.indexed.toList().reversed)
                           Transform.translate(
                             offset: Offset(
-                              const [0.0, -88.0, 88.0][i],
-                              const [18.0, 34.0, 34.0][i],
+                              // Two covers lean on each other; three fan out.
+                              covers.length == 2
+                                  ? const [44.0, -52.0][i]
+                                  : const [0.0, -88.0, 88.0][i],
+                              const [8.0, 18.0, 18.0][i],
                             ),
                             child: Transform.rotate(
                               angle: const [-0.09, -0.2, 0.16][i],

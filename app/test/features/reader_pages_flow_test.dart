@@ -109,13 +109,13 @@ void main() {
     expect(find.text(v2P1Para1), findsOneWidget);
     expect(find.text('Behind the story'), findsOneWidget);
     expect(find.text(v2Context), findsOneWidget);
-    expect(find.text('KEY POINT'), findsNothing);
+    expect(find.text('Key point'), findsNothing);
     expect(await completed(tester, h), isEmpty);
 
     await swipeToNextPage(tester);
     expect(find.text('Page 2 of 2'), findsOneWidget);
     expect(find.text(v2P2Para), findsOneWidget);
-    expect(find.text('KEY POINT'), findsOneWidget);
+    expect(find.text('Key point'), findsOneWidget);
     expect(find.text(v2Key), findsOneWidget);
     // The page 2 image is a brief with no file yet: nothing is drawn, and
     // the heading is the first thing on the page (no gap).
