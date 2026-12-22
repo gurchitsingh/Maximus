@@ -12,7 +12,7 @@ services:
     name: maximus-api
     runtime: python
     plan: free
-    region: frankfurt          # pick the region nearest your users and Neon project; they should match
+    region: singapore          # match the Neon project (aws-ap-southeast-1); cannot be changed after creation
     rootDir: backend
     # Neon's DIRECT url (DATABASE_URL_DIRECT) is used by Alembic only; the app itself uses the pooled DATABASE_URL.
     buildCommand: pip install -r requirements.txt && alembic upgrade head
@@ -65,7 +65,7 @@ services:
 #    name: maximus-purge
 #    runtime: python
 #    plan: starter
-#    region: frankfurt
+#    region: singapore
 #    rootDir: backend
 #    schedule: "17 3 * * *"
 #    buildCommand: pip install -r requirements.txt

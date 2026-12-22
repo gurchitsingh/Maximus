@@ -112,7 +112,8 @@ Not environment variables, but easy to look for: the per-IP mail cap (10 a day) 
   empty in production.
 - Both URLs need `sslmode=require`. `postgres://` and `postgresql://` are both accepted; the app rewrites them to
   the `psycopg` driver.
-- **Same region** for Neon and Render (`render.yaml` uses `frankfurt`; change both together).
+- **Same region** for Neon and Render: both Singapore (`render.yaml` `region: singapore`, Neon
+  `aws-ap-southeast-1`). Neither can move an existing service or project; you would create a new one.
 - **Scale to zero:** Neon free computes sleep after about 5 minutes idle; the first query costs about a second.
   That is normal, not an outage.
 - Use Postgres 16 or newer. Put the Neon role password in neither git, chat nor screenshots; if it leaks, reset it
@@ -148,35 +149,105 @@ Free tier, so this is deliberately small:
 6. **Neon console:** storage against the 1 GB limit, and compute hours.
 7. Not set up: error tracking (Sentry) and alerts on 5xx rates. Add Sentry if you want paging.
 
-## 6. First-deploy checklist (owner)
+## 6. Exact steps (owner)
 
-Tick in order. Stop at the first failure and read the Render log before retrying.
+Goal: the phone reaches the API over `https://` with your laptop off. Do the parts in order and stop at the first
+failure. Dashboard labels were read from render.com/docs and neon.com/docs on 2026-12-22; if a label has moved,
+follow the meaning. Keys and database URLs go into the dashboards and a password manager only: never into git,
+chat or a screenshot.
 
-- [ ] 1. **Neon:** create the project (Postgres 16+, region near Render). Copy the pooled and direct URLs into a
-      private note.
-- [ ] 2. **Resend:** add your domain, publish the DNS records, wait for "verified", create a send-only API key.
-- [ ] 3. **Google Cloud:** consent screen, Web OAuth client (this is `GOOGLE_CLIENT_ID`), Android OAuth client with
-      the signing key's SHA-1 (`backend/DEPLOY.md` section 4).
-- [ ] 4. **CI is green** on the branch you will deploy (GitHub, Actions).
-- [ ] 5. **Render:** New, Blueprint, pick this repo and branch. Type the dashboard values from section 2
-      (`DATABASE_URL`, `DATABASE_URL_DIRECT`, `APP_BASE_URL` as a guess, `GOOGLE_CLIENT_ID`, `CONTACT_EMAIL`,
-      `EMAIL_FROM`, `EMAIL_PROVIDER_API_KEY`, chat keys, `MEDIA_BASE_URL` empty).
-- [ ] 6. **Watch the first build.** `alembic upgrade head` must end with `Running upgrade 0004 -> 0005`. Then the
-      service goes "Live".
-- [ ] 7. **Set `APP_BASE_URL`** to the real `https://<service>.onrender.com` (no trailing slash) and redeploy.
-- [ ] 8. **Smoke tests** (`backend/DEPLOY.md` section 6): `/healthz` 200 with security headers, `/privacy` 200,
-      `/docs` 404, `POST /v1/chat` with `{}` gives 401 or 422 (never 500).
-- [ ] 9. **Client IP check** (section 7 below): read the `x-forwarded-for entries=` log line and run the 11-request
-      test. Also do the IPv6 step.
-- [ ] 10. **App flow:** register a test account, sign in, request a password reset (mail arrives, link opens),
-      delete the account.
-- [ ] 11. **Content:** import titles from your PC against the direct URL (`backend/DEPLOY.md` section 7).
-- [ ] 12. **Purge:** add the `PURGE_DATABASE_URL` Actions secret, run the `purge` workflow once by hand; it prints
-      `removed: ...`.
-- [ ] 13. **Backup:** run `backup.ps1` once and do the restore test (section 4).
-- [ ] 14. **Point the app at the service:** put the URL in the app's build config, and allow a 60 s first-call
-      timeout for cold starts.
-- [ ] 15. **Write down** the deployed commit and the Render deploy id (rollback needs it).
+### 6.1 Before you start
+
+1. Merge the branch with `region: singapore` into `main` and push. Render reads `render.yaml` from the branch you pick.
+2. GitHub, Actions: the latest `main` run is green.
+3. Optional for a first test, needed before real users: a Resend domain and API key (`backend/DEPLOY.md` section 5),
+   the Google OAuth clients (`backend/DEPLOY.md` section 4), an OpenRouter or Gemini key. Without them password
+   reset mail, Google sign-in and chat do not work; email sign-up and sign-in still do.
+
+### 6.2 Neon (about 5 minutes)
+
+1. neon.com, sign up (free plan, no card).
+2. **New Project**. Project name `maximus`. Region **AWS Asia Pacific (Singapore)** (`aws-ap-southeast-1`). It
+   cannot be changed later. Postgres version 16 or newer. Leave Neon Auth off: the app has its own sign-in.
+3. **Create project**, then **Connect** in the top bar.
+4. **Connection pooling on**: copy the string. Its host contains `-pooler`. This is `DATABASE_URL`.
+5. **Connection pooling off**: copy the string. No `-pooler`. This is `DATABASE_URL_DIRECT`.
+6. Both must end with `sslmode=require` (a `channel_binding=require` after it is fine).
+
+### 6.3 Render (about 15 minutes, mostly waiting)
+
+1. render.com, sign up with GitHub and give it access to the Maximus repo.
+2. **New**, **Blueprint**, **Connect** next to the repo. Name it `maximus`, branch `main`, Blueprint Path
+   `render.yaml` (the default).
+3. Enter the values it asks for. Render asks only on this first creation; change them later on the service's
+   **Environment** page.
+
+   | Name | First deploy |
+   |---|---|
+   | `DATABASE_URL` | Neon pooled string |
+   | `DATABASE_URL_DIRECT` | Neon direct string |
+   | `APP_BASE_URL` | `https://maximus-api.onrender.com` |
+   | `GOOGLE_CLIENT_ID` | the **Web** client id, or empty |
+   | `CONTACT_EMAIL` | your contact address |
+   | `EMAIL_FROM`, `EMAIL_PROVIDER_API_KEY` | from Resend, or empty |
+   | `OPENROUTER_API_KEY`, `GEMINI_API_KEY` | chat keys, or empty |
+   | `MEDIA_BASE_URL` | empty |
+
+4. **Deploy Blueprint**. If no build starts, open the service, **Manual Deploy**, **Deploy latest commit**
+   (`autoDeploy` is off).
+5. Watch the log. `alembic upgrade head` must end with `Running upgrade 0004 -> 0005`, then the service is **Live**.
+6. Check the service URL at the top of the page. If it is not `https://maximus-api.onrender.com` (the name was
+   taken), set `APP_BASE_URL` to the real URL, no trailing slash, and Manual Deploy again. Use the real URL below.
+
+### 6.4 Check it from the phone (about 3 minutes)
+
+1. Turn Wi-Fi off on the phone, so it uses mobile data.
+2. Open `https://maximus-api.onrender.com/healthz`. Expect `{"status":"ok",...}`. After 15 idle minutes this takes
+   about a minute.
+3. Open `/privacy` (a page) and `/docs` (404).
+4. Run the client IP check in section 7.
+
+### 6.5 Content (the database starts empty)
+
+**All 31 titles in `backend/data/titles` are `status: draft`, and production serves published titles only.** After
+the import below the catalogue is still empty until you review and publish titles (`backend/README.md`, "Review and
+publish one title"). For a private test only, you can set `SERVE_DRAFTS` to `true` on the Environment page and
+redeploy; set it back to `false` before anyone else gets the app.
+
+**Images will not load on the phone yet.** The title files point at `http://10.0.2.2:8000/media` (the emulator's
+view of your laptop) and Render keeps no files. Choose media storage first (`backend/DEPLOY.md` section 10).
+
+From `backend/` in PowerShell (needs a venv with `pip install -r requirements.txt`). The URL is typed hidden and
+lives only in this terminal:
+
+```powershell
+$s = Read-Host -AsSecureString "Neon DIRECT url"
+$env:DATABASE_URL = [System.Net.NetworkCredential]::new('', $s).Password
+Get-ChildItem data\titles\*.json | ForEach-Object { .venv\Scripts\python -m ingest.cli import $_.FullName }
+Remove-Item Env:DATABASE_URL
+```
+
+### 6.6 Build the app for the phone
+
+A release APK built without these flags calls the laptop address and stops at start. From `app/`:
+
+```powershell
+flutter build apk --release --dart-define=API_BASE_URL=https://maximus-api.onrender.com --dart-define=GOOGLE_CLIENT_ID=<web client id>
+```
+
+Leave out the second flag if you have no Google client. Install `build\app\outputs\flutter-apk\app-release.apk` on
+the phone (uninstall a debug build first: the signature differs). For Google sign-in, the Android OAuth client
+needs the SHA-1 of the key that signed this APK. Signing details: `docs/RELEASE.md`.
+
+Then, on mobile data: create an account, sign in, change a setting, delete the account. If you set up Resend,
+also request a password reset and open the link.
+
+### 6.7 Before real users
+
+1. Add the GitHub Actions secret `PURGE_DATABASE_URL` (the pooled string) and run the `purge` workflow once; it
+   prints `removed: ...` (`backend/DEPLOY.md` section 8).
+2. Run `backend/tools/backup.ps1` once and do the restore test (section 4).
+3. Write down the deployed commit and Render deploy id.
 
 ## 7. Verify the client IP, including IPv6 (SECURITY_AUDIT_2 M6)
 
@@ -220,10 +291,10 @@ chain. Fix `TRUSTED_PROXY_HOPS` in the dashboard and redeploy.
 Rolling back the code and rolling back the database are different things.
 
 **Code (fast, safe):**
-1. Render, the service, Events or Deploys, pick the last good deploy, **Rollback**. Render redeploys that earlier
-   version and, per its docs, does not rebuild it **(not verified: confirm on your first rollback)**. The
-   migration runs in the build, so none should run; check the log.
-2. Turn off nothing else: `autoDeploy` is already off, so a rollback is not undone by a push.
+1. Render, the service, Deploys, **Rollback** on the last good deploy. Render reuses that build without rebuilding
+   (https://render.com/docs/rollbacks, read 2026-12-22), so no migration runs. It only works while Render still
+   keeps the build; if not, deploy the old commit with **Manual Deploy**, **Deploy a specific commit**.
+2. `autoDeploy` is already off, so a rollback is not undone by a push.
 3. Check `/healthz` and the log.
 
 **A failed deploy** needs no rollback: if the build (including `alembic upgrade head`) fails, Render keeps the

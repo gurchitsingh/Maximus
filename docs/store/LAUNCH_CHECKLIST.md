@@ -10,12 +10,16 @@ Play changes these pages often, so recheck in the Console on the day you use the
 - [ ] **No upload key yet.** `build.gradle.kts` now reads `app/android/key.properties` and falls back to the debug
       key when the file is missing, so a build without the key succeeds but Play rejects it. Create the upload key
       (section 4, steps in `docs/RELEASE.md`).
-- [ ] The backend is **not deployed yet** (`backend/DEPLOY.md` says nothing has been run). The privacy and deletion
-      URLs must work before you fill the forms.
-- [ ] **Image storage is undecided** (DECISIONS D44, DEPLOY.md 10): `/media` images 404 on Render's free disk.
+- [ ] The backend is **not deployed yet**. It is ready to deploy (region Singapore): follow `docs/DEPLOY.md`
+      section 6. The privacy and deletion URLs must work before you fill the forms.
+- [ ] **No title is published** (all 31 files in `backend/data/titles` are `draft`), so a production server shows an
+      empty catalogue until you review and publish them (`docs/DEPLOY.md` 6.5).
+- [ ] **Image storage is undecided** (DECISIONS D44, `backend/DEPLOY.md` 10): `/media` images 404 on Render's free disk, and title files
+      still point at the emulator address `10.0.2.2`.
 - [ ] Final app name and package id (`com.gurchit.maximus.maximus`) are undecided; the package name is permanent once uploaded.
 - [ ] Privacy page and deletion page need the edits listed at the end of `PRIVACY_POLICY.md`.
-- [ ] Security audits planned before launch (APP_DETAILS) are not done: TODO.
+- [ ] Security audits: `docs/SECURITY_AUDIT.md` and `SECURITY_AUDIT_2.md` exist; the client IP check on the live
+      server (M6, `docs/DEPLOY.md` 7) is still open.
 
 ## 1. Account (Play rules, verified 2026-12-10)
 
@@ -72,10 +76,10 @@ bypass them). For this app:
 - [ ] The account must keep working. Do not delete it, and keep its rate limits in mind (5 failed sign-ins per
       15 minutes per email).
 - [ ] Say that the server is on a free tier and **the first request after idle can take about a minute**
-      (DEPLOY.md 11 item 1); the app shows a "Waking the server" state. Warm it up just before review.
+      (`backend/DEPLOY.md` 11 item 1); the app shows a "Waking the server" state. Warm it up just before review.
 - [ ] Say that chat has a daily limit per account (20 per UTC day) and may show "chat is resting" if the AI
       providers are unavailable.
-- [ ] Reset-password email needs the mail provider to be live (Resend, DEPLOY.md 5); not needed for review.
+- [ ] Reset-password email needs the mail provider to be live (Resend, `backend/DEPLOY.md` 5); not needed for review.
 
 ## 4. App signing and the upload key (Play rules, verified 2026-12-10)
 
@@ -90,7 +94,7 @@ Source: https://support.google.com/googleplay/android-developer/answer/9842756
       a private place, and record its password in a password manager. Create `app/android/key.properties`
       (gitignored); `build.gradle.kts` already reads it. Exact commands: `docs/RELEASE.md`.
 - [ ] After the first upload, copy the **app signing certificate SHA-1** from Play Console (Test and release,
-      App integrity) into the Google Cloud **Android** OAuth client (DEPLOY.md section 4). Without it Google
+      App integrity) into the Google Cloud **Android** OAuth client (`backend/DEPLOY.md` section 4). Without it Google
       sign-in fails in Play builds. Also keep the upload key's SHA-1 there if you test with it.
 
 ## 5. Build facts (Play rules, verified 2026-12-10)
@@ -149,7 +153,7 @@ Plan:
 - [ ] Keep the previous release's bundle and keystore reference so you can ship it again under a new versionCode if halting is not enough.
 - [ ] First production release goes to everyone at once (no staged option); so test hard in closed testing.
 - [ ] Server side: sync and API changes must stay compatible with older app versions (API is `/v1`; a breaking change needs `/v2`), so a halt does not break the old app.
-- [ ] Deployment: Render `autoDeploy` is off; deploy the backend after CI is green (DEPLOY.md), and run `backend/tools/backup.ps1` first. Render can roll back to a recent successful deploy (Deploys page, Rollback); it reuses that build but keeps most current settings, turns autodeploy off, and only reaches builds Render still retains (https://render.com/docs/rollbacks, verified 2026-12-10).
+- [ ] Deployment: Render `autoDeploy` is off; deploy the backend after CI is green (`docs/DEPLOY.md`), and run `backend/tools/backup.ps1` first. Render can roll back to a recent successful deploy (Deploys page, Rollback); it reuses that build but keeps most current settings, turns autodeploy off, and only reaches builds Render still retains (https://render.com/docs/rollbacks, verified 2026-12-10).
 - [ ] Kill switch: nothing exists to disable the app remotely. TODO decide if one is needed.
 
 ## 9. Final pre-submit pass
@@ -158,5 +162,5 @@ Plan:
 - [ ] Data safety answers match the privacy policy and the shipped build (`DATA_SAFETY.md`).
 - [ ] Content rating answers recorded; screenshots show no personal data.
 - [ ] Credits screen present (CC BY-SA); store text does not claim more than the build does.
-- [ ] Backups: run `backup.ps1` once, test one restore (DEPLOY.md 9).
+- [ ] Backups: run `backup.ps1` once, test one restore (`docs/DEPLOY.md` 4).
 - [ ] Contact email set as `CONTACT_EMAIL` on Render so `/privacy` shows it.
