@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon for Android 7.x (no adaptive icons). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="@color/mx_splash_bg"
+        android:pathData="M24,2a22,22 0 1,1 0,44a22,22 0 1,1 0,-44z" />
+    <group
+        android:scaleX="0.32"
+        android:scaleY="0.32"
+        android:translateX="8"
+        android:translateY="8">
+        <path
+            android:pathData="M50,8a42,42 0 1,1 0,84a42,42 0 1,1 0,-84z"
+            android:strokeColor="@color/mx_gold"
+            android:strokeWidth="8" />
+        <path
+            android:fillColor="@color/mx_gold"
+            android:pathData="M50,18A32,32 0 0,0 50,82z" />
+    </group>
+</vector>
