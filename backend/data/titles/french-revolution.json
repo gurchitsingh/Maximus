@@ -675,21 +675,21 @@
       "id": "french-revolution.q001",
       "title_id": "french-revolution",
       "lesson_id": "french-revolution.l05",
-      "prompt": "How did the lesson describe the march on Versailles?",
+      "prompt": "What did the march on Versailles end?",
       "options": [
-        "A defining moment of the Revolution",
-        "A minor riot",
-        "A royal parade",
-        "A failed coup"
+        "The king's independence",
+        "The price of bread",
+        "The National Assembly",
+        "The Paris city government"
       ],
       "correct_index": 0,
-      "explanation": "The march on Versailles was a defining moment of the Revolution.",
+      "explanation": "The march on Versailles ended the king's independence.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "a defining moment of the Revolution"
+      "quote": "The event ended the king's independence."
     },
     {
       "id": "french-revolution.q002",

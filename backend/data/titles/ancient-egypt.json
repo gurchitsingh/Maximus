@@ -1341,7 +1341,7 @@
       "id": "ancient-egypt.q033",
       "title_id": "ancient-egypt",
       "lesson_id": "ancient-egypt.l03",
-      "prompt": "Where was the granite for the King's Chamber quarried?",
+      "prompt": "Where did the granite used in the Great Pyramid come from?",
       "options": [
         "Tura",
         "Memphis",
@@ -1421,21 +1421,21 @@
       "id": "ancient-egypt.q037",
       "title_id": "ancient-egypt",
       "lesson_id": "ancient-egypt.l07",
-      "prompt": "Whose religion of Atenism was reversed after Akhenaten's death?",
+      "prompt": "What kind of religion did Tutankhamun's administration restore?",
       "options": [
-        "Ramesses II's",
-        "Ptolemy I's",
-        "Akhenaten's",
-        "Khufu's"
+        "Worship of the Aten alone",
+        "Greek religion",
+        "Traditional polytheism",
+        "Roman religion"
       ],
       "correct_index": 2,
-      "explanation": "After Akhenaten's death the shift away from traditional religion was reversed.",
+      "explanation": "Tutankhamun's administration restored the traditional polytheistic religion, undoing the shift to Atenism.",
       "difficulty": "medium",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "final",
       "page": 1,
-      "quote": "After Akhenaten's death the cultural shift away from traditional religion was reversed"
+      "quote": "restored the traditional polytheistic form of religion"
     },
     {
       "id": "ancient-egypt.q038",

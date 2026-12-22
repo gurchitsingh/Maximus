@@ -1169,7 +1169,7 @@
       "id": "black-death.q029",
       "title_id": "black-death",
       "lesson_id": "black-death.l12",
-      "prompt": "Which Swiss-French scientist from the Pasteur Institute isolated the plague bacterium in 1894?",
+      "prompt": "Which scientist linked plague with a rod-shaped germ in 1894?",
       "options": [
         "Waldemar Haffkine",
         "Kitasato Shibasaburō",
@@ -1177,13 +1177,13 @@
         "Alexandre Yersin"
       ],
       "correct_index": 3,
-      "explanation": "Alexandre Yersin was the Swiss-French scientist who isolated the plague bacterium.",
+      "explanation": "Alexandre Yersin linked plague with a rod-shaped germ, called a bacillus.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 1,
-      "quote": "Alexandre Yersin was a Swiss-French scientist from the Pasteur Institute."
+      "quote": "Yersin linked plague with a rod-shaped germ, called a bacillus."
     },
     {
       "id": "black-death.q030",

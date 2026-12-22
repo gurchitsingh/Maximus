@@ -636,27 +636,27 @@
       "id": "green-revolution.q010",
       "title_id": "green-revolution",
       "lesson_id": "green-revolution.l04",
-      "prompt": "In which year did the Green Revolution in India begin, according to the lesson?",
+      "prompt": "Under which prime minister did the Green Revolution within India commence?",
       "options": [
-        "1947",
-        "1958",
-        "1968",
-        "1975"
+        "Jawaharlal Nehru",
+        "Morarji Desai",
+        "Indira Gandhi",
+        "Rajiv Gandhi"
       ],
       "correct_index": 2,
-      "explanation": "The Green Revolution in India began in 1968 under Indira Gandhi.",
+      "explanation": "The Green Revolution within India commenced under the premiership of Indira Gandhi.",
       "difficulty": "easy",
       "status": "needs_check",
       "review_note": null,
       "quiz_set": "mini",
       "page": 2,
-      "quote": "commenced in 1968"
+      "quote": "Under the premiership of Indira Gandhi, the Green Revolution within India commenced"
     },
     {
       "id": "green-revolution.q011",
       "title_id": "green-revolution",
       "lesson_id": "green-revolution.l04",
-      "prompt": "Which state saw a rise in food grain production?",
+      "prompt": "Besides Haryana and Western Uttar Pradesh, which state saw food grain production rise especially?",
       "options": [
         "Kerala",
         "Punjab",
