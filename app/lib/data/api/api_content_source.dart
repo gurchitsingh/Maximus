@@ -14,6 +14,7 @@ import '../repositories/feed_repository.dart';
 import '../repositories/on_this_day_repository.dart';
 import 'api_client.dart';
 import 'api_error.dart';
+import 'media_url.dart';
 
 final _slug = RegExp(r'^[a-z0-9]+(-[a-z0-9]+)*$');
 
@@ -77,7 +78,8 @@ class ApiContentSource
         );
         prefetchImages?.call([
           for (final i in json['images'] as List? ?? const <Object?>[])
-            if (i is Map && i['url'] is String) i['url'] as String,
+            if (i is Map && i['url'] is String)
+              resolveMediaUrl(i['url'] as String),
         ]);
         return body;
     }

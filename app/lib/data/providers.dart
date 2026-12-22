@@ -1,6 +1,6 @@
 // Riverpod wiring for the data layer. main() overrides [databaseProvider];
 // tests override it with an in-memory database.
-import 'dart:async' show unawaited;
+import 'dart:async' show scheduleMicrotask, unawaited;
 
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -38,20 +38,49 @@ final userStateRepositoryProvider = Provider<UserStateRepository>(
   (ref) => UserStateRepository(ref.watch(databaseProvider)),
 );
 
+/// Riverpod retries a failed provider 10 times by default and reports it as
+/// loading until the last one, so a screen shows its skeleton for minutes
+/// instead of its error state. [ApiClient] already retries a waking server;
+/// after that the screen's own "Try again" decides.
+Duration? _noRetry(int count, Object error) => null;
+
 final catalogueProvider = FutureProvider<Catalogue>(
   (ref) => ref.watch(contentRepositoryProvider).catalogue(),
+  retry: _noRetry,
 );
 
 /// A title's full payload, cached whole on first open (CONTRACTS 3.6).
+/// An older copy shown because the fetch was slow or failed is replaced when
+/// the fetch arrives, or checked again the next time the title is opened.
 final titleDetailProvider = FutureProvider.family<TitleDetail, String>((
   ref,
   id,
 ) async {
-  final catalogue = await ref.watch(catalogueProvider.future);
-  return ref
-      .watch(contentRepositoryProvider)
-      .title(id, catalogueVersion: catalogue.title(id)?.contentVersion);
-});
+  var stale = false;
+  ref.onCancel(() {
+    if (!stale) return;
+    // Riverpod allows no invalidation inside the callback itself.
+    scheduleMicrotask(() {
+      if (ref.mounted) ref.invalidateSelf();
+    });
+  });
+  final repository = ref.watch(contentRepositoryProvider);
+  TitleSummary? summary;
+  try {
+    summary = (await ref.watch(catalogueProvider.future)).title(id);
+  } catch (_) {
+    // No catalogue: the title can still load, so its own retry works.
+  }
+  return repository.title(
+    id,
+    catalogueVersion: summary?.contentVersion,
+    updatedAt: summary?.updatedAt,
+    onStale: () => stale = true,
+    onLate: () {
+      if (ref.mounted) ref.invalidateSelf();
+    },
+  );
+}, retry: _noRetry);
 
 // ---- user state streams (drift watch queries) ----
 
@@ -217,4 +246,4 @@ final staleTitlesRefreshProvider = FutureProvider<int>((ref) async {
   return ref.watch(contentRepositoryProvider).refreshStale(catalogue, [
     for (final r in rows) r.titleId,
   ]);
-});
+}, retry: _noRetry);

@@ -1,6 +1,7 @@
 // The /v1 HTTP client (CONTRACTS 3, 8.1): dio, base URL from the build,
 // conditional GETs with If-None-Match, error bodies mapped to ApiException.
 // It holds no keys: the base URL is the only compiled-in value (11).
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:dio/dio.dart';
@@ -64,6 +65,7 @@ class ApiClient {
     AuthTokens? auth,
     DateTime Function()? now,
     Future<void> Function(Duration)? wait,
+    this.requestCap = const Duration(seconds: 40),
   }) : _now = now ?? DateTime.now,
        _wait = wait ?? Future<void>.delayed,
        _dio =
@@ -85,6 +87,12 @@ class ApiClient {
   }
 
   final Dio _dio;
+
+  /// The longest one request to an awake server may take in all. Dio's own
+  /// timeouts only bound the connection and the gaps between chunks, so a
+  /// stalled token read or a trickling body would otherwise never end.
+  final Duration requestCap;
+
   final DateTime Function() _now;
   final Future<void> Function(Duration) _wait;
 
@@ -141,12 +149,18 @@ class ApiClient {
       bool canRetry() =>
           waking && deadline.difference(_now()) > _wakeRetryDelay;
       try {
-        final r = await _dio.get<String>(
+        final left = deadline.difference(_now());
+        final r = await _capped(
           path,
-          queryParameters: query,
-          options: Options(
-            headers: {'If-None-Match': ?etag},
-            receiveTimeout: waking ? deadline.difference(_now()) : null,
+          waking ? left + requestCap : requestCap,
+          (cancel) => _dio.get<String>(
+            path,
+            queryParameters: query,
+            cancelToken: cancel,
+            options: Options(
+              headers: {'If-None-Match': ?etag},
+              receiveTimeout: waking ? left : null,
+            ),
           ),
         );
         if (!_isGatewayError(r)) {
@@ -162,6 +176,25 @@ class ApiClient {
       }
       await _wait(_wakeRetryDelay);
     }
+  }
+
+  /// Runs one request and, after [limit], cancels it and reports a timeout.
+  static Future<Response<String>> _capped(
+    String path,
+    Duration limit,
+    Future<Response<String>> Function(CancelToken cancel) request,
+  ) {
+    final cancel = CancelToken();
+    return request(cancel).timeout(
+      limit,
+      onTimeout: () {
+        cancel.cancel('timeout');
+        throw DioException.receiveTimeout(
+          timeout: limit,
+          requestOptions: RequestOptions(path: path),
+        );
+      },
+    );
   }
 
   /// A 502, 503 or 504 from the host's proxy. The API's own 503s carry the
@@ -185,14 +218,20 @@ class ApiClient {
   }) async {
     final Response<String> r;
     try {
-      r = await _dio.request<String>(
+      final waking = _mayBeAsleep;
+      r = await _capped(
         path,
-        data: body == null ? null : jsonEncode(body),
-        options: Options(
-          method: method,
-          // Never repeated (a refresh token works once), only waited for.
-          receiveTimeout: _mayBeAsleep ? wakeBudget : null,
-          contentType: body == null ? null : Headers.jsonContentType,
+        waking ? wakeBudget + requestCap : requestCap,
+        (cancel) => _dio.request<String>(
+          path,
+          data: body == null ? null : jsonEncode(body),
+          cancelToken: cancel,
+          options: Options(
+            method: method,
+            // Never repeated (a refresh token works once), only waited for.
+            receiveTimeout: waking ? wakeBudget : null,
+            contentType: body == null ? null : Headers.jsonContentType,
+          ),
         ),
       );
     } on DioException catch (e) {

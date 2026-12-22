@@ -55,6 +55,7 @@ class FeedRepository {
         detail = await content.title(
           id,
           catalogueVersion: summary.contentVersion,
+          updatedAt: summary.updatedAt,
         );
       } catch (_) {
         continue;

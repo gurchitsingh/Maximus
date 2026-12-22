@@ -1,4 +1,5 @@
 // Catalogue and title loading with the drift content cache (CONTRACTS 3.6).
+import 'dart:async';
 import 'dart:convert';
 
 import '../db/app_database.dart';
@@ -41,49 +42,79 @@ class ContentRepository {
     }
   }
 
-  /// "Open a title" (3.6): a cached copy at least as new as the catalogue's
-  /// `content_version` is used as is; otherwise fetch, cache whole, return.
-  /// A failed fetch falls back to an older cached copy.
-  Future<TitleDetail> title(String id, {int? catalogueVersion}) async {
-    final cached = await db.contentCacheDao.title(id);
-    if (cached != null &&
-        (catalogueVersion == null ||
-            cached.contentVersion >= catalogueVersion)) {
-      return _parse(cached.payload);
-    }
+  /// "Open a title" (3.6): a cached copy that is the catalogue's edition
+  /// ([_isCurrent]) is used as is; otherwise fetch, cache whole, return.
+  /// A failed or slow fetch falls back to an older cached copy: [onStale] is
+  /// then called, and [onLate] if the slow fetch still arrives (and is
+  /// cached) afterwards.
+  Future<TitleDetail> title(
+    String id, {
+    int? catalogueVersion,
+    DateTime? updatedAt,
+    void Function()? onStale,
+    void Function()? onLate,
+  }) async {
+    final cached = await _cached(id);
+    if (cached == null) return _store(id, await source.titleJson(id));
+    if (_isCurrent(cached, catalogueVersion, updatedAt)) return cached;
+    final fetch = source.titleJson(id).then((body) => _store(id, body));
     try {
-      final fetch = source.titleJson(id);
-      final body = await (cached == null ? fetch : fetch.timeout(cachedWait));
-      final detail = _parse(body);
-      await db.contentCacheDao.putTitle(
-        titleId: id,
-        payload: body,
-        contentVersion: detail.summary.contentVersion,
-      );
-      return detail;
+      return await fetch.timeout(cachedWait);
+    } on TimeoutException {
+      unawaited(fetch.then((_) => onLate?.call(), onError: (_) {}));
     } catch (_) {
-      if (cached != null) return _parse(cached.payload);
-      rethrow;
+      // Offline or a server error: the older copy below.
+    }
+    onStale?.call();
+    return cached;
+  }
+
+  /// The cached copy; null when there is none or it does not parse.
+  Future<TitleDetail?> _cached(String id) async {
+    final row = await db.contentCacheDao.title(id);
+    if (row == null) return null;
+    try {
+      return _parse(row.payload);
+    } catch (_) {
+      return null;
     }
   }
 
+  Future<TitleDetail> _store(String id, String body) async {
+    final detail = _parse(body);
+    await db.contentCacheDao.putTitle(
+      titleId: id,
+      payload: body,
+      contentVersion: detail.summary.contentVersion,
+    );
+    return detail;
+  }
+
+  /// Whether [cached] is the edition the catalogue describes. Versions are
+  /// compared for equality, with the import date: a rebuilt server database
+  /// counts from 1 again, so new content can carry the same or a lower
+  /// version than the cached copy.
+  static bool _isCurrent(TitleDetail cached, int? version, DateTime? updated) =>
+      (version == null || cached.summary.contentVersion == version) &&
+      (updated == null || cached.summary.updatedAt.isAtSameMomentAs(updated));
+
   /// "Stale titles" (3.6): refetch, in the background and at most
-  /// [parallel] at once, every cached title in [ids] whose catalogue
-  /// `content_version` is higher than the cached one. Uncached titles wait
+  /// [parallel] at once, every cached title in [ids] that is not the
+  /// catalogue's edition ([_isCurrent]). Uncached titles wait
   /// until they are opened. Returns how many were refreshed.
   Future<int> refreshStale(
     Catalogue catalogue,
     Iterable<String> ids, {
     int parallel = 3,
   }) async {
-    final queue = <({String id, int version})>[];
+    final queue = <TitleSummary>[];
     for (final id in ids.toSet()) {
       final summary = catalogue.title(id);
-      final cached = await db.contentCacheDao.title(id);
+      final cached = await _cached(id);
       if (summary != null &&
           cached != null &&
-          cached.contentVersion < summary.contentVersion) {
-        queue.add((id: id, version: summary.contentVersion));
+          !_isCurrent(cached, summary.contentVersion, summary.updatedAt)) {
+        queue.add(summary);
       }
     }
     var refreshed = 0;
@@ -91,8 +122,12 @@ class ContentRepository {
       while (queue.isNotEmpty) {
         final next = queue.removeAt(0);
         try {
-          final t = await title(next.id, catalogueVersion: next.version);
-          if (t.summary.contentVersion >= next.version) refreshed++;
+          final t = await title(
+            next.id,
+            catalogueVersion: next.contentVersion,
+            updatedAt: next.updatedAt,
+          );
+          if (_isCurrent(t, next.contentVersion, next.updatedAt)) refreshed++;
         } catch (_) {
           // Offline: the cached copy keeps working.
         }

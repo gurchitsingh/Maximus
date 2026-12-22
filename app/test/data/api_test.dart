@@ -14,6 +14,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:maximus/data/api/api_client.dart';
 import 'package:maximus/data/api/api_content_source.dart';
 import 'package:maximus/data/api/api_error.dart';
+import 'package:maximus/data/api/media_url.dart';
 import 'package:maximus/data/db/app_database.dart';
 import 'package:maximus/data/models/catalogue.dart';
 import 'package:maximus/data/repositories/content_repository.dart';
@@ -297,6 +298,22 @@ void main() {
       expect(server.requests.single.receiveTimeout, wakeBudget);
     });
 
+    test('a request that never ends is cut off as offline', () async {
+      // Headers or a body that trickle in never trip dio's own timeouts.
+      server.routes['/ok'] = (_) => const Reply(200, '{}');
+      final hung = ApiClient(
+        dio: Dio()..httpClientAdapter = server,
+        requestCap: const Duration(milliseconds: 50),
+      );
+      await hung.get('/ok');
+      server.delay = const Duration(seconds: 1);
+      await expectLater(hung.get('/ok'), throwsA(predicate(isOfflineError)));
+      await expectLater(
+        hung.send('POST', '/ok'),
+        throwsA(predicate(isOfflineError)),
+      );
+    });
+
     test('a slow fetch does not hold up the saved catalogue', () async {
       server.serve('/v1/catalogue', catalogueBody, '"c1"');
       await repo.catalogue();
@@ -403,6 +420,52 @@ void main() {
       expect(t.summary.contentVersion, 9);
       final row = await db.contentCacheDao.title('roman-history');
       expect((row!.contentVersion, row.etag), (9, '"r9"'));
+    });
+
+    test(
+      'a rebuilt server database: same or lower version, new date',
+      () async {
+        const path = '../backend/data/samples/roman-history.json';
+        server.serve(
+          '/v1/titles/roman-history',
+          jsonEncode(withVersion(path, 3)),
+          '"old"',
+        );
+        await repo.title('roman-history');
+        for (final v in [3, 1]) {
+          final date = '2027-01-0${v}T00:00:00Z';
+          server.serve(
+            '/v1/titles/roman-history',
+            jsonEncode(withVersion(path, v)..['updated_at'] = date),
+            '"new$v"',
+          );
+          final t = await repo.title(
+            'roman-history',
+            catalogueVersion: v,
+            updatedAt: DateTime.parse(date),
+          );
+          expect(t.summary.contentVersion, v);
+          expect(t.summary.updatedAt, DateTime.parse(date));
+          final hits = server.hits('/v1/titles/roman-history');
+          await repo.title(
+            'roman-history',
+            catalogueVersion: v,
+            updatedAt: DateTime.parse(date),
+          );
+          expect(server.hits('/v1/titles/roman-history'), hits);
+        }
+      },
+    );
+
+    test('a cached copy that no longer parses is fetched again', () async {
+      await db.contentCacheDao.putTitle(
+        titleId: 'roman-history',
+        payload: '{}',
+        contentVersion: 1,
+      );
+      server.serve('/v1/titles/roman-history', romanBody, '"r1"');
+      final t = await repo.title('roman-history', catalogueVersion: 1);
+      expect(t.lessons, isNotEmpty);
     });
 
     test('404 is TitleNotFound; a bad id never builds a path', () async {
@@ -558,6 +621,35 @@ void main() {
       );
     });
 
+    test('refetches when the version fell or only the date moved', () async {
+      const path = '../backend/data/samples/roman-history.json';
+      server.serve(
+        '/v1/titles/roman-history',
+        jsonEncode(withVersion(path, 5)),
+        '"r5"',
+      );
+      await repo.title('roman-history');
+      for (final (v, date) in [
+        (1, '2027-01-01T00:00:00Z'),
+        (1, '2027-01-02T00:00:00Z'),
+      ]) {
+        server.serve(
+          '/v1/titles/roman-history',
+          jsonEncode(withVersion(path, v)..['updated_at'] = date),
+          '"$date"',
+        );
+        final json = jsonDecode(catalogueBody) as Map<String, dynamic>;
+        (json['titles'] as List).cast<Map<String, dynamic>>().firstWhere(
+            (s) => s['id'] == 'roman-history',
+          )
+          ..['content_version'] = v
+          ..['updated_at'] = date;
+        final c = Catalogue.fromJson(json);
+        expect(await repo.refreshStale(c, ['roman-history']), 1);
+        expect(await repo.refreshStale(c, ['roman-history']), 0);
+      }
+    });
+
     test('offline refresh keeps the cached copies', () async {
       server.serve('/v1/titles/roman-history', romanBody, '"r1"');
       final t = await repo.title('roman-history');
@@ -571,6 +663,22 @@ void main() {
       ]);
       expect(n, 0);
       expect(await db.contentCacheDao.title('roman-history'), isNotNull);
+    });
+  });
+
+  group('media URLs', () {
+    test('the emulator address becomes the API address the app uses', () {
+      const base = 'http://192.168.1.5:8000/';
+      expect(
+        resolveMediaUrl('http://10.0.2.2:8000/media/a/i.png', base: base),
+        'http://192.168.1.5:8000/media/a/i.png',
+      );
+      for (final other in [
+        'https://cdn.example.net/media/a/i.png',
+        'http://10.0.2.2:8000/other/i.png',
+      ]) {
+        expect(resolveMediaUrl(other, base: base), other);
+      }
     });
   });
 
