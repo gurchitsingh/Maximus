@@ -10,6 +10,7 @@ import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
 import '../../core/util/colors.dart';
 import '../../core/widgets/widgets.dart';
+import '../../data/api/api_error.dart';
 import '../../data/db/app_database.dart';
 import '../../data/providers.dart';
 import '../quiz/quiz_providers.dart' show quizResultsProvider;
@@ -77,16 +78,29 @@ class JourneyScreen extends ConsumerWidget {
         ),
         Expanded(
           child: journey.when(
+            // Retrying after an error shows the skeleton, not the old error.
+            skipLoadingOnRefresh: journey.hasValue,
             loading: () => const Padding(
               padding: EdgeInsets.all(20),
               child: TextSkeleton(lines: 8),
             ),
-            error: (_, _) => ErrorState(
-              title: 'Not available offline',
-              body: 'Connect to the internet to open this topic.',
-              offline: true,
-              onRetry: () => ref.invalidate(titleDetailProvider(titleId)),
-            ),
+            error: (error, _) {
+              void retry() => ref.invalidate(titleDetailProvider(titleId));
+              return isOfflineError(error)
+                  ? ErrorState(
+                      title: 'Not available offline',
+                      body: 'Connect to the internet to open this topic.',
+                      offline: true,
+                      onRetry: retry,
+                    )
+                  : ErrorState(
+                      title: 'Could not open this topic',
+                      body:
+                          'Something went wrong on our side. '
+                          'Try again in a moment.',
+                      onRetry: retry,
+                    );
+            },
             data: (j) => j.nodes.isEmpty
                 ? EmptyState(
                     title: 'No lessons yet',

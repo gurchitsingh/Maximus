@@ -1,12 +1,25 @@
 // Journey path (FLOW 4, LESSON_FORMAT 4.1): order, states, Continue.
+import 'dart:async';
 import 'dart:convert';
 
+import 'package:drift/native.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart' show Navigator;
+import 'package:maximus/core/widgets/widgets.dart';
+import 'package:maximus/data/api/api_error.dart';
 import 'package:maximus/data/db/app_database.dart';
 import 'package:maximus/data/models/title.dart';
+import 'package:maximus/data/providers.dart';
+import 'package:maximus/data/repositories/content_repository.dart';
 import 'package:maximus/features/journey/journey.dart';
+import 'package:maximus/features/journey/journey_screen.dart';
 
+import '../app_harness.dart';
 import '../fakes/v2_content.dart';
+import '../helpers.dart';
+
+const _roman = 'roman-history';
 
 Lesson lesson(int i) => Lesson(
   id: 't.l0$i',
@@ -32,7 +45,132 @@ QuizResultRow result(String titleId, List<String> ids) => QuizResultRow(
   takenAt: DateTime.utc(2026),
 );
 
+/// Title fetches fail with [error] while it is set, wait on [gate] if any.
+class FlakySource extends SyncDevSource {
+  Object? error;
+  Completer<void>? gate;
+  String? body;
+  int titleCalls = 0;
+
+  @override
+  Future<String> titleJson(String id) async {
+    titleCalls++;
+    await gate?.future;
+    if (error case final e?) throw e;
+    return body ?? await super.titleJson(id);
+  }
+}
+
 void main() {
+  group('loading', () {
+    const offline = ApiException(code: ApiException.offline);
+    const broken = ApiException(code: 'internal_error', status: 500);
+
+    for (final (error, title) in [
+      (offline, 'Not available offline'),
+      (broken, 'Could not open this topic'),
+    ]) {
+      testWidgets('a failed fetch shows "$title", retry loads', (tester) async {
+        usePixel8(tester);
+        final source = FlakySource()..error = error;
+        await AppHarness.pump(tester, contentSource: source);
+        unawaited(
+          openJourney(tester.element(find.byType(Navigator).last), _roman),
+        );
+        await AppHarness.settle(tester);
+        expect(find.text(title), findsOneWidget);
+        expect(source.titleCalls, 1, reason: 'no hidden automatic retries');
+
+        // Retry shows that it is working, then the journey.
+        source
+          ..error = null
+          ..gate = Completer<void>();
+        await tester.tap(find.text('Try again'));
+        await AppHarness.settle(tester);
+        expect(find.byType(TextSkeleton), findsOneWidget);
+        source.gate!.complete();
+        await AppHarness.settle(tester);
+        expect(find.byType(JourneyNodeTile), findsWidgets);
+      });
+    }
+
+    test('a fetch slower than the wait replaces the old copy', () async {
+      final db = AppDatabase(NativeDatabase.memory());
+      final source = FlakySource();
+      final c = ProviderContainer(
+        overrides: [
+          databaseProvider.overrideWithValue(db),
+          contentSourceProvider.overrideWithValue(source),
+          contentRepositoryProvider.overrideWithValue(
+            ContentRepository(db, source, cachedWait: Duration.zero),
+          ),
+        ],
+      );
+      addTearDown(() async {
+        c.dispose();
+        await db.close();
+      });
+      final old = jsonDecode(await source.titleJson(_roman))
+        ..['content_version'] = 77
+        ..['name'] = 'Old';
+      await db.contentCacheDao.putTitle(
+        titleId: _roman,
+        payload: jsonEncode(old),
+        contentVersion: 77,
+      );
+      source.gate = Completer<void>();
+      final sub = c.listen(titleDetailProvider(_roman), (_, _) {});
+      final first = await c.read(titleDetailProvider(_roman).future);
+      expect(first.summary.name, 'Old');
+      source.gate!.complete();
+      for (var i = 0; i < 100 && sub.read().value?.summary.name == 'Old'; i++) {
+        await Future<void>.delayed(const Duration(milliseconds: 10));
+      }
+      expect(sub.read().value!.summary.name, isNot('Old'));
+    });
+
+    test(
+      'an old copy shown offline is checked again on the next open',
+      () async {
+        final db = AppDatabase(NativeDatabase.memory());
+        final source = FlakySource();
+        final c = ProviderContainer(
+          overrides: [
+            databaseProvider.overrideWithValue(db),
+            contentSourceProvider.overrideWithValue(source),
+          ],
+        );
+        addTearDown(() async {
+          c.dispose();
+          await db.close();
+        });
+        final old = jsonDecode(await source.titleJson(_roman))
+          ..['content_version'] = 77
+          ..['name'] = 'Old';
+        await db.contentCacheDao.putTitle(
+          titleId: _roman,
+          payload: jsonEncode(old),
+          contentVersion: 77,
+        );
+        source.error = offline;
+        Future<String> open() async {
+          final sub = c.listen(titleDetailProvider(_roman), (_, _) {});
+          final d = await c.read(titleDetailProvider(_roman).future);
+          sub.close();
+          await Future<void>.delayed(Duration.zero);
+          return d.summary.name;
+        }
+
+        expect(await open(), 'Old');
+        source.error = null;
+        expect(await open(), isNot('Old'));
+        final calls = source.titleCalls;
+        await open();
+        expect(source.titleCalls, calls, reason: 'current: no more fetches');
+      },
+    );
+  });
+
   final five = [for (var i = 1; i <= 5; i++) lesson(i)];
 
   test('order: lessons in pairs, a quiz after each pair, final test last', () {

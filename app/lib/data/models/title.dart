@@ -4,6 +4,8 @@
 import 'package:json_annotation/json_annotation.dart';
 import 'package:meta/meta.dart';
 
+import '../api/media_url.dart';
+
 part 'title.g.dart';
 
 /// Catalogue item = the summary fields of a title (2.1).
@@ -354,7 +356,10 @@ class ContentImage {
   });
 
   factory ContentImage.fromJson(Map<String, dynamic> json) =>
-      _$ContentImageFromJson(json);
+      _$ContentImageFromJson({
+        ...json,
+        'url': resolveMediaUrl(json['url'] as String),
+      });
 
   final String id;
   final String titleId;

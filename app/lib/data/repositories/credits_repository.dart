@@ -91,4 +91,5 @@ final creditsRepositoryProvider = Provider<CreditsRepository>(
 
 final creditsProvider = FutureProvider.autoDispose<CreditsData>(
   (ref) => ref.watch(creditsRepositoryProvider).load(),
+  retry: (_, _) => null,
 );

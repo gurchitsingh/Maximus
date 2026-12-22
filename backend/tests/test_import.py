@@ -8,6 +8,7 @@ from sqlalchemy import inspect
 from app.config import BACKEND_DIR
 from app.db import Base, make_engine
 from app.models import Lesson, Title
+from app.services.store import now_iso
 from ingest.cli import main as cli_main
 from ingest.import_title import import_title, reading_minutes
 from tests.conftest import SAMPLES, schema_errors
@@ -29,6 +30,18 @@ def test_reimport_unchanged_keeps_version_and_change_bumps(seeded):
         assert t.content_version == 2 and t.updated_at != "2026-11-22T00:00:00Z"
         assert db.get(Lesson, "chanakya.l01").heading == "A new heading"
         assert db.query(Lesson).filter_by(title_id="chanakya").count() == len(data["lessons"])  # replaced as a set
+
+
+def test_rebuilt_database_restarts_the_version_with_a_new_date(session_factory):
+    """content_version alone cannot tell two databases apart: a rebuilt one starts at 1 again. The catalogue's
+    updated_at (stamped at import) is what tells the app its cached copy is from an older database."""
+    data = json.loads((SAMPLES / "chanakya.json").read_text("utf-8"))
+    del data["content_version"], data["updated_at"]  # as in data/titles/*.json
+    with session_factory() as db:
+        before = now_iso()
+        assert import_title(db, data) == "created"
+        t = db.get(Title, "chanakya")
+        assert t.content_version == 1 and t.updated_at >= before
 
 
 def test_removed_child_disappears_on_reimport(seeded):
