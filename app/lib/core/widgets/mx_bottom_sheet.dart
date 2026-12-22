@@ -47,10 +47,14 @@ class MxSheetPage<T> extends Page<T> {
     super.restorationId,
     required this.builder,
     this.banner,
+    this.wrap,
   });
 
   final WidgetBuilder builder;
   final Widget? banner;
+
+  /// Put around the whole sheet, frame included (a topic's colours).
+  final Widget Function(Widget sheet)? wrap;
 
   @override
   Route<T> createRoute(BuildContext context) => ModalBottomSheetRoute<T>(
@@ -63,7 +67,10 @@ class MxSheetPage<T> extends Page<T> {
     sheetAnimationStyle: MxMotion.reduced(context)
         ? AnimationStyle.noAnimation
         : null,
-    builder: (ctx) => MxSheetFrame(banner: banner, child: builder(ctx)),
+    builder: (ctx) {
+      final sheet = MxSheetFrame(banner: banner, child: Builder(builder: builder));
+      return wrap?.call(sheet) ?? sheet;
+    },
   );
 }
 
@@ -100,7 +107,7 @@ class MxSheetFrame extends StatelessWidget {
               children: [
                 if (banner != null)
                   SizedBox(
-                    height: 200,
+                    height: 264,
                     child: Stack(
                       fit: StackFit.expand,
                       children: [

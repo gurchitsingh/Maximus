@@ -46,7 +46,7 @@ void main() {
 
     await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
     expect(find.text('Add to study list'), findsOneWidget);
-    expect(find.text('6 lessons · 14 min'), findsOneWidget);
+    expect(find.text('6 lessons, 14 min'), findsOneWidget);
     expect(find.text('How does it look?'), findsOneWidget);
 
     await tapAndSettle(tester, find.text('Add to study list'));
@@ -68,7 +68,7 @@ void main() {
       findsOneWidget,
     );
 
-    await tapAndSettle(tester, find.bySemanticsLabel('Like'));
+    await tapAndSettle(tester, find.bySemanticsLabel('Like it'));
     expect(find.text('Noted. Similar topics move up.'), findsOneWidget);
     final ratings = await AppHarness.run(tester, h.db.select(h.db.ratings).get);
     expect(ratings.single.value, 1);
@@ -80,7 +80,7 @@ void main() {
     expect(after.pctOf('chanakya')!, greaterThanOrEqualTo(chanakyaBefore));
 
     // Re-tapping the chosen thumb clears the rating.
-    await tapAndSettle(tester, find.bySemanticsLabel('Like'));
+    await tapAndSettle(tester, find.bySemanticsLabel('Like it'));
     expect(find.text('How does it look?'), findsOneWidget);
     expect(
       // A removed rating is a tombstone until synced (CONTRACTS 15.5).
@@ -149,7 +149,7 @@ void main() {
     expect(find.text('6 of 6 lessons read'), findsOneWidget);
     await tapAndSettle(tester, find.bySemanticsLabel('Back'));
     await tapAndSettle(tester, find.text('Home'));
-    expect(find.textContaining('CONTINUE · ROMAN HISTORY'), findsOneWidget);
+    expect(find.byType(ResumeCard), findsOneWidget);
     // Reading signals switch the badges on (lessons read, CONTRACTS 6.1).
     expect(containerOf(tester).read(matchProvider).badges, isTrue);
 

@@ -56,7 +56,7 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
 
     final featured = c.title(c.featuredId ?? '');
     // Most recent rating up names the "Because you liked" row (6.3).
-    final likedId = ratings.where((r) => r.value == 1).firstOrNull?.titleId;
+    final likedId = ratings.where((r) => r.value > 0).firstOrNull?.titleId;
     final liked = likedId == null ? null : c.title(likedId);
     final people = [
       for (final g in c.groups.where((g) => g.people))

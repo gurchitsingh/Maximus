@@ -73,10 +73,11 @@ class ProfileScreen extends ConsumerWidget {
     ]..sort();
     final since = opened.firstOrNull;
 
-    return ListView(
+    return SingleChildScrollView(
       primary: false,
       padding: EdgeInsets.only(bottom: MxNavBar.clearance(context)),
-      children: [
+      child: Column(
+        children: [
         _Header(
           name: name.isEmpty ? 'Your profile' : name,
           line: since == null
@@ -138,6 +139,7 @@ class ProfileScreen extends ConsumerWidget {
           ),
         ],
       ],
+      ),
     );
   }
 }

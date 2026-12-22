@@ -19,8 +19,11 @@ abstract final class MxTheme {
   static ThemeData build(
     MxThemeVariant variant, {
     MxTextSize textSize = MxTextSize.medium,
+
+    /// Overrides the theme's own colours (inside a topic).
+    MxColors? colors,
   }) {
-    final c = MxColors.of(variant);
+    final c = colors ?? MxColors.of(variant);
     final scheme = ColorScheme(
       brightness: variant.brightness,
       primary: c.accent,

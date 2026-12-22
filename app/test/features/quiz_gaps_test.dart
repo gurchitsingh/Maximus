@@ -1,5 +1,5 @@
 // The reader's optional start page, the "From lesson N" link that uses it,
-// and the Home quiz tile of a v2 title (LESSON_FORMAT 4.4).
+// and the Profile quiz tile of a v2 title (LESSON_FORMAT 4.4).
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -115,10 +115,11 @@ void main() {
     }
   });
 
-  group('Home quiz tile, v2 title', () {
+  group('Profile quiz tile, v2 title', () {
     testWidgets('shows the band of the final test', (tester) async {
       usePixel8(tester);
       final h = await _pump(tester);
+      await _tap(tester, find.text('Profile'));
       await _store(tester, h, _finalIds, 9);
       expect(find.text('Strong, 9 of 12', skipOffstage: false), findsOneWidget);
       expect(find.text('9/12', skipOffstage: false), findsNothing);
@@ -127,6 +128,7 @@ void main() {
     testWidgets('keeps the best final attempt', (tester) async {
       usePixel8(tester);
       final h = await _pump(tester);
+      await _tap(tester, find.text('Profile'));
       await _store(tester, h, _finalIds, 11);
       await _store(tester, h, _finalIds, 6);
       expect(
@@ -141,6 +143,7 @@ void main() {
     ) async {
       usePixel8(tester);
       final h = await _pump(tester);
+      await _tap(tester, find.text('Profile'));
       await _store(tester, h, _miniIds, 5);
       expect(find.byType(ScoreTile, skipOffstage: false), findsNothing);
       expect(find.text('Your quiz scores', skipOffstage: false), findsNothing);

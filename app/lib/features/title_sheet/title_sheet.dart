@@ -1,4 +1,5 @@
-// Title bottom sheet (DESIGN_SPEC 7.10, screens 2.4 and 2.5). Leaders and
+// Topic sheet: the picture with the name on it, match and length on one
+// line, Start, study list, then Love it, Like it or Dislike. Leaders and
 // thinkers get the same sheet until S5 builds the person sheet (12.5).
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
@@ -23,7 +24,42 @@ class TitleSheetBanner extends ConsumerWidget {
     if (c == null || t == null) {
       return ColoredBox(color: context.mx.surfaceRaised);
     }
-    return TitleArt(data: titleArt(t, c.image, crop: PosterCrop.banner));
+    final surface = context.mx.surface;
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        TitleArt(data: titleArt(t, c.image, crop: PosterCrop.hero)),
+        // The picture melts into the sheet, and the name sits on the seam.
+        DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [
+                surface.withValues(alpha: 0),
+                surface.withValues(alpha: 0.75),
+                surface,
+              ],
+              stops: const [0.45, 0.8, 1],
+            ),
+          ),
+        ),
+        Positioned(
+          left: 20,
+          right: 20,
+          bottom: 0,
+          child: Semantics(
+            header: true,
+            child: Text(
+              t.name,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: MxText.lessonTitle.copyWith(color: context.mx.text),
+            ),
+          ),
+        ),
+      ],
+    );
   }
 }
 
@@ -49,12 +85,7 @@ class TitleSheet extends ConsumerWidget {
     final pct = match.pctOf(titleId);
     final reason = match.reasonOf(titleId);
     final added = ref.watch(studyIdsProvider).contains(titleId);
-    final rating = switch (ref.watch(ratingMapProvider)[titleId]) {
-      1 => Rating.up,
-      0 => Rating.okay,
-      -1 => Rating.down,
-      _ => null,
-    };
+    final rating = Rating.of(ref.watch(ratingMapProvider)[titleId]);
     final repo = ref.read(userStateRepositoryProvider);
     final tint = hexColor(t.tint);
     // Owner rule (S6 follow-up): Start until a lesson is marked read, then
@@ -71,45 +102,44 @@ class TitleSheet extends ConsumerWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
       children: [
-        if (pct != null) ...[
-          Text.rich(
-            TextSpan(
-              children: [
-                TextSpan(
-                  text: '$pct% match',
-                  style: MxText.buttonS.copyWith(color: c.accentText),
-                ),
-                if (reason != null)
-                  TextSpan(
-                    text: ' · $reason',
-                    style: MxText.sub.copyWith(
-                      fontWeight: FontWeight.w500,
-                      color: c.textMuted,
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: pct == null
+                  ? const SizedBox.shrink()
+                  : Text.rich(
+                      TextSpan(
+                        children: [
+                          TextSpan(
+                            text: '$pct% match',
+                            style: MxText.buttonS.copyWith(
+                              height: 1.3,
+                              color: c.accentText,
+                            ),
+                          ),
+                          if (reason != null)
+                            TextSpan(
+                              text: ', $reason',
+                              style: MxText.sub.copyWith(
+                                fontWeight: FontWeight.w400,
+                                color: c.textMuted,
+                              ),
+                            ),
+                        ],
+                      ),
                     ),
-                  ),
-              ],
             ),
-          ),
-          const SizedBox(height: 12),
-        ],
-        SheetLettering(
-          lines: t.posterLines,
-          kind: MxLettering.parse(t.lettering),
+            const SizedBox(width: 16),
+            Text(
+              lessonsMeta(t),
+              style: MxText.sub.copyWith(color: c.textMuted),
+            ),
+          ],
         ),
-        const SizedBox(height: 12),
+        const SizedBox(height: 14),
         Text(t.brief, style: MxText.bodyL.copyWith(color: c.text)),
-        const SizedBox(height: 12),
-        Text(lessonsMeta(t), style: MxText.meta.copyWith(color: c.textMuted)),
-        const SizedBox(height: 16),
-        RatingButtons(
-          value: rating,
-          onChanged: (r) => repo.setRating(titleId, switch (r) {
-            Rating.up => 1,
-            Rating.okay => 0,
-            Rating.down => -1,
-            null => null,
-          }),
-        ),
+        const SizedBox(height: 4),
         const SizedBox(height: 16),
         TintButton(
           label: startLabel,
@@ -139,6 +169,11 @@ class TitleSheet extends ConsumerWidget {
         AccentOutlineButton.studyList(
           added: added,
           onPressed: () => repo.setOnStudyList(titleId, !added),
+        ),
+        const SizedBox(height: 24),
+        RatingButtons(
+          value: rating,
+          onChanged: (r) => repo.setRating(titleId, r?.value),
         ),
       ],
     );

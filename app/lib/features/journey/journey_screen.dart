@@ -1,6 +1,7 @@
-// Journey map, the home of a title (FLOW 4): a vertical path of lessons,
+// Journey map, the home of a title (FLOW 4): a winding path of lessons,
 // a mini quiz after every 2 lessons and the final test. Nothing is locked:
 // every node opens at any time. Continue opens the next unfinished node.
+import 'package:flutter/foundation.dart' show listEquals;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -15,6 +16,7 @@ import '../../data/db/app_database.dart';
 import '../../data/providers.dart';
 import '../quiz/quiz_providers.dart' show quizResultsProvider;
 import '../quiz/title_quizzes.dart';
+import '../shared/title_visuals.dart';
 import 'journey.dart';
 
 /// The journey of [titleId] with live done states.
@@ -116,7 +118,7 @@ class JourneyScreen extends ConsumerWidget {
   }
 }
 
-class _JourneyBody extends StatelessWidget {
+class _JourneyBody extends StatefulWidget {
   const _JourneyBody({
     required this.titleId,
     required this.journey,
@@ -128,52 +130,83 @@ class _JourneyBody extends StatelessWidget {
   final Color tint;
 
   @override
+  State<_JourneyBody> createState() => _JourneyBodyState();
+}
+
+class _JourneyBodyState extends State<_JourneyBody> {
+  final _scroll = ScrollController();
+
+  @override
+  void initState() {
+    super.initState();
+    // Open on the next step, a little above the middle.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || !_scroll.hasClients) return;
+      final i = widget.journey.nodes.indexWhere(
+        (n) => n.state == JourneyState.current,
+      );
+      final p = _scroll.position;
+      final y = i * JourneyPath.stepOf(context) - p.viewportDimension * 0.35;
+      if (y > 0) _scroll.jumpTo(y.clamp(0, p.maxScrollExtent));
+    });
+  }
+
+  @override
+  void dispose() {
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     final c = context.mx;
+    final journey = widget.journey;
     final next = journey.next;
     final first = journey.nodes.first;
+    void open(JourneyNode n) => openJourneyNode(context, widget.titleId, n);
     return Column(
       children: [
-        Expanded(
-          child: ListView(
-            padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              MxProgressBar(
+                value: journey.lessonCount == 0
+                    ? 0
+                    : journey.lessonsDone / journey.lessonCount,
+                fill: c.success,
+                quiz: true,
+              ),
+              const SizedBox(height: 8),
               Text(
                 '${journey.lessonsDone} of ${journey.lessonCount} lessons read',
                 style: MxText.sub.copyWith(color: c.textMuted),
               ),
-              const SizedBox(height: 4),
-              Text(
-                'Open any step, in any order.',
-                style: MxText.sub.copyWith(color: c.textMuted),
-              ),
-              const SizedBox(height: 14),
-              for (var i = 0; i < journey.nodes.length; i++)
-                JourneyNodeTile(
-                  node: journey.nodes[i],
-                  tint: tint,
-                  isFirst: i == 0,
-                  isLast: i == journey.nodes.length - 1,
-                  onTap: () =>
-                      openJourneyNode(context, titleId, journey.nodes[i]),
-                ),
             ],
           ),
         ),
-        Container(
-          padding: const EdgeInsets.fromLTRB(20, 10, 20, 12),
-          decoration: BoxDecoration(
-            color: c.surface,
-            border: Border(top: BorderSide(color: c.divider)),
+        Expanded(
+          child: SingleChildScrollView(
+            controller: _scroll,
+            padding: const EdgeInsets.only(top: 8, bottom: 16),
+            child: JourneyPath(
+              nodes: journey.nodes,
+              titleId: widget.titleId,
+              onOpen: open,
+            ),
           ),
+        ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(20, 10, 20, 12),
           child: Semantics(
             hint: next == null
                 ? 'Opens lesson 1'
                 : 'Opens ${next.label}: ${next.description}',
             child: TintButton(
               label: next == null ? 'Read again' : 'Continue',
-              tint: tint,
-              onPressed: () => openJourneyNode(context, titleId, next ?? first),
+              tint: widget.tint,
+              onPressed: () => open(next ?? first),
             ),
           ),
         ),
@@ -182,62 +215,215 @@ class _JourneyBody extends StatelessWidget {
   }
 }
 
-/// One step of the path: marker on the line, label and one-line description.
-class JourneyNodeTile extends StatelessWidget {
-  const JourneyNodeTile({
+/// The steps strung along a curve that swings from side to side. The part
+/// already walked is drawn in green.
+class JourneyPath extends StatelessWidget {
+  const JourneyPath({
     super.key,
-    required this.node,
-    required this.tint,
-    required this.onTap,
-    this.isFirst = false,
-    this.isLast = false,
+    required this.nodes,
+    required this.titleId,
+    required this.onOpen,
   });
 
-  final JourneyNode node;
-  final Color tint;
-  final VoidCallback onTap;
-  final bool isFirst;
-  final bool isLast;
+  final List<JourneyNode> nodes;
+  final String titleId;
+  final ValueChanged<JourneyNode> onOpen;
+
+  /// Where each step sits across the width; the pattern repeats.
+  static const _swing = [0.44, 0.63, 0.71, 0.55, 0.36, 0.2, 0.18, 0.31];
+
+  /// Height of one step at the current text size.
+  static double stepOf(BuildContext context) =>
+      MediaQuery.textScalerOf(context).scale(104);
 
   @override
   Widget build(BuildContext context) {
     final c = context.mx;
+    final step = stepOf(context);
+    return LayoutBuilder(
+      builder: (context, box) {
+        final centres = [
+          for (var i = 0; i < nodes.length; i++)
+            Offset(
+              box.maxWidth * _swing[i % _swing.length],
+              step * i + step / 2,
+            ),
+        ];
+        // Walked as far as the last step of the unbroken run of done ones.
+        var walked = 0;
+        while (walked < nodes.length && nodes[walked].isDone) {
+          walked++;
+        }
+        return SizedBox(
+          height: step * nodes.length,
+          child: CustomPaint(
+            painter: _PathPainter(
+              centres: centres,
+              walked: walked,
+              done: c.success,
+              ahead: c.surfaceRaised,
+            ),
+            child: Column(
+              children: [
+                for (final (i, n) in nodes.indexed)
+                  SizedBox(
+                    height: step,
+                    child: JourneyNodeTile(
+                      node: n,
+                      titleId: titleId,
+                      centre: centres[i].dx,
+                      width: box.maxWidth,
+                      onTap: () => onOpen(n),
+                    ),
+                  ),
+              ],
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _PathPainter extends CustomPainter {
+  _PathPainter({
+    required this.centres,
+    required this.walked,
+    required this.done,
+    required this.ahead,
+  });
+
+  final List<Offset> centres;
+  final int walked;
+  final Color done;
+  final Color ahead;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    for (var i = 1; i < centres.length; i++) {
+      final a = centres[i - 1], b = centres[i];
+      final mid = (a.dy + b.dy) / 2;
+      canvas.drawPath(
+        Path()
+          ..moveTo(a.dx, a.dy)
+          ..cubicTo(a.dx, mid, b.dx, mid, b.dx, b.dy),
+        Paint()
+          ..color = i <= walked ? done : ahead
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 5
+          ..strokeCap = StrokeCap.round,
+      );
+    }
+  }
+
+  @override
+  bool shouldRepaint(_PathPainter old) =>
+      old.walked != walked ||
+      old.done != done ||
+      old.ahead != ahead ||
+      !listEquals(old.centres, centres);
+}
+
+/// One step: a round picture for a lesson, a squarer one with a cup for a
+/// quiz, and its name on the roomier side.
+class JourneyNodeTile extends ConsumerWidget {
+  const JourneyNodeTile({
+    super.key,
+    required this.node,
+    required this.titleId,
+    required this.centre,
+    required this.width,
+    required this.onTap,
+  });
+
+  final JourneyNode node;
+  final String titleId;
+
+  /// Centre of the picture across [width].
+  final double centre;
+  final double width;
+  final VoidCallback onTap;
+
+  static const _size = 68.0;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final c = context.mx;
     final current = node.state == JourneyState.current;
     final done = node.isDone;
     final quiz = node.kind != JourneyKind.lesson;
-    final line = c.divider;
+    final ring = done ? c.success : (current ? c.accent : c.surfaceRaised);
+    final cat = ref.watch(catalogueProvider).value;
+    final title = cat?.title(titleId);
 
-    final marker = Container(
-      width: 36,
-      height: 36,
-      alignment: Alignment.center,
+    final face = Container(
+      width: _size,
+      height: _size,
+      clipBehavior: Clip.antiAlias,
       decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        color: done ? c.accent : (current ? c.surfaceRaised : c.surface),
-        border: Border.all(
-          color: done ? c.accent : (current ? c.accentText : line),
-          width: current ? 3 : 2,
-        ),
+        color: c.surface,
+        borderRadius: BorderRadius.circular(quiz ? 22 : _size / 2),
       ),
-      child: done
-          ? MxIcon(MxIcons.check, size: 18, color: c.onAccent)
-          : quiz
-          ? MxIcon(
-              MxIcons.quiz,
-              size: 18,
-              color: current ? c.accentText : c.textMuted,
+      foregroundDecoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(quiz ? 22 : _size / 2),
+        border: Border.all(color: ring, width: current ? 4 : 3),
+      ),
+      child: quiz || title == null
+          ? Center(
+              child: MxIcon(
+                quiz ? MxIcons.trophy : MxIcons.book,
+                size: 28,
+                color: done || current ? c.accentText : c.textMuted,
+              ),
             )
-          : FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Text(
-                '${node.lesson?.index ?? ''}',
-                style: MxText.meta.copyWith(
-                  color: current ? c.accentText : c.text,
-                ),
+          // Steps still ahead are dimmed, never locked.
+          : Opacity(
+              opacity: done || current ? 1 : 0.55,
+              child: TitleArt(
+                data: titleArt(title, cat!.image, crop: PosterCrop.square),
               ),
             ),
     );
 
+    final right = centre < width / 2;
+    final label = Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      crossAxisAlignment: right
+          ? CrossAxisAlignment.start
+          : CrossAxisAlignment.end,
+      children: [
+        Text(
+          current ? '${node.label}, up next' : node.label,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: MxText.caption.copyWith(
+            color: current ? c.accentText : c.textMuted,
+          ),
+        ),
+        const SizedBox(height: 2),
+        Text(
+          node.description,
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
+          textAlign: right ? TextAlign.start : TextAlign.end,
+          style: MxText.hint.copyWith(
+            height: 1.25,
+            color: done || current ? c.text : c.textMuted,
+          ),
+        ),
+        if (node.result case final result?) ...[
+          const SizedBox(height: 2),
+          Text(
+            'Best: $result',
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: MxText.caption.copyWith(color: c.accentText),
+          ),
+        ],
+      ],
+    );
+
+    const gap = _size / 2 + 14;
     return Semantics(
       button: true,
       selected: current,
@@ -245,82 +431,51 @@ class JourneyNodeTile extends StatelessWidget {
       excludeSemantics: true,
       child: InkWell(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(MxRadius.thumb),
-        child: IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              SizedBox(
-                width: 44,
-                child: Column(
+        overlayColor: WidgetStatePropertyAll(c.text.withValues(alpha: 0.06)),
+        child: Stack(
+          children: [
+            Positioned(
+              left: centre - _size / 2,
+              top: 0,
+              bottom: 0,
+              child: Center(
+                child: Stack(
+                  clipBehavior: Clip.none,
                   children: [
-                    Container(
-                      width: 2,
-                      height: 12,
-                      color: isFirst ? null : line,
-                    ),
-                    marker,
-                    Expanded(
-                      child: Container(width: 2, color: isLast ? null : line),
-                    ),
+                    face,
+                    if (done)
+                      Positioned(
+                        right: -3,
+                        bottom: -3,
+                        child: Container(
+                          width: 26,
+                          height: 26,
+                          alignment: Alignment.center,
+                          decoration: BoxDecoration(
+                            shape: BoxShape.circle,
+                            color: c.success,
+                            border: Border.all(color: c.bg, width: 3),
+                          ),
+                          child: MxIcon(
+                            MxIcons.check,
+                            size: 13,
+                            strokeWidth: 3.5,
+                            color: c.bg,
+                          ),
+                        ),
+                      ),
                   ],
                 ),
               ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Padding(
-                  padding: const EdgeInsets.only(top: 12, bottom: 18),
-                  child: Container(
-                    padding: current
-                        ? const EdgeInsets.fromLTRB(12, 8, 12, 10)
-                        : EdgeInsets.zero,
-                    decoration: current
-                        ? BoxDecoration(
-                            color: c.surfaceRaised,
-                            borderRadius: BorderRadius.circular(MxRadius.thumb),
-                          )
-                        : null,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Wrap(
-                          spacing: 8,
-                          crossAxisAlignment: WrapCrossAlignment.center,
-                          children: [
-                            Text(
-                              node.label,
-                              style: MxText.rowTitle.copyWith(
-                                color: current ? c.accentText : c.text,
-                              ),
-                            ),
-                            if (current)
-                              Text(
-                                'Up next',
-                                style: MxText.caption.copyWith(
-                                  color: c.accentText,
-                                ),
-                              ),
-                          ],
-                        ),
-                        const SizedBox(height: 2),
-                        Text(
-                          node.description,
-                          style: MxText.sub.copyWith(color: c.textMuted),
-                        ),
-                        if (node.result case final result?) ...[
-                          const SizedBox(height: 2),
-                          Text(
-                            'Best: $result',
-                            style: MxText.caption.copyWith(color: c.accentText),
-                          ),
-                        ],
-                      ],
-                    ),
-                  ),
-                ),
-              ),
-            ],
-          ),
+            ),
+            Positioned(
+              left: right ? centre + gap : 16,
+              right: right ? 16 : width - centre + gap,
+              top: 0,
+              bottom: 0,
+              child: label,
+            ),
+          ],
         ),
       ),
     );

@@ -34,6 +34,7 @@ import '../features/quiz/quiz_result_screen.dart';
 import '../features/quiz/quiz_screen.dart';
 import '../features/reader/reader_screen.dart';
 import '../features/settings/settings_screen.dart';
+import '../features/shared/topic_scope.dart';
 import '../features/title_sheet/title_sheet.dart';
 import '../features/topic/topic_shell.dart';
 import 'shell.dart';
@@ -261,6 +262,7 @@ GoRouter buildRouter({
             key: state.pageKey,
             banner: TitleSheetBanner(titleId: id),
             builder: (_) => TitleSheet(titleId: id),
+            wrap: (sheet) => TopicScope(titleId: id, child: sheet),
           );
         },
       ),

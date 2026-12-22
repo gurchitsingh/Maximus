@@ -166,6 +166,11 @@ def test_invalid_records_rejected(client, user, bad):
     assert out["applied"] == [] and out["rejected"][0]["reason"] == "invalid_data"
 
 
+def test_love_it_rating_syncs(client, user):
+    data = {"title_id": "roman-history", "value": 2, "rated_at": T0}
+    assert push(client, user, rec("rating", data=data))["applied"]
+
+
 @pytest.mark.parametrize("answer", ["friend", "instagram", "youtube", "play_store", "other"])
 def test_found_us_syncs(client, user, answer):
     assert push(client, user, rec("setting", rid="found_us", data={"value": answer}))["applied"]

@@ -22,17 +22,17 @@ void main() {
       );
       expect(find.text(Rating.unratedNote), findsOneWidget);
 
-      await tester.tap(find.bySemanticsLabel('Like'));
+      await tester.tap(find.bySemanticsLabel('Like it'));
       await tester.pumpAndSettle();
       expect(value, Rating.up);
       expect(find.text('Noted. Similar topics move up.'), findsOneWidget);
 
-      await tester.tap(find.bySemanticsLabel('Not for me'));
+      await tester.tap(find.bySemanticsLabel('Dislike'));
       await tester.pumpAndSettle();
       expect(value, Rating.down);
       expect(find.text('Noted. You will see less like this.'), findsOneWidget);
 
-      await tester.tap(find.bySemanticsLabel('Not for me'));
+      await tester.tap(find.bySemanticsLabel('Dislike'));
       await tester.pumpAndSettle();
       expect(value, isNull);
     });
@@ -41,7 +41,7 @@ void main() {
       tester,
     ) async {
       await tester.pumpWidget(
-        themed(RatingButtons(value: Rating.okay, onChanged: (_) {})),
+        themed(RatingButtons(value: Rating.up, onChanged: (_) {})),
       );
       await tester.pumpAndSettle();
       final scales = tester

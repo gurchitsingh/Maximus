@@ -65,7 +65,7 @@ String lessonCount(TitleSummary t) =>
     '${t.lessonCount} ${t.lessonCount == 1 ? 'lesson' : 'lessons'}';
 
 String lessonsMeta(TitleSummary t) =>
-    '${t.lessonCount} ${t.lessonCount == 1 ? 'lesson' : 'lessons'} · '
+    '${t.lessonCount} ${t.lessonCount == 1 ? 'lesson' : 'lessons'}, '
     '${t.readingMinutes} min';
 
 void openTitleSheet(BuildContext context, String titleId) =>

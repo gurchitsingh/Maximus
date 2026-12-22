@@ -99,6 +99,8 @@ class FinishOverlay extends StatelessWidget {
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
+                    const Marky(MarkyPose.cheer, height: 210),
+                    const SizedBox(height: 8),
                     Semantics(
                       header: true,
                       child: Text(

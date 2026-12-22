@@ -70,7 +70,8 @@ void main() {
     await _tap(tester, find.bySemanticsLabel('Ancient and medieval').first);
     expect(find.text('1 topic'), findsOneWidget);
     await _tap(tester, find.bySemanticsLabel('Back'));
-    expect(find.text('Explore by era'), findsOneWidget);
+    expect(find.text('1 topic'), findsNothing);
+    expect(find.byType(TextField), findsOneWidget);
   });
 
   testWidgets('reading a lesson lights the streak', (tester) async {

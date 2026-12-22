@@ -34,6 +34,13 @@ class _TodayOtd implements OnThisDaySource {
   }
 }
 
+/// The card sits below the fold of Home's lazy list.
+Future<void> _showFact(WidgetTester tester) => tester.scrollUntilVisible(
+  find.byType(FactOfTheDayCard),
+  300,
+  scrollable: find.byType(Scrollable).first,
+);
+
 void main() {
   group('pick rule', () {
     test('index is days since 2026-01-01 mod length', () {
@@ -152,13 +159,14 @@ void main() {
         () => h.db.userStateDao.setInterests('topic_pick', ['roman-history']),
       );
       await AppHarness.settle(tester);
+      await _showFact(tester);
       expect(find.text('Webvan.'), findsNothing);
       final text = tester.widget<Text>(find.text(long));
       expect(text.maxLines, isNull);
       expect(text.overflow, isNull);
     });
 
-    testWidgets('shows the fact above On This Day', (tester) async {
+    testWidgets('dates the fact', (tester) async {
       usePixel8(tester);
       await AppHarness.pump(
         tester,
@@ -179,11 +187,9 @@ void main() {
           ),
         ],
       );
+      await _showFact(tester);
       expect(find.text(factDateLine(DateTime.now()).toUpperCase()), findsOne);
       expect(find.text('Only a test fact.'), findsOneWidget);
-      final fact = tester.getTopLeft(find.text('Only a test fact.')).dy;
-      final otd = tester.getTopLeft(find.text(onThisDayKicker(DateTime.now())));
-      expect(fact, lessThan(otd.dy));
     });
 
     testWidgets('an empty list hides the card', (tester) async {

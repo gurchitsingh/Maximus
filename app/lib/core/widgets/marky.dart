@@ -41,3 +41,49 @@ class Marky extends StatelessWidget {
     );
   }
 }
+
+/// What Marky says: a rounded card with a tail pointing down at him.
+class SpeechBubble extends StatelessWidget {
+  const SpeechBubble({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => CustomPaint(
+    painter: _BubblePainter(context.mx.surface),
+    child: Padding(
+      padding: const EdgeInsets.fromLTRB(20, 20, 20, 32),
+      child: child,
+    ),
+  );
+}
+
+class _BubblePainter extends CustomPainter {
+  _BubblePainter(this.color);
+
+  final Color color;
+  static const _tail = 12.0;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final paint = Paint()..color = color;
+    final foot = size.height - _tail;
+    canvas.drawRRect(
+      RRect.fromLTRBR(0, 0, size.width, foot, const Radius.circular(24)),
+      paint,
+    );
+    final x = size.width / 2;
+    canvas.drawPath(
+      Path()
+        ..moveTo(x - 14, foot - 1)
+        ..lineTo(x - 3, size.height - 2)
+        ..quadraticBezierTo(x, size.height, x + 3, size.height - 2)
+        ..lineTo(x + 14, foot - 1)
+        ..close(),
+      paint,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_BubblePainter old) => old.color != color;
+}

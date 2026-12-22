@@ -125,7 +125,7 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     await tester.tap(open);
     await tester.pump(const Duration(seconds: 1));
-    expect(find.text('8 lessons · 48 min'), findsOneWidget);
+    expect(find.text('8 lessons, 48 min'), findsOneWidget);
     expect(find.text('Add to study list'), findsWidgets);
   });
 }

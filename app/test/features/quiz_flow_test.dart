@@ -1,5 +1,5 @@
 // S7 done-condition as widget tests: a full quiz on the bundled Roman history
-// bank, stored in drift, with the best score on Home.
+// bank, stored in drift, with the best score on Profile.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
@@ -69,7 +69,7 @@ Future<List<QuizQuestion>> _play(
 }
 
 void main() {
-  testWidgets('full run: feedback, result stored, best score on Home', (
+  testWidgets('full run: feedback, result stored, best score on Profile', (
     tester,
   ) async {
     usePixel8(tester);
@@ -128,6 +128,7 @@ void main() {
     });
 
     await _tap(tester, find.bySemanticsLabel('Back'));
+    await _tap(tester, find.text('Profile'));
     expect(find.text('5/6', skipOffstage: false), findsOneWidget);
 
     await h.dispose(tester);
@@ -173,8 +174,9 @@ void main() {
     expect(find.text('A start. The lessons will help.'), findsOneWidget);
     expect(find.byType(Confetti), findsNothing);
 
-    // Home keeps the best attempt.
+    // Profile keeps the best attempt.
     await _tap(tester, find.bySemanticsLabel('Back'));
+    await _tap(tester, find.text('Profile'));
     expect(find.text('6/6', skipOffstage: false), findsOneWidget);
     expect(find.text('0/6', skipOffstage: false), findsNothing);
     await h.dispose(tester);

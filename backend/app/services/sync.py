@@ -58,7 +58,7 @@ class StudyItemData(_Data):
 
 class RatingData(_Data):
     title_id: Slug
-    value: Literal[-1, 0, 1]
+    value: Literal[-1, 0, 1, 2]  # 2 = love it
     rated_at: Stamp
 
 

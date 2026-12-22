@@ -136,16 +136,25 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          Center(
+            child: Marky(
+              celebratesQuizScore(r.score) ? MarkyPose.cheer : MarkyPose.nod,
+              height: 170,
+            ),
+          ),
+          const SizedBox(height: 8),
           Semantics(
             header: true,
             child: Text(
               '${r.score} out of ${r.total}',
+              textAlign: TextAlign.center,
               style: MxText.scoreXL.copyWith(color: c.accentText),
             ),
           ),
           const SizedBox(height: 6),
           Text(
             quizResultMessage(r.score),
+            textAlign: TextAlign.center,
             style: MxText.readerHeading.copyWith(color: c.text),
           ),
           const SizedBox(height: 16),
@@ -270,6 +279,17 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          Center(
+            child: Marky(
+              switch (band) {
+                RatingBand.master => MarkyPose.cheer,
+                RatingBand.strong => MarkyPose.happy,
+                _ => MarkyPose.nod,
+              },
+              height: 170,
+            ),
+          ),
+          const SizedBox(height: 8),
           Text('Final test', style: MxText.sub.copyWith(color: c.textMuted)),
           const SizedBox(height: 6),
           Semantics(

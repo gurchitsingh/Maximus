@@ -10,6 +10,7 @@ import '../../core/theme/tokens.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/providers.dart';
 import '../reader/reader_screen.dart';
+import '../shared/topic_scope.dart';
 
 enum TopicTab { lessons, chat, quiz }
 
@@ -69,13 +70,18 @@ class TopicShell extends ConsumerWidget {
       }
     }
 
-    return Scaffold(
-      backgroundColor: context.mx.bg,
-      body: SafeArea(bottom: false, child: child),
-      bottomNavigationBar: MxNavBar(
-        items: [for (final t in tabs) MxNavItem.topicTabs[t.index]],
-        currentIndex: tabs.indexOf(current),
-        onSelected: select,
+    return TopicScope(
+      titleId: titleId,
+      child: Builder(
+        builder: (context) => Scaffold(
+          backgroundColor: context.mx.bg,
+          body: SafeArea(bottom: false, child: child),
+          bottomNavigationBar: MxNavBar(
+            items: [for (final t in tabs) MxNavItem.topicTabs[t.index]],
+            currentIndex: tabs.indexOf(current),
+            onSelected: select,
+          ),
+        ),
       ),
     );
   }
