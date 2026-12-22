@@ -81,7 +81,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "As prices fell in October 1929, investors began to panic. On Thursday 24 October, a record 12.9 million shares were traded on the New York Stock Exchange. It became known as Black Thursday.\n\nLeading bankers tried to stop the fall. They joined together to buy shares at prices above market value. The same move had worked in an earlier panic in 1907. On Monday 28 October, investors facing calls to repay their loans began selling. For a day or two, the market recovered a little. But the fear had not gone away.",
+          "body": "As prices fell in October 1929, investors began to panic. On Thursday 24 October, a record 12.9 million shares were traded on the New York Stock Exchange. It became known as Black Thursday.\n\nLeading bankers tried to stop the fall. They joined together to buy shares at prices above market value. The same move had worked in an earlier panic in 1907. On Monday 28 October, investors facing calls to repay their loans began selling. For a day or two, the market recovered a little. But the fear had not gone away. The panic selling had started in the week of 21 October.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -171,7 +171,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "Banks keep only a small part of their customers' money as cash. They lend out the rest. This works as long as everyone does not want their money back at once.\n\nAfter the crash, many people feared their banks would fail. They rushed to withdraw their savings. This is called a bank run. Even a healthy bank could not pay everyone at once. In December 1930, a run hit the Bank of United States in New York, and it failed. It was a private bank, but its name made the failure seem even more alarming.",
+          "body": "Banks keep only a small part of their customers' money as cash. They lend out the rest. This works as long as everyone does not want their money back at once.\n\nAfter the crash, many people feared their banks would fail. They rushed to withdraw their savings. This is called a bank run. Even a healthy bank could not pay everyone at once. In December 1930, a run hit the Bank of United States in New York, and it failed. It was a private bank, but its name made the failure seem even more alarming. In November and December 1930, 608 American banks closed.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -400,7 +400,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By 1930, the United States was one of the few industrialised countries with no national social security system. Older people who could not work often fell into poverty.\n\nDuring the Depression, a doctor named Francis Townsend proposed direct payments to older people. His idea won wide support and put pressure on the government. Many older Americans had lost their savings in the crash and the bank failures. Roosevelt set up a committee to plan a system. He presented the plan in early 1935. It became the centre of a Second New Deal.",
+          "body": "By 1930, the United States was one of the few industrialised countries with no national social security system. Older people who could not work often fell into poverty.\n\nDuring the Depression, a doctor named Francis Townsend proposed direct payments to older people. His idea won wide support and put pressure on the government. Many older Americans had lost their savings in the crash and the bank failures. Roosevelt set up a committee to plan a system. He presented the plan in early 1935. It became the centre of a Second New Deal. Townsend wanted the federal government to pay the elderly 200 dollars monthly.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -456,7 +456,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "In July 1932, the Nazi Party, led by Adolf Hitler, became the largest party in the German parliament. It still lacked a majority.\n\nOn 30 January 1933, Hitler was appointed chancellor of Germany. The Depression was not the only reason for his rise. But it fuelled political extremism and helped open the way for the Nazis. In March 1933, the Enabling Act gave his government power to override the constitution. Hitler became a dictator. His rule would lead to the Second World War.",
+          "body": "In July 1932, the Nazi Party, led by Adolf Hitler, became the largest party in the German parliament. It still lacked a majority.\n\nOn 30 January 1933, Hitler was appointed chancellor of Germany. The Depression was not the only reason for his rise. But it fuelled political extremism and helped open the way for the Nazis. In March 1933, the Enabling Act gave his government power to override the constitution. Hitler became a dictator. His rule would lead to the Second World War. In 1928, the Nazis had won only 2.6 percent of votes.",
           "blocks": [
             {
               "type": "key",
@@ -490,7 +490,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "From 1933, the American economy began to grow again. But recovery was slow and far from complete. In 1937, a new recession interrupted it. Factory output and jobs fell again.\n\nIn 1938, the Republicans gained seats in Congress. They joined conservative Democrats to block further New Deal laws. The Supreme Court had already struck down some New Deal measures. Voters had re-elected Roosevelt in a landslide in 1936. But by 1939, a conservative coalition largely controlled Congress. The New Deal had lost its momentum. Millions of Americans were still out of work.",
+          "body": "From 1933, the American economy began to grow again. But recovery was slow and far from complete. In 1937, a new recession interrupted it. Factory output and jobs fell again.\n\nIn 1938, the Republicans gained seats in Congress. They joined conservative Democrats to block further New Deal laws. The Supreme Court had already struck down some New Deal measures. Voters had re-elected Roosevelt in a landslide in 1936. But by 1939, a conservative coalition largely controlled Congress. The New Deal had lost its momentum. Millions of Americans were still out of work. Even in 1935, unemployment still exceeded 20 percent.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -1506,6 +1506,66 @@
       "quiz_set": "final",
       "page": 1,
       "quote": "In 1938, the Republicans gained seats in Congress"
+    },
+    {
+      "id": "great-depression.q049",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l04",
+      "prompt": "By 1933, about how many of America's 25,000 banks had gone out of business?",
+      "options": [
+        "About 900",
+        "About 9,000",
+        "About 20,000",
+        "About 2,000"
+      ],
+      "correct_index": 1,
+      "explanation": "About 9,000 banks had failed by 1933.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "about 9,000 of America's 25,000 banks had gone out of business"
+    },
+    {
+      "id": "great-depression.q050",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l05",
+      "prompt": "The Smoot-Hawley Tariff of 1930 raised tariffs on how many imported goods?",
+      "options": [
+        "About 200",
+        "About 2,000",
+        "Fewer than 100",
+        "More than 20,000"
+      ],
+      "correct_index": 3,
+      "explanation": "It raised tariffs on more than 20,000 goods.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "raised tariffs on more than 20,000 imported goods"
+    },
+    {
+      "id": "great-depression.q051",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l06",
+      "prompt": "What name was given to 14 April 1935, when huge dust storms hit the Great Plains?",
+      "options": [
+        "Black Sunday",
+        "Black Thursday",
+        "Black Tuesday",
+        "Black Monday"
+      ],
+      "correct_index": 0,
+      "explanation": "The day of the huge dust storms was called Black Sunday.",
+      "difficulty": "easy",
+      "status": "needs_check",
+      "review_note": null,
+      "quiz_set": "mini",
+      "page": 2,
+      "quote": "On 14 April 1935, Black Sunday, huge dust storms swept across the Great Plains"
     }
   ],
   "feed_facts": [],

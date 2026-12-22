@@ -270,7 +270,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The crowd besieged the palace and pressed its demands on King Louis XVI. Hungry and tired, the marchers filled the hall of the Assembly. Some deputies welcomed them, including Maximilien Robespierre, who was then a fairly obscure figure.\n\nThe next day the crowd forced the king and his family to return with them to Paris. Over the following weeks most of the Assembly moved to the capital too. The event ended the king's independence. The famous orator Mirabeau declined a chance to speak.",
+          "body": "The crowd besieged the palace and pressed its demands on King Louis XVI. Hungry and tired, the marchers filled the hall of the Assembly. Some deputies welcomed them, including Maximilien Robespierre, who was then a fairly obscure figure.\n\nThe next day the crowd forced the king and his family to return with them to Paris. Over the following weeks most of the Assembly moved to the capital too. The event ended the king's independence. The famous orator Mirabeau declined a chance to speak. Most of the poorest workers spent nearly half their income on bread.",
           "blocks": [
             {
               "type": "key",
@@ -298,7 +298,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "By 1791 the Revolution was growing more intense. The threat to the royal family's safety was growing too. King Louis XVI hoped to regain his freedom. He planned to go to Montmédy, where royalist troops would protect him.\n\nThe royal family included Louis XVI, Marie Antoinette, their two children, Madame Élisabeth and loyal members of their retinue. They left Paris secretly during the night of 20 to 21 June 1791. The king's brother, the comte de Provence, left the same night by another route. He escaped and later returned as King Louis XVIII.",
+          "body": "By 1791 the Revolution was growing more intense. The threat to the royal family's safety was growing too. King Louis XVI hoped to regain his freedom. He planned to go to Montmédy, where royalist troops would protect him.\n\nThe royal family included Louis XVI, Marie Antoinette, their two children, Madame Élisabeth and loyal members of their retinue. They left Paris secretly during the night of 20 to 21 June 1791. The king's brother, the comte de Provence, left the same night by another route. He escaped and later returned as King Louis XVIII. The town of Montmédy had a fortified royalist citadel.",
           "blocks": [],
           "names": [],
           "image": null,
@@ -400,7 +400,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In November 1792, officials found a secret iron chest in the Tuileries. It held evidence of Louis XVI's secret dealings with the politician Honoré de Mirabeau. It also showed counter-revolutionary intrigues with foreigners.\n\nIt was now impossible to pretend that the Revolution's reforms had the king's consent. Some Republicans called for his deposition. Others wanted a trial for treason. On 3 December it was decided that he would be tried. He appeared before the National Convention twice, on 11 and 23 December. The charges were treason and an intended defection to the enemies of Revolutionary France.",
+          "body": "In November 1792, officials found a secret iron chest in the Tuileries. It held evidence of Louis XVI's secret dealings with the politician Honoré de Mirabeau. It also showed counter-revolutionary intrigues with foreigners.\n\nIt was now impossible to pretend that the Revolution's reforms had the king's consent. Some Republicans called for his deposition. Others wanted a trial for treason. On 3 December it was decided that he would be tried. He appeared before the National Convention twice, on 11 and 23 December. The charges were treason and an intended defection to the enemies of Revolutionary France. His credibility had already suffered badly after the 1791 escape attempt.",
           "blocks": [],
           "names": [
             {
@@ -502,7 +502,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "The Terror grew harsher in 1794. The Law of 22 Prairial, enacted on 10 June 1794, was one sign. Before it, about half of those arrested by the Revolutionary Tribunal were acquitted. After it, only about a quarter were.\n\nMaximilien Robespierre sat on the Committee of Public Safety and led the radical Jacobins. He and the deputies allied with him were ousted on 9 Thermidor, or 27 July 1794. The month gave the Thermidorian Reaction its name.",
+          "body": "The Terror grew harsher in 1794. The Law of 22 Prairial, enacted on 10 June 1794, was one sign. Before it, about half of those arrested by the Revolutionary Tribunal were acquitted. After it, only about a quarter were.\n\nMaximilien Robespierre sat on the Committee of Public Safety and led the radical Jacobins. He and the deputies allied with him were ousted on 9 Thermidor, or 27 July 1794. The month gave the Thermidorian Reaction its name. About 17,000 people were officially executed during the Terror.",
           "blocks": [
             {
               "type": "context",
@@ -522,7 +522,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "Robespierre was executed with his allies and 70 members of the Paris Commune. It was the largest mass execution ever held in Paris.\n\nThis period is called the Thermidorian Reaction. The Committee of Public Safety lost its power. The Jacobin Club was disbanded. The Convention moved towards more moderate positions. The new regime proved unpopular and faced many rebellions. A White Terror followed, in which hundreds of people on the political left were executed. Many were killed without trial. The new government's economic policies paved the way for rampant inflation.",
+          "body": "Robespierre was executed with his allies and 70 members of the Paris Commune. It was the largest mass execution ever held in Paris.\n\nThis period is called the Thermidorian Reaction. The Committee of Public Safety lost its power. The Jacobin Club was disbanded. The Convention moved towards more moderate positions. The new regime proved unpopular and faced many rebellions. A White Terror followed, in which hundreds of people on the political left were executed. Many were killed without trial. The new government's economic policies paved the way for rampant inflation. Its sans-culotte supporters were dispersed too.",
           "blocks": [
             {
               "type": "key",
@@ -605,7 +605,7 @@
         {
           "n": 1,
           "role": "before_and_cause",
-          "body": "In 1799, French victories in the Netherlands and Switzerland restored the French military position after several defeats. The Directory had replaced the Committee of Public Safety in November 1795. It was weakened by external threats and internal opposition. Even so, it had lost the support of all the political factions, including some of its Directors.\n\nNapoleon Bonaparte returned from Egypt in October. Abbé Sieyès and others engaged him to carry out a parliamentary coup d'état. They wanted to replace the Directory. Bonaparte's army had tried to conquer Egypt and marched as far as Saint-Jean-d'Acre in Syria.",
+          "body": "In 1799, French victories in the Netherlands and Switzerland restored the French military position after several defeats. The Directory had replaced the Committee of Public Safety in November 1795. It was weakened by external threats and internal opposition. Even so, it had lost the support of all the political factions, including some of its Directors.\n\nNapoleon Bonaparte returned from Egypt in October. Abbé Sieyès and others engaged him to carry out a parliamentary coup d'état. They wanted to replace the Directory. Bonaparte's army had tried to conquer Egypt and marched as far as Saint-Jean-d'Acre in Syria. Five Directors had held executive power.",
           "blocks": [],
           "names": [
             {
@@ -625,7 +625,7 @@
         {
           "n": 2,
           "role": "event_and_result",
-          "body": "The coup took place on 9 November 1799, called 18 Brumaire, Year VIII, in the Revolutionary calendar. It was bloodless. It overthrew the Directory and replaced it with the Consulate. Bonaparte became First Consul.\n\nThe French Revolution had begun with the Estates General of 1789. Many of its ideas are still seen as fundamental principles of liberal democracy. Its values remain central to French political discourse. The coup would soon lead to Napoleon's coronation as Emperor of the French.",
+          "body": "The coup took place on 9 November 1799, called 18 Brumaire, Year VIII, in the Revolutionary calendar. It was bloodless. It overthrew the Directory and replaced it with the Consulate. Bonaparte became First Consul.\n\nThe French Revolution had begun with the Estates General of 1789. Many of its ideas are still seen as fundamental principles of liberal democracy. Its values remain central to French political discourse. The coup would soon lead to Napoleon's coronation as Emperor of the French. Sieyès had wanted a strong man to restore the Republic.",
           "blocks": [
             {
               "type": "key",
