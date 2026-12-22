@@ -1,3 +1,4 @@
+// ignore_for_file: avoid_print
 // Throwaway: renders the main screens with the real content and prints them.
 import 'dart:convert';
 import 'dart:io';
@@ -45,7 +46,6 @@ class Real extends SyncDevSource {
       Future.value(File('../backend/data/titles/$id.json').readAsStringSync());
 }
 
-final _key = GlobalKey();
 
 Future<void> _shot(WidgetTester tester, String name) async {
   await tester.runAsync(() async {
