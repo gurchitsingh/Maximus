@@ -7,7 +7,6 @@ import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/db/app_database.dart';
-import '../../data/db/tables/user_tables.dart' show SettingKeys;
 import '../../data/providers.dart';
 import '../../domain/streak/streak.dart';
 import '../quiz/quiz_providers.dart';
