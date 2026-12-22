@@ -1,4 +1,4 @@
-// Splash (Welcome): the disc is about 30 percent smaller than the old 168.
+// Welcome: the painting, the name and the two ways in.
 import 'package:flutter_test/flutter_test.dart';
 import 'package:maximus/core/widgets/widgets.dart';
 
@@ -6,14 +6,16 @@ import '../../app_harness.dart';
 import '../../helpers.dart';
 
 void main() {
-  testWidgets('splash logo is 30 percent smaller (118, was 168)', (
+  testWidgets('names the app and offers both ways in', (
     tester,
   ) async {
     usePixel8(tester);
     await AppHarness.pump(tester, signedIn: false);
     expect(find.text('Get started'), findsOneWidget);
-    final logo = tester.widget<MxLogo>(find.byType(MxLogo));
-    expect(logo.size, 118);
-    expect(logo.size / 168, closeTo(0.7, 0.01));
+    expect(find.text('I already have an account'), findsOneWidget);
+    expect(find.text('Maximus'), findsOneWidget);
+    expect(find.byType(PosterImage), findsOneWidget);
+    // Marky comes in with the first question, not here.
+    expect(find.byType(Marky), findsNothing);
   });
 }

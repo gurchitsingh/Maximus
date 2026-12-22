@@ -20,10 +20,10 @@ void main() {
 
     await tester.tap(find.text('Library'));
     await AppHarness.settle(tester);
-    expect(find.text('Featured'), findsOneWidget);
+    expect(find.text('Your lists'), findsOneWidget);
 
-    // The study list is the first Library section; there is no Study tab.
-    expect(find.text('Your study list'), findsOneWidget);
+    // The study list is the first Library stack; there is no Study tab.
+    expect(find.text('Study list'), findsOneWidget);
     expect(find.text('Study'), findsNothing);
 
     await tester.tap(find.text('Home'));
@@ -75,8 +75,8 @@ void main() {
         }),
       ],
     );
-    expect(find.text('Featured'), findsOneWidget);
-    expect(find.text('Your study list'), findsOneWidget);
+    expect(find.text('Your lists'), findsOneWidget);
+    expect(find.text('Study list'), findsOneWidget);
   });
 
   for (final variant in MxThemeVariant.values) {

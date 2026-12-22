@@ -6,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:maximus/core/theme/typography.dart';
 import 'package:maximus/core/widgets/widgets.dart' show TintButton;
+import 'package:maximus/features/ideas/idea_card.dart';
 import 'package:maximus/data/db/app_database.dart';
 import 'package:maximus/features/reader/lesson_body.dart';
 import 'package:maximus/features/reader/lesson_page.dart';
@@ -19,7 +20,7 @@ Future<AppHarness> pumpV2(WidgetTester tester, {AppDatabase? db}) =>
     AppHarness.pump(tester, contentSource: V2DevSource(), db: db);
 
 Future<void> openJourney(WidgetTester tester) async {
-  await tapAndSettle(tester, find.text('Library'));
+  await tapAndSettle(tester, find.text('Explore'));
   final poster = find.bySemanticsLabel(RegExp('^ROMAN HISTORY'));
   // Large text pushes the poster rows further down the page.
   for (var i = 0; i < 5 && poster.evaluate().isEmpty; i++) {
@@ -133,6 +134,37 @@ void main() {
     // The page buttons work without a swipe.
     await tapAndSettle(tester, find.bySemanticsLabel('Previous page'));
     expect(find.text('Page 1 of 2'), findsOneWidget);
+  });
+
+  testWidgets('Next shows the idea card, then Well done, then lesson 2', (
+    tester,
+  ) async {
+    usePixel8(tester);
+    await pumpV2(tester);
+    await openJourney(tester);
+    await tapAndSettle(tester, find.text('Continue'));
+    await tapAndSettle(tester, find.bySemanticsLabel('Next lesson'));
+    expect(find.byType(IdeaCard), findsOneWidget);
+    expect(find.text(v2Key), findsNothing);
+    await tapAndSettle(tester, find.text('Turn it over'));
+    expect(find.text(v2Key), findsOneWidget);
+    await tapAndSettle(tester, find.text('Continue'));
+    expect(find.text('Well done!'), findsOneWidget);
+    // No quiz straight after lesson 1.
+    expect(find.text("Let's practise"), findsNothing);
+    await tapAndSettle(tester, find.text('Next lesson'));
+    expect(find.text('Lesson 2 of 6'), findsOneWidget);
+  });
+
+  testWidgets('closing the idea card stays on the lesson', (tester) async {
+    usePixel8(tester);
+    await pumpV2(tester);
+    await openJourney(tester);
+    await tapAndSettle(tester, find.text('Continue'));
+    await tapAndSettle(tester, find.bySemanticsLabel('Next lesson'));
+    await tapAndSettle(tester, find.bySemanticsLabel('Close'));
+    expect(find.byType(IdeaCard), findsNothing);
+    expect(find.text('Lesson 1 of 6'), findsOneWidget);
   });
 
   testWidgets('read aloud: page text then its block, in order', (tester) async {
@@ -289,6 +321,10 @@ void main() {
     expect(find.text('Page 2 of 2'), findsOneWidget);
     expect(find.text('Topic finished'), findsNothing);
     await tapAndSettle(tester, find.bySemanticsLabel('Finish lesson'));
+    // The idea card first; the last lesson skips "Well done".
+    await tapAndSettle(tester, find.text('Turn it over'));
+    expect(find.text('Topic finished'), findsNothing);
+    await tapAndSettle(tester, find.text('Continue'));
     expect(find.text('Topic finished'), findsOneWidget);
     expect(find.text('Take the final test'), findsOneWidget);
     expect(find.textContaining('quick quiz'), findsNothing);
@@ -318,7 +354,7 @@ void main() {
         ),
       );
     }
-    await tapAndSettle(tester, find.text('Library'));
+    await tapAndSettle(tester, find.text('Explore'));
     await tapAndSettle(
       tester,
       find.bySemanticsLabel(RegExp('^ROMAN HISTORY')).first,

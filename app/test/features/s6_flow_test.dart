@@ -20,20 +20,19 @@ Future<void> tapAndSettle(WidgetTester tester, Finder f) async {
 }
 
 void main() {
-  testWidgets('Library -> sheet: add to study list, rate, match % moves', (
+  testWidgets('Explore -> sheet: add to study list, rate, match % moves', (
     tester,
   ) async {
     usePixel8(tester);
     final h = await AppHarness.pump(tester);
 
-    await tapAndSettle(tester, find.text('Library'));
-    expect(find.text('Topics for you'), findsOneWidget);
+    await tapAndSettle(tester, find.text('Explore'));
     await tester.scrollUntilVisible(
-      find.text('Ancient and medieval'),
+      find.text('Ancient and medieval').last,
       300,
       scrollable: find.byType(Scrollable).first,
     );
-    expect(find.text('Ancient and medieval'), findsOneWidget);
+    expect(find.text('Ancient and medieval'), findsWidgets);
     // The people row sits below the fold of the lazy list.
     await tester.scrollUntilVisible(
       find.text('Think Like...'),
@@ -100,7 +99,7 @@ void main() {
     usePixel8(tester);
     final h = await AppHarness.pump(tester);
 
-    await tapAndSettle(tester, find.text('Library'));
+    await tapAndSettle(tester, find.text('Explore'));
     await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
     await tapAndSettle(tester, find.text('Start').last);
     // Start opens the journey map; Continue opens lesson 1.
@@ -159,7 +158,7 @@ void main() {
   testWidgets('Lessons list sheet jumps to a lesson', (tester) async {
     usePixel8(tester);
     final h = await AppHarness.pump(tester);
-    await tapAndSettle(tester, find.text('Library'));
+    await tapAndSettle(tester, find.text('Explore'));
     await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
     await tapAndSettle(tester, find.text('Start').last);
     // Start opens the journey map; Continue opens lesson 1.
@@ -188,7 +187,7 @@ void main() {
       );
     });
     await tapAndSettle(tester, find.text('Library'));
-    expect(find.text('Your study list'), findsWidgets);
+    await tapAndSettle(tester, find.bySemanticsLabel('Study list, 2 topics'));
     expect(find.text('Lesson 2 of 6'), findsOneWidget);
     expect(find.text('Not started'), findsOneWidget);
 
@@ -251,7 +250,7 @@ void main() {
     );
     String label() => (tester.widget<Text>(sheetButton.last)).data!;
 
-    await tapAndSettle(tester, find.text('Library'));
+    await tapAndSettle(tester, find.text('Explore'));
     await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
     expect(label(), 'Start');
 

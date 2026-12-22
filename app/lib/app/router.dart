@@ -26,6 +26,7 @@ import '../features/explore/explore_screen.dart';
 import '../features/feed/feed_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/journey/journey_screen.dart';
+import '../features/library/library_lists.dart';
 import '../features/library/library_screen.dart';
 import '../features/onboarding/onboarding_data.dart';
 import '../features/onboarding/onboarding_screens.dart';
@@ -55,6 +56,7 @@ enum AppRoute {
   era('/explore/era/:group'),
   feed('/feed'),
   library('/library'),
+  libraryList('/library/list/:list'),
   profile('/profile'),
   settings('/settings'),
   titleSheet('/sheet/:titleId'),
@@ -350,6 +352,16 @@ GoRouter buildRouter({
         parentNavigatorKey: rootKey,
         builder: (_, state) =>
             EraScreen(groupKey: state.pathParameters['group']!),
+      ),
+      GoRoute(
+        path: AppRoute.libraryList.path,
+        name: AppRoute.libraryList.name,
+        parentNavigatorKey: rootKey,
+        builder: (_, state) => LibraryListScreen(
+          kind:
+              LibraryList.values.asNameMap()[state.pathParameters['list']] ??
+              LibraryList.study,
+        ),
       ),
       GoRoute(
         path: AppRoute.settings.path,

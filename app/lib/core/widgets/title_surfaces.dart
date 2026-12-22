@@ -1,7 +1,5 @@
-// Title surfaces for Home, Library and Study: hero banner (DESIGN_SPEC 7.4),
+// Title surfaces for Home, Explore and Library:
 // Continue card, study rows (7.6) and the poster row (7.3, 3).
-import 'dart:math' as math;
-
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/tokens.dart';
@@ -12,112 +10,6 @@ import 'poster_card.dart';
 import 'progress_bars.dart';
 import 'section_header.dart';
 import 'title_art.dart';
-import 'title_lettering.dart';
-
-/// Library "Featured": full width, h380, 4:3 art at the top (so the whole
-/// subject shows, not a zoomed corner), scrim, title + Start.
-class HeroBanner extends StatelessWidget {
-  const HeroBanner({
-    super.key,
-    required this.art,
-    required this.lines,
-    required this.brief,
-    required this.onTap,
-    this.onStart,
-    this.startLabel = 'Start',
-  });
-
-  final ArtData art;
-  final List<String> lines;
-  final String brief;
-  final VoidCallback onTap;
-
-  /// Null hides the button: the banner itself still opens the title sheet.
-  final VoidCallback? onStart;
-  final String startLabel;
-
-  static const _height = 380.0;
-
-  @override
-  Widget build(BuildContext context) {
-    final name = lines.where((l) => l.trim().isNotEmpty).join(' ');
-    return Semantics(
-      button: true,
-      label: 'Featured: $name',
-      onTap: onTap,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: onTap,
-        child: SizedBox(
-          height: _height,
-          child: Stack(
-            fit: StackFit.expand,
-            children: [
-              ColoredBox(color: art.bg),
-              LayoutBuilder(
-                builder: (context, box) => Align(
-                  alignment: Alignment.topCenter,
-                  child: SizedBox(
-                    width: box.maxWidth,
-                    height: math.min(box.maxWidth * 0.75, _height),
-                    child: TitleArt(data: art),
-                  ),
-                ),
-              ),
-              // Opaque past the art's lower edge, so no seam shows.
-              const ArtScrim(alpha: 0.96, from: 0.23, to: 0.55),
-              Positioned(
-                left: 20,
-                right: 20,
-                bottom: 20,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    ExcludeSemantics(
-                      child: Text(
-                        'Featured',
-                        style: MxText.hint.copyWith(color: MxFixed.textOnArt),
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      PosterData(
-                        lines: lines,
-                        lettering: MxLettering.roman,
-                        bg: art.bg,
-                        tint: art.tint,
-                      ).coverTitle.replaceAll('\n', ' '),
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: MxText.display.copyWith(color: MxFixed.textOnArt),
-                    ),
-                    const SizedBox(height: 10),
-                    Text(
-                      brief,
-                      maxLines: 3,
-                      overflow: TextOverflow.ellipsis,
-                      style: MxText.body.copyWith(
-                        height: 1.4,
-                        color: MxFixed.textOnArt,
-                      ),
-                    ),
-                    if (onStart != null) ...[
-                      const SizedBox(height: 14),
-                      PillCta(
-                        label: startLabel,
-                        onPressed: onStart,
-                      ),
-                    ],
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
 
 /// Home "Continue" card: small cover, name, progress and what comes next.
 class ResumeCard extends StatelessWidget {

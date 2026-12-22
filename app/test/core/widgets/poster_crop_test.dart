@@ -1,10 +1,8 @@
-// Wide crops are centred on each poster's subject, so the Library hero and the
+// Wide crops are centred on each poster's subject, so the topic
 // sheet banner show the recognisable part and not empty sky.
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:maximus/core/theme/app_theme.dart';
-import 'package:maximus/core/theme/tokens.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:material_ui/material_ui.dart' show Size;
 import 'package:maximus/core/widgets/widgets.dart';
 
 void main() {
@@ -31,32 +29,5 @@ void main() {
         expect(w.top, inInclusiveRange(0, 300 - crop.height), reason: id);
       }
     }
-  });
-
-  testWidgets('the hero art slot is 4:3 at the top of a shorter banner', (
-    tester,
-  ) async {
-    tester.view.physicalSize = const Size(400, 900);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.reset);
-    await tester.pumpWidget(
-      MaterialApp(
-        theme: MxTheme.build(MxThemeVariant.values.first),
-        home: Scaffold(
-          body: ListView(
-            children: [
-              HeroBanner(
-                art: const ArtData(bg: Colors.black, tint: Colors.white),
-                lines: const ['ROMAN', 'HISTORY'],
-                brief: 'A brief.',
-                onTap: () {},
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-    expect(tester.getSize(find.byType(HeroBanner)).height, 380);
-    expect(tester.getSize(find.byType(TitleArt)), const Size(400, 300));
   });
 }

@@ -17,7 +17,9 @@ import '../../data/db/app_database.dart';
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
 import '../../domain/markdown_lite.dart';
-import '../journey/journey.dart' show finalQuizKey;
+import '../ideas/ideas.dart';
+import '../ideas/lesson_end.dart';
+import '../quiz/title_quizzes.dart';
 import '../shared/title_visuals.dart';
 import 'finish_overlay.dart';
 import 'lesson_body.dart';
@@ -81,6 +83,36 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     // Paged lessons buzz on reaching page 2; unpaged ones on leaving.
     if (!lesson.paged) MxHaptics.lessonDone();
     final i = d.lessons.indexWhere((l) => l.id == lesson.id);
+    if (ideaOf(d, lesson) case final idea?) {
+      final pair = d.lessonPairs[lesson.id] ?? 0;
+      final endOfPair =
+          i + 1 == d.lessons.length ||
+          d.lessonPairs[d.lessons[i + 1].id] != pair;
+      final end = await showLessonEnd(
+        context,
+        idea: idea,
+        practice: endOfPair && d.miniBank(pair).isNotEmpty,
+        last: i == d.lessons.length - 1,
+      );
+      if (!mounted || end == null) return;
+      switch (end) {
+        case LessonEnd.practise:
+          context.pushReplacement(
+            AppRoute.journeyQuiz.location({
+              'titleId': d.id,
+              'quiz': miniQuizKey(pair),
+            }),
+          );
+          return;
+        case LessonEnd.journey:
+          context.pushReplacement(
+            AppRoute.journey.location({'titleId': d.id}),
+          );
+          return;
+        case LessonEnd.next:
+          break;
+      }
+    }
     if (i >= 0 && i < d.lessons.length - 1) {
       _goTo(d.lessons[i + 1]);
       return;

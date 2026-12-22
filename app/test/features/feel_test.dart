@@ -178,6 +178,7 @@ void main() {
       'era': AppRoute.era.location({'group': 'ancient-medieval'}),
       'library': AppRoute.library.path,
       'profile': AppRoute.profile.path,
+      'study list': AppRoute.libraryList.location({'list': 'study'}),
       'feed': AppRoute.feed.path,
       'settings': AppRoute.settings.path,
       'title sheet': '/sheet/$_roman',
@@ -233,24 +234,15 @@ void main() {
       }
     });
 
-    testWidgets('Browse topics still scrolls to the topics', (tester) async {
+    testWidgets('Browse topics in an empty Library opens Explore', (
+      tester,
+    ) async {
       small(tester);
       await AppHarness.pump(tester);
       _router(tester).go(AppRoute.library.path);
       await AppHarness.settle(tester);
       await _tap(tester, find.text('Browse topics'));
-      expect(find.text('Topics for you').hitTestable(), findsOneWidget);
-    });
-
-    testWidgets('the empty study list stays short above the posters', (
-      tester,
-    ) async {
-      await AppHarness.pump(tester);
-      _router(tester).go(AppRoute.library.path);
-      await AppHarness.settle(tester);
-      final top = tester.getTopLeft(find.text('Your study list')).dy;
-      final hero = tester.getTopLeft(find.byType(HeroBanner)).dy;
-      expect(hero - top, lessThan(200));
+      expect(find.text('Explore by era').hitTestable(), findsOneWidget);
     });
 
     testWidgets('empty and error states scroll to their button', (
