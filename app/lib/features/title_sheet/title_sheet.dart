@@ -28,7 +28,11 @@ class TitleSheetBanner extends ConsumerWidget {
     return Stack(
       fit: StackFit.expand,
       children: [
-        TitleArt(data: titleArt(t, c.image, crop: PosterCrop.hero)),
+        // Ends 2 short, so its smoothed edge never shows as a hairline.
+        Positioned.fill(
+          bottom: 2,
+          child: TitleArt(data: titleArt(t, c.image, crop: PosterCrop.hero)),
+        ),
         // The picture melts into the sheet, and the name sits on the seam.
         DecoratedBox(
           decoration: BoxDecoration(
