@@ -13,7 +13,7 @@ enum MxLettering {
   stencil,
   carved;
 
-  /// Parses the payload value; unknown values fall back to carved (Figtree).
+  /// Parses the payload value; unknown values fall back to carved (Lexend).
   static MxLettering parse(String? v) => MxLettering.values.firstWhere(
     (e) => e.name == v,
     orElse: () => MxLettering.carved,
@@ -88,7 +88,7 @@ class PosterLettering extends StatelessWidget {
         const [],
       ),
       MxLettering.carved => s(
-        MxFonts.figtree,
+        MxFonts.lexend,
         FontWeight.w900,
         MxFixed.heroTitle,
         0.26,
@@ -155,7 +155,7 @@ class SheetLettering extends StatelessWidget {
         height: 1.05,
       ),
       MxLettering.carved => TextStyle(
-        fontFamily: MxFonts.figtree,
+        fontFamily: MxFonts.lexend,
         fontWeight: FontWeight.w900,
         fontSize: 22,
         letterSpacing: 22 * 0.22,

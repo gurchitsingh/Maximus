@@ -62,7 +62,7 @@ abstract final class MxTheme {
       useMaterial3: true,
       brightness: variant.brightness,
       colorScheme: scheme,
-      fontFamily: MxFonts.figtree,
+      fontFamily: MxFonts.lexend,
       textTheme: textTheme,
       scaffoldBackgroundColor: c.bg,
       canvasColor: c.bg,

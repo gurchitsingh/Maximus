@@ -14,7 +14,7 @@ import '../shared/title_visuals.dart';
 import 'feed_providers.dart';
 
 /// The topic tag's glass, opaque, for the tint contrast check.
-const _tagBacking = Color(0xFF0F0D0A);
+const _tagBacking = Color(0xFF121212);
 
 class FeedCard extends StatelessWidget {
   const FeedCard({

@@ -19,24 +19,24 @@ double contrast(Color a, Color b) {
 }
 
 void main() {
-  group('design tokens (DESIGN_SPEC 1.1)', () {
+  group('design tokens', () {
     test('dark matches the spec', () {
       const c = MxColors.dark;
-      expect(c.bg, const Color(0xFF0F0D0A));
-      expect(c.surface, const Color(0xFF1A1611));
-      expect(c.text, const Color(0xFFF4EDE0));
-      expect(c.accent, const Color(0xFFC8933A));
-      expect(c.accentText, const Color(0xFFC8933A));
-      expect(c.onAccent, const Color(0xFF1A1208));
+      expect(c.bg, const Color(0xFF1D1D1D));
+      expect(c.surface, const Color(0xFF282828));
+      expect(c.text, const Color(0xFFFFFFFF));
+      expect(c.accent, const Color(0xFFD9AE63));
+      expect(c.accentText, const Color(0xFFD9AE63));
+      expect(c.onAccent, const Color(0xFF1B1D21));
       expect(c.divider.a, closeTo(0.12, 0.005));
     });
 
     test('light matches the spec; accent text is the darker bronze', () {
       const c = MxColors.light;
-      expect(c.bg, const Color(0xFFF7F1E6));
+      expect(c.bg, const Color(0xFFF6F6F4));
       expect(c.surface, const Color(0xFFFFFFFF));
-      expect(c.accent, const Color(0xFFC8933A));
-      expect(c.accentText, const Color(0xFF8A5A0C));
+      expect(c.accent, const Color(0xFFD9AE63));
+      expect(c.accentText, const Color(0xFF7F5720));
       expect(c.accentContainer.a, closeTo(0.25, 0.005));
     });
   });
@@ -76,7 +76,7 @@ void main() {
 
     test('dark is unchanged (equal to its accent)', () {
       expect(MxColors.dark.accentOnLight, MxColors.dark.accent);
-      expect(MxColors.dark.accent, const Color(0xFFC8933A));
+      expect(MxColors.dark.accent, const Color(0xFFD9AE63));
     });
 
     test('sepia is darker than its accent and holds 3:1 on its surfaces', () {
@@ -90,13 +90,13 @@ void main() {
 
   group('ThemeData', () {
     for (final v in MxThemeVariant.values) {
-      test('${v.name} carries tokens, Figtree and the right brightness', () {
+      test('${v.name} carries tokens, Lexend and the right brightness', () {
         final t = MxTheme.build(v);
         expect(t.extension<MxColors>(), MxColors.of(v));
         expect(t.brightness, v.brightness);
         expect(t.scaffoldBackgroundColor, MxColors.of(v).bg);
         expect(t.colorScheme.primary, MxColors.of(v).accent);
-        expect(t.textTheme.bodyMedium!.fontFamily, MxFonts.figtree);
+        expect(t.textTheme.bodyMedium!.fontFamily, MxFonts.lexend);
       });
     }
 

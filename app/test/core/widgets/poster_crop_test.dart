@@ -9,12 +9,12 @@ import 'package:maximus/core/widgets/widgets.dart';
 
 void main() {
   test('wide crops show the Colosseum, not the sun and clouds', () {
-    // The building spans y 160 to 284 of the 200 x 300 artboard.
+    // The building spans y 85 to 215 of the 200 x 300 artboard.
     final banner = PosterCrop.banner.windowFor('roman-history');
-    expect(banner.top, greaterThanOrEqualTo(150));
+    expect(banner.top, greaterThanOrEqualTo(85));
     final hero = PosterCrop.hero.windowFor('roman-history');
-    expect(hero.top, lessThanOrEqualTo(160));
-    expect(hero.bottom, greaterThanOrEqualTo(284));
+    expect(hero.top, lessThanOrEqualTo(90));
+    expect(hero.bottom, greaterThanOrEqualTo(215));
   });
 
   testWidgets('every bundled poster keeps its crops on the artboard', (

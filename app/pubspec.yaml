@@ -42,7 +42,7 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/fonts/Figtree/OFL.txt
+    - assets/fonts/Lexend/OFL.txt
     - assets/fonts/Cinzel/OFL.txt
     - assets/fonts/CaveatBrush/OFL.txt
     - assets/fonts/BigShouldersStencil/OFL.txt
@@ -51,23 +51,27 @@ flutter:
     # Copies of backend/data/samples and docs/examples (CONTRACTS 8.1) until
     # S12 wires the API. test/data/dev_assets_test.dart keeps them in sync.
     - assets/dev/
-    # Bundled SVG posters + manifest.json (CONTRACTS 21).
+    # Bundled poster paintings (day and evening) + manifest.json (CONTRACTS 21).
     - assets/posters/
+    # Marky the bookmark: looping poses plus a still of each for reduced motion.
+    - assets/marky/
 
   # All fonts are SIL OFL 1.1, bundled so the app works offline (DESIGN_SPEC 2.1).
   # Licence texts are registered with LicenseRegistry in lib/core/theme/font_licenses.dart.
   fonts:
-    - family: Figtree
+    - family: Lexend
       fonts:
-        - asset: assets/fonts/Figtree/Figtree-500.ttf
+        - asset: assets/fonts/Lexend/Lexend-400.ttf
+          weight: 400
+        - asset: assets/fonts/Lexend/Lexend-500.ttf
           weight: 500
-        - asset: assets/fonts/Figtree/Figtree-600.ttf
+        - asset: assets/fonts/Lexend/Lexend-600.ttf
           weight: 600
-        - asset: assets/fonts/Figtree/Figtree-700.ttf
+        - asset: assets/fonts/Lexend/Lexend-700.ttf
           weight: 700
-        - asset: assets/fonts/Figtree/Figtree-800.ttf
+        - asset: assets/fonts/Lexend/Lexend-800.ttf
           weight: 800
-        - asset: assets/fonts/Figtree/Figtree-900.ttf
+        - asset: assets/fonts/Lexend/Lexend-900.ttf
           weight: 900
     - family: Cinzel
       fonts:

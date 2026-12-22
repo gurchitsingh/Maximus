@@ -170,7 +170,7 @@ void main() {
     final h = await AppHarness.pump(tester, overrides: _overrides());
     await openSettings(tester);
     await tapAndSettle(tester, find.text('Credits'));
-    expect(find.text('Figtree'), findsOneWidget);
+    expect(find.text('Lexend'), findsOneWidget);
     expect(
       find.textContaining('Creative Commons Attribution-ShareAlike'),
       findsOneWidget,
@@ -196,7 +196,7 @@ void main() {
     );
     await openSettings(tester);
     await tapAndSettle(tester, find.text('Credits'));
-    expect(find.text('Figtree'), findsOneWidget);
+    expect(find.text('Lexend'), findsOneWidget);
     expect(find.text('Connect to load content credits.'), findsOneWidget);
     await h.dispose(tester);
   });

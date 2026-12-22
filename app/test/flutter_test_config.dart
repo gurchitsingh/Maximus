@@ -10,7 +10,7 @@ import 'package:flutter_test/flutter_test.dart';
 Future<void> testExecutable(FutureOr<void> Function() testMain) async {
   TestWidgetsFlutterBinding.ensureInitialized();
   const families = {
-    'Figtree': 'assets/fonts/Figtree',
+    'Lexend': 'assets/fonts/Lexend',
     'Cinzel': 'assets/fonts/Cinzel',
     'Caveat Brush': 'assets/fonts/CaveatBrush',
     'Big Shoulders Stencil Display': 'assets/fonts/BigShouldersStencil',

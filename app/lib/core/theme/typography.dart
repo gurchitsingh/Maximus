@@ -3,7 +3,7 @@
 import 'package:material_ui/material_ui.dart';
 
 abstract final class MxFonts {
-  static const figtree = 'Figtree';
+  static const lexend = 'Lexend';
   static const cinzel = 'Cinzel';
   static const caveatBrush = 'Caveat Brush';
   static const bigShoulders = 'Big Shoulders Stencil Display';
@@ -15,7 +15,7 @@ TextStyle _f(
   double height, {
   double trackingEm = 0,
 }) => TextStyle(
-  fontFamily: MxFonts.figtree,
+  fontFamily: MxFonts.lexend,
   fontSize: size,
   fontWeight: weight,
   height: height,
@@ -23,7 +23,7 @@ TextStyle _f(
   leadingDistribution: TextLeadingDistribution.even,
 );
 
-/// Named Figtree styles. Names follow the "Token suggestion" column of 2.3.
+/// Named Lexend styles. Names follow the "Token suggestion" column of 2.3.
 abstract final class MxText {
   static final scoreXL = _f(56, FontWeight.w900, 1.0);
   static final heroTitle = _f(40, FontWeight.w900, 0.95, trackingEm: 0.06);
