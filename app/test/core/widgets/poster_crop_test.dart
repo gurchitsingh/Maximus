@@ -1,8 +1,7 @@
-// Wide crops are centred on each poster's subject, so the topic
-// sheet banner show the recognisable part and not empty sky.
+// Wide crops are centred on each poster's subject, so the topic sheet's
+// picture shows the recognisable part and not empty sky.
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart' show Size;
 import 'package:maximus/core/widgets/widgets.dart';
 
 void main() {
