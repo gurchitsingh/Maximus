@@ -214,7 +214,7 @@ void main() {
     await tapAndSettle(tester, find.text('1.2x'));
     final s = await AppHarness.run(tester, h.db.settingsDao.readAll);
     expect(s['theme'], 'sepia');
-    expect(s['text_size'], MxTextSize.values.last.name);
+    expect(s['text_size'], 'large');
     expect(s['voice_speed'], '1.2');
     await h.dispose(tester);
   });
