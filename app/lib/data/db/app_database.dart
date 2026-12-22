@@ -43,7 +43,20 @@ class AppDatabase extends _$AppDatabase {
     : clock = clock ?? DateTime.now;
 
   /// The app database file (`maximus.sqlite` in app support storage).
-  factory AppDatabase.open() => AppDatabase(driftDatabase(name: 'maximus'));
+  ///
+  /// On web there is no file system, so drift runs sqlite3 in a worker backed
+  /// by IndexedDB/OPFS. `web/sqlite3.wasm` and `web/drift_worker.js` are
+  /// served next to index.html and must match the pinned drift and sqlite3
+  /// versions in pubspec.lock.
+  factory AppDatabase.open() => AppDatabase(
+    driftDatabase(
+      name: 'maximus',
+      web: DriftWebOptions(
+        sqlite3Wasm: Uri.parse('sqlite3.wasm'),
+        driftWorker: Uri.parse('drift_worker.js'),
+      ),
+    ),
+  );
 
   /// Injected in tests so ordering by time is deterministic.
   final DateTime Function() clock;
