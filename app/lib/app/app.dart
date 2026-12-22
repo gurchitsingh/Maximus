@@ -24,7 +24,7 @@ class MaximusApp extends ConsumerWidget {
         // Respect the OS font scale, but cap it so fixed-height controls
         // (48 to 56 dp) keep their text inside.
         child: MediaQuery.withClampedTextScaling(
-          maxScaleFactor: 1.3,
+          maxScaleFactor: 1.15,
           child: child!,
         ),
       ),

@@ -73,9 +73,9 @@ abstract final class MxText {
 /// Reader text size setting (DESIGN_SPEC 2.3). The setting itself is built in
 /// S9; S4 provides the hook (ThemeSettings.textSize → MxReading).
 enum MxTextSize {
-  small('Small', 16),
-  medium('Medium', 18),
-  large('Large', 20);
+  small('Small', 14),
+  medium('Medium', 16),
+  large('Large', 18);
 
   const MxTextSize(this.label, this.readerSize);
   final String label;

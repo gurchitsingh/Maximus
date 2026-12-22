@@ -1,9 +1,9 @@
 // Lesson reader (DESIGN_SPEC 9.3.1, 9.3.2, 7.22, 7.21; FLOW 5). The topic
 // bar comes from TopicShell. Previous/next swap the page in place so Back
 // returns to where the topic was opened from (usually the journey map).
-// A v2 lesson is 2 pages side by side (swipe or the page buttons) and counts
-// as read when page 2 is reached; a v1 lesson is one page from its body and
-// counts as read on Next, as before.
+// A lesson counts as read only once its end is reached: a v2 lesson is 2 pages
+// side by side (swipe or the page buttons), read when page 2 is reached; a v1
+// lesson is one page from its body, read when scrolled to the bottom.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -77,11 +77,6 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
 
   Future<void> _next(TitleDetail d, Lesson lesson) async {
     await _tts.stop();
-    // A paged lesson is marked read when page 2 is reached, not here.
-    if (!lesson.paged) {
-      await ref.read(userStateRepositoryProvider).completeLesson(lesson);
-    }
-    if (!mounted) return;
     final i = d.lessons.indexWhere((l) => l.id == lesson.id);
     if (i >= 0 && i < d.lessons.length - 1) {
       _goTo(d.lessons[i + 1]);
@@ -96,12 +91,13 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     if (!mounted) return;
     final left = d.lessons.where((l) => !done.contains(l.id)).toList();
     if (left.isNotEmpty) {
+      final read = done.contains(lesson.id) ? 'Lesson done. ' : '';
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
             left.length == 1
-                ? 'Lesson done. One lesson is still unread.'
-                : 'Lesson done. ${left.length} lessons are still unread.',
+                ? '${read}One lesson is still unread.'
+                : '$read${left.length} lessons are still unread.',
           ),
           action: SnackBarAction(
             label: 'Open it',
@@ -169,6 +165,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
         final lesson = d.lesson(widget.lessonId) ?? d.lessons.first;
         _markOpened(lesson);
         return _ReaderBody(
+          key: ValueKey(lesson.id),
           detail: d,
           lesson: lesson,
           openPage: widget.page,
@@ -184,6 +181,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
 
 class _ReaderBody extends ConsumerStatefulWidget {
   const _ReaderBody({
+    super.key,
     required this.detail,
     required this.lesson,
     required this.onPrevious,
@@ -215,7 +213,7 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
     _pages = PageController(initialPage: _page, keepPage: false);
     // onPageChanged does not fire for the initial page. After the frame:
     // never write to the database during build.
-    if (_page > 0) {
+    if (_page > 0 || lesson.pages.length == 1) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) _onPage(_page);
       });
@@ -234,9 +232,18 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
   void _onPage(int i) {
     setState(() => _page = i);
     // Reaching the last page marks the lesson read (LESSON_FORMAT 5.3).
-    if (i == lesson.pages.length - 1) {
-      _marked ??= ref.read(userStateRepositoryProvider).completeLesson(lesson);
-    }
+    if (i == lesson.pages.length - 1) _markRead();
+  }
+
+  void _markRead() {
+    _marked ??= ref.read(userStateRepositoryProvider).completeLesson(lesson);
+  }
+
+  /// A single-page lesson is read once its bottom is on screen, whether the
+  /// reader scrolled there or it fits without scrolling.
+  bool _checkEnd(ScrollMetrics m) {
+    if (m.axis == Axis.vertical && m.extentAfter <= 24) _markRead();
+    return false;
   }
 
   Future<void> _showPage(int i) async {
@@ -255,10 +262,11 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
 
   Future<void> _next() async {
     final isLast = lesson.index >= detail.lessons.last.index;
-    // Finish on page 1 of the last lesson: show page 2 first, so the lesson
-    // is read before the finish check.
+    // Finish on page 1 of the last lesson only turns the page: the arrow alone
+    // never marks a lesson read and finishes the topic in one tap.
     if (lesson.paged && isLast && _page < lesson.pages.length - 1) {
       await _showPage(lesson.pages.length - 1);
+      return;
     }
     await _marked;
     await widget.onNext();
@@ -347,34 +355,40 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
           ),
         ] else
           Expanded(
-            child: SingleChildScrollView(
-              key: PageStorageKey(lesson.id),
-              padding: const EdgeInsets.symmetric(horizontal: 20),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  if (hero != null)
-                    LessonImage(detail: detail, image: hero, height: 210)
-                  else
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(MxRadius.card),
-                      child: SizedBox(
-                        height: 210,
-                        child: TitleArt(data: titleArt(t, detail.image)),
+            child: NotificationListener<ScrollMetricsNotification>(
+              onNotification: (n) => _checkEnd(n.metrics),
+              child: NotificationListener<ScrollUpdateNotification>(
+                onNotification: (n) => _checkEnd(n.metrics),
+                child: SingleChildScrollView(
+                  key: PageStorageKey(lesson.id),
+                  padding: const EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (hero != null)
+                        LessonImage(detail: detail, image: hero, height: 210)
+                      else
+                        ClipRRect(
+                          borderRadius: BorderRadius.circular(MxRadius.card),
+                          child: SizedBox(
+                            height: 210,
+                            child: TitleArt(data: titleArt(t, detail.image)),
+                          ),
+                        ),
+                      const SizedBox(height: 14),
+                      Semantics(
+                        header: true,
+                        child: Text(
+                          lesson.heading,
+                          style: MxText.lessonTitle.copyWith(color: c.text),
+                        ),
                       ),
-                    ),
-                  const SizedBox(height: 14),
-                  Semantics(
-                    header: true,
-                    child: Text(
-                      lesson.heading,
-                      style: MxText.lessonTitle.copyWith(color: c.text),
-                    ),
+                      const SizedBox(height: 14),
+                      LessonBody(detail: detail, lesson: lesson),
+                      const SizedBox(height: 16),
+                    ],
                   ),
-                  const SizedBox(height: 14),
-                  LessonBody(detail: detail, lesson: lesson),
-                  const SizedBox(height: 16),
-                ],
+                ),
               ),
             ),
           ),
