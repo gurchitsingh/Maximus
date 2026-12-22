@@ -20,10 +20,13 @@ Future<AppHarness> pumpV2(WidgetTester tester, {AppDatabase? db}) =>
 
 Future<void> openJourney(WidgetTester tester) async {
   await tapAndSettle(tester, find.text('Library'));
-  await tapAndSettle(
-    tester,
-    find.bySemanticsLabel(RegExp('^ROMAN HISTORY')).first,
-  );
+  final poster = find.bySemanticsLabel(RegExp('^ROMAN HISTORY'));
+  // Large text pushes the poster rows further down the page.
+  for (var i = 0; i < 5 && poster.evaluate().isEmpty; i++) {
+    await tester.dragFrom(const Offset(200, 600), const Offset(0, -300));
+    await AppHarness.settle(tester);
+  }
+  await tapAndSettle(tester, poster.first);
   // Start, or Continue once a lesson is read: both open the map.
   await tapAndSettle(tester, find.byType(TintButton).last);
   expect(find.text('Your journey'), findsOneWidget);

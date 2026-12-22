@@ -4,17 +4,19 @@
 // (The quiz option hop lives in AnswerMotion, next to its wrong-answer nudge.)
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/tokens.dart';
 import 'mx_icon.dart';
 
 /// Shrinks [child] a little while [pressed]. A quick tap still plays the
-/// whole dip, so the button never feels dead.
+/// whole dip, so the button never feels dead: [pressed] is listened to, not
+/// rebuilt from, because a tap can go down and up within one frame.
 class PressDown extends StatefulWidget {
   const PressDown({super.key, required this.pressed, required this.child});
 
-  final bool pressed;
+  final ValueListenable<bool> pressed;
   final Widget child;
 
   @override
@@ -35,7 +37,9 @@ class _PressDownState extends State<PressDown>
           duration: MxMotion.pressDown,
           reverseDuration: MxMotion.pressUp,
         )..addStatusListener((s) {
-          if (s == AnimationStatus.completed && !widget.pressed) _c.reverse();
+          if (s == AnimationStatus.completed && !widget.pressed.value) {
+            _c.reverse();
+          }
         });
     _scale = _c.drive(
       Tween(
@@ -43,13 +47,11 @@ class _PressDownState extends State<PressDown>
         end: MxMotion.pressScale,
       ).chain(CurveTween(curve: MxMotion.standard)),
     );
+    widget.pressed.addListener(_onPressed);
   }
 
-  @override
-  void didUpdateWidget(PressDown old) {
-    super.didUpdateWidget(old);
-    if (old.pressed == widget.pressed) return;
-    if (widget.pressed) {
+  void _onPressed() {
+    if (widget.pressed.value) {
       if (!MxMotion.reduced(context)) _c.forward();
     } else if (_c.isCompleted) {
       _c.reverse();
@@ -57,7 +59,16 @@ class _PressDownState extends State<PressDown>
   }
 
   @override
+  void didUpdateWidget(PressDown old) {
+    super.didUpdateWidget(old);
+    if (old.pressed == widget.pressed) return;
+    old.pressed.removeListener(_onPressed);
+    widget.pressed.addListener(_onPressed);
+  }
+
+  @override
   void dispose() {
+    widget.pressed.removeListener(_onPressed);
     _c.dispose();
     super.dispose();
   }

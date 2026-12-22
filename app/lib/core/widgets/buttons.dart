@@ -47,13 +47,19 @@ class MxPressable extends StatefulWidget {
 
 class _MxPressableState extends State<MxPressable> {
   bool _focused = false;
-  bool _pressed = false;
+  final _pressed = ValueNotifier(false);
 
   @override
   void didUpdateWidget(MxPressable old) {
     super.didUpdateWidget(old);
     // Disabled mid-press: the ink may report no release.
-    if (widget.onPressed == null) _pressed = false;
+    if (widget.onPressed == null) _pressed.value = false;
+  }
+
+  @override
+  void dispose() {
+    _pressed.dispose();
+    super.dispose();
   }
 
   @override
@@ -79,7 +85,7 @@ class _MxPressableState extends State<MxPressable> {
       child: InkWell(
         onTap: widget.onPressed,
         onHighlightChanged: (p) {
-          if (mounted) setState(() => _pressed = p);
+          if (mounted) _pressed.value = p;
         },
         onFocusChange: (f) => setState(() => _focused = f),
         customBorder: shape,

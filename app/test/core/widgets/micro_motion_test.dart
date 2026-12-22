@@ -1,5 +1,6 @@
 // Micro-interactions: press-down, selection hop, plus-to-tick, underline
 // draw and the quiz option hop and dim. Each has a reduce motion check.
+import 'package:flutter/gestures.dart' show kPressTimeout;
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -145,27 +146,28 @@ void main() {
 
   group('plus to tick', () {
     for (final still in [false, true]) {
-      testWidgets(still ? 'reduce motion: swaps at once' : 'turns, then a tick', (
-        tester,
-      ) async {
-        final flip = await _pumpFlag(
-          tester,
-          (on) => AccentOutlineButton.studyList(added: on, onPressed: () {}),
-          reduceMotion: still,
-        );
-        Iterable<MxIcons> icons() =>
-            tester.widgetList<MxIcon>(find.byType(MxIcon)).map((i) => i.icon);
-        expect(icons(), [MxIcons.plus]);
-        flip();
-        await tester.pump();
-        await tester.pump(const Duration(milliseconds: 60));
-        expect(
-          icons(),
-          still ? [MxIcons.check] : [MxIcons.plus, MxIcons.check],
-        );
-        await tester.pumpAndSettle();
-        expect(icons(), [MxIcons.check]);
-      });
+      testWidgets(
+        still ? 'reduce motion: swaps at once' : 'turns, then a tick',
+        (tester) async {
+          final flip = await _pumpFlag(
+            tester,
+            (on) => AccentOutlineButton.studyList(added: on, onPressed: () {}),
+            reduceMotion: still,
+          );
+          Iterable<MxIcons> icons() =>
+              tester.widgetList<MxIcon>(find.byType(MxIcon)).map((i) => i.icon);
+          expect(icons(), [MxIcons.plus]);
+          flip();
+          await tester.pump();
+          await tester.pump(const Duration(milliseconds: 60));
+          expect(
+            icons(),
+            still ? [MxIcons.check] : [MxIcons.plus, MxIcons.check],
+          );
+          await tester.pumpAndSettle();
+          expect(icons(), [MxIcons.check]);
+        },
+      );
     }
 
     testWidgets('haptic on add, none on remove', (tester) async {
@@ -195,7 +197,8 @@ void main() {
           themed(
             StatefulBuilder(
               key: UniqueKey(),
-              builder: (_, set) => build(added, () => set(() => added = !added)),
+              builder: (_, set) =>
+                  build(added, () => set(() => added = !added)),
             ),
           ),
         );

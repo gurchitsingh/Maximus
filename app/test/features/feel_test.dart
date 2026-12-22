@@ -193,6 +193,13 @@ void main() {
         _router(tester).go(value);
         await AppHarness.settle(tester);
         expect(tester.takeException(), isNull);
+        // Down the page too: lists build their rows as they scroll in.
+        for (var i = 0; i < 6; i++) {
+          await tester.dragFrom(const Offset(180, 400), const Offset(0, -350));
+          await tester.pump(const Duration(milliseconds: 300));
+          expect(tester.takeException(), isNull, reason: 'scroll $i');
+        }
+        await AppHarness.settle(tester);
       });
     }
 
@@ -221,6 +228,15 @@ void main() {
         await AppHarness.settle(tester);
         expect(tester.takeException(), isNull, reason: r);
       }
+    });
+
+    testWidgets('Browse topics still scrolls to the topics', (tester) async {
+      small(tester);
+      await AppHarness.pump(tester);
+      _router(tester).go(AppRoute.library.path);
+      await AppHarness.settle(tester);
+      await _tap(tester, find.text('Browse topics'));
+      expect(find.text('Topics for you').hitTestable(), findsOneWidget);
     });
 
     testWidgets('empty and error states scroll to their button', (
