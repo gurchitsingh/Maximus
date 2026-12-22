@@ -8,6 +8,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:maximus/core/widgets/widgets.dart';
 import 'package:maximus/features/on_this_day/on_this_day_card.dart';
 
 import 'app_harness.dart';
@@ -42,8 +43,25 @@ class Real extends SyncDevSource {
   }
 
   @override
-  Future<String> titleJson(String id) =>
-      Future.value(File('../backend/data/titles/$id.json').readAsStringSync());
+  Future<String> titleJson(String id) {
+    final base = (jsonDecode(File('assets/dev/catalogue.json').readAsStringSync())
+        as Map<String, dynamic>)['titles'][0] as Map<String, dynamic>;
+    final t = jsonDecode(
+      File('../backend/data/titles/$id.json').readAsStringSync(),
+    ) as Map<String, dynamic>;
+    t['reading_minutes'] = 36;
+    t['lesson_count'] = (t['lessons'] as List).length;
+    t['quiz_count'] = (t['quiz'] as List).length;
+    t['content_version'] = base['content_version'];
+    t['updated_at'] = base['updated_at'];
+    for (final k in ['lessons', 'quiz', 'feed_facts', 'images', 'sources']) {
+      for (final x in t[k] as List) {
+        (x as Map)['title_id'] ??= id;
+        if (k == 'lessons') x['reading_minutes'] ??= 3;
+      }
+    }
+    return Future.value(jsonEncode(t));
+  }
 }
 
 
@@ -129,7 +147,10 @@ void main() {
     await _shot(tester, '11sheet');
     await go('/title/ancient-greece/journey', '12journey');
     await go('/title/ancient-greece/lesson/ancient-greece.l04', '13reader');
-    await go('/title/ancient-greece/quiz', '14quiz');
+    await go('/title/ancient-greece/journey/quiz/1', '14quiz');
+    await tester.tap(find.byType(AnswerOption).first);
+    await AppHarness.settle(tester);
+    await _shot(tester, '14quizb');
     await go('/title/ancient-greece/chat', '15chat');
     await go('/settings', '16settings');
     await h.dispose(tester);
