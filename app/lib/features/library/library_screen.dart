@@ -58,7 +58,7 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
           SliverToBoxAdapter(child: _Stacks(catalogue: c)),
           const SliverToBoxAdapter(
             child: Padding(
-              padding: EdgeInsets.only(top: 34, bottom: 12),
+              padding: EdgeInsets.only(top: 24, bottom: 12),
               child: SectionHeader(title: 'Your ideas'),
             ),
           ),
@@ -177,16 +177,24 @@ class _Stack extends ConsumerWidget {
                   ? MxIcon(kind.icon, size: 40, color: c.textMuted)
                   : CoverFan(covers, width: 76),
             ),
-            const SizedBox(height: 10),
-            Text(
-              kind.label,
-              style: MxText.segment.copyWith(height: 1.3, color: c.text),
-            ),
-            Text(
-              sub,
-              style: MxText.sub.copyWith(
-                fontWeight: FontWeight.w400,
-                color: c.textMuted,
+            // Clear of the pressed shape's round corners, which would clip it.
+            Padding(
+              padding: const EdgeInsets.fromLTRB(6, 10, 6, 12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    kind.label,
+                    style: MxText.segment.copyWith(height: 1.3, color: c.text),
+                  ),
+                  Text(
+                    sub,
+                    style: MxText.sub.copyWith(
+                      fontWeight: FontWeight.w400,
+                      color: c.textMuted,
+                    ),
+                  ),
+                ],
               ),
             ),
           ],

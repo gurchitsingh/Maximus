@@ -126,7 +126,7 @@ class StudySection extends ConsumerWidget {
         card: true,
         art: t == null
             ? ArtData(bg: context.mx.surfaceRaised, tint: context.mx.textMuted)
-            : titleArt(t, c.image),
+            : titleArt(t, c.image, crop: PosterCrop.square),
         name: name,
         // Gone from the catalogue (CONTRACTS 3.6): keep it removable.
         subtitle: t == null ? 'No longer available' : progress.label,
