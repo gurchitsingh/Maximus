@@ -261,9 +261,10 @@ Non-obvious choices behind `docs/CONTRACTS.md`. Three lines each: the decision, 
 - **Gave up:** In the refused-refresh case, unsynced changes of the previous account are lost when someone else signs in.
 
 ## D52. A fresh device decides onboarding after the first pull; picks count as done (2026-11-25)
+- **Order changed (2026-12-21):** onboarding now runs before the account, signed out, and ends at `/sign-up` (CONTRACTS 14.5, 19); the old order was sign in first, then onboarding. The rule below still covers a sign-in on a phone with no onboarding done. Picks and the `found_us` answer made before sign-up upload on the first sync; an account that already has its own keeps them (CONTRACTS 15.5).
 - **Decision:** Until the first sync on this device succeeds, the router treats onboarding as done (the user waits on Home, not in onboarding). After that pull, if the account has any onboarding picks but `onboarding_done` is not `true`, the app sets it to `true` (and syncs it). Offline first sign-in: the pull fails, so onboarding is decided from local data.
 - **Why:** CONTRACTS 14.5 decides by the pulled setting; the S15 prompt also asks to skip onboarding when picks exist. Doing both covers accounts whose setting never synced.
-- **Gave up:** A brief Home view before onboarding on a brand-new account (onboarding is not built yet, S5).
+- **Gave up:** A brief Home view before onboarding when an account that never onboarded signs in on an empty phone.
 
 ## D53. Sync triggers and backoff (2026-11-25)
 - **Decision:** One run at a time; a trigger during a run makes one more run after it. Triggers: sign-in and app start, app resume, network regained (`connectivity_plus`), 5 s after the last local write (only if something is dirty), every 15 minutes, and "Sync now" in Settings. Failures back off 30 s, 2 min, then 10 min as the cap; sign-in, app start, network regained and "Sync now" skip the wait. A 401 after the client's one refresh is not retried. Rejected records (`invalid_data` and so on) stop being sent.

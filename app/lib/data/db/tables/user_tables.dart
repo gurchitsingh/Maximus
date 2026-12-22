@@ -189,8 +189,8 @@ abstract final class SettingKeys {
   static const onboardingTopics = 'onboarding_topics';
   static const onboardingLeaders = 'onboarding_leaders';
 
-  /// "How did you find us?". The server refuses unknown setting keys, so
-  /// this cannot sync without a backend change.
+  /// "How did you find us?". Synced, absent until answered; the server
+  /// takes only the five answers (15.1).
   static const foundUs = 'found_us';
 
   /// Removed by "Clear my data" (sign-out removes every key).
@@ -203,7 +203,7 @@ abstract final class SettingKeys {
 
   /// Settings chosen during onboarding: the account's own value wins over
   /// one chosen before signing in.
-  static const onboardingPicks = {theme, textSize};
+  static const onboardingPicks = {theme, textSize, foundUs};
 
   /// install_id is generated, so it is not in this map.
   static const defaults = {
@@ -221,5 +221,6 @@ abstract final class SettingKeys {
     textSize,
     voiceSpeed,
     voiceName,
+    foundUs,
   };
 }

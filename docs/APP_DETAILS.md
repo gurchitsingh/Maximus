@@ -67,7 +67,7 @@ The final list lives in **TOPICS.md** (single source of truth): 28 topics in fiv
 Later (not launch): War strategy, Psychology, Geography, General knowledge.
 
 ## 5. Sections of the app
-1. **Sign in / Create account**: Google, or email and password. Create account asks email, password and confirm password and signs the user in at once; there is no email verification (D48). Required before onboarding.
+1. **Sign in / Create account**: Google, or email and password. Create account asks email, password and confirm password and signs the user in at once; there is no email verification (D48). Required, and comes after onboarding.
 2. **Library**: Netflix-style rows (Ancient, Revolutions, Wars, India...). The **study list is the first section under the hero**. Each title is a poster with its own title styling and a picture. Tap: detail sheet with short brief, match %, rate control, "Add to study list".
 3. **Match %**: "You'll like this: 87%". Computed on the phone from your picked interests, titles you added, lessons you finished and your ratings. Rough at first; sharper as you rate.
 4. **Rate it**: thumbs up / okay / thumbs down on any title. Feeds match %. (Design: up raises other titles in the group, down lowers them; exact numbers come from CONTRACTS section 6.)
@@ -77,7 +77,7 @@ Later (not launch): War strategy, Psychology, Geography, General knowledge.
 8. **Quiz**: graded on device, Duolingo-style feedback. No streak pressure, no timers. Built today: per title, 6 random questions from a hand-written bank of ~50. Planned: a mini quiz (4 to 5 questions) after every 2 lessons and a final test (10 to 12) with the title rating, each question tied to a lesson and page.
 9. **Feed**: vertical swipe cards (image + one fact) drawn from your study-list topics. "Go deeper" opens the lesson.
 10. **Home (dashboard)**: continue studying, study-list progress, quiz scores or the quiz tile, topics for you (high match %), **Fact of the day**, On This Day.
-11. **Onboarding** (Built): sign in, then 4 steps: theme and text size, interests by era or region (3 to 5), 10 leader tags (pick 1 to 3), first matches.
+11. **Onboarding** (Built): runs before the account: theme and text size, interests by era or region (3 to 5), 10 leader tags (pick 1 to 3), first matches, "How did you find us?" (skippable), then create account. The picks and the answer upload on the first sync.
 12. **Settings**: profile, taste, theme, text size, read-aloud voice, clear my data, **sign out**, **delete my account**, about and credits (CC BY-SA), privacy policy.
 13. **Think Like...** (Planned, later): a library section of people. Each person is a portrait poster; the title page shows traits, what they changed and the wars they won against the odds (leaders), or core ideas and how they apply today (thinkers).
 

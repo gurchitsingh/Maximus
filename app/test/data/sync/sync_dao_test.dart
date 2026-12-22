@@ -318,6 +318,48 @@ void main() {
     expect(await db.userStateDao.watchStudyList().first, isEmpty);
   });
 
+  test('Clear my data removes the found_us answer here and tombstones it for '
+      'the account', () async {
+    await db.settingsDao.write(SettingKeys.foundUs, 'friend');
+    for (final r in await db.syncDao.dirtyRecords()) {
+      await db.syncDao.ackApplied(r);
+    }
+    now = now.add(const Duration(minutes: 1));
+    await db.clearMyData();
+    expect(await db.settingsDao.read(SettingKeys.foundUs), isNull);
+    expect(
+      await db.settingsDao.readAll(),
+      isNot(contains(SettingKeys.foundUs)),
+    );
+    final tomb = (await db.syncDao.dirtyRecords()).singleWhere(
+      (r) => r.id == SettingKeys.foundUs,
+    );
+    expect(tomb.deleted, isTrue);
+    await db.syncDao.ackApplied(tomb);
+    expect(
+      await db.syncDao.localStamp(SyncKind.setting, SettingKeys.foundUs),
+      isNull,
+    );
+  });
+
+  test('Clear my data with no found_us answer sends none', () async {
+    await db.clearMyData();
+    final ids = (await db.syncDao.dirtyRecords()).map((r) => r.id);
+    expect(ids, isNot(contains(SettingKeys.foundUs)));
+  });
+
+  test('a pulled found_us deletion removes the answer', () async {
+    await db.settingsDao.write(SettingKeys.foundUs, 'friend');
+    await db.syncDao.applyPulled(
+      SyncRecord.tombstone(
+        kind: SyncKind.setting,
+        id: SettingKeys.foundUs,
+        updatedAt: now.add(const Duration(minutes: 5)),
+      ),
+    );
+    expect(await db.settingsDao.read(SettingKeys.foundUs), isNull);
+  });
+
   test('incomingWins is the server rule', () {
     final t = DateTime.utc(2026);
     final later = t.add(const Duration(milliseconds: 1));

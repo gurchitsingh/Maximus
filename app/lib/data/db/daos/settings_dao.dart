@@ -32,14 +32,28 @@ class SettingsDao extends DatabaseAccessor<AppDatabase>
 
   /// "Clear my data" (15.5): every synced key back to its default as a
   /// change (dirty, stamped now) so other devices reset too, the first-run
-  /// keys removed, and a new install id (never synced).
+  /// keys removed (a synced one as a tombstone, so the account forgets it),
+  /// and a new install id (never synced).
   Future<void> resetToDefaults() => transaction(() async {
     for (final e in SettingKeys.defaults.entries) {
       await _put(e.key, e.value, force: true);
     }
-    await (delete(
-      settings,
-    )..where((t) => t.key.isIn(SettingKeys.firstRun))).go();
+    for (final key in SettingKeys.firstRun) {
+      final row = settings.key.equals(key);
+      if (!SettingKeys.synced.contains(key)) {
+        await (delete(settings)..where((_) => row)).go();
+        continue;
+      }
+      final old = await (select(settings)..where((_) => row)).getSingleOrNull();
+      if (old == null || old.deleted) continue;
+      await (update(settings)..where((_) => row)).write(
+        SettingsCompanion(
+          updatedAt: Value(stampAfter(db.clock(), old.updatedAt)),
+          deleted: const Value(true),
+          dirty: const Value(true),
+        ),
+      );
+    }
     await into(settings).insertOnConflictUpdate(
       SettingsCompanion.insert(
         key: SettingKeys.installId,
@@ -50,18 +64,20 @@ class SettingsDao extends DatabaseAccessor<AppDatabase>
   });
 
   Future<Map<String, String>> readAll() async {
-    final rows = await select(settings).get();
+    final rows = await (select(settings)..where((t) => t.deleted.not())).get();
     return {for (final r in rows) r.key: r.value};
   }
 
   Stream<Map<String, String>> watchAll() =>
-      select(settings)
-          .watch()
-          .map((rows) => {for (final r in rows) r.key: r.value});
+      (select(settings)..where((t) => t.deleted.not())).watch().map(
+        (rows) => {for (final r in rows) r.key: r.value},
+      );
 
-  Future<String?> read(String key) async => (await (select(
-    settings,
-  )..where((t) => t.key.equals(key))).getSingleOrNull())?.value;
+  Future<String?> read(String key) async =>
+      (await (select(settings)
+                ..where((t) => t.key.equals(key) & t.deleted.not()))
+              .getSingleOrNull())
+          ?.value;
 
   /// A local change: stamped now (never earlier than the stored stamp, so
   /// a clock that went back cannot lose the user's latest choice) and
