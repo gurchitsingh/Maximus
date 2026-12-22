@@ -1,0 +1,1468 @@
+# Quiz check
+
+Tick a box to approve a question. Ticking changes nothing in the app: every question is still `needs_check` in `backend/data/titles`.
+
+- Checked: all 1272 questions in 31 titles were read against the sentence holding the quote. Suspects were read against the full lesson page.
+- Listed: 10 per title (310). Flagged: 29, all in Part 1.
+- Picks: flagged questions first, then the end-of-title (`final`) set, then lesson (`mini`) questions.
+- Unlisted questions that were not flagged have no tick box here.
+- "Looks wrong" rests on the reviewer's own history knowledge, not on a fresh source check. Verify before editing.
+
+## Part 1: flagged
+
+### Looks wrong (8)
+
+- [ ] **`rajput-history.q024`** Which two forts are UNESCO World Heritage Sites?
+  - **Looks wrong:** Two options are correct: Agra Fort and Lahore Fort are also UNESCO World Heritage Sites. Replace the option 'Agra and Lahore'.
+  - Options: Agra and Lahore / Raigad and Torna / Tarain and Ajmer / Kumbhalgarh and Chittorgarh
+  - Answer: Kumbhalgarh and Chittorgarh
+  - Quote: "Kumbhalgarh and Chittorgarh are UNESCO World Heritage Sites"
+  - Lesson: 11. Rajputana becomes Rajasthan (page 2)
+
+- [ ] **`napoleon.q018`** What divorce rule did the Napoleonic Code abolish?
+  - **Looks wrong:** The 1804 Civil Code restricted divorce by mutual consent but still allowed it. All divorce was abolished in 1816. The lesson sentence needs the same fix.
+  - Options: Divorce for any reason by the wife / Divorce by mutual consent / All marriages outside churches / Divorce by court order
+  - Answer: Divorce by mutual consent
+  - Quote: "Divorce by mutual consent was abolished"
+  - Lesson: 6. A new code of laws (page 2)
+
+- [ ] **`maratha-empire.q030`** Which emperor released Shahu after Aurangzeb's death?
+  - **Looks wrong:** Shahu was released in 1707 by Prince Azam Shah, not by Bahadur Shah I. The lesson sentence needs the same fix.
+  - Options: Shah Alam II / Bahadur Shah I / Farrukhsiyar / Akbar
+  - Answer: Bahadur Shah I
+  - Quote: "Bahadur Shah I, released Shahu"
+  - Lesson: 6. Sambhaji falls, Marathas fight on (page 2)
+
+- [ ] **`vikings.q033`** According to the lesson, when did the Vikings reach North America?
+  - **Looks wrong:** 1021 CE is the earliest securely dated Norse activity in North America, not the date of arrival (about 1000 CE). The lesson sentence has the same framing.
+  - Options: In 793 CE / In 878 CE / In 1021 CE / In 1066 CE
+  - Answer: In 1021 CE
+  - Quote: "The Vikings reached North America in 1021 CE"
+  - Lesson: 7. Leif Erikson sails to Vinland (page 2)
+
+- [ ] **`ottoman-empire.q046`** How do modern historians usually see the 1683 defeat at Vienna?
+  - **Looks wrong:** Most current historians reject the idea that decline began in 1683, so 'modern historians usually' is backwards. The lesson sentence needs the same fix.
+  - Options: As the start of Ottoman decline / As the Ottomans' greatest victory / As the end of the Byzantine Empire / As the founding of the Ottoman navy
+  - Answer: As the start of Ottoman decline
+  - Quote: "historians usually date the start of Ottoman decline to the defeat at Vienna"
+  - Lesson: 8. The Ottomans lose at Vienna (page 2)
+
+- [ ] **`sikh-history.q024`** Which treaty of 9 March 1846 left a British Resident in control of the state?
+  - **Looks wrong:** A Resident with full control of the state came with the Treaty of Bhyrowal (December 1846), not the Treaty of Lahore. The quote also does not mention a Resident.
+  - Options: The Treaty of Amritsar / The Treaty of Bassein / The Treaty of Salbai / The Treaty of Lahore
+  - Answer: The Treaty of Lahore
+  - Quote: "By the Treaty of Lahore on 9 March 1846"
+  - Lesson: 12. The British annex Punjab (page 1)
+
+- [ ] **`roman-history.q019`** About what share of the world's population lived in the empire at its peak?
+  - **Looks wrong:** 'A third of the world's population' is high; common estimates are about a quarter or less. Check the source or soften it.
+  - Options: A tenth / A fifth / A third / Half
+  - Answer: A third
+  - Quote: "about a third of the world's population"
+  - Lesson: 8. Two centuries of Roman peace (page 2)
+
+- [ ] **`green-revolution.q010`** In which year did the Green Revolution in India begin, according to the lesson?
+  - **Looks wrong:** The high-yield seed programme is usually dated to 1966-67. 1968 is when the term and the wheat surge are often cited. Check the source.
+  - Options: 1947 / 1958 / 1968 / 1975
+  - Answer: 1968
+  - Quote: "commenced in 1968"
+  - Lesson: 4. India begins in 1968 (page 2)
+
+### Unsupported (7)
+
+- [ ] **`renaissance.q034`** Which humanist searched monastery libraries across Europe for lost Latin texts?
+  - **Unsupported:** The quote is not word for word in the lesson: the lesson sentence ends 'Latin texts by ancient authors'.
+  - Options: Lorenzo Valla / Poggio Bracciolini / Giovanni Pico / Marsilio Ficino
+  - Answer: Poggio Bracciolini
+  - Quote: "Humanists such as Poggio Bracciolini searched monastery libraries across Europe for lost Latin texts."
+  - Lesson: 2. Humanists go back to the sources (page 2)
+
+- [ ] **`ancient-egypt.q033`** Where was the granite for the King's Chamber quarried?
+  - **Unsupported:** The question names the King's Chamber, but the lesson page never mentions it.
+  - Options: Tura / Memphis / Aswan / Giza Plateau
+  - Answer: Aswan
+  - Quote: "granite from Aswan along the Nile"
+  - Lesson: 3. Khufu builds the Great Pyramid (page 2)
+
+- [ ] **`ancient-greece.q035`** What was the result of Marathon for the Persians?
+  - **Unsupported:** The quote does not say the Persians were defeated. Use the key point on the same page.
+  - Options: They razed Athens / They took Sparta / They were defeated before reaching Athens / They won Naxos
+  - Answer: They were defeated before reaching Athens
+  - Quote: "Before it could reach Athens"
+  - Lesson: 5. Marathon stops Persia, 490 BCE (page 2)
+
+- [ ] **`black-death.q029`** Which Swiss-French scientist from the Pasteur Institute isolated the plague bacterium in 1894?
+  - **Unsupported:** The quote only says who Yersin was, not that Yersin isolated the germ in 1894. Kitasato also isolated a bacterium then.
+  - Options: Waldemar Haffkine / Kitasato Shibasaburō / Robert Koch / Alexandre Yersin
+  - Answer: Alexandre Yersin
+  - Quote: "Alexandre Yersin was a Swiss-French scientist from the Pasteur Institute."
+  - Lesson: 12. Yersin identifies the plague germ (page 1)
+
+- [ ] **`great-depression.q014`** Which president signed the Smoot-Hawley Tariff?
+  - **Unsupported:** The quote says 'he signed it' and does not name Hoover.
+  - Options: Franklin D. Roosevelt / Herbert Hoover / Reed Smoot / Willis Hawley
+  - Answer: Herbert Hoover
+  - Quote: "On 17 June 1930, he signed it anyway"
+  - Lesson: 5. A tariff wall (page 1)
+
+- [ ] **`indian-independence.q004`** Who wrote an open letter to graduates of the University of Calcutta?
+  - **Unsupported:** The quote does not mention the open letter.
+  - Options: Lord Curzon / W. C. Bonnerjee / Lord Minto / Allan Octavian Hume
+  - Answer: Allan Octavian Hume
+  - Quote: "Allan Octavian Hume was a retired British civil servant"
+  - Lesson: 2. Indians found the Congress (page 1)
+
+- [ ] **`napoleon.q006`** Whom did Napoleon marry on 9 March 1796?
+  - **Unsupported:** The quote says Napoleon met Joséphine, not that they married on 9 March 1796.
+  - Options: Joséphine de Beauharnais / Marie Louise / Augustin Robespierre's sister / A Corsican noblewoman
+  - Answer: Joséphine de Beauharnais
+  - Quote: "he met Joséphine de Beauharnais"
+  - Lesson: 2. The siege of Toulon (page 2)
+
+### Ambiguous (14)
+
+- [ ] **`ancient-egypt.q037`** Whose religion of Atenism was reversed after Akhenaten's death?
+  - **Ambiguous:** The question gives away its answer: 'Akhenaten's death' is in the prompt.
+  - Options: Ramesses II's / Ptolemy I's / Akhenaten's / Khufu's
+  - Answer: Akhenaten's
+  - Quote: "After Akhenaten's death the cultural shift away from traditional religion was reversed"
+  - Lesson: 7. Tutankhamun restores the old gods (page 1)
+
+- [ ] **`vikings.q030`** Which treaty set the boundaries between Alfred's and Guthrum's kingdoms?
+  - **Ambiguous:** The question gives away its answer: Alfred and Guthrum are in the prompt.
+  - Options: The Treaty of Saint-Clair-sur-Epte / The Treaty of Wedmore only / The Treaty of Alfred and Guthrum / The Peace of Callias
+  - Answer: The Treaty of Alfred and Guthrum
+  - Quote: "It set the boundaries of their kingdoms"
+  - Lesson: 4. Alfred defeats Guthrum, 878 CE (page 2)
+
+- [ ] **`vikings.q009`** What did the treaty let the Danes do in exchange for loyalty to England?
+  - **Ambiguous:** 'The treaty' is not named, and questions are shown on their own.
+  - Options: Rule all of Wessex / Keep their longships / Collect English taxes / Govern themselves
+  - Answer: Govern themselves
+  - Quote: "govern themselves in exchange for loyalty to England"
+  - Lesson: 4. Alfred defeats Guthrum, 878 CE (page 2)
+
+- [ ] **`ancient-india.q018`** Which Chinese pilgrim visited during his reign?
+  - **Ambiguous:** 'His reign' does not say whose (Chandragupta II).
+  - Options: Xuanzang / Faxian / Zhang Qian / Marco Polo
+  - Answer: Faxian
+  - Quote: "The Chinese pilgrim Faxian"
+  - Lesson: 7. Chandragupta II wins the west (page 2)
+
+- [ ] **`cleopatra-vii.q019`** Who served as a young officer in the army that restored her father?
+  - **Ambiguous:** 'Her father' does not say whose (Cleopatra).
+  - Options: Julius Caesar / Mark Antony / Octavian / Agrippa
+  - Answer: Mark Antony
+  - Quote: "A young cavalry officer named Mark Antony served in that army"
+  - Lesson: 1. A princess in a troubled kingdom (page 2)
+
+- [ ] **`indian-independence.q029`** Which movement against the breakup of Turkey did the campaign support?
+  - **Ambiguous:** 'The campaign' does not say which (Non-cooperation).
+  - Options: The Khilafat movement / The Swadeshi movement / The Home Rule League / The Quit India movement
+  - Answer: The Khilafat movement
+  - Quote: "supported the Khilafat movement"
+  - Lesson: 5. Gandhi launches non-cooperation (page 2)
+
+- [ ] **`marcus-aurelius.q013`** How long did the Roman governor's campaign into Armenia last?
+  - **Ambiguous:** 'The Roman governor' is not named and the year is not given.
+  - Options: Three days / Three months / One year / Three years
+  - Answer: Three days
+  - Quote: "The campaign had lasted only three days"
+  - Lesson: 6. War with Parthia (page 1)
+
+- [ ] **`industrial-revolution.q003`** What did the success of the first railway influence?
+  - **Ambiguous:** 'The first railway' is unclear. Name the Liverpool and Manchester Railway; it was not the first railway.
+  - Options: Railway building across Britain in the 1830s / The Factory Acts of 1802 / The Luddite raids / The Great Exhibition
+  - Answer: Railway building across Britain in the 1830s
+  - Quote: "influenced the development of railways across Britain in the 1830s"
+  - Lesson: 7. The first railway opens (page 2)
+
+- [ ] **`industrial-revolution.q025`** Where was textile work centred?
+  - **Ambiguous:** 'Textile work' has no place or period, so the question cannot be answered on its own.
+  - Options: London and Kent / South Lancashire and the Pennine towns / Cornwall / The Scottish Highlands
+  - Answer: South Lancashire and the Pennine towns
+  - Quote: "centred on south Lancashire and the towns on both sides of the Pennines"
+  - Lesson: 2. Cotton and the spinning jenny (page 1)
+
+- [ ] **`great-depression.q034`** What ended the Depression?
+  - **Ambiguous:** States that the war's outbreak in 1939 ended the Depression, while q047 says US full employment returned only in 1941.
+  - Options: The Smoot-Hawley Tariff / The outbreak of the Second World War / The 1937 recession / The end of the New Deal
+  - Answer: The outbreak of the Second World War
+  - Quote: "The outbreak of the Second World War in 1939 ended the Depression"
+  - Lesson: 11. The long road out (page 2)
+
+- [ ] **`green-revolution.q011`** Which state saw a rise in food grain production?
+  - **Ambiguous:** 'Which state' but the quote lists three; only one of them is an option.
+  - Options: Kerala / Punjab / Assam / Odisha
+  - Answer: Punjab
+  - Quote: "especially in Punjab, Haryana and Western Uttar Pradesh"
+  - Lesson: 4. India begins in 1968 (page 2)
+
+- [ ] **`french-revolution.q001`** How did the lesson describe the march on Versailles?
+  - **Ambiguous:** Asks how the lesson described an event, which tests wording, not history.
+  - Options: A defining moment of the Revolution / A minor riot / A royal parade / A failed coup
+  - Answer: A defining moment of the Revolution
+  - Quote: "a defining moment of the Revolution"
+  - Lesson: 5. Women march on Versailles (page 2)
+
+- [ ] **`renaissance.q029`** What punishment did Galileo Galilei endure for the remainder of his life?
+  - **Ambiguous:** The question already says 'for the remainder of his life' and the answer repeats it.
+  - Options: House arrest for the rest of his life / Imprisonment in a papal dungeon / Banishment from Italy entirely / Public execution at the stake
+  - Answer: House arrest for the rest of his life
+  - Quote: "He lived under house arrest until he died."
+  - Lesson: 12. Galileo faces the Inquisition (page 2)
+
+- [ ] **`sikh-history.q010`** According to the lesson, what do Mughal accounts say the Guru was doing?
+  - **Ambiguous:** Sensitive: asks only for the hostile Mughal account of Guru Tegh Bahadur. Your call whether to keep it in a quiz.
+  - Options: Raising an army against Delhi / Forcibly collecting taxes from non-Muslims / Building a fort / Writing new scripture
+  - Answer: Forcibly collecting taxes from non-Muslims
+  - Quote: "forcibly collecting taxes from non-Muslims in Punjab"
+  - Lesson: 5. Aurangzeb executes Guru Tegh Bahadur (page 1)
+
+## Part 2: 10 per title
+
+### American Civil War (`american-civil-war`)
+
+- [ ] **`american-civil-war.q037`** What happened after Lincoln won the 1860 election?
+  - Answer: Seven slave states seceded and formed the Confederacy
+  - Quote: "seven slave states seceded and formed the Confederate States of America"
+  - Lesson: 1. Lincoln wins and the South leaves (page 2)
+- [ ] **`american-civil-war.q038`** When did Confederate guns bombard Fort Sumter?
+  - Answer: 12 April 1861
+  - Quote: "Confederate guns bombarded Fort Sumter on 12 April 1861"
+  - Lesson: 2. Guns fire on Fort Sumter (page 2)
+- [ ] **`american-civil-war.q039`** What did both sides realise after Bull Run?
+  - Answer: The war would be longer and bloodier than expected
+  - Quote: "the war would be longer and bloodier than expected"
+  - Lesson: 3. A rout at Bull Run (page 2)
+- [ ] **`american-civil-war.q040`** How many casualties were there at Antietam?
+  - Answer: 22,726
+  - Quote: "with 22,726 casualties"
+  - Lesson: 4. The bloodiest day at Antietam (page 2)
+- [ ] **`american-civil-war.q041`** How many enslaved people did the Emancipation Proclamation apply to?
+  - Answer: Over 3.5 million of 4 million
+  - Quote: "applied to over 3.5 million of 4 million enslaved people"
+  - Lesson: 5. Lincoln proclaims emancipation (page 2)
+- [ ] **`american-civil-war.q042`** What did the Union gain when Vicksburg surrendered?
+  - Answer: Control of the Mississippi River
+  - Quote: "the Union gained control of the Mississippi River"
+  - Lesson: 6. Gettysburg and Vicksburg (page 2)
+- [ ] **`american-civil-war.q043`** How many words did Lincoln's Gettysburg Address have?
+  - Answer: 271
+  - Quote: "had only 271 words and took less than two minutes"
+  - Lesson: 7. Lincoln speaks at Gettysburg (page 2)
+- [ ] **`american-civil-war.q044`** Between which two cities did Sherman's March to the Sea run?
+  - Answer: Atlanta to Savannah
+  - Quote: "Sherman's March to the Sea ran from Atlanta to Savannah"
+  - Lesson: 8. Grant and Sherman close in (page 2)
+- [ ] **`american-civil-war.q045`** Where did Lee surrender to Grant?
+  - Answer: Appomattox Court House
+  - Quote: "Lee surrendered to Grant at Appomattox Court House"
+  - Lesson: 9. Lee surrenders at Appomattox (page 2)
+- [ ] **`american-civil-war.q046`** When did Lincoln die?
+  - Answer: 15 April 1865
+  - Quote: "He died the next morning, 15 April 1865"
+  - Lesson: 10. Booth shoots the president (page 2)
+
+### American Revolution (`american-revolution`)
+
+- [ ] **`american-revolution.q024`** Which act affirmed Parliament's power to make laws for the colonies in all cases?
+  - Answer: The Declaratory Act
+  - Quote: "Parliament also passed the Declaratory Act"
+  - Lesson: 1. The Stamp Act angers colonists (page 2)
+- [ ] **`american-revolution.q025`** What was the Boston event of 5 March 1770 called by Samuel Adams and Paul Revere?
+  - Answer: A massacre
+  - Quote: "Samuel Adams and Paul Revere called the event a massacre"
+  - Lesson: 2. Soldiers fire in Boston (page 2)
+- [ ] **`american-revolution.q026`** In which month did the Boston Tea Party take place?
+  - Answer: December
+  - Quote: "On the night of 16 December 1773"
+  - Lesson: 3. Tea thrown into the harbour (page 2)
+- [ ] **`american-revolution.q027`** Which document did the First Continental Congress endorse on 17 September 1774?
+  - Answer: The Suffolk Resolves
+  - Quote: "Congress endorsed the Suffolk Resolves"
+  - Lesson: 4. The Intolerable Acts (page 2)
+- [ ] **`american-revolution.q028`** How many British soldiers received secret orders on 18 April 1775?
+  - Answer: About 700
+  - Quote: "about 700 British soldiers in Boston received secret orders"
+  - Lesson: 5. Shots at Lexington and Concord (page 1)
+- [ ] **`american-revolution.q029`** In which city did the Second Continental Congress meet in May 1775?
+  - Answer: Philadelphia
+  - Quote: "in Philadelphia on 10 May 1775"
+  - Lesson: 6. Congress creates an army (page 1)
+- [ ] **`american-revolution.q030`** Who largely wrote the Declaration of Independence?
+  - Answer: Thomas Jefferson
+  - Quote: "Jefferson largely wrote the draft between 11 and 28 June"
+  - Lesson: 7. Independence declared in 1776 (page 1)
+- [ ] **`american-revolution.q031`** To whom did Burgoyne surrender his army on 17 October 1777?
+  - Answer: General Horatio Gates
+  - Quote: "surrendered his entire army to General Horatio Gates"
+  - Lesson: 8. Saratoga brings French help (page 2)
+- [ ] **`american-revolution.q032`** Which French admiral sailed to Chesapeake Bay in 1781?
+  - Answer: De Grasse
+  - Quote: "de Grasse said he would sail to Chesapeake Bay"
+  - Lesson: 9. Yorktown traps Cornwallis (page 1)
+- [ ] **`american-revolution.q033`** What did de Grasse land to help the allied siege?
+  - Answer: The heavy siege guns
+  - Quote: "De Grasse also landed the heavy siege guns"
+  - Lesson: 9. Yorktown traps Cornwallis (page 2)
+
+### Ancient Egypt (`ancient-egypt`)
+
+- `ancient-egypt.q033` flagged (unsupported): tick it in Part 1.
+- `ancient-egypt.q037` flagged (ambiguous): tick it in Part 1.
+- [ ] **`ancient-egypt.q031`** According to the lesson, what do dates for early Egypt follow?
+  - Answer: Conventional Egyptian chronology
+  - Quote: "follows conventional Egyptian chronology"
+  - Lesson: 1. Upper and Lower Egypt unite (page 1)
+- [ ] **`ancient-egypt.q032`** Where did Djoser's new era of building begin?
+  - Answer: Saqqara
+  - Quote: "a new era of building began at Saqqara"
+  - Lesson: 2. Imhotep designs the step pyramid (page 2)
+- [ ] **`ancient-egypt.q034`** From which city did the Eleventh Dynasty kings rule?
+  - Answer: Thebes
+  - Quote: "The kings of the Eleventh Dynasty ruled from Thebes"
+  - Lesson: 4. Mentuhotep II reunites Egypt (page 2)
+- [ ] **`ancient-egypt.q035`** Who led raids into Egypt during the Second Intermediate Period?
+  - Answer: The Kushites
+  - Quote: "The Kushites led raids into Egypt"
+  - Lesson: 5. The New Kingdom builds an empire (page 1)
+- [ ] **`ancient-egypt.q036`** What name did Amenhotep IV take in the fifth year of his reign?
+  - Answer: Akhenaten
+  - Quote: "changed his name to Akhenaten"
+  - Lesson: 6. Akhenaten worships the Aten (page 2)
+- [ ] **`ancient-egypt.q038`** Why was Tutankhamun buried in a small non-royal tomb?
+  - Answer: His royal tomb was incomplete
+  - Quote: "Since his royal tomb was incomplete"
+  - Lesson: 8. Carter opens Tutankhamun's tomb, 1922 (page 1)
+- [ ] **`ancient-egypt.q039`** At what age did Ramesses II come to the throne?
+  - Answer: 25
+  - Quote: "He came to the throne at the age of 25"
+  - Lesson: 9. Ramesses II fights at Kadesh (page 1)
+- [ ] **`ancient-egypt.q040`** Who founded Alexandria?
+  - Answer: Alexander the Great
+  - Quote: "He founded the Greek city of Alexandria there"
+  - Lesson: 10. Ptolemy takes Egypt, 305 BCE (page 1)
+
+### Ancient Greece (`ancient-greece`)
+
+- `ancient-greece.q035` flagged (unsupported): tick it in Part 1.
+- [ ] **`ancient-greece.q031`** What is the Minoan civilization often regarded as?
+  - Answer: The first civilization in Europe
+  - Quote: "often regarded as the first civilization in Europe"
+  - Lesson: 1. Minoan palaces rise on Crete (page 1)
+- [ ] **`ancient-greece.q032`** Which Mycenaean script gave the first written Greek?
+  - Answer: Linear B
+  - Quote: "Linear B, the Mycenaean script"
+  - Lesson: 2. Mycenae rules Bronze Age Greece (page 2)
+- [ ] **`ancient-greece.q033`** Which period began around 800 BCE after the Greek Dark Ages?
+  - Answer: The Archaic period
+  - Quote: "The Archaic period began around 800 BCE"
+  - Lesson: 3. Greek city-states take shape, 800 BCE (page 1)
+- [ ] **`ancient-greece.q034`** In which year did Cleisthenes reform Athens?
+  - Answer: 508 BCE
+  - Quote: "In 508 BCE Cleisthenes broke up"
+  - Lesson: 4. Cleisthenes reforms Athens, 508 BCE (page 2)
+- [ ] **`ancient-greece.q036`** Which battle in 479 BCE routed the Persian army and freed Attica and Boeotia?
+  - Answer: Plataea
+  - Quote: "routed the Persian army at Plataea"
+  - Lesson: 6. Greeks beat Xerxes, 480 BCE (page 2)
+- [ ] **`ancient-greece.q037`** Which alliance did Athens lead after the Persian withdrawal?
+  - Answer: The Delian League
+  - Quote: "fell under Athenian leadership as the Delian League"
+  - Lesson: 7. Athens leads the Delian League (page 1)
+- [ ] **`ancient-greece.q038`** Between which two alliances was the war fought from 431 BCE?
+  - Answer: The Delian and Peloponnesian Leagues
+  - Quote: "the two alliances went to war for hegemony over ancient Greece"
+  - Lesson: 8. Athens and Sparta fight, 431 BCE (page 1)
+- [ ] **`ancient-greece.q039`** What replaced Athens's democracy after its fall?
+  - Answer: The Thirty Tyrants
+  - Quote: "most of all the Thirty Tyrants in Athens"
+  - Lesson: 9. Athens falls to Sparta, 404 BCE (page 2)
+- [ ] **`ancient-greece.q040`** In which year did Alexander launch his invasion of the Persian Empire?
+  - Answer: 334 BCE
+  - Quote: "In 334 BCE Alexander launched a pan-Hellenic invasion"
+  - Lesson: 10. Alexander invades Persia, 334 BCE (page 2)
+
+### Ancient India (`ancient-india`)
+
+- `ancient-india.q018` flagged (ambiguous): tick it in Part 1.
+- [ ] **`ancient-india.q021`** Which ally helped Chandragupta, according to the play Mudrarakshasa?
+  - Answer: His mentor Chanakya
+  - Quote: "According to the play Mudrarakshasa, his mentor Chanakya helped him"
+  - Lesson: 1. Chandragupta founds the Maurya Empire (page 2)
+- [ ] **`ancient-india.q022`** What limited how deeply Mauryan rule reached beyond Magadha?
+  - Answer: Technology and infrastructure
+  - Quote: "technology and infrastructure limited how deeply Mauryan rule reached"
+  - Lesson: 2. Mauryan roads link an empire (page 2)
+- [ ] **`ancient-india.q023`** What was Kalinga before Ashoka conquered it?
+  - Answer: An independent feudal kingdom
+  - Quote: "Before Ashoka, Kalinga was an independent feudal kingdom"
+  - Lesson: 3. The Kalinga War, around 261 BCE (page 1)
+- [ ] **`ancient-india.q024`** According to the Edicts, in which regnal year did Ashoka conquer Kalinga?
+  - Answer: The eighth
+  - Quote: "in his eighth regnal year"
+  - Lesson: 3. The Kalinga War, around 261 BCE (page 2)
+- [ ] **`ancient-india.q025`** Which script's decipherment in the 19th century revived Ashoka's fame?
+  - Answer: Brahmi
+  - Quote: "sources in the Brahmi script were deciphered"
+  - Lesson: 4. Ashoka turns to dhamma (page 2)
+- [ ] **`ancient-india.q026`** Which text is described as a treatise on statecraft in Sanskrit?
+  - Answer: The Arthashastra
+  - Quote: "ancient Indian Sanskrit treatise on statecraft"
+  - Lesson: 5. The Arthashastra is rediscovered, 1905 (page 1)
+- [ ] **`ancient-india.q027`** The Guptas followed Hinduism. How did they treat other faiths?
+  - Answer: They were tolerant
+  - Quote: "The Guptas were tolerant of people of other faiths"
+  - Lesson: 6. The Gupta Empire rises (page 1)
+- [ ] **`ancient-india.q028`** What do some historians call the Gupta period?
+  - Answer: The Golden Age of India
+  - Quote: "Some historians call the Gupta period the Golden Age of India"
+  - Lesson: 6. The Gupta Empire rises (page 2)
+- [ ] **`ancient-india.q029`** Which dynasty did Chandragupta II bring into the empire during his daughter's regency?
+  - Answer: The Vakatakas
+  - Quote: "brought the Vakataka dynasty into the empire"
+  - Lesson: 7. Chandragupta II wins the west (page 2)
+
+### Black Death and the Great Plagues (`black-death`)
+
+- `black-death.q029` flagged (unsupported): tick it in Part 1.
+- [ ] **`black-death.q031`** Where were the earliest known Black Death burials from 1338 and 1339 identified in 2022?
+  - Answer: In two cemeteries in the Chuy Valley, Kyrgyzstan
+  - Quote: "They lay in two cemeteries in the Chuy Valley near Lake Issyk-Kul."
+  - Lesson: 1. Plague breaks out at Caffa (page 1)
+- [ ] **`black-death.q032`** Which Italian notary wrote an account describing Mongols hurling infected corpses over Caffa's walls?
+  - Answer: Gabriele de' Mussi
+  - Quote: "Italian notary, Gabriele de' Mussi, the Mongols threw infected corpses over the city walls."
+  - Lesson: 1. Plague breaks out at Caffa (page 2)
+- [ ] **`black-death.q033`** In what order did the plague spread across central Italy from Pisa in early 1348?
+  - Answer: Lucca in February, Florence in March, and Siena in April and May
+  - Quote: "Lucca in February 1348, Florence in March, and Siena in April and May."
+  - Lesson: 2. Genoese galleys carry plague to Italy (page 2)
+- [ ] **`black-death.q034`** Which chronicle recorded that the plague reached England aboard a ship from Gascony?
+  - Answer: The chronicle of the grey friars at King's Lynn
+  - Quote: "chronicle of the grey friars at King's Lynn, it arrived by ship from Gascony."
+  - Lesson: 3. The plague crosses to England (page 1)
+- [ ] **`black-death.q035`** From which region in France did the ship bringing the plague to Weymouth sail?
+  - Answer: Gascony
+  - Quote: "it arrived by ship from Gascony."
+  - Lesson: 3. The plague crosses to England (page 1)
+- [ ] **`black-death.q036`** What living conditions in London made it ideal for the spread of the plague in 1348?
+  - Answer: Narrow sewage-filled streets and overcrowded, poorly aired houses
+  - Quote: "Its streets were narrow and full of sewage. Houses were overcrowded and poorly aired."
+  - Lesson: 3. The plague crosses to England (page 1)
+- [ ] **`black-death.q037`** Why do many casualty figures for the 1348 to 1351 anti-Jewish massacres rely on later accounts?
+  - Answer: Very few Jewish sources survive from that time period
+  - Quote: "few Jewish sources survive from the time. So many figures come from later accounts."
+  - Lesson: 4. Mobs blame the Jews (page 2)
+- [ ] **`black-death.q038`** In which earlier years had outbreaks of Flagellantism occurred prior to the Black Death?
+  - Answer: In 1296 and in 1333 and 1334
+  - Quote: "Other outbreaks of it had come before, in 1296 and in 1333 and 1334."
+  - Lesson: 5. Flagellants march through Europe (page 1)
+- [ ] **`black-death.q039`** Which artist produced famous Danse Macabre canvases located in Lübeck?
+  - Answer: Bernt Notke
+  - Quote: "Painted versions later appeared across Europe, such as canvases by Bernt Notke in Lübeck."
+  - Lesson: 5. Flagellants march through Europe (page 2)
+
+### British Empire (`british-empire`)
+
+- [ ] **`british-empire.q037`** Who granted a charter to the East India Company in 1600?
+  - Answer: Queen Elizabeth I
+  - Quote: "Queen Elizabeth I granted a charter to the East India Company"
+  - Lesson: 1. England looks overseas (page 2)
+- [ ] **`british-empire.q038`** About how many Africans did British ships carry across the Atlantic?
+  - Answer: About 3.5 million
+  - Quote: "British ships carried about 3.5 million Africans across the Atlantic"
+  - Lesson: 2. Ships carry enslaved Africans (page 2)
+- [ ] **`british-empire.q039`** What right did the Mughal emperor grant the East India Company in 1765?
+  - Answer: To collect taxes in Bengal, Bihar and Orissa
+  - Quote: "the right to collect taxes in Bengal, Bihar and Orissa"
+  - Lesson: 3. Clive wins at Plassey (page 2)
+- [ ] **`british-empire.q040`** What did France lose under the 1763 Treaty of Paris?
+  - Answer: Its North American possessions
+  - Quote: "France lost its North American possessions to Britain"
+  - Lesson: 4. Britain defeats France worldwide (page 2)
+- [ ] **`british-empire.q041`** What is the period of relative peace between the great powers from 1815 to 1914 called?
+  - Answer: The Pax Britannica
+  - Quote: "is called the Pax Britannica"
+  - Lesson: 5. Losing America, ruling the seas (page 2)
+- [ ] **`british-empire.q042`** About how many enslaved people were freed under the 1833 Act?
+  - Answer: About 800,000
+  - Quote: "about 800,000 enslaved people were freed"
+  - Lesson: 6. Parliament abolishes slavery (page 2)
+- [ ] **`british-empire.q043`** What did China give to Britain under the Treaty of Nanking?
+  - Answer: Hong Kong Island, and five ports opened
+  - Quote: "China gave Hong Kong Island to Britain and opened five ports"
+  - Lesson: 7. War over opium in China (page 2)
+- [ ] **`british-empire.q044`** Which Act put India under direct rule by the British Crown?
+  - Answer: The Government of India Act 1858
+  - Quote: "the Government of India Act 1858 put India under direct rule"
+  - Lesson: 8. The Crown takes India (page 2)
+- [ ] **`british-empire.q045`** What share of Africa did Europeans control as late as the 1870s?
+  - Answer: About 10 percent
+  - Quote: "Europeans controlled only about 10 percent of Africa"
+  - Lesson: 9. Europe carves up Africa (page 1)
+- [ ] **`british-empire.q046`** How much of the Earth's land did the British Empire cover by 1920?
+  - Answer: 24 percent
+  - Quote: "24 percent of the Earth's land"
+  - Lesson: 10. The empire reaches its peak (page 2)
+
+### Chhatrapati Shivaji Maharaj (`chhatrapati-shivaji-maharaj`)
+
+- [ ] **`chhatrapati-shivaji-maharaj.q019`** What did Shivaji build with the treasure found at Torna?
+  - Answer: The fort of Rajgad
+  - Quote: "Shivaji used the treasure he found at Torna to build a new fort, Rajgad"
+  - Lesson: 1. A boy between three sultanates (page 2)
+- [ ] **`chhatrapati-shivaji-maharaj.q020`** What did Shivaji do from 1649 to 1655?
+  - Answer: Paused and consolidated his gains
+  - Quote: "From 1649 to 1655, Shivaji paused his conquests and quietly consolidated his gains"
+  - Lesson: 2. Bijapur strikes back (page 1)
+- [ ] **`chhatrapati-shivaji-maharaj.q021`** What did Shivaji hide when he met Afzal Khan?
+  - Answer: A metal tiger claw
+  - Quote: "hid a metal tiger claw on his left hand"
+  - Lesson: 3. Face to face with Afzal Khan (page 2)
+- [ ] **`chhatrapati-shivaji-maharaj.q022`** What was the pass renamed to honour the soldiers who fought there?
+  - Answer: Pavan Khind
+  - Quote: "The pass was later renamed Pavan Khind, the sacred pass"
+  - Lesson: 4. The stand at Pavan Khind (page 2)
+- [ ] **`chhatrapati-shivaji-maharaj.q023`** Where did Shaista Khan live after seizing Pune?
+  - Answer: Shivaji's palace, the Lal Mahal
+  - Quote: "He even lived in Shivaji's own palace, the Lal Mahal"
+  - Lesson: 5. A night raid in Pune (page 1)
+- [ ] **`chhatrapati-shivaji-maharaj.q024`** What offended Shivaji at Aurangzeb's court in 1666?
+  - Answer: He was made to stand among low-ranking nobles
+  - Quote: "Shivaji was made to stand at court among low-ranking nobles"
+  - Lesson: 6. Defeat at Purandar, escape from Agra (page 2)
+- [ ] **`chhatrapati-shivaji-maharaj.q025`** Why did Shivaji seek a royal title?
+  - Answer: To give his rule a legal basis
+  - Quote: "He sought a royal title to give his rule a legal basis"
+  - Lesson: 7. Crowned at Raigad (page 1)
+- [ ] **`chhatrapati-shivaji-maharaj.q026`** When was Shivaji crowned at Raigad?
+  - Answer: 6 June 1674
+  - Quote: "On 6 June 1674, Shivaji was crowned"
+  - Lesson: 7. Crowned at Raigad (page 2)
+- [ ] **`chhatrapati-shivaji-maharaj.q027`** What is known about the cause of Shivaji's death?
+  - Answer: It is disputed
+  - Quote: "The cause is disputed"
+  - Lesson: 8. The last campaign (page 2)
+- [ ] **`chhatrapati-shivaji-maharaj.q028`** How was each of Shivaji's forts run?
+  - Answer: By three officers of equal rank
+  - Quote: "each run by three officers of equal rank"
+  - Lesson: 8. The last campaign (page 2)
+
+### Cleopatra VII (`cleopatra-vii`)
+
+- `cleopatra-vii.q019` flagged (ambiguous): tick it in Part 1.
+- [ ] **`cleopatra-vii.q020`** What did Cleopatra do after her brother's party drove her out?
+  - Answer: She raised her own army abroad
+  - Quote: "raised her own army abroad"
+  - Lesson: 2. A young queen alone (page 2)
+- [ ] **`cleopatra-vii.q021`** What did Caesar read to the assembly of Alexandria?
+  - Answer: Their father's will
+  - Quote: "He read out their father's will, which named them joint heirs"
+  - Lesson: 3. Meeting Julius Caesar (page 2)
+- [ ] **`cleopatra-vii.q022`** What status did Caesar give Cleopatra in Rome?
+  - Answer: Friend and ally of the Roman people
+  - Quote: "Caesar named her a friend and ally of the Roman people"
+  - Lesson: 4. Caesar's ally in Rome (page 2)
+- [ ] **`cleopatra-vii.q023`** Whom did Caesar's will name as his heir?
+  - Answer: Octavian
+  - Quote: "Caesar's will named his grandnephew Octavian instead"
+  - Lesson: 4. Caesar's ally in Rome (page 2)
+- [ ] **`cleopatra-vii.q024`** What were the names of Cleopatra's twins with Antony?
+  - Answer: Alexander Helios and Cleopatra Selene
+  - Quote: "By the end of 40 BC Cleopatra had twins, Alexander Helios and Cleopatra Selene"
+  - Lesson: 5. Antony at Tarsos (page 2)
+- [ ] **`cleopatra-vii.q025`** Which goddess did Cleopatra dress as at the Donations?
+  - Answer: Isis
+  - Quote: "Cleopatra dressed as the goddess Isis"
+  - Lesson: 6. The Donations of Alexandria (page 2)
+- [ ] **`cleopatra-vii.q026`** What is another way to read Cleopatra's escape at Actium?
+  - Answer: It may have been a plan to break the blockade
+  - Quote: "Keeping the sails on board may have been a plan to break the blockade"
+  - Lesson: 7. Defeat at Actium (page 2)
+- [ ] **`cleopatra-vii.q027`** What did Antony do when told Cleopatra was dead?
+  - Answer: He stabbed himself
+  - Quote: "Antony stabbed himself"
+  - Lesson: 8. The last queen of Egypt (page 1)
+- [ ] **`cleopatra-vii.q028`** How old was Cleopatra when she died?
+  - Answer: 39
+  - Quote: "She died on 12 August 30 BC, aged 39"
+  - Lesson: 8. The last queen of Egypt (page 2)
+
+### Cold War (`cold-war`)
+
+- [ ] **`cold-war.q037`** According to Churchill, the iron curtain stretched from the Baltic Sea to which sea?
+  - Answer: The Adriatic Sea
+  - Quote: "from the Baltic Sea to the Adriatic Sea"
+  - Lesson: 1. An iron curtain descends (page 2)
+- [ ] **`cold-war.q038`** How much money did the Marshall Plan send to Western Europe?
+  - Answer: 13.3 billion dollars
+  - Quote: "It sent 13.3 billion dollars to help Western Europe recover"
+  - Lesson: 2. Truman's promise and Marshall's aid (page 2)
+- [ ] **`cold-war.q039`** How many times did Western planes land in Berlin during the airlift?
+  - Answer: More than 200,000
+  - Quote: "Western planes landed in Berlin more than 200,000 times"
+  - Lesson: 3. The Berlin airlift (page 2)
+- [ ] **`cold-war.q040`** How did the Korean War end?
+  - Answer: In an armistice, with no peace treaty
+  - Quote: "ended in an armistice in 1953, but no peace treaty"
+  - Lesson: 4. War in Korea (page 2)
+- [ ] **`cold-war.q041`** When did East Germany begin building the Berlin Wall?
+  - Answer: 13 August 1961
+  - Quote: "began building the Berlin Wall on 13 August 1961"
+  - Lesson: 5. Walls and tanks in Europe (page 2)
+- [ ] **`cold-war.q042`** How long did the Cuban Missile Crisis last?
+  - Answer: 13 days
+  - Quote: "lasted 13 days in October 1962"
+  - Lesson: 6. Thirteen days over Cuba (page 2)
+- [ ] **`cold-war.q043`** When did Saigon fall to North Vietnam?
+  - Answer: 30 April 1975
+  - Quote: "On 30 April 1975, Saigon fell to North Vietnam"
+  - Lesson: 7. The Vietnam War (page 2)
+- [ ] **`cold-war.q044`** Which 1975 agreements followed the treaties of détente?
+  - Answer: The Helsinki Accords
+  - Quote: "including the Helsinki Accords in 1975"
+  - Lesson: 8. A thaw called détente (page 2)
+- [ ] **`cold-war.q045`** Roughly how many Afghans died in the Soviet-Afghan War?
+  - Answer: One to three million
+  - Quote: "killed one to three million Afghans"
+  - Lesson: 9. The Soviets in Afghanistan (page 2)
+- [ ] **`cold-war.q046`** What does perestroika mean?
+  - Answer: Restructuring
+  - Quote: "perestroika, meaning restructuring"
+  - Lesson: 10. Gorbachev opens up (page 1)
+
+### Dotcom bubble (`dotcom-bubble`)
+
+- [ ] **`dotcom-bubble.q031`** By how much did the Nasdaq rise between 1995 and March 2000?
+  - Answer: 600 percent
+  - Quote: "the Nasdaq stock index rose by 600 percent"
+  - Lesson: 1. Netscape lights the fuse (page 2)
+- [ ] **`dotcom-bubble.q032`** How long after it was founded did Netscape first sell shares to the public?
+  - Answer: Sixteen months
+  - Quote: "just sixteen months after it was founded"
+  - Lesson: 1. Netscape lights the fuse (page 1)
+- [ ] **`dotcom-bubble.q033`** Which browser won the first browser war?
+  - Answer: Internet Explorer
+  - Quote: "Microsoft's free Internet Explorer won the first browser war"
+  - Lesson: 2. The browser war (page 2)
+- [ ] **`dotcom-bubble.q034`** What was the Nasdaq's price-to-earnings ratio by late 1999?
+  - Answer: Over 200
+  - Quote: "the Nasdaq index had a price-to-earnings ratio of over 200"
+  - Lesson: 3. Easy money (page 2)
+- [ ] **`dotcom-bubble.q035`** At what price did Pets.com first sell its shares in February 2000?
+  - Answer: 11 dollars
+  - Quote: "Pets.com sold shares at 11 dollars in February 2000"
+  - Lesson: 4. Pets.com and the sock puppet (page 2)
+- [ ] **`dotcom-bubble.q036`** What happened to Webvan in 2001?
+  - Answer: It went bankrupt
+  - Quote: "Webvan lost over 800 million dollars and went bankrupt in 2001"
+  - Lesson: 5. Boo.com and Webvan (page 2)
+- [ ] **`dotcom-bubble.q037`** How much had Webvan earned in total sales when it sold shares to the public?
+  - Answer: Only 395,000 dollars
+  - Quote: "it had earned only 395,000 dollars in total sales"
+  - Lesson: 5. Boo.com and Webvan (page 2)
+- [ ] **`dotcom-bubble.q038`** How much was AOL's deal to buy Time Warner worth?
+  - Answer: 180 billion dollars
+  - Quote: "a 180 billion dollar deal to buy the media giant Time Warner"
+  - Lesson: 6. AOL buys Time Warner (page 2)
+- [ ] **`dotcom-bubble.q039`** When did the Nasdaq reach its peak?
+  - Answer: 10 March 2000
+  - Quote: "The Nasdaq index peaked on 10 March 2000"
+  - Lesson: 7. The peak and the first cracks (page 2)
+- [ ] **`dotcom-bubble.q040`** How far had the Nasdaq fallen from its peak by October 2002?
+  - Answer: 78 percent
+  - Quote: "the Nasdaq had fallen 78 percent"
+  - Lesson: 8. The long fall (page 2)
+
+### French Revolution (`french-revolution`)
+
+- `french-revolution.q001` flagged (ambiguous): tick it in Part 1.
+- [ ] **`french-revolution.q031`** What old French maxim described the three estates?
+  - Answer: The nobles fight, the clergy pray, the people pay
+  - Quote: "the nobles fight, the clergy pray, and the people pay"
+  - Lesson: 1. Why France cracked (page 1)
+- [ ] **`french-revolution.q032`** When was the Estates General last held before 1789?
+  - Answer: 1614
+  - Quote: "the first such meeting since 1614"
+  - Lesson: 2. The Estates General deadlocks (page 1)
+- [ ] **`french-revolution.q033`** What is the French holiday on 14 July called?
+  - Answer: The Fête nationale française
+  - Quote: "a national holiday in France, called the Fête nationale française"
+  - Lesson: 3. The Bastille falls (page 2)
+- [ ] **`french-revolution.q034`** Who wrote most of the final draft of the Declaration?
+  - Answer: Abbé Sieyès
+  - Quote: "Most of the final draft came from Abbé Sieyès"
+  - Lesson: 4. Declaring the rights of man (page 2)
+- [ ] **`french-revolution.q035`** How long did the march from Paris to Versailles take?
+  - Answer: About six hours
+  - Quote: "The journey took about six hours"
+  - Lesson: 5. Women march on Versailles (page 1)
+- [ ] **`french-revolution.q036`** On which night in 1791 did the royal family leave Paris?
+  - Answer: 20 to 21 June
+  - Quote: "during the night of 20 to 21 June 1791"
+  - Lesson: 6. The king tries to flee (page 1)
+- [ ] **`french-revolution.q037`** Who published a manifesto threatening to destroy Paris?
+  - Answer: The Duke of Brunswick
+  - Quote: "The Duke of Brunswick then published a manifesto"
+  - Lesson: 7. The monarchy falls (page 1)
+- [ ] **`french-revolution.q038`** Where was Louis XVI executed?
+  - Answer: The Place de la Révolution
+  - Quote: "at the Place de la Révolution in Paris"
+  - Lesson: 8. The king is executed (page 2)
+- [ ] **`french-revolution.q039`** What did the sans-culottes demand on 2 June 1793?
+  - Answer: Political purges and a low price for bread
+  - Quote: "They demanded political purges and a fixed low price for bread"
+  - Lesson: 9. The Terror begins (page 1)
+
+### Great Depression (`great-depression`)
+
+- `great-depression.q014` flagged (unsupported): tick it in Part 1.
+- `great-depression.q034` flagged (ambiguous): tick it in Part 1.
+- [ ] **`great-depression.q037`** At what level did the Dow Jones index peak in September 1929?
+  - Answer: 381.17
+  - Quote: "peaked at 381.17 in September 1929"
+  - Lesson: 1. The roaring boom (page 2)
+- [ ] **`great-depression.q038`** How much of its pre-crash value had the US stock market lost by July 1932?
+  - Answer: About 90 percent
+  - Quote: "had lost about 90 percent of its value before the crash"
+  - Lesson: 2. The Wall Street crash (page 2)
+- [ ] **`great-depression.q039`** What share of American workers were unemployed by 1933?
+  - Answer: A quarter
+  - Quote: "By 1933, a quarter of American workers were unemployed"
+  - Lesson: 3. Hard times spread (page 2)
+- [ ] **`great-depression.q040`** How many of America's banks had gone out of business by 1933?
+  - Answer: About 9,000 of 25,000
+  - Quote: "about 9,000 of the country's 25,000 banks had gone out of business"
+  - Lesson: 4. The banks fail (page 2)
+- [ ] **`great-depression.q041`** On how many imported goods did the Smoot-Hawley Tariff raise tariffs?
+  - Answer: More than 20,000
+  - Quote: "It raised tariffs on more than 20,000 imported goods"
+  - Lesson: 5. A tariff wall (page 1)
+- [ ] **`great-depression.q042`** What happened on 14 April 1935, known as Black Sunday?
+  - Answer: A vast dust storm swept across the plains
+  - Quote: "a vast storm swept across the plains"
+  - Lesson: 6. The Dust Bowl (page 2)
+- [ ] **`great-depression.q043`** What did the 1933 Banking Act create to insure bank deposits?
+  - Answer: The FDIC
+  - Quote: "The 1933 Banking Act created the FDIC"
+  - Lesson: 7. Roosevelt's first hundred days (page 2)
+- [ ] **`great-depression.q044`** How many young men worked in the Civilian Conservation Corps over its nine years?
+  - Answer: Three million
+  - Quote: "Three million young men worked in the Civilian Conservation Corps"
+  - Lesson: 8. Putting people to work (page 2)
+
+### Green Revolution in India (`green-revolution`)
+
+- `green-revolution.q010` flagged (looks wrong): tick it in Part 1.
+- `green-revolution.q011` flagged (ambiguous): tick it in Part 1.
+- [ ] **`green-revolution.q019`** According to the lesson, which group lived in a semi-starved condition in Bengal?
+  - Answer: Between half and three-quarters of the rural poor
+  - Quote: "Between half and three-quarters of the rural poor lived"
+  - Lesson: 1. Famine strikes Bengal (page 1)
+- [ ] **`green-revolution.q020`** What was the Green Revolution's basic approach?
+  - Answer: A package of seeds, irrigation, fertiliser and pesticides
+  - Quote: "Farmers received hybridised seeds, synthetic fertilisers and pesticides"
+  - Lesson: 2. New seeds, new methods (page 2)
+- [ ] **`green-revolution.q021`** In which country did Borlaug take up his research position?
+  - Answer: Mexico
+  - Quote: "agricultural research position with CIMMYT in Mexico"
+  - Lesson: 3. Borlaug's dwarf wheat (page 1)
+- [ ] **`green-revolution.q022`** What did the Green Revolution turn Indian farming into?
+  - Answer: A modern industrial system
+  - Quote: "farming was converted into a modern industrial system"
+  - Lesson: 4. India begins in 1968 (page 1)
+- [ ] **`green-revolution.q023`** What was Swaminathan's profession?
+  - Answer: Geneticist and plant breeder
+  - Quote: "an Indian geneticist and plant breeder"
+  - Lesson: 5. Swaminathan leads the way (page 1)
+- [ ] **`green-revolution.q024`** Which national commission did Swaminathan chair in 2004?
+  - Answer: National Commission on Farmers
+  - Quote: "he chaired the National Commission on Farmers"
+  - Lesson: 5. Swaminathan leads the way (page 2)
+- [ ] **`green-revolution.q025`** Who was named chairman of the NDDB?
+  - Answer: Verghese Kurien
+  - Quote: "named Verghese Kurien as chairman of the NDDB"
+  - Lesson: 6. White Revolution brings milk (page 1)
+- [ ] **`green-revolution.q026`** How did the milk available per person change within 30 years?
+  - Answer: It doubled
+  - Quote: "doubled the milk available per person in India"
+  - Lesson: 6. White Revolution brings milk (page 2)
+
+### Housing crisis (`housing-crisis`)
+
+- [ ] **`housing-crisis.q031`** Why do subprime loans charge higher interest rates?
+  - Answer: To make up for the higher risk
+  - Quote: "to make up for the higher risk"
+  - Lesson: 1. Cheap money and risky loans (page 1)
+- [ ] **`housing-crisis.q032`** When did US house prices hit bottom?
+  - Answer: 2011
+  - Quote: "did not hit bottom until 2011"
+  - Lesson: 2. The housing bubble (page 2)
+- [ ] **`housing-crisis.q033`** In a CDO, which slices lost money first when borrowers stopped paying?
+  - Answer: The lowest slices
+  - Quote: "the lowest slices lost money first"
+  - Lesson: 3. Slicing up the mortgages (page 2)
+- [ ] **`housing-crisis.q034`** What was the face value of the credit default swap market by the end of 2007?
+  - Answer: 62.2 trillion dollars
+  - Quote: "had a face value of 62.2 trillion dollars"
+  - Lesson: 4. Bets on default (page 2)
+- [ ] **`housing-crisis.q035`** What did rising mortgage payments lead to in early 2007?
+  - Answer: A wave of defaults, foreclosures and lender bankruptcies
+  - Quote: "a wave of defaults, foreclosures and lender bankruptcies"
+  - Lesson: 5. The bubble bursts (page 2)
+- [ ] **`housing-crisis.q036`** To which bank was Bear Stearns sold in March 2008?
+  - Answer: JPMorgan Chase
+  - Quote: "Bear Stearns was sold to JPMorgan Chase"
+  - Lesson: 6. Bear Stearns goes under (page 2)
+- [ ] **`housing-crisis.q037`** What had two Bear Stearns hedge funds invested in?
+  - Answer: CDOs
+  - Quote: "two Bear Stearns hedge funds that had invested in CDOs"
+  - Lesson: 6. Bear Stearns goes under (page 1)
+- [ ] **`housing-crisis.q038`** When did Lehman Brothers file for bankruptcy?
+  - Answer: 15 September 2008
+  - Quote: "Lehman Brothers filed for bankruptcy on 15 September 2008"
+  - Lesson: 7. The week that shook Wall Street (page 2)
+- [ ] **`housing-crisis.q039`** How much did the TARP programme authorise to rescue the financial system?
+  - Answer: Up to 700 billion dollars
+  - Quote: "authorised up to 700 billion dollars"
+  - Lesson: 8. The bailouts (page 2)
+- [ ] **`housing-crisis.q040`** What did the government later estimate TARP's total cost to be?
+  - Answer: 31.1 billion dollars
+  - Quote: "estimated TARP's total cost at 31.1 billion dollars"
+  - Lesson: 8. The bailouts (page 2)
+
+### Indian independence movement (`indian-independence`)
+
+- `indian-independence.q004` flagged (unsupported): tick it in Part 1.
+- `indian-independence.q029` flagged (ambiguous): tick it in Part 1.
+- [ ] **`indian-independence.q025`** What did the Government of India Act 1858 do?
+  - Answer: Ended Company rule and put India under the British Crown
+  - Quote: "ended Company rule and put India under the British Crown"
+  - Lesson: 1. Sepoys rise at Meerut (page 2)
+- [ ] **`indian-independence.q026`** Who presided over the first Congress session in Bombay?
+  - Answer: W. C. Bonnerjee
+  - Quote: "with W. C. Bonnerjee as president"
+  - Lesson: 2. Indians found the Congress (page 2)
+- [ ] **`indian-independence.q027`** In what year did the British reunite Bengal?
+  - Answer: 1911
+  - Quote: "In 1911, the British reunited Bengal"
+  - Lesson: 3. Curzon splits Bengal (page 2)
+- [ ] **`indian-independence.q028`** Which poet gave up his British knighthood after Jallianwala Bagh?
+  - Answer: Rabindranath Tagore
+  - Quote: "Rabindranath Tagore gave up his British knighthood"
+  - Lesson: 4. Troops fire at Jallianwala Bagh (page 2)
+- [ ] **`indian-independence.q030`** Where did Nehru raise the tricolour on 31 December 1929?
+  - Answer: On the banks of the Ravi River in Lahore
+  - Quote: "on the banks of the Ravi River in Lahore"
+  - Lesson: 6. Congress demands Purna Swaraj (page 2)
+- [ ] **`indian-independence.q031`** Where did Gandhi break the salt law on 6 April 1930?
+  - Answer: Dandi
+  - Quote: "Gandhi broke the salt law at Dandi"
+  - Lesson: 7. Gandhi marches to the sea (page 2)
+- [ ] **`indian-independence.q032`** In which city was the All-India Muslim League founded in 1906?
+  - Answer: Dacca
+  - Quote: "founded in Dacca in December 1906"
+  - Lesson: 8. Jinnah calls for a Muslim homeland (page 1)
+- [ ] **`indian-independence.q033`** Where did Gandhi give his Quit India speech?
+  - Answer: Gowalia Tank Maidan in Bombay
+  - Quote: "At the Gowalia Tank Maidan"
+  - Lesson: 9. India is told to quit (page 1)
+
+### Industrial Revolution (`industrial-revolution`)
+
+- `industrial-revolution.q003` flagged (ambiguous): tick it in Part 1.
+- `industrial-revolution.q025` flagged (ambiguous): tick it in Part 1.
+- [ ] **`industrial-revolution.q024`** By 1801 the population of England and Wales had grown to over how many?
+  - Answer: 9 million
+  - Quote: "from 5.5 million in 1700 to over 9 million by 1801"
+  - Lesson: 1. Farming changes first (page 2)
+- [ ] **`industrial-revolution.q026`** In which year was the self-acting mule patented?
+  - Answer: 1825
+  - Quote: "Richard Roberts patented the self-acting mule in 1825"
+  - Lesson: 3. Mules and water frames (page 2)
+- [ ] **`industrial-revolution.q027`** Better cast iron made what possible for textile makers?
+  - Answer: Larger spinning mules and water frames
+  - Quote: "made larger spinning mules and water frames possible"
+  - Lesson: 4. Iron smelted with coke (page 2)
+- [ ] **`industrial-revolution.q028`** What stimulated steam-powered beam engines, according to the lesson?
+  - Answer: The need for more power
+  - Quote: "The need for more power stimulated steam-powered beam engines"
+  - Lesson: 5. Steam drives the mills (page 1)
+- [ ] **`industrial-revolution.q029`** What did Luddites often do in organised raids?
+  - Answer: Destroyed machines
+  - Quote: "They often destroyed machines in organised raids"
+  - Lesson: 6. Luddites smash machines (page 2)
+- [ ] **`industrial-revolution.q030`** Which service did the Liverpool and Manchester line pioneer?
+  - Answer: Carrying mail
+  - Quote: "It was the first to carry mail"
+  - Lesson: 7. The first railway opens (page 2)
+- [ ] **`industrial-revolution.q031`** What stretch did cables haul freight trains down at Liverpool?
+  - Answer: The Wapping Tunnel
+  - Quote: "down the 1.26-mile Wapping Tunnel to Liverpool Docks"
+  - Lesson: 7. The first railway opens (page 1)
+- [ ] **`industrial-revolution.q032`** How long were the shifts that pauper apprentices worked?
+  - Answer: 15 hours
+  - Quote: "worked 15-hour shifts"
+  - Lesson: 8. Children in the mills (page 1)
+
+### Maratha Empire (`maratha-empire`)
+
+- `maratha-empire.q030` flagged (looks wrong): tick it in Part 1.
+- [ ] **`maratha-empire.q025`** Who was Shivaji Maharaj's mother?
+  - Answer: Jijabai
+  - Quote: "His mother was Jijabai"
+  - Lesson: 1. Shivaji Maharaj seizes his first forts (page 1)
+- [ ] **`maratha-empire.q026`** When was the Battle of Pratapgarh fought?
+  - Answer: 10 November 1659
+  - Quote: "On 10 November 1659, the Battle of Pratapgarh was fought"
+  - Lesson: 2. Shivaji Maharaj defeats Afzal Khan (page 1)
+- [ ] **`maratha-empire.q027`** Whose camp did Shivaji Maharaj raid at night in April 1663?
+  - Answer: Shaista Khan's
+  - Quote: "led a daring raid on Shaista Khan's camp at Pune"
+  - Lesson: 3. Shivaji Maharaj raids Pune and Surat (page 1)
+- [ ] **`maratha-empire.q028`** Which historian notes there is no contemporary evidence for the basket story?
+  - Answer: Stewart Gordon
+  - Quote: "The historian Stewart Gordon notes"
+  - Lesson: 4. Shivaji Maharaj escapes from Agra (page 2)
+- [ ] **`maratha-empire.q029`** According to the lesson, what would a coronation give Shivaji Maharaj's rule?
+  - Answer: A legal footing
+  - Quote: "A coronation would give his rule a legal footing"
+  - Lesson: 5. Shivaji Maharaj is crowned at Raigad (page 1)
+- [ ] **`maratha-empire.q031`** From where did Shahu rule after the Marathas split in 1707?
+  - Answer: Satara
+  - Quote: "Shahu ruled from Satara"
+  - Lesson: 7. The Peshwas take charge (page 1)
+- [ ] **`maratha-empire.q032`** When did Bajirao die?
+  - Answer: 28 April 1740
+  - Quote: "He died on 28 April 1740"
+  - Lesson: 8. Bajirao I carries the Marathas north (page 2)
+- [ ] **`maratha-empire.q033`** Under which Peshwa did the Marathas retake most of their lost lands after Panipat?
+  - Answer: Madhavrao I
+  - Quote: "under Peshwa Madhavrao I"
+  - Lesson: 9. Afghans crush the Marathas at Panipat (page 2)
+- [ ] **`maratha-empire.q034`** At which battle did Mahadji Shinde defeat the British?
+  - Answer: Wadgaon
+  - Quote: "the British at the Battle of Wadgaon"
+  - Lesson: 10. Mahadji Shinde restores Maratha power (page 2)
+
+### Marcus Aurelius (`marcus-aurelius`)
+
+- `marcus-aurelius.q013` flagged (ambiguous): tick it in Part 1.
+- [ ] **`marcus-aurelius.q019`** How old was Marcus when his father died?
+  - Answer: Three
+  - Quote: "His father probably died in 125 or 126, when Marcus was three"
+  - Lesson: 1. A boy raised by his grandfather (page 1)
+- [ ] **`marcus-aurelius.q020`** Under Hadrian's terms, whom did Antoninus adopt?
+  - Answer: Marcus and Lucius
+  - Quote: "Antoninus adopted Marcus and Lucius"
+  - Lesson: 2. Hadrian chooses his heirs (page 2)
+- [ ] **`marcus-aurelius.q021`** How did Marcus try to make peace with court life?
+  - Answer: He told himself a right life is possible even in a palace
+  - Quote: "if life is possible in a palace, a right life is possible there too"
+  - Lesson: 3. A philosopher in a palace (page 1)
+- [ ] **`marcus-aurelius.q022`** What powers did Antoninus give Marcus in 147?
+  - Answer: The tribunician power and the imperium
+  - Quote: "Antoninus gave Marcus the tribunician power and the imperium"
+  - Lesson: 3. A philosopher in a palace (page 2)
+- [ ] **`marcus-aurelius.q023`** What record did Antoninus's reign set?
+  - Answer: The longest reign since Augustus
+  - Quote: "His reign was the longest since Augustus"
+  - Lesson: 4. Antoninus's last word (page 2)
+- [ ] **`marcus-aurelius.q024`** What did each Praetorian soldier get promised in 161?
+  - Answer: 20,000 sesterces
+  - Quote: "Each soldier was promised 20,000 sesterces"
+  - Lesson: 5. Two emperors at once (page 2)
+- [ ] **`marcus-aurelius.q025`** What did Vologases IV do in 161?
+  - Answer: He entered Armenia and put his own king there
+  - Quote: "He entered Armenia, a kingdom under Roman protection"
+  - Lesson: 6. War with Parthia (page 1)
+- [ ] **`marcus-aurelius.q026`** How did Lucius Verus probably die?
+  - Answer: Of the plague
+  - Quote: "He died early in 169, probably of the plague"
+  - Lesson: 7. Plague and war on the Danube (page 2)
+- [ ] **`marcus-aurelius.q027`** How did Cassius Dio describe the change after Marcus died?
+  - Answer: From a kingdom of gold to one of iron and rust
+  - Quote: "Rome then fell from a kingdom of gold to one of iron and rust"
+  - Lesson: 8. Notes written in an army camp (page 2)
+
+### Mongol Empire (`mongol-empire`)
+
+- [ ] **`mongol-empire.q031`** How old was Temüjin when his father Yesugei died?
+  - Answer: Eight
+  - Quote: "When Temüjin was eight, his father died."
+  - Lesson: 1. Temüjin rises on the steppe (page 1)
+- [ ] **`mongol-empire.q032`** Around what year was Temüjin badly defeated by Jamukha?
+  - Answer: 1187
+  - Quote: "Around 1187, Temüjin was badly defeated."
+  - Lesson: 1. Temüjin rises on the steppe (page 2)
+- [ ] **`mongol-empire.q033`** In what year did Toghrul launch a surprise attack against Temüjin?
+  - Answer: 1203
+  - Quote: "In 1203 he launched a surprise attack on him."
+  - Lesson: 1. Temüjin rises on the steppe (page 2)
+- [ ] **`mongol-empire.q034`** Which tribe did Temüjin defeat shortly before executing his former ally Jamukha?
+  - Answer: The Naiman tribe
+  - Quote: "He then defeated the Naiman tribe and executed Jamukha."
+  - Lesson: 1. Temüjin rises on the steppe (page 2)
+- [ ] **`mongol-empire.q035`** Genghis Khan secured his internal power after surviving a coup attempt led by whom?
+  - Answer: A powerful shaman
+  - Quote: "He survived a coup attempt by a powerful shaman."
+  - Lesson: 2. Temüjin becomes Genghis Khan (page 2)
+- [ ] **`mongol-empire.q036`** How many years did the campaign against the Jin dynasty leading up to 1215 last?
+  - Answer: Four years
+  - Quote: "Genghis launched a campaign against the Jin dynasty. It lasted four years."
+  - Lesson: 3. Genghis Khan breaks the Jin (page 2)
+- [ ] **`mongol-empire.q037`** In what year did Genghis Khan lead a large raid against the Western Xia?
+  - Answer: 1209
+  - Quote: "In 1209, Genghis Khan led a large raid against the Western Xia."
+  - Lesson: 3. Genghis Khan breaks the Jin (page 1)
+- [ ] **`mongol-empire.q038`** What specific goods did Genghis Khan instruct his merchants to purchase from Central and Western Asia?
+  - Answer: Fine textiles and steel
+  - Quote: "merchants to buy fine textiles and steel from Central and Western Asia."
+  - Lesson: 3. Genghis Khan breaks the Jin (page 2)
+- [ ] **`mongol-empire.q039`** Which Mongol general drew up the invasion plan for the attack into Central Europe?
+  - Answer: Subutai
+  - Quote: "The general Subutai drew up the plan."
+  - Lesson: 5. Mongols win at Legnica and Mohi (page 1)
+- [ ] **`mongol-empire.q040`** In which valley was the Battle of Ain Jalut fought?
+  - Answer: The Jezreel Valley
+  - Quote: "The battle was fought in the Jezreel Valley."
+  - Lesson: 7. Mamluks win at Ain Jalut (page 2)
+
+### Napoleon (`napoleon`)
+
+- `napoleon.q006` flagged (unsupported): tick it in Part 1.
+- `napoleon.q018` flagged (looks wrong): tick it in Part 1.
+- [ ] **`napoleon.q037`** Which branch of the French Royal Army did Napoleon join in 1785?
+  - Answer: The artillery
+  - Quote: "He joined the artillery"
+  - Lesson: 1. A Corsican boy goes to France (page 2)
+- [ ] **`napoleon.q038`** Which victory in 1793 first made Napoleon's name?
+  - Answer: The siege of Toulon
+  - Quote: "after winning the siege of Toulon in 1793"
+  - Lesson: 2. The siege of Toulon (page 2)
+- [ ] **`napoleon.q039`** Which treaty did Austria sign in 1797 after Napoleon's victories in Italy?
+  - Answer: The Treaty of Campo Formio
+  - Quote: "sign the Treaty of Campo Formio in 1797"
+  - Lesson: 3. Napoleon conquers northern Italy (page 2)
+- [ ] **`napoleon.q040`** What famous object was found during the French expedition to Egypt?
+  - Answer: The Rosetta Stone
+  - Quote: "the Rosetta Stone was found"
+  - Lesson: 4. The expedition to Egypt (page 2)
+- [ ] **`napoleon.q041`** What position gave Bonaparte real power under the constitution of December 1799?
+  - Answer: First Consul
+  - Quote: "real power lay with Bonaparte as First Consul"
+  - Lesson: 5. Bonaparte becomes First Consul (page 2)
+- [ ] **`napoleon.q042`** What was special about the Napoleonic Code?
+  - Answer: First modern legal code adopted with a Europe-wide scope
+  - Quote: "the first modern legal code adopted with a Europe-wide scope"
+  - Lesson: 6. A new code of laws (page 2)
+- [ ] **`napoleon.q043`** On what date was Napoleon crowned at Notre-Dame?
+  - Answer: 2 December 1804
+  - Quote: "On 2 December 1804, at Notre-Dame, Napoleon crowned himself Emperor"
+  - Lesson: 7. Napoleon crowns himself (page 2)
+- [ ] **`napoleon.q044`** Which coalition did Napoleon's victory at Austerlitz end?
+  - Answer: The Third Coalition
+  - Quote: "ended the Third Coalition"
+  - Lesson: 8. Victory at Austerlitz (page 2)
+
+### Ottoman Empire (`ottoman-empire`)
+
+- `ottoman-empire.q046` flagged (looks wrong): tick it in Part 1.
+- [ ] **`ottoman-empire.q031`** What is the earliest datable event in the life of Osman?
+  - Answer: The Battle of Bapheus
+  - Quote: "first event in his life we can date is the Battle of Bapheus"
+  - Lesson: 1. Osman founds a frontier state (page 2)
+- [ ] **`ottoman-empire.q032`** In which region of northwest Anatolia was Osman's beylik located?
+  - Answer: Bithynia
+  - Quote: "Osman's beylik sat in the region of Bithynia, in northwest Anatolia."
+  - Lesson: 1. Osman founds a frontier state (page 1)
+- [ ] **`ottoman-empire.q033`** How did some local Byzantine nobles join Osman without being beaten in battle?
+  - Answer: Through purchase or marriage deals
+  - Quote: "Others joined him peacefully, through purchase or marriage deals."
+  - Lesson: 1. Osman founds a frontier state (page 2)
+- [ ] **`ottoman-empire.q034`** Why has one historian referred to the reign of Osman as a black hole?
+  - Answer: No written source survives from his reign
+  - Quote: "No written source survives from his reign. One historian even called the period"
+  - Lesson: 1. Osman founds a frontier state (page 1)
+- [ ] **`ottoman-empire.q035`** What historical distinction did the Janissaries hold regarding military organisation?
+  - Answer: They were one of the first standing armies
+  - Quote: "They became one of the first standing armies in the world."
+  - Lesson: 2. The Ottomans push into the Balkans (page 1)
+- [ ] **`ottoman-empire.q036`** Who emerged as sultan to bring an end to the Ottoman Interregnum?
+  - Answer: Mehmed I
+  - Quote: "It ended when Mehmed I emerged as the sultan."
+  - Lesson: 3. Timur captures Sultan Bayezid (page 2)
+- [ ] **`ottoman-empire.q037`** What act by Bayezid I provoked Timur to treat relations as a reason for war?
+  - Answer: Demanding tribute from an emir loyal to Timur
+  - Quote: "Then Bayezid demanded tribute from an emir loyal to Timur."
+  - Lesson: 3. Timur captures Sultan Bayezid (page 1)
+- [ ] **`ottoman-empire.q038`** How long did the siege of Constantinople last before the Ottomans broke through the walls?
+  - Answer: 53 days
+  - Quote: "after a 53-day siege, the Ottomans captured Constantinople"
+  - Lesson: 4. Mehmed II takes Constantinople (page 2)
+- [ ] **`ottoman-empire.q039`** Where did Selim I win the January 1517 battle that allowed him to take Egypt?
+  - Answer: Ridaniya
+  - Quote: "In January 1517, Selim won again at Ridaniya and took Egypt."
+  - Lesson: 5. Selim I conquers the Mamluks (page 2)
+
+### Rajput history (`rajput-history`)
+
+- `rajput-history.q024` flagged (looks wrong): tick it in Part 1.
+- [ ] **`rajput-history.q025`** Where does a bardic legend say four clans were born from a sacred fire?
+  - Answer: Mount Abu
+  - Quote: "born from a sacred fire on Mount Abu"
+  - Lesson: 1. Rajput kingdoms rise in the north (page 2)
+- [ ] **`rajput-history.q026`** Who came to dominate politics and war in northern India after the Gupta Empire?
+  - Answer: Large landowners, called thakurs
+  - Quote: "Large landowners, called thakurs"
+  - Lesson: 1. Rajput kingdoms rise in the north (page 1)
+- [ ] **`rajput-history.q027`** How does the lesson describe the Prithviraj Raso?
+  - Answer: As semi-legendary
+  - Quote: "that poem is semi-legendary"
+  - Lesson: 2. Prithviraj Chauhan wins at Tarain (page 2)
+- [ ] **`rajput-history.q028`** Prithviraj's defeat at Tarain in 1192 is seen as a landmark in what?
+  - Answer: The Islamic conquest of India
+  - Quote: "a landmark event in the Islamic conquest of India"
+  - Lesson: 3. The Ghurids return to Tarain (page 2)
+- [ ] **`rajput-history.q029`** What does the story of the 1303 jauhar at Chittor mainly rest on?
+  - Answer: Rajasthani tradition and the poem Padmavat
+  - Quote: "rests mainly on Rajasthani tradition and the poem Padmavat"
+  - Lesson: 4. Alauddin Khalji takes Chittor (page 2)
+- [ ] **`rajput-history.q030`** Until what year did Rana Kumbha rule?
+  - Answer: 1468
+  - Quote: "Kumbha ruled until 1468"
+  - Lesson: 5. The Sisodias rebuild Mewar (page 2)
+- [ ] **`rajput-history.q031`** When did Sanga become Maharana of Mewar?
+  - Answer: 24 May 1509
+  - Quote: "He became Maharana of Mewar on 24 May 1509"
+  - Lesson: 6. Rana Sanga unites the Rajputs (page 1)
+- [ ] **`rajput-history.q032`** What made Khanwa one of the first battles of its kind in northern India?
+  - Answer: Gunpowder was used
+  - Quote: "where gunpowder was used"
+  - Lesson: 7. Babur defeats Sanga at Khanwa (page 2)
+- [ ] **`rajput-history.q033`** Who besieged and sacked Chittor in 1535?
+  - Answer: Bahadur Shah of Gujarat
+  - Quote: "Bahadur Shah of Gujarat took advantage of the unrest"
+  - Lesson: 8. Akbar besieges Chittor (page 1)
+
+### Renaissance (`renaissance`)
+
+- `renaissance.q029` flagged (ambiguous): tick it in Part 1.
+- `renaissance.q034` flagged (unsupported): tick it in Part 1.
+- [ ] **`renaissance.q031`** In whose writings and paintings did the first signs of a new age appear in late 13th-century Italy?
+  - Answer: Dante and Giotto
+  - Quote: "They showed in the writings of the poet Dante and the paintings of Giotto."
+  - Lesson: 1. Petrarch revives ancient learning (page 1)
+- [ ] **`renaissance.q032`** Between which years did the Black Death strike Europe?
+  - Answer: 1348 and 1350
+  - Quote: "Between 1348 and 1350, the Black Death struck Europe."
+  - Lesson: 1. Petrarch revives ancient learning (page 1)
+- [ ] **`renaissance.q033`** What debate among historians concerns the impact of the Black Death on 14th-century Italy?
+  - Answer: Whether it shifted worldviews or sparked religious piety
+  - Quote: "historians debate whether the plague changed Italian worldviews or sparked religious piety."
+  - Lesson: 1. Petrarch revives ancient learning (page 1)
+- [ ] **`renaissance.q035`** What practical civic goal did Renaissance humanists pursue through education?
+  - Answer: Training citizens to speak and write clearly in public life
+  - Quote: "citizens could take part in public life and persuade others to act wisely."
+  - Lesson: 2. Humanists go back to the sources (page 1)
+- [ ] **`renaissance.q036`** Which accounting method was the Medici Bank one of the first to adopt?
+  - Answer: Double-entry bookkeeping
+  - Quote: "Their bank was one of the first to use double-entry bookkeeping"
+  - Lesson: 3. The Medici build a banking empire (page 2)
+- [ ] **`renaissance.q037`** Which family ruled Milan during the Renaissance?
+  - Answer: The Sforza
+  - Quote: "The Sforza ruled Milan, the Este ruled Ferrara and the Gonzaga ruled Mantua."
+  - Lesson: 3. The Medici build a banking empire (page 1)
+- [ ] **`renaissance.q038`** What was the official political status of Cosimo and Lorenzo de' Medici in Florence?
+  - Answer: Officially they remained citizens
+  - Quote: "Officially they remained citizens, not monarchs."
+  - Lesson: 3. The Medici build a banking empire (page 2)
+- [ ] **`renaissance.q039`** Which metals made up the alloy Gutenberg used to cast his movable metal type?
+  - Answer: Lead, tin and antimony
+  - Quote: "cast in a hand mould from an alloy of lead, tin and antimony."
+  - Lesson: 5. Gutenberg prints with movable type (page 1)
+
+### Roman history (`roman-history`)
+
+- `roman-history.q019` flagged (looks wrong): tick it in Part 1.
+- [ ] **`roman-history.q026`** What happened to many of Rome's early records?
+  - Answer: The Gauls destroyed them when they sacked Rome
+  - Quote: "The Gauls destroyed many records when they sacked Rome"
+  - Lesson: 1. Rome begins beside the Tiber (page 2)
+- [ ] **`roman-history.q027`** How did the Conflict of the Orders end?
+  - Answer: Peacefully, with the plebs winning political equality
+  - Quote: "It was settled peacefully"
+  - Lesson: 2. Rome throws out its kings (page 2)
+- [ ] **`roman-history.q028`** How long did the First Punic War last?
+  - Answer: Twenty-three years
+  - Quote: "The war lasted twenty-three years"
+  - Lesson: 3. Rome fights Carthage for Sicily (page 2)
+- [ ] **`roman-history.q029`** Where was Hannibal defeated in 202 BCE?
+  - Answer: Zama
+  - Quote: "In 202 BCE he was defeated at the battle of Zama"
+  - Lesson: 4. Hannibal crosses the Alps (page 2)
+- [ ] **`roman-history.q030`** How many years of war did the Punic Wars hold in all?
+  - Answer: Forty-three
+  - Quote: "They held forty-three years of war on land and sea"
+  - Lesson: 5. Rome destroys Carthage (page 2)
+- [ ] **`roman-history.q031`** Who were the populares?
+  - Answer: Leaders who sought power by championing the common people
+  - Quote: "These leaders sought power by championing the common people"
+  - Lesson: 6. Generals turn armies against Rome (page 1)
+- [ ] **`roman-history.q032`** From 27 BCE, how were the lands Rome had conquered ruled?
+  - Answer: Permanently, by a single person
+  - Quote: "came under permanent rule by a single person"
+  - Lesson: 7. Octavian becomes Augustus (page 2)
+- [ ] **`roman-history.q033`** About how long did the Pax Romana last?
+  - Answer: About 200 years
+  - Quote: "It lasted about 200 years"
+  - Lesson: 8. Two centuries of Roman peace (page 1)
+- [ ] **`roman-history.q034`** Whose death in 180 CE ended the Pax Romana?
+  - Answer: Marcus Aurelius
+  - Quote: "The Pax Romana ended in 180 CE with the death of Marcus Aurelius"
+  - Lesson: 8. Two centuries of Roman peace (page 2)
+
+### Russian Revolution (`russian-revolution`)
+
+- [ ] **`russian-revolution.q037`** What did the shooting of marchers on 22 January 1905 become known as?
+  - Answer: Bloody Sunday
+  - Quote: "The day became known as Bloody Sunday"
+  - Lesson: 1. Soldiers fire on Bloody Sunday (page 2)
+- [ ] **`russian-revolution.q038`** What did the October Manifesto promise?
+  - Answer: An elected assembly, the State Duma
+  - Quote: "promised Russia an elected legislative assembly, the State Duma"
+  - Lesson: 2. The tsar promises a parliament (page 2)
+- [ ] **`russian-revolution.q039`** About how many Russian soldiers had been killed in the war by early 1917?
+  - Answer: About 1.7 million
+  - Quote: "about 1.7 million Russian soldiers had been killed"
+  - Lesson: 3. War weakens the tsar (page 2)
+- [ ] **`russian-revolution.q040`** What happened after the Petrograd garrison joined the protesters in 1917?
+  - Answer: Nicholas II abdicated, ending Romanov rule
+  - Quote: "Nicholas II abdicated in March 1917, ending Romanov rule"
+  - Lesson: 4. Petrograd rises and the tsar falls (page 2)
+- [ ] **`russian-revolution.q041`** What was Lenin's slogan in the April Theses?
+  - Answer: All power to the soviets
+  - Quote: "His slogan was all power to the soviets"
+  - Lesson: 5. Lenin comes home (page 2)
+- [ ] **`russian-revolution.q042`** What was the result of General Kornilov's march on Petrograd?
+  - Answer: It failed, but strengthened the Bolsheviks
+  - Quote: "failed, but it strengthened the Bolsheviks"
+  - Lesson: 6. A summer of crisis (page 2)
+- [ ] **`russian-revolution.q043`** Which building, the seat of the Provisional Government, did the Bolsheviks capture?
+  - Answer: The Winter Palace
+  - Quote: "they captured the Winter Palace, the seat of the Provisional Government"
+  - Lesson: 7. The Bolsheviks seize power (page 2)
+- [ ] **`russian-revolution.q044`** How long did the Constituent Assembly sit before it was dissolved?
+  - Answer: 13 hours
+  - Quote: "It sat for 13 hours, until the early morning"
+  - Lesson: 8. The Assembly is shut down (page 2)
+- [ ] **`russian-revolution.q045`** What share of the old empire's population lived in the lands lost at Brest-Litovsk?
+  - Answer: 34 percent
+  - Quote: "lost lands with 34 percent of the old empire's population"
+  - Lesson: 9. Russia quits the war (page 2)
+- [ ] **`russian-revolution.q046`** About how many casualties did the Russian Civil War cause?
+  - Answer: An estimated 7 to 12 million
+  - Quote: "an estimated 7 to 12 million casualties"
+  - Lesson: 10. Reds fight Whites (page 2)
+
+### Sikh history (`sikh-history`)
+
+- `sikh-history.q010` flagged (ambiguous): tick it in Part 1.
+- `sikh-history.q024` flagged (looks wrong): tick it in Part 1.
+- [ ] **`sikh-history.q025`** Which practice did Guru Amar Das speak out against?
+  - Answer: Sati
+  - Quote: "He spoke out against sati"
+  - Lesson: 2. The early Gurus build a community (page 2)
+- [ ] **`sikh-history.q026`** In which village was Guru Nanak born?
+  - Answer: Rai Bhoi di Talwandi
+  - Quote: "the village of Rai Bhoi di Talwandi"
+  - Lesson: 1. Guru Nanak founds the Sikh faith (page 1)
+- [ ] **`sikh-history.q027`** What did Guru Hargobind build in front of the Harmandir Sahib?
+  - Answer: The Akal Takht
+  - Quote: "he built the Akal Takht"
+  - Lesson: 4. Jahangir orders Guru Arjan's death (page 2)
+- [ ] **`sikh-history.q028`** Which Sufi saint do some later sources say laid the foundation stone of the Harmandir Sahib?
+  - Answer: Mian Mir
+  - Quote: "invited the Sufi saint Mian Mir of Lahore"
+  - Lesson: 3. Guru Arjan compiles the Adi Granth (page 1)
+- [ ] **`sikh-history.q029`** Which title do Sikhs give Guru Tegh Bahadur?
+  - Answer: Hind di Chadar, the shield of India
+  - Quote: "Hind di Chadar, the shield of India"
+  - Lesson: 5. Aurangzeb executes Guru Tegh Bahadur (page 2)
+- [ ] **`sikh-history.q030`** Which name did initiated Khalsa men take?
+  - Answer: Singh
+  - Quote: "Initiated men took the name Singh"
+  - Lesson: 6. Guru Gobind Singh creates the Khalsa (page 2)
+- [ ] **`sikh-history.q031`** Since 1708, how do Sikhs regard the Guru Granth Sahib?
+  - Answer: As their eleventh and eternal Guru
+  - Quote: "their eleventh and eternal Guru"
+  - Lesson: 7. The Guru Granth Sahib becomes Guru (page 2)
+- [ ] **`sikh-history.q032`** Where did Banda Singh's forces defeat Wazir Khan's army in 1710?
+  - Answer: Chappar Chiri
+  - Quote: "met Wazir Khan's army at Chappar Chiri"
+  - Lesson: 8. Banda Singh Bahadur rises (page 2)
+
+### Space history (`space-history`)
+
+- [ ] **`space-history.q037`** What was the first human-made object to reach space?
+  - Answer: A German V-2 rocket
+  - Quote: "a German V-2 rocket became the first human-made object to reach space"
+  - Lesson: 1. A weapon reaches space (page 2)
+- [ ] **`space-history.q038`** What was Sputnik 1?
+  - Answer: The first artificial satellite
+  - Quote: "Sputnik 1, the first artificial satellite"
+  - Lesson: 2. Sputnik shocks the world (page 2)
+- [ ] **`space-history.q039`** How long did Gagarin's flight take from launch to landing?
+  - Answer: 108 minutes
+  - Quote: "took 108 minutes from launch to landing"
+  - Lesson: 3. The first humans in orbit (page 2)
+- [ ] **`space-history.q040`** What goal did Kennedy set in May 1961?
+  - Answer: Landing a man on the Moon before the decade ended
+  - Quote: "landing a man on the Moon before the decade ended"
+  - Lesson: 4. Kennedy aims for the Moon (page 2)
+- [ ] **`space-history.q041`** How many people watched the moonwalk live, by estimate?
+  - Answer: About 600 million
+  - Quote: "broadcast live to an estimated 600 million people"
+  - Lesson: 5. Footprints on the Moon (page 2)
+- [ ] **`space-history.q042`** What was special about the 1975 Apollo-Soyuz mission?
+  - Answer: It was the first crewed international space mission
+  - Quote: "It was the first crewed international space mission"
+  - Lesson: 6. A handshake in space (page 2)
+- [ ] **`space-history.q043`** When did Voyager 1 enter interstellar space?
+  - Answer: August 2012
+  - Quote: "Voyager 1 entered interstellar space in August 2012"
+  - Lesson: 7. Voyager to the outer planets (page 2)
+- [ ] **`space-history.q044`** How many crew members died in the Challenger disaster?
+  - Answer: All seven
+  - Quote: "killed all seven crew members"
+  - Lesson: 8. The Space Shuttle (page 2)
+- [ ] **`space-history.q045`** What makes Hubble unique among telescopes?
+  - Answer: It is the only telescope designed to be repaired in space
+  - Quote: "the only telescope designed to be repaired in space by astronauts"
+  - Lesson: 9. Hubble's sharp eye (page 2)
+- [ ] **`space-history.q046`** How long did Valeri Polyakov stay on Mir?
+  - Answer: 437 days
+  - Quote: "Valeri Polyakov spent 437 days on Mir"
+  - Lesson: 10. Living in space on Mir (page 2)
+
+### Vikings (`vikings`)
+
+- `vikings.q009` flagged (ambiguous): tick it in Part 1.
+- `vikings.q030` flagged (ambiguous): tick it in Part 1.
+- `vikings.q033` flagged (looks wrong): tick it in Part 1.
+- [ ] **`vikings.q026`** What does the lesson call the event often considered the start of the Viking Age?
+  - Answer: The raid on Lindisfarne
+  - Quote: "often considered the beginning of the Viking Age"
+  - Lesson: 1. Raiders strike Lindisfarne, 793 CE (page 2)
+- [ ] **`vikings.q027`** What were longships made from?
+  - Answer: Wood, with woven wool sails
+  - Quote: "Every part was made of wood, and the sails were woven wool"
+  - Lesson: 2. Longships open the seas (page 1)
+- [ ] **`vikings.q028`** Under which leader did the Rus' settle in Novgorod in 862 CE, says the chronicle?
+  - Answer: Rurik
+  - Quote: "settled in Novgorod in 862 CE under Rurik"
+  - Lesson: 3. Rurik settles in Novgorod, 862 CE (page 2)
+- [ ] **`vikings.q029`** Which region did the Norse sagas call Gardariki?
+  - Answer: Lands in what is now Belarus, Russia and Ukraine
+  - Quote: "The Norse sagas called this region Gardariki"
+  - Lesson: 3. Rurik settles in Novgorod, 862 CE (page 1)
+- [ ] **`vikings.q031`** In which year did Rollo lead the failed siege of Chartres?
+  - Answer: 911 CE
+  - Quote: "In 911 CE Rollo led the siege of Chartres"
+  - Lesson: 5. Rollo wins Normandy, 911 CE (page 1)
+- [ ] **`vikings.q032`** What did the Rus'-Byzantine Wars sometimes win for the Rus'?
+  - Answer: Trade treaties that favoured them
+  - Quote: "trade treaties that favoured the Rus'"
+  - Lesson: 6. Varangians reach Constantinople, 988 CE (page 1)
+- [ ] **`vikings.q034`** According to the lesson, when were the Saga of Erik the Red and the Saga of the Greenlanders written down?
+  - Answer: In the 13th century
+  - Quote: "were written down in the 13th century"
+  - Lesson: 7. Leif Erikson sails to Vinland (page 1)
+
+### WW1 (`ww1`)
+
+- [ ] **`ww1.q037`** Roughly how many deaths did the First World War cause?
+  - Answer: An estimated 15 to 22 million
+  - Quote: "an estimated 15 to 22 million deaths"
+  - Lesson: 1. Europe splits into rival camps (page 2)
+- [ ] **`ww1.q038`** Why did the Archduke's car end up near Gavrilo Princip?
+  - Answer: The driver was not told of a change of route
+  - Quote: "Their driver was not told of a change of route"
+  - Lesson: 2. Shots in Sarajevo (page 2)
+- [ ] **`ww1.q039`** On what date did Britain enter the war against Germany?
+  - Answer: 4 August 1914
+  - Quote: "On 4 August, Britain entered the war against Germany"
+  - Lesson: 3. Europe goes to war (page 2)
+- [ ] **`ww1.q040`** What did the First Battle of the Marne end?
+  - Answer: Germany's hope of beating France quickly
+  - Quote: "ended Germany's hope of beating France quickly"
+  - Lesson: 4. The Marne stops Germany (page 2)
+- [ ] **`ww1.q041`** Why did armies begin to dig trenches?
+  - Answer: Machine guns and artillery gave defenders a huge advantage
+  - Quote: "gave defenders a huge advantage, so armies dug in"
+  - Lesson: 5. Life in the trenches (page 2)
+- [ ] **`ww1.q042`** Which commander at Gallipoli later founded the Republic of Turkey?
+  - Answer: Mustafa Kemal
+  - Quote: "Mustafa Kemal rose to prominence as a commander at Gallipoli"
+  - Lesson: 6. Disaster at Gallipoli (page 2)
+- [ ] **`ww1.q043`** How long did the Battle of Verdun last?
+  - Answer: 302 days
+  - Quote: "It had lasted 302 days, the longest battle of the war"
+  - Lesson: 7. The long battle of Verdun (page 2)
+- [ ] **`ww1.q044`** How many casualties did the British suffer on the first day of the Somme?
+  - Answer: 57,470
+  - Quote: "the British suffered 57,470 casualties, including 19,240 killed"
+  - Lesson: 8. The first day of the Somme (page 2)
+- [ ] **`ww1.q045`** When did the United States declare war on Germany?
+  - Answer: April 1917
+  - Quote: "The United States declared war on Germany in April 1917"
+  - Lesson: 9. America enters the war (page 2)
+- [ ] **`ww1.q046`** How many German divisions did Russia's exit from the war free?
+  - Answer: Nearly 50
+  - Quote: "Russia's exit freed nearly 50 German divisions"
+  - Lesson: 10. Russia quits and Germany gambles (page 1)
+
+### WW2 (`ww2`)
+
+- [ ] **`ww2.q037`** What did the secret protocol of the August 1939 pact between Germany and the Soviet Union agree?
+  - Answer: To split Poland between them
+  - Quote: "They agreed to split Poland"
+  - Lesson: 1. Hitler tests Europe (page 2)
+- [ ] **`ww2.q038`** When did Britain and France declare war on Germany?
+  - Answer: 3 September 1939
+  - Quote: "On 3 September, Britain and France declared war on Germany"
+  - Lesson: 2. Poland is invaded (page 1)
+- [ ] **`ww2.q039`** How many Allied soldiers were evacuated from Dunkirk?
+  - Answer: More than 338,000
+  - Quote: "More than 338,000 Allied soldiers were evacuated from Dunkirk"
+  - Lesson: 3. France falls in six weeks (page 2)
+- [ ] **`ww2.q040`** What did the RAF's victory in 1940 force Hitler to do?
+  - Answer: Cancel his invasion of Britain
+  - Quote: "forced Hitler to cancel his invasion of Britain"
+  - Lesson: 4. The Battle of Britain (page 2)
+- [ ] **`ww2.q041`** How many Axis troops invaded the Soviet Union on 22 June 1941?
+  - Answer: More than 3.8 million
+  - Quote: "more than 3.8 million Axis troops invaded the Soviet Union"
+  - Lesson: 5. Germany invades the Soviet Union (page 1)
+- [ ] **`ww2.q042`** How many Americans were killed in the attack on Pearl Harbor?
+  - Answer: 2,403
+  - Quote: "A total of 2,403 Americans were killed"
+  - Lesson: 6. Pearl Harbor (page 2)
+- [ ] **`ww2.q043`** Which was the largest of the extermination camps?
+  - Answer: Auschwitz-Birkenau
+  - Quote: "Auschwitz-Birkenau was the largest"
+  - Lesson: 7. The Holocaust (page 2)
+- [ ] **`ww2.q044`** Together with Guadalcanal, what is Midway widely considered?
+  - Answer: The turning point in the Pacific War
+  - Quote: "widely considered the turning point in the Pacific War"
+  - Lesson: 8. Victory at Midway (page 2)
+- [ ] **`ww2.q045`** When did the German 6th Army surrender at Stalingrad?
+  - Answer: 2 February 1943
+  - Quote: "On 2 February 1943, the 6th Army surrendered"
+  - Lesson: 9. The siege of Stalingrad (page 2)
+- [ ] **`ww2.q046`** What was D-Day, on 6 June 1944?
+  - Answer: The largest seaborne invasion in history
+  - Quote: "the largest seaborne invasion in history"
+  - Lesson: 10. D-Day (page 2)
