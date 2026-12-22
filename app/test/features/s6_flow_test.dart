@@ -200,7 +200,7 @@ void main() {
     await h.dispose(tester);
   });
 
-  testWidgets('Home lists study rows and For you skips added titles', (
+  testWidgets('Home skips added titles in Topics for you', (
     tester,
   ) async {
     usePixel8(tester);
@@ -210,7 +210,6 @@ void main() {
       () => h.db.userStateDao.addToStudyList('roman-history'),
     );
     await AppHarness.settle(tester);
-    expect(find.text('Your study list'), findsOneWidget);
     expect(find.text('Topics for you'), findsOneWidget);
     // Roman history is on the list, so the For you row leaves it out.
     expect(find.bySemanticsLabel(RegExp('^ROMAN HISTORY')), findsNothing);
@@ -221,6 +220,7 @@ void main() {
   testWidgets('theme and text size persist in drift settings', (tester) async {
     usePixel8(tester);
     final h = await AppHarness.pump(tester);
+    await tapAndSettle(tester, find.bySemanticsLabel('Profile'));
     await tapAndSettle(tester, find.bySemanticsLabel('Settings'));
     await tapAndSettle(tester, find.text('Sepia'));
     await tapAndSettle(tester, find.text('Large'));

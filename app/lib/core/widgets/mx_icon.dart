@@ -46,7 +46,23 @@ enum MxIcons {
   wifiOff(
     '<path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0M12 19h.01M3 3l18 18"/>',
   ),
-  send('<path d="M4 12l16-8-6 16-3-7z"/>');
+  send('<path d="M4 12l16-8-6 16-3-7z"/>'),
+  explore(
+    '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+  ),
+  profile(
+    '<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.8-6 7.500-6s6.700 2 7.500 6"/>',
+  ),
+  shelf('<path d="M5 4v16M9 4v16M13 4h4v16h-4zM18.500 5.500l2.500 14"/>'),
+  cards('<path d="M5 7h14v10H5zM8 3.500h8M8 20.500h8"/>'),
+  search('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'),
+  trophy(
+    '<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5.500H3.500c0 3 1.500 4.500 3.800 5M17 5.500h3.500c0 3-1.500 4.500-3.800 5M12 14v4M8 20.500h8"/>',
+  ),
+  flame(
+    '<path d="M12.500 2c.4 4 5.900 6 5.900 12a6.400 6.400 0 0 1-12.800 0c0-2.600 1.200-4.300 2.500-5.600.3 1.700 1 2.600 2 3C9.600 8 10.700 4.500 12.500 2z"/>',
+    filled: true,
+  );
 
   const MxIcons(this.body, {this.filled = false});
   final String body;

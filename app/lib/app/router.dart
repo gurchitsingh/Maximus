@@ -21,12 +21,15 @@ import '../features/auth/sign_in_screen.dart';
 import '../features/auth/welcome_screen.dart';
 import '../features/chat/chat_screen.dart';
 import '../features/credits/credits_screen.dart';
+import '../features/explore/era_screen.dart';
+import '../features/explore/explore_screen.dart';
 import '../features/feed/feed_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/journey/journey_screen.dart';
 import '../features/library/library_screen.dart';
 import '../features/onboarding/onboarding_data.dart';
 import '../features/onboarding/onboarding_screens.dart';
+import '../features/profile/profile_screen.dart';
 import '../features/quiz/quiz_result_screen.dart';
 import '../features/quiz/quiz_screen.dart';
 import '../features/reader/reader_screen.dart';
@@ -46,8 +49,11 @@ enum AppRoute {
   onboardingMatches('/onboarding/matches'),
   onboardingSource('/onboarding/source'),
   home('/home'),
-  library('/library'),
+  explore('/explore'),
+  era('/explore/era/:group'),
   feed('/feed'),
+  library('/library'),
+  profile('/profile'),
   settings('/settings'),
   titleSheet('/sheet/:titleId'),
   reader('/title/:titleId/lesson/:lessonId'),
@@ -229,9 +235,10 @@ GoRouter buildRouter({
         branches: [
           for (final (route, screen) in [
             (AppRoute.home, const HomeScreen()),
-            (AppRoute.library, const LibraryScreen()),
+            (AppRoute.explore, const ExploreScreen()),
             (AppRoute.feed, const FeedScreen()),
-            (AppRoute.settings, const SettingsScreen()),
+            (AppRoute.library, const LibraryScreen()),
+            (AppRoute.profile, const ProfileScreen()),
           ])
             StatefulShellBranch(
               routes: [
@@ -324,6 +331,19 @@ GoRouter buildRouter({
             ),
           ),
         ],
+      ),
+      GoRoute(
+        path: AppRoute.era.path,
+        name: AppRoute.era.name,
+        parentNavigatorKey: rootKey,
+        builder: (_, state) =>
+            EraScreen(groupKey: state.pathParameters['group']!),
+      ),
+      GoRoute(
+        path: AppRoute.settings.path,
+        name: AppRoute.settings.name,
+        parentNavigatorKey: rootKey,
+        builder: (_, _) => const SettingsScreen(),
       ),
       GoRoute(
         path: AppRoute.credits.path,

@@ -233,7 +233,7 @@ abstract final class MxSpace {
   static const double headingToContent = 12;
   static const double posterRowGap = 12;
   static const double topBarHeight = 64;
-  static const double navBarHeight = 68;
+  static const double navBarHeight = 66;
   static const double minTouch = 48;
 }
 
@@ -250,8 +250,8 @@ abstract final class MxRadius {
   static const double emptyArt = 24;
   static const double sheet = 28;
 
-  /// Poster corner: max(10, 0.075·w).
-  static double poster(double w) => w * 0.075 < 10 ? 10 : w * 0.075;
+  /// Poster corner. A book cover: barely rounded, 4 on thumbnails.
+  static double poster(double w) => w < 90 ? 4 : 6;
 }
 
 /// Elevation (DESIGN_SPEC 5). Depth comes from surface steps; only two shadows.

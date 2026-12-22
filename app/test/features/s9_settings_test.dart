@@ -70,8 +70,10 @@ Future<void> tapAndSettle(WidgetTester tester, Finder f) async {
   await AppHarness.settle(tester);
 }
 
-Future<void> openSettings(WidgetTester tester) =>
-    tapAndSettle(tester, find.bySemanticsLabel('Settings'));
+Future<void> openSettings(WidgetTester tester) async {
+  await tapAndSettle(tester, find.bySemanticsLabel('Profile'));
+  await tapAndSettle(tester, find.bySemanticsLabel('Settings'));
+}
 
 void main() {
   test('app version constant matches pubspec.yaml', () {

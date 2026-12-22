@@ -94,7 +94,7 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
       // Far enough that "Topics for you" is built, so Browse topics can scroll
       // to it even at 200% text on a small phone.
       scrollCacheExtent: const ScrollCacheExtent.pixels(800),
-      padding: const EdgeInsets.only(bottom: 20),
+      padding: EdgeInsets.only(bottom: MxNavBar.clearance(context)),
       children: [
         StudySection(catalogue: c, onBrowse: _browse),
         if (featured != null)

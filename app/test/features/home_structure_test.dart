@@ -76,13 +76,12 @@ void main() {
       await add(tester, h.db, 'roman-history');
       final card = find.byType(ResumeCard);
       expect(card, findsOneWidget);
-      expect(find.text('CONTINUE · ROMAN HISTORY'), findsOneWidget);
-      expect(find.text('Lesson 1: A village on seven hills'), findsOneWidget);
-      expect(find.text('0 of 6 lessons read'), findsOneWidget);
       expect(
-        find.descendant(of: card, matching: find.text('Continue')),
+        find.descendant(of: card, matching: find.text('Roman history')),
         findsOneWidget,
       );
+      expect(find.text('Lesson 1: A village on seven hills'), findsOneWidget);
+      expect(find.text('0 of 6 lessons read'), findsOneWidget);
     });
 
     testWidgets('it is there with an empty study list and no history', (
@@ -152,11 +151,10 @@ void main() {
     await add(tester, h.db, 'roman-history');
     double y(Finder f) => tester.getTopLeft(f).dy;
     final ys = [
+      y(find.text('On this day, 44 BCE')),
       y(find.byType(ResumeCard)),
-      y(find.text('Your study list')),
       y(find.text('Topics for you')),
       y(find.text('Only a test fact.')),
-      y(find.text(onThisDayKicker(DateTime.now()))),
     ];
     expect(ys, [...ys]..sort());
   });
@@ -205,11 +203,11 @@ void main() {
   });
 
   group('tabs', () {
-    testWidgets('four tabs, same labels and icons on every tab', (
+    testWidgets('five tabs, same labels and icons on every tab', (
       tester,
     ) async {
       await pump(tester);
-      for (final label in ['Library', 'Feed', 'Settings', 'Home']) {
+      for (final label in ['Explore', 'Feed', 'Library', 'Profile', 'Home']) {
         await tester.tap(find.bySemanticsLabel(label).last);
         await AppHarness.settle(tester);
         final bar = tester.widget<MxNavBar>(find.byType(MxNavBar));
@@ -217,9 +215,10 @@ void main() {
           [for (final i in bar.items) (i.label, i.icon)],
           [
             ('Home', MxIcons.home),
-            ('Library', MxIcons.library),
-            ('Feed', MxIcons.feed),
-            ('Settings', MxIcons.settings),
+            ('Explore', MxIcons.explore),
+            ('Feed', MxIcons.cards),
+            ('Library', MxIcons.shelf),
+            ('Profile', MxIcons.profile),
           ],
         );
         expect(bar.items[bar.currentIndex].label, label);
@@ -243,7 +242,7 @@ void main() {
           .setMockMethodCallHandler(SystemChannels.platform, null);
     });
 
-    for (final tab in ['Library', 'Feed', 'Settings']) {
+    for (final tab in ['Explore', 'Feed', 'Library', 'Profile']) {
       testWidgets('from $tab goes to Home', (tester) async {
         await pump(tester);
         await tester.tap(find.bySemanticsLabel(tab).last);

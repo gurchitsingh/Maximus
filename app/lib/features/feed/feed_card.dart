@@ -37,6 +37,8 @@ class FeedCard extends StatelessWidget {
     final t = entry.title;
     final image = entry.image;
     final top = MediaQuery.paddingOf(context).top + 20;
+    // The art runs behind the floating bar; words and buttons stay above it.
+    final bottom = MediaQuery.paddingOf(context).bottom + 22;
     return Stack(
       fit: StackFit.expand,
       children: [
@@ -62,7 +64,7 @@ class FeedCard extends StatelessWidget {
           top: top + 42,
           left: 20,
           right: 84,
-          bottom: 22,
+          bottom: bottom,
           child: Column(
             mainAxisAlignment: MainAxisAlignment.end,
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -80,7 +82,7 @@ class FeedCard extends StatelessWidget {
         ),
         Positioned(
           right: 12,
-          bottom: 22,
+          bottom: bottom,
           child: _FeedActions(
             factId: entry.fact.id,
             onSave: onSave,

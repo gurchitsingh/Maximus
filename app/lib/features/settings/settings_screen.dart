@@ -1,4 +1,4 @@
-// Settings (DESIGN_SPEC 9 4.1): theme, text size, voice speed, then the
+// Settings, opened from Profile (DESIGN_SPEC 9 4.1): theme, text size, voice speed, then the
 // list: Voice, Clear my data, About, Credits, then Account (S18).
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -33,7 +33,7 @@ class SettingsScreen extends ConsumerWidget {
         bottom: false,
         child: Column(
           children: [
-            const MxTabTopBar(title: 'Settings'),
+            const MxPushedTopBar(title: 'Settings'),
             Expanded(
               child: ListView(
                 padding: const EdgeInsets.only(bottom: 24),

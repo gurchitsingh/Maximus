@@ -45,8 +45,10 @@ Future<void> _type(WidgetTester tester, String hint, String text) async {
   await tester.pump();
 }
 
-Future<void> _openSettings(WidgetTester tester) =>
-    _tap(tester, find.bySemanticsLabel('Settings'));
+Future<void> _openSettings(WidgetTester tester) async {
+  await _tap(tester, find.bySemanticsLabel('Profile'));
+  await _tap(tester, find.bySemanticsLabel('Settings'));
+}
 
 Finder get _home => find.bySemanticsLabel('Home');
 bool _createEnabled(WidgetTester tester) {

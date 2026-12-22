@@ -296,7 +296,7 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
             title: 'Your feed is empty',
             body: 'Add a topic to your study list and its facts land here.',
             actionLabel: 'Browse topics',
-            onAction: () => context.go(AppRoute.library.path),
+            onAction: () => context.go(AppRoute.explore.path),
           ),
         ),
       );

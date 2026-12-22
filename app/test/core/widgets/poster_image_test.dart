@@ -196,7 +196,7 @@ void main() {
         expect(find.byType(TintedGradient), findsNothing);
 
         await tester.pumpWidget(
-          _host(PosterCard(data: data('sikh-history'), width: 128), b),
+          _host(PosterCard(data: data('dotcom-bubble'), width: 128), b),
         );
         await tester.pump();
         expect(find.byType(BundledPosterArt), findsNothing);

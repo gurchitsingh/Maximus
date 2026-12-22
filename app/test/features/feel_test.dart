@@ -174,7 +174,10 @@ void main() {
 
     final screens = {
       'home': AppRoute.home.path,
+      'explore': AppRoute.explore.path,
+      'era': AppRoute.era.location({'group': 'ancient-medieval'}),
       'library': AppRoute.library.path,
+      'profile': AppRoute.profile.path,
       'feed': AppRoute.feed.path,
       'settings': AppRoute.settings.path,
       'title sheet': '/sheet/$_roman',

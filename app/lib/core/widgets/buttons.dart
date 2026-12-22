@@ -494,7 +494,7 @@ class PillCta extends StatelessWidget {
   }
 }
 
-enum MxTextButtonStyle { skip, link, toggleLink }
+enum MxTextButtonStyle { skip, link, toggleLink, plain }
 
 /// Text button: h48, transparent.
 class MxTextButton extends StatelessWidget {
@@ -516,6 +516,7 @@ class MxTextButton extends StatelessWidget {
       MxTextButtonStyle.skip => (MxText.skip, c.textMuted),
       MxTextButtonStyle.link => (MxText.chip, c.accentText),
       MxTextButtonStyle.toggleLink => (MxText.segment, c.accentText),
+      MxTextButtonStyle.plain => (MxText.chip, c.text),
     };
     return _growingBox(
       minHeight: MxSpace.minTouch,

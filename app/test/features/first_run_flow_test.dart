@@ -331,6 +331,7 @@ void main() {
       router.routerDelegate.addListener(note);
       addTearDown(() => router.routerDelegate.removeListener(note));
 
+      await _tap(tester, find.bySemanticsLabel('Profile'));
       await _tap(tester, find.bySemanticsLabel('Settings'));
       await _tap(tester, find.text('Sign out'));
       await _tap(tester, find.widgetWithText(PrimaryButton, 'Sign out'));
@@ -346,6 +347,7 @@ void main() {
       await _start(tester);
       await _onboard(tester);
       await _signUp(tester, 'lin@example.com');
+      await _tap(tester, find.bySemanticsLabel('Profile'));
       await _tap(tester, find.bySemanticsLabel('Settings'));
       await _tap(tester, find.text('Sign out'));
       await _tap(tester, find.widgetWithText(PrimaryButton, 'Sign out'));

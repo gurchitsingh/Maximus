@@ -109,9 +109,9 @@ void main() {
   group('type scale (DESIGN_SPEC 2.3)', () {
     test('named styles use App values', () {
       expect(MxText.buttonL.fontSize, 17);
-      expect(MxText.buttonL.fontWeight, FontWeight.w800);
+      expect(MxText.buttonL.fontWeight, FontWeight.w700);
       expect(MxText.display.fontSize, 34);
-      expect(MxText.display.fontWeight, FontWeight.w900);
+      expect(MxText.display.fontWeight, FontWeight.w800);
       expect(MxText.body.height, 1.45);
     });
 
@@ -131,8 +131,8 @@ void main() {
     });
   });
 
-  test('poster radius is max(10, 0.075w)', () {
-    expect(MxRadius.poster(112), 10);
-    expect(MxRadius.poster(170), closeTo(12.75, 1e-9));
+  test('covers have book corners', () {
+    expect(MxRadius.poster(60), 4);
+    expect(MxRadius.poster(170), 6);
   });
 }

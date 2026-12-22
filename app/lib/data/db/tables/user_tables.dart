@@ -193,12 +193,16 @@ abstract final class SettingKeys {
   /// takes only the five answers (15.1).
   static const foundUs = 'found_us';
 
+  /// Lessons a day ("1", "2", "3"...). This device only.
+  static const dailyGoal = 'daily_goal';
+
   /// Removed by "Clear my data" (sign-out removes every key).
   static const firstRun = {
     onboardingStep,
     onboardingTopics,
     onboardingLeaders,
     foundUs,
+    dailyGoal,
   };
 
   /// Settings chosen during onboarding: the account's own value wins over

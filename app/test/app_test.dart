@@ -28,6 +28,8 @@ void main() {
 
     await tester.tap(find.text('Home'));
     await AppHarness.settle(tester);
+    await tester.tap(find.bySemanticsLabel('Profile'));
+    await AppHarness.settle(tester);
     await tester.tap(find.bySemanticsLabel('Settings'));
     await AppHarness.settle(tester);
     expect(find.text('THEME'), findsOneWidget);
@@ -54,6 +56,8 @@ void main() {
       await AppHarness.settle(tester);
       expect(tester.takeException(), isNull, reason: tab);
     }
+    await tester.tap(find.bySemanticsLabel('Profile'));
+    await AppHarness.settle(tester);
     await tester.tap(find.bySemanticsLabel('Settings'));
     await AppHarness.settle(tester);
     expect(tester.takeException(), isNull, reason: 'Settings');

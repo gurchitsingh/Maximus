@@ -136,7 +136,7 @@ void main() {
     await tester.pump();
     expect(index, 2);
     final label = tester.widget<Text>(find.text('Feed'));
-    expect(label.style!.fontWeight, FontWeight.w800);
-    expect(label.style!.color, MxColors.dark.accentText);
+    expect(label.style!.fontWeight, FontWeight.w700);
+    expect(label.style!.color, MxColors.dark.text);
   });
 }

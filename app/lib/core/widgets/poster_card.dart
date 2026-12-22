@@ -1,9 +1,11 @@
 // Poster card, 2:3 (DESIGN_SPEC 7.3). With no art (poster_image_id null,
-// CONTRACTS 2.1) it draws a tinted gradient poster with lettering (12.4).
+// CONTRACTS 2.1) it draws a tinted gradient. Shaped like a book cover: a
+// spine on the left and the topic name in white at the foot.
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/tokens.dart';
+import '../theme/typography.dart';
 import '../util/decode_size.dart';
 import '../util/image_cache.dart';
 import 'buttons.dart';
@@ -21,6 +23,7 @@ class PosterData {
     required this.tint,
     this.imageUrl,
     this.titleId,
+    this.name,
   });
 
   final List<String> lines;
@@ -33,6 +36,26 @@ class PosterData {
 
   /// Catalogue id; a bundled poster for it replaces the image and gradient.
   final String? titleId;
+
+  /// "Ancient Greece". Null falls back to [lines] in normal case.
+  final String? name;
+
+  /// The words printed on the cover.
+  String get coverTitle =>
+      name ??
+      [
+        for (final l in lines)
+          if (l.trim().isNotEmpty)
+            l
+                .trim()
+                .split(' ')
+                .map(
+                  (w) => w.length < 2
+                      ? w
+                      : w[0].toUpperCase() + w.substring(1).toLowerCase(),
+                )
+                .join(' '),
+      ].join('\n');
 
   String get semanticLabel => lines.where((l) => l.trim().isNotEmpty).join(' ');
 }
@@ -68,34 +91,36 @@ class PosterCard extends StatelessWidget {
           fit: StackFit.expand,
           children: [
             PosterArt(data: data),
-            // Bottom scrim with the title lettering.
+            // Dusk under the name, so white text reads on day art too.
+            DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.bottomCenter,
+                  end: Alignment.topCenter,
+                  colors: [
+                    MxFixed.scrimA(0.62),
+                    MxFixed.scrimA(0.28),
+                    MxFixed.scrimA(0),
+                  ],
+                  stops: const [0, 0.3, 0.55],
+                ),
+              ),
+            ),
+            const BookSpine(),
             Positioned(
-              left: 0,
-              right: 0,
-              bottom: 0,
-              child: Container(
-                padding: EdgeInsets.fromLTRB(
-                  0.04 * w,
-                  0.26 * w,
-                  0.04 * w,
-                  0.07 * w,
-                ),
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.bottomCenter,
-                    end: Alignment.topCenter,
-                    colors: [
-                      MxFixed.scrimA(0.9),
-                      MxFixed.scrimA(0.9),
-                      MxFixed.scrimA(0),
-                    ],
-                    stops: const [0, 0.22, 1],
-                  ),
-                ),
-                child: PosterLettering(
-                  lines: data.lines,
-                  kind: data.lettering,
-                  posterWidth: w,
+              left: 0.08 * w,
+              right: 0.06 * w,
+              bottom: 0.07 * w,
+              child: Text(
+                data.coverTitle,
+                textAlign: TextAlign.center,
+                maxLines: 4,
+                textScaler: TextScaler.noScaling,
+                style: MxText.cardTitle.copyWith(
+                  fontSize: w * coverFont(data.coverTitle),
+                  fontWeight: FontWeight.w800,
+                  height: 1.08,
+                  color: MxFixed.textOnArt,
                 ),
               ),
             ),
@@ -134,6 +159,37 @@ class PosterCard extends StatelessWidget {
       child: card,
     );
   }
+}
+
+/// Cover title size as a share of the cover width: long single words
+/// ("Independence") shrink so they never break.
+double coverFont(String title) {
+  final longest = title
+      .split(RegExp(r'\s'))
+      .fold<int>(0, (n, w) => w.length > n ? w.length : n);
+  return longest <= 8 ? 0.112 : 0.112 * 8 / longest;
+}
+
+/// The lit left edge that makes a cover read as a book.
+class BookSpine extends StatelessWidget {
+  const BookSpine({super.key});
+
+  @override
+  Widget build(BuildContext context) => const Align(
+    alignment: Alignment.centerLeft,
+    child: SizedBox(
+      width: 7,
+      height: double.infinity,
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            colors: [Color(0x38FFFFFF), Color(0x33000000), Color(0x00000000)],
+            stops: [0, 0.7, 1],
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 /// Poster background: bundled poster art (CONTRACTS 21) when the title has
