@@ -57,7 +57,12 @@ class Real extends SyncDevSource {
     for (final k in ['lessons', 'quiz', 'feed_facts', 'images', 'sources']) {
       for (final x in t[k] as List) {
         (x as Map)['title_id'] ??= id;
-        if (k == 'lessons') x['reading_minutes'] ??= 3;
+        if (k == 'lessons') {
+          x['reading_minutes'] ??= 3;
+          x['body'] ??= '';
+          x['image_ids'] ??= <String>[];
+          x['source_ids'] ??= <String>[];
+        }
       }
     }
     return Future.value(jsonEncode(t));
@@ -131,15 +136,7 @@ void main() {
     }
 
     await _shot(tester, '01home');
-    await go('/home', '02home', scroll: 600);
-    await go('/home', '03home', scroll: 600);
-    await go('/explore', '04explore');
-    await go('/explore', '05explore', scroll: 420);
-    await go('/explore/era/india', '06era');
-    await go('/library', '07library');
-    await go('/profile', '08profile');
-    await go('/profile', '09profile', scroll: 500);
-    await go('/feed', '10feed');
+    await go('/explore', '02explore', scroll: 200);
     router.go('/home');
     await AppHarness.settle(tester);
     router.push('/sheet/ancient-greece');
@@ -147,6 +144,7 @@ void main() {
     await _shot(tester, '11sheet');
     await go('/title/ancient-greece/journey', '12journey');
     await go('/title/ancient-greece/lesson/ancient-greece.l04', '13reader');
+    await go('/title/ancient-greece/lesson/ancient-greece.l05?page=2', '13readerb');
     await go('/title/ancient-greece/journey/quiz/1', '14quiz');
     await tester.tap(find.byType(AnswerOption).first);
     await AppHarness.settle(tester);
