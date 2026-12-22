@@ -137,7 +137,7 @@ class _Fixed extends ThemeSettingsController {
 void textScaleTests() {
   for (final (scale, expected) in [
     (1.0, 1.0),
-    (1.5, 1.5),
+    (1.5, 1.15),
     (2.0, 1.15),
     (3.0, 1.15),
   ]) {

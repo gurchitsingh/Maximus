@@ -79,6 +79,8 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
   Future<void> _next(TitleDetail d, Lesson lesson) async {
     await _tts.stop();
     if (!mounted) return;
+    // Paged lessons buzz on reaching page 2; unpaged ones on leaving.
+    if (!lesson.paged) MxHaptics.lessonDone();
     final i = d.lessons.indexWhere((l) => l.id == lesson.id);
     if (i >= 0 && i < d.lessons.length - 1) {
       _goTo(d.lessons[i + 1]);
@@ -239,7 +241,7 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
   }
 
   void _markRead({bool opened = false}) {
-    if (_marked == null && !opened) MxHaptics.lessonDone();
+    if (_marked == null && !opened && lesson.paged) MxHaptics.lessonDone();
     _marked ??= ref.read(userStateRepositoryProvider).completeLesson(lesson);
   }
 
