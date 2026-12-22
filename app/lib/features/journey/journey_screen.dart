@@ -393,7 +393,7 @@ class JourneyNodeTile extends ConsumerWidget {
           : CrossAxisAlignment.end,
       children: [
         Text(
-          current ? '${node.label}, up next' : node.label,
+          node.label,
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
           style: MxText.caption.copyWith(

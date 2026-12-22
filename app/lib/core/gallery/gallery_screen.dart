@@ -653,7 +653,7 @@ class _SampleSheetBodyState extends State<_SampleSheetBody> {
           ),
           const SizedBox(height: 12),
           Text(
-            '8 lessons · 48 min',
+            '8 lessons, 48 min',
             style: MxText.meta.copyWith(color: c.textMuted),
           ),
           const SizedBox(height: 12),
