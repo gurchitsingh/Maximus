@@ -110,24 +110,24 @@ void main() {
       contentSource: Real(),
       overrides: [onThisDaySourceProvider.overrideWithValue(TodayOtd())],
     );
+    final withFacts = [
+      for (final t in _all)
+        if ((t['feed_facts'] as List).length > 1) t['id'] as String,
+    ];
+    print('FACTS $withFacts');
     await AppHarness.run(tester, () async {
       for (final id in ['sikh-history', 'roman-history', 'ancient-greece']) {
         await h.db.userStateDao.addToStudyList(id);
       }
-      for (final id in ['space-history', 'vikings', 'cold-war', 'vikings']) {
+      for (final id in withFacts.take(3)) {
         final t = _all.firstWhere((t) => t['id'] == id);
-        final f = (t['feed_facts'] as List)[id == 'vikings' ? 1 : 0] as Map;
-        await h.db.userStateDao.toggleFactSaved(
-          factId: f['id'] as String,
-          titleId: id,
-        );
+        for (final f in (t['feed_facts'] as List).take(2)) {
+          await h.db.userStateDao.toggleFactSaved(
+            factId: (f as Map)['id'] as String,
+            titleId: id,
+          );
+        }
       }
-      final f = (_all.firstWhere((t) => t['id'] == 'vikings')['feed_facts']
-          as List)[0] as Map;
-      await h.db.userStateDao.toggleFactSaved(
-        factId: f['id'] as String,
-        titleId: 'vikings',
-      );
     });
     for (final (id, n) in [
       ('ancient-egypt', 99),
