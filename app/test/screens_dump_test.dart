@@ -110,7 +110,32 @@ void main() {
       contentSource: Real(),
       overrides: [onThisDaySourceProvider.overrideWithValue(TodayOtd())],
     );
-    for (final (id, n) in [('ancient-greece', 3), ('sikh-history', 1)]) {
+    await AppHarness.run(tester, () async {
+      for (final id in ['sikh-history', 'roman-history', 'ancient-greece']) {
+        await h.db.userStateDao.addToStudyList(id);
+      }
+      for (final id in ['space-history', 'vikings', 'cold-war', 'vikings']) {
+        final t = _all.firstWhere((t) => t['id'] == id);
+        final f = (t['feed_facts'] as List)[id == 'vikings' ? 1 : 0] as Map;
+        await h.db.userStateDao.toggleFactSaved(
+          factId: f['id'] as String,
+          titleId: id,
+        );
+      }
+      final f = (_all.firstWhere((t) => t['id'] == 'vikings')['feed_facts']
+          as List)[0] as Map;
+      await h.db.userStateDao.toggleFactSaved(
+        factId: f['id'] as String,
+        titleId: 'vikings',
+      );
+    });
+    for (final (id, n) in [
+      ('ancient-egypt', 99),
+      ('napoleon', 99),
+      ('mongol-empire', 99),
+      ('ancient-greece', 3),
+      ('sikh-history', 1),
+    ]) {
       final t = _all.firstWhere((t) => t['id'] == id);
       for (final l in (t['lessons'] as List).take(n)) {
         await AppHarness.run(
@@ -136,21 +161,81 @@ void main() {
     }
 
     await _shot(tester, '01home');
-    await go('/explore', '02explore', scroll: 200);
+    await go('/library', '02library');
+    await go('/library', '02libraryb', scroll: 300);
+    await go('/library/list/study', '03study');
+    await go('/library/list/facts', '03facts');
+    await go('/profile', '04profile');
     router.go('/home');
     await AppHarness.settle(tester);
     router.push('/sheet/ancient-greece');
     await AppHarness.settle(tester);
-    await _shot(tester, '11sheet');
-    await go('/title/ancient-greece/journey', '12journey');
-    await go('/title/ancient-greece/lesson/ancient-greece.l04', '13reader');
-    await go('/title/ancient-greece/lesson/ancient-greece.l05?page=2', '13readerb');
-    await go('/title/ancient-greece/journey/quiz/1', '14quiz');
+    await _shot(tester, '05sheet');
+    await go('/title/ancient-greece/journey', '06journey');
+    await go('/title/ancient-greece/lesson/ancient-greece.l04?page=2', '07reader');
+    await tester.tap(find.bySemanticsLabel('Next lesson'));
+    await AppHarness.settle(tester);
+    await _shot(tester, '08card');
+    await tester.tap(find.text('Turn it over'));
+    await AppHarness.settle(tester);
+    await _shot(tester, '08cardb');
+    await tester.tap(find.text('Continue'));
+    await AppHarness.settle(tester);
+    await _shot(tester, '09welldone');
+    await tester.tap(find.text("Let's practise"));
+    await AppHarness.settle(tester);
+    await _shot(tester, '10quiz');
     await tester.tap(find.byType(AnswerOption).first);
     await AppHarness.settle(tester);
-    await _shot(tester, '14quizb');
-    await go('/title/ancient-greece/chat', '15chat');
-    await go('/settings', '16settings');
+    await _shot(tester, '10quizb');
+    await go('/feed', '11feed');
+    await h.dispose(tester);
+  }, timeout: const Timeout(Duration(minutes: 6)));
+
+  testWidgets('first launch', (tester) async {
+    tester.view.devicePixelRatio = 2.625;
+    tester.view.physicalSize = const Size(1080, 2400);
+    tester.view.padding = const FakeViewPadding(top: 80, bottom: 40);
+    addTearDown(tester.view.reset);
+    tester.platformDispatcher.accessibilityFeaturesTestValue =
+        const FakeAccessibilityFeatures(disableAnimations: true);
+    addTearDown(tester.platformDispatcher.clearAccessibilityFeaturesTestValue);
+    final h = await AppHarness.pump(
+      tester,
+      contentSource: Real(),
+      signedIn: false,
+      onboarded: false,
+    );
+    Future<void> tap(String t) async {
+      await tester.ensureVisible(find.text(t));
+      await tester.pump();
+      await tester.tap(find.text(t));
+      await AppHarness.settle(tester);
+    }
+
+    await _shot(tester, '20welcome');
+    await tap('Get started');
+    await _shot(tester, '21story');
+    await tap('Continue');
+    for (final t in ['Roman history', 'Ancient Greece', 'Sikh history']) {
+      await tap(t);
+    }
+    await _shot(tester, '22topics');
+    await tap('Continue with 3');
+    await tap('Ashoka');
+    await _shot(tester, '23leaders');
+    await tap('Continue');
+    await tap('2 lessons');
+    await _shot(tester, '24goal');
+    await tap('Continue');
+    await _shot(tester, '25look');
+    await tap('Continue');
+    await tap('A friend');
+    await _shot(tester, '26found');
+    await tap('Continue');
+    await _shot(tester, '27ready');
+    await tap('Continue');
+    await _shot(tester, '28signup');
     await h.dispose(tester);
   }, timeout: const Timeout(Duration(minutes: 6)));
 }
