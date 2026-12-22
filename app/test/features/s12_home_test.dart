@@ -1,10 +1,14 @@
 // S12 on Home: On This Day placed (CONTRACTS 2.7), first run offline or a
 // server error (3.6), and an empty catalogue (no crash, empty state).
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:maximus/data/api/api_error.dart';
+import 'package:maximus/data/db/app_database.dart';
+import 'package:maximus/data/providers.dart';
 import 'package:maximus/data/repositories/content_source.dart';
 import 'package:maximus/data/repositories/on_this_day_repository.dart';
 import 'package:maximus/core/widgets/widgets.dart';
@@ -61,6 +65,39 @@ class _EmptySource implements ContentSource {
 }
 
 void main() {
+  testWidgets('Continue waits for the picks, then names the picked topic', (
+    tester,
+  ) async {
+    usePixel8(tester);
+    final picks = StreamController<List<InterestRow>>();
+    addTearDown(picks.close);
+    await AppHarness.pump(
+      tester,
+      overrides: [interestsProvider.overrideWith((ref) => picks.stream)],
+    );
+    // No title yet: showing the top-ranked one would switch a moment later.
+    expect(find.byType(ResumeCard), findsNothing);
+    expect(find.byKey(const ValueKey('continue-placeholder')), findsOneWidget);
+
+    picks.add([
+      InterestRow(
+        kind: 'topic_pick',
+        titleId: 'chanakya',
+        position: 0,
+        pickedAt: DateTime.utc(2026),
+        updatedAt: DateTime.utc(2026),
+        deleted: false,
+        dirty: false,
+      ),
+    ]);
+    await AppHarness.settle(tester);
+    expect(find.byKey(const ValueKey('continue-placeholder')), findsNothing);
+    expect(
+      tester.widget<ResumeCard>(find.byType(ResumeCard)).titleName,
+      'Chanakya',
+    );
+  });
+
   testWidgets('Home shows On This Day under Continue', (tester) async {
     usePixel8(tester);
     await AppHarness.pump(
