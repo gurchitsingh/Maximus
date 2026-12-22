@@ -8,7 +8,6 @@ import 'package:material_ui/material_ui.dart';
 import '../theme/tokens.dart';
 import '../theme/typography.dart';
 import 'buttons.dart';
-import 'mx_icon.dart';
 
 /// Shows the celebration over everything. Resolves true for "Take the quiz".
 Future<bool?> showCelebration({

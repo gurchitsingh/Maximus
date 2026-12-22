@@ -40,7 +40,7 @@ class _MyTopicsScreenState extends ConsumerState<MyTopicsScreen> {
     };
     final all = [
       for (final id in opened)
-        if (cat?.title(id) case final t?) t,
+        ?cat?.title(id),
     ];
     final finished = [
       for (final t in all)

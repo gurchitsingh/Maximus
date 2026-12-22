@@ -19,12 +19,10 @@ class MaximusApp extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final settings = ref.watch(themeSettingsProvider);
-    ref.listen(
+    MxHaptics.enabled = ref.watch(
       settingsMapProvider.select(
         (s) => s.value?[SettingKeys.vibration] != 'off',
       ),
-      (_, on) => MxHaptics.enabled = on,
-      fireImmediately: true,
     );
     final theme = MxTheme.build(settings.variant, textSize: settings.textSize);
     return MaterialApp.router(

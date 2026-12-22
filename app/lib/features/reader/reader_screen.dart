@@ -338,7 +338,6 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
 
   @override
   Widget build(BuildContext context) {
-    final c = context.mx;
     final t = detail.summary;
     final n = detail.lessons.length;
     final isLast = lesson.index >= detail.lessons.last.index;
