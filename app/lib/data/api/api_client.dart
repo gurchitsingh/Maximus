@@ -49,19 +49,32 @@ class ApiNotModified extends ApiResult {
   const ApiNotModified();
 }
 
+/// The free server sleeps when idle and takes about a minute to wake: how long
+/// a GET keeps trying, and the longest quiet spell it is still awake after.
+const wakeBudget = Duration(seconds: 60);
+const _wakeRetryDelay = Duration(seconds: 3);
+const _awakeFor = Duration(minutes: 14);
+
 class ApiClient {
   /// With [auth], calls that need a bearer get one and a 401 refreshes the
   /// token once and retries once (CONTRACTS 14.5).
-  ApiClient({Dio? dio, String baseUrl = apiBaseUrl, AuthTokens? auth})
-    : _dio =
-          dio ??
-          Dio(
-            BaseOptions(
-              baseUrl: baseUrl,
-              connectTimeout: const Duration(seconds: 8),
-              receiveTimeout: const Duration(seconds: 20),
-            ),
-          ) {
+  ApiClient({
+    Dio? dio,
+    String baseUrl = apiBaseUrl,
+    AuthTokens? auth,
+    DateTime Function()? now,
+    Future<void> Function(Duration)? wait,
+  }) : _now = now ?? DateTime.now,
+       _wait = wait ?? Future<void>.delayed,
+       _dio =
+           dio ??
+           Dio(
+             BaseOptions(
+               baseUrl: baseUrl,
+               connectTimeout: const Duration(seconds: 8),
+               receiveTimeout: const Duration(seconds: 20),
+             ),
+           ) {
     // Bodies stay text so the cache keeps exactly what the server sent;
     // every status reaches us so the 304 and error mapping happen here.
     _dio.options
@@ -72,6 +85,16 @@ class ApiClient {
   }
 
   final Dio _dio;
+  final DateTime Function() _now;
+  final Future<void> Function(Duration) _wait;
+
+  /// When the server last answered; null until it has.
+  DateTime? _answeredAt;
+
+  bool get _mayBeAsleep {
+    final at = _answeredAt;
+    return at == null || _now().difference(at) > _awakeFor;
+  }
 
   String get baseUrl => _dio.options.baseUrl;
 
@@ -83,16 +106,7 @@ class ApiClient {
     Map<String, String>? query,
     String? etag,
   }) async {
-    final Response<String> r;
-    try {
-      r = await _dio.get<String>(
-        path,
-        queryParameters: query,
-        options: Options(headers: {'If-None-Match': ?etag}),
-      );
-    } on DioException catch (e) {
-      throw ApiException.fromDio(e);
-    }
+    final r = await _getWaking(path, query, etag);
     final status = r.statusCode ?? 0;
     if (status == 200) return ApiBody(r.data ?? '', r.headers.value('etag'));
     if (status == 304) {
@@ -112,6 +126,56 @@ class ApiClient {
     );
   }
 
+  /// One GET, or several while the server may be waking: timeouts and gateway
+  /// errors are retried within [wakeBudget]. Anything else (no network, DNS,
+  /// refused) fails at once, so offline stays fast.
+  Future<Response<String>> _getWaking(
+    String path,
+    Map<String, String>? query,
+    String? etag,
+  ) async {
+    final waking = _mayBeAsleep;
+    final deadline = _now().add(wakeBudget);
+    while (true) {
+      // Read before the attempt: is there room for another one after it?
+      bool canRetry() =>
+          waking && deadline.difference(_now()) > _wakeRetryDelay;
+      try {
+        final r = await _dio.get<String>(
+          path,
+          queryParameters: query,
+          options: Options(
+            headers: {'If-None-Match': ?etag},
+            receiveTimeout: waking ? deadline.difference(_now()) : null,
+          ),
+        );
+        if (!_isGatewayError(r)) {
+          _answeredAt = _now();
+          return r;
+        }
+        if (!canRetry()) return r;
+      } on DioException catch (e) {
+        final timedOut =
+            e.type == DioExceptionType.connectionTimeout ||
+            e.type == DioExceptionType.receiveTimeout;
+        if (!timedOut || !canRetry()) throw ApiException.fromDio(e);
+      }
+      await _wait(_wakeRetryDelay);
+    }
+  }
+
+  /// A 502, 503 or 504 from the host's proxy. The API's own 503s carry the
+  /// contract's `error` object and are real answers.
+  static bool _isGatewayError(Response<String> r) {
+    if (!const {502, 503, 504}.contains(r.statusCode)) return false;
+    try {
+      final json = jsonDecode(r.data ?? '');
+      return json is! Map || json['error'] is! Map;
+    } on FormatException {
+      return true;
+    }
+  }
+
   /// A JSON call (auth, /v1/me). Returns the decoded object, or null for an
   /// empty body (202, 204). Throws [ApiException] for anything not 2xx.
   Future<Map<String, dynamic>?> send(
@@ -126,12 +190,15 @@ class ApiClient {
         data: body == null ? null : jsonEncode(body),
         options: Options(
           method: method,
+          // Never repeated (a refresh token works once), only waited for.
+          receiveTimeout: _mayBeAsleep ? wakeBudget : null,
           contentType: body == null ? null : Headers.jsonContentType,
         ),
       );
     } on DioException catch (e) {
       throw ApiException.fromDio(e);
     }
+    if (!_isGatewayError(r)) _answeredAt = _now();
     final status = r.statusCode ?? 0;
     if (status < 200 || status > 299) {
       throw ApiException.fromResponse(
