@@ -189,6 +189,14 @@ void main() {
     await AppHarness.settle(tester);
     await _shot(tester, '10quizb');
     await go('/feed', '11feed');
+    await go('/explore', '12explore');
+    await go('/library/topics', '13topics');
+    await go('/settings', '14settings');
+    await tester.dragFrom(const Offset(200, 700), const Offset(0, -650));
+    await AppHarness.settle(tester);
+    await _shot(tester, '14settingsb');
+    await go('/title/ancient-greece/chat', '15chat');
+    await go('/title/napoleon/journey/quiz/final', '16final');
     await h.dispose(tester);
   }, timeout: const Timeout(Duration(minutes: 6)));
 
