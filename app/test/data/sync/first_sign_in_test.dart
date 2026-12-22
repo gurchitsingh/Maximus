@@ -132,13 +132,31 @@ void main() {
   });
 
   test('the device-only onboarding keys never sync', () async {
-    await db.settingsDao.write('found_us', 'friend');
     await db.settingsDao.write('onboarding_step', 'source');
     expect(await sync.flush(), SyncResult.ok);
     final ids = server.pushes.expand((p) => p).map((r) => r['id']);
-    expect(ids, isNot(contains('found_us')));
     expect(ids, isNot(contains('onboarding_step')));
-    expect(await db.settingsDao.read('found_us'), 'friend');
+  });
+
+  String? foundUsOnServer() =>
+      server.record(ada.id, SyncKind.setting, 'found_us')?.data?['value']
+          as String?;
+
+  test('an answer given before sign-up uploads on the first sync', () async {
+    await db.settingsDao.write(SettingKeys.foundUs, 'friend');
+    expect(await sync.flush(), SyncResult.ok);
+    expect(foundUsOnServer(), 'friend');
+    expect(await db.syncDao.dirtyCount(), 0);
+  });
+
+  test("an account's earlier answer beats a newer local one", () async {
+    server.put(ada.id, SyncKind.setting, 'found_us', {
+      'value': 'youtube',
+    }, before);
+    await db.settingsDao.write(SettingKeys.foundUs, 'friend');
+    expect(await sync.flush(), SyncResult.ok);
+    expect(foundUsOnServer(), 'youtube');
+    expect(await db.settingsDao.read(SettingKeys.foundUs), 'youtube');
   });
 
   test('last_sync_at stays empty until the first sync succeeds', () async {

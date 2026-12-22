@@ -22,7 +22,8 @@ MAX_RECORDS = 500
 MAX_BODY_BYTES = 512 * 1024
 MAX_DATA_BYTES = 8 * 1024
 MAX_FUTURE = timedelta(minutes=5)
-SYNCED_SETTINGS = frozenset({"onboarding_done", "theme", "text_size", "voice_speed", "voice_name"})
+SYNCED_SETTINGS = frozenset({"onboarding_done", "theme", "text_size", "voice_speed", "voice_name", "found_us"})
+FOUND_US = frozenset({"friend", "instagram", "youtube", "play_store", "other"})
 
 SLUG = r"^[a-z0-9]+(?:-[a-z0-9]+)*$"
 LESSON = r"^[a-z0-9]+(?:-[a-z0-9]+)*\.l[0-9]{2,3}$"
@@ -157,6 +158,8 @@ def validate(raw) -> tuple[str, str, dict | None, datetime, bool]:
     try:
         parsed = model.model_validate(data)
     except ValidationError:
+        raise Rejected("invalid_data")
+    if kind == "setting" and rid == "found_us" and parsed.value not in FOUND_US:
         raise Rejected("invalid_data")
     if implied_id is not None and implied_id(parsed) != rid:
         raise Rejected("invalid_data")

@@ -117,10 +117,21 @@ void main() {
   late List<List<String>> prefetched;
   late ApiContentSource source;
   late ContentRepository repo;
+  late DateTime clock;
+  late int waits;
 
   setUp(() {
     server = FakeServer();
-    client = ApiClient(dio: Dio()..httpClientAdapter = server);
+    clock = DateTime(2026);
+    waits = 0;
+    client = ApiClient(
+      dio: Dio()..httpClientAdapter = server,
+      now: () => clock,
+      wait: (d) async {
+        waits++;
+        clock = clock.add(d);
+      },
+    );
     db = AppDatabase(NativeDatabase.memory());
     prefetched = [];
     source = ApiContentSource(
@@ -230,6 +241,70 @@ void main() {
         expect(isOfflineError(e), isTrue);
       }
       expect(isOfflineError(Exception('x')), isFalse);
+    });
+  });
+
+  group('waking server', () {
+    Reply Function(RequestOptions) failing(
+      int times,
+      DioException Function(RequestOptions) error,
+    ) {
+      var n = 0;
+      return (o) => n++ < times ? throw error(o) : const Reply(200, '{}');
+    }
+
+    DioException slow(RequestOptions o) => DioException.receiveTimeout(
+      timeout: const Duration(seconds: 20),
+      requestOptions: o,
+    );
+
+    test('a GET retries timeouts until the server answers', () async {
+      server.routes['/x'] = failing(3, slow);
+      expect(await client.get('/x'), isA<ApiBody>());
+      expect(server.requests, hasLength(4));
+      expect(server.requests.first.receiveTimeout, wakeBudget);
+    });
+
+    test('a proxy 502 is retried, then given up after the budget', () async {
+      server.routes['/x'] = (_) => const Reply(502, '<html></html>');
+      await expectLater(client.get('/x'), throwsA(isA<ApiException>()));
+      expect(waits, 19);
+    });
+
+    test('offline fails at once', () async {
+      server.offline = true;
+      await expectLater(client.get('/x'), throwsA(predicate(isOfflineError)));
+      expect((server.requests.length, waits), (1, 0));
+    });
+
+    test('an awake server is not retried until it has been idle', () async {
+      server.routes['/ok'] = (_) => const Reply(200, '{}');
+      server.routes['/x'] = (o) => throw slow(o);
+      await client.get('/ok');
+      await expectLater(client.get('/x'), throwsA(predicate(isOfflineError)));
+      expect(waits, 0);
+      clock = clock.add(const Duration(minutes: 15));
+      await expectLater(client.get('/x'), throwsA(predicate(isOfflineError)));
+      expect(waits, greaterThan(0));
+    });
+
+    test('a POST is never repeated', () async {
+      server.routes['/p'] = (o) => throw slow(o);
+      await expectLater(
+        client.send('POST', '/p'),
+        throwsA(isA<ApiException>()),
+      );
+      expect(server.requests.single.receiveTimeout, wakeBudget);
+    });
+
+    test('a slow fetch does not hold up the saved catalogue', () async {
+      server.serve('/v1/catalogue', catalogueBody, '"c1"');
+      await repo.catalogue();
+      server.delay = const Duration(milliseconds: 100);
+      final quick = ContentRepository(db, source, cachedWait: Duration.zero);
+      expect((await quick.catalogue()).titles, isNotEmpty);
+      // Let the abandoned fetch finish before the database closes.
+      await Future<void>.delayed(const Duration(milliseconds: 200));
     });
   });
 

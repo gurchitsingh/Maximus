@@ -121,6 +121,9 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
     );
     final own = await repo.ownEntries(inputs.catalogue, inputs.studyIds);
     final allTries = await _tries!;
+    // tryEntries swallows errors into []: do not keep that for the session
+    // (APP_AUDIT O1). The next input change fetches again.
+    if (allTries.isEmpty && inputs.catalogue.titles.isNotEmpty) _tries = null;
     if (!mounted || generation != _generation) return;
 
     final tries = [
