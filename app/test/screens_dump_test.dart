@@ -197,6 +197,14 @@ void main() {
     await _shot(tester, '14settingsb');
     await go('/title/ancient-greece/chat', '15chat');
     await go('/title/napoleon/journey/quiz/final', '16final');
+    await go('/title/ancient-greece/journey/quiz/1', '17q');
+    for (var i = 0; i < 5; i++) {
+      await tester.tap(find.byType(AnswerOption).last);
+      await AppHarness.settle(tester);
+      await tester.tap(find.text(i == 4 ? 'See result' : 'Continue'));
+      await AppHarness.settle(tester);
+    }
+    await _shot(tester, '17low');
     await h.dispose(tester);
   }, timeout: const Timeout(Duration(minutes: 6)));
 
