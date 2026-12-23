@@ -53,9 +53,16 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
 
   bool get _up => widget.mode == AuthMode.signUp;
 
+  final _passwordFocus = FocusNode();
+
   @override
   void initState() {
     super.initState();
+    for (final f in [_passwordFocus, _confirmFocus]) {
+      f.addListener(() {
+        if (mounted) setState(() {});
+      });
+    }
     _confirmFocus.addListener(() {
       if (!_confirmFocus.hasFocus && !_confirmLeft) {
         setState(() => _confirmLeft = true);
@@ -63,8 +70,11 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
     });
   }
 
+  bool get _hiding => _passwordFocus.hasFocus || _confirmFocus.hasFocus;
+
   @override
   void dispose() {
+    _passwordFocus.dispose();
     _email.dispose();
     _password.dispose();
     _confirm.dispose();
@@ -133,13 +143,24 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
     return AutofillGroup(
       child: AuthPage(
         content: [
-          AuthHeading(
-            title: _up ? 'Create your account' : 'Welcome back',
-            sub: _up
-                ? 'Save your study list and pick up where you left off on '
-                      'any device.'
-                : 'Sign in to pick up where you left off.',
+          const SizedBox(height: 20),
+          MaxSays(
+            // He looks away while a password is typed.
+            _hiding ? MaxPose.sleep : MaxPose.wave,
+            height: 104,
+            child: Semantics(
+              header: true,
+              child: Text(
+                _up ? 'Shall I remember all this for you?' : 'Welcome back',
+                style: MxText.rowTitleL.copyWith(
+                  fontSize: 18,
+                  height: 1.35,
+                  color: context.mx.text,
+                ),
+              ),
+            ),
           ),
+          const SizedBox(height: 18),
           GoogleButton(
             available: google.available,
             onPressed: _busy ? null : _google,
@@ -156,6 +177,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
           const SizedBox(height: 12),
           AuthField(
             controller: _password,
+            focusNode: _passwordFocus,
             hint: 'Password',
             obscure: true,
             autofillHints: [

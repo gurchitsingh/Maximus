@@ -1,13 +1,9 @@
-// Bundled SVG poster art (CONTRACTS 21). Light theme shows day, dark shows
-// evening. Modes come from assets/posters/manifest.json:
-//   pair   <id>.day.svg / <id>.evening.svg, no overlay
-//   wash   <id>.svg plus a theme overlay
-//   single <id>.svg, unchanged
-// A title with no poster, or whose file is missing, draws a flat tile from the
-// manifest bg and tint (or the caller's fallback colours).
+// Bundled poster paintings (CONTRACTS 21). Every topic in
+// assets/posters/manifest.json has two pictures: `<id>.day.webp` for the light
+// themes and `<id>.evening.webp` for dark. A title with no poster, or whose
+// file is missing, draws a flat tile from its own colours.
 import 'dart:convert';
 
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// App-side crops of the 200 x 300 artboard (DESIGN_SPEC 8.1).
@@ -31,25 +27,32 @@ enum PosterCrop {
 
   /// Artboard y of each bundled poster's most recognisable part.
   static const focusY = <String, double>{
-    'american-civil-war': 150,
-    'american-revolution': 127,
-    'ancient-egypt': 195,
-    'ancient-greece': 125,
-    'ancient-india': 130,
-    'british-empire': 137,
-    'cold-war': 140,
-    'french-revolution': 90,
-    'indian-independence': 140,
+    'american-civil-war': 160,
+    'american-revolution': 150,
+    'ancient-egypt': 155,
+    'ancient-greece': 150,
+    'ancient-india': 155,
+    'black-death': 160,
+    'british-empire': 150,
+    'cold-war': 160,
+    'french-revolution': 145,
+    'great-depression': 135,
+    'green-revolution': 150,
+    'indian-independence': 150,
     'industrial-revolution': 140,
-    'mongol-empire': 150,
-    'napoleon': 150,
-    'ottoman-empire': 124,
-    'renaissance': 155,
-    'roman-history': 212,
-    'russian-revolution': 125,
-    'vikings': 140,
-    'ww1': 135,
-    'ww2': 140,
+    'maratha-empire': 145,
+    'mongol-empire': 140,
+    'napoleon': 155,
+    'ottoman-empire': 145,
+    'rajput-history': 140,
+    'renaissance': 145,
+    'roman-history': 150,
+    'russian-revolution': 160,
+    'sikh-history': 145,
+    'space-history': 120,
+    'vikings': 160,
+    'ww1': 160,
+    'ww2': 170,
   };
 
   /// The part of the artboard this crop shows for [titleId].
@@ -63,19 +66,15 @@ enum PosterCrop {
   }
 }
 
-enum PosterMode { pair, wash, single }
-
 @immutable
 class PosterEntry {
   const PosterEntry({
-    required this.mode,
     required this.bg,
     required this.tint,
     this.lettering,
     this.lines = const [],
   });
 
-  final PosterMode mode;
   final Color bg;
   final Color tint;
   final String? lettering;
@@ -102,7 +101,6 @@ class PosterManifest {
         e.key: () {
           final m = e.value as Map<String, dynamic>;
           return PosterEntry(
-            mode: PosterMode.values.byName(m['mode'] as String),
             bg: _hex(m['bg'] as String),
             tint: _hex(m['tint'] as String),
             lettering: m['lettering'] as String?,
@@ -147,20 +145,6 @@ class BundledPosterArt extends StatelessWidget {
   /// Preloaded manifest; when null it is read from the ambient asset bundle.
   final PosterManifest? manifest;
 
-  static const _washDark = LinearGradient(
-    begin: Alignment.topCenter,
-    end: Alignment.bottomCenter,
-    colors: [
-      Color.fromRGBO(48, 24, 88, .34),
-      Color.fromRGBO(238, 118, 44, .16),
-    ],
-  );
-  static const _washLight = RadialGradient(
-    center: Alignment(.64, -.72), // 82% / 14% of the box
-    radius: .58,
-    colors: [Color.fromRGBO(255, 240, 180, .6), Color(0x00FFF0B4)],
-  );
-
   @override
   Widget build(BuildContext context) {
     final m = manifest;
@@ -180,16 +164,7 @@ class BundledPosterArt extends StatelessWidget {
     if (entry == null) return _tile(context, null);
     final dark =
         (brightness ?? Theme.of(context).brightness) == Brightness.dark;
-    final asset = switch (entry.mode) {
-      PosterMode.pair =>
-        'assets/posters/$titleId.${dark ? 'evening' : 'day'}.svg',
-      _ => 'assets/posters/$titleId.svg',
-    };
-    final overlay = entry.mode == PosterMode.wash
-        ? DecoratedBox(
-            decoration: BoxDecoration(gradient: dark ? _washDark : _washLight),
-          )
-        : null;
+    final asset = 'assets/posters/$titleId.${dark ? 'evening' : 'day'}.webp';
     return AspectRatio(
       aspectRatio: crop.aspectRatio,
       child: LayoutBuilder(
@@ -205,15 +180,16 @@ class BundledPosterArt extends StatelessWidget {
                   top: -window.top * scale,
                   width: 200 * scale,
                   height: 300 * scale,
-                  child: SvgPicture.asset(
+                  child: Image.asset(
                     asset,
-                    bundle: DefaultAssetBundle.of(context),
                     fit: BoxFit.fill,
-                    placeholderBuilder: (_) => _fill(entry.bg),
+                    excludeFromSemantics: true,
+                    gaplessPlayback: true,
+                    frameBuilder: (_, child, frame, sync) =>
+                        sync || frame != null ? child : _fill(entry.bg),
                     errorBuilder: (context, _, _) => _tileBody(entry),
                   ),
                 ),
-                ?overlay,
               ],
             ),
           );

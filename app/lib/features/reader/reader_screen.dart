@@ -2,8 +2,10 @@
 // bar comes from TopicShell. Previous/next swap the page in place so Back
 // returns to where the topic was opened from (usually the journey map).
 // A lesson counts as read only once its end is reached: a v2 lesson is 2 pages
-// side by side (swipe or the page buttons), read when page 2 is reached; a v1
+// side by side (swipe or the round buttons), read when page 2 is reached; a v1
 // lesson is one page from its body, read when scrolled to the bottom.
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -11,19 +13,23 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/util/haptics.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/db/app_database.dart';
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
 import '../../domain/markdown_lite.dart';
-import '../journey/journey.dart' show finalQuizKey;
+import '../ideas/ideas.dart';
+import '../ideas/lesson_end.dart';
+import '../quiz/title_quizzes.dart';
 import '../shared/title_visuals.dart';
 import 'finish_overlay.dart';
 import 'lesson_body.dart';
 import 'lesson_page.dart';
 import 'read_aloud.dart';
+
+/// Max's line before a lesson starts. Off in tests that count screens.
+final lessonIntroProvider = Provider<bool>((_) => true);
 
 class ReaderScreen extends ConsumerStatefulWidget {
   const ReaderScreen({
@@ -82,6 +88,36 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     // Paged lessons buzz on reaching page 2; unpaged ones on leaving.
     if (!lesson.paged) MxHaptics.lessonDone();
     final i = d.lessons.indexWhere((l) => l.id == lesson.id);
+    if (ideaOf(d, lesson) case final idea?) {
+      final pair = d.lessonPairs[lesson.id] ?? 0;
+      final endOfPair =
+          i + 1 == d.lessons.length ||
+          d.lessonPairs[d.lessons[i + 1].id] != pair;
+      final end = await showLessonEnd(
+        context,
+        idea: idea,
+        practice: endOfPair && d.miniBank(pair).isNotEmpty,
+        last: i == d.lessons.length - 1,
+      );
+      if (!mounted || end == null) return;
+      switch (end) {
+        case LessonEnd.practise:
+          context.pushReplacement(
+            AppRoute.journeyQuiz.location({
+              'titleId': d.id,
+              'quiz': miniQuizKey(pair),
+            }),
+          );
+          return;
+        case LessonEnd.journey:
+          context.pushReplacement(
+            AppRoute.journey.location({'titleId': d.id}),
+          );
+          return;
+        case LessonEnd.next:
+          break;
+      }
+    }
     if (i >= 0 && i < d.lessons.length - 1) {
       _goTo(d.lessons[i + 1]);
       return;
@@ -117,7 +153,9 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
       title: 'Topic finished',
       body:
           'You read all $n ${n == 1 ? 'lesson' : 'lessons'} of ${d.summary.name}.',
-      tint: hexColor(d.summary.tint),
+      cover: ref.read(catalogueProvider).value == null
+          ? null
+          : posterData(d.summary, ref.read(catalogueProvider).value!),
     );
     if (!mounted) return;
     switch (choice) {
@@ -208,11 +246,27 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
   int _page = 0;
   Future<void>? _marked;
 
+  /// Max says which lesson this is, then the text comes in.
+  bool _intro = false;
+  Timer? _introTimer;
+
   @override
   void initState() {
     super.initState();
     final asked = (widget.openPage ?? 1) - 1;
     if (lesson.paged) _page = asked.clamp(0, lesson.pages.length - 1);
+    final readBefore = ref
+        .read(titleProgressProvider(lesson.titleId))
+        .rows
+        .any((r) => r.lessonId == lesson.id && r.completedAt != null);
+    _intro =
+        lesson.paged &&
+        widget.openPage == null &&
+        !readBefore &&
+        ref.read(lessonIntroProvider);
+    if (_intro) {
+      _introTimer = Timer(const Duration(milliseconds: 2200), _endIntro);
+    }
     // Not kept: a stored scroll position must not override the asked page.
     _pages = PageController(initialPage: _page, keepPage: false);
     // onPageChanged does not fire for the initial page. After the frame:
@@ -224,11 +278,17 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
     }
   }
 
+  void _endIntro() {
+    _introTimer?.cancel();
+    if (mounted && _intro) setState(() => _intro = false);
+  }
+
   TitleDetail get detail => widget.detail;
   Lesson get lesson => widget.lesson;
 
   @override
   void dispose() {
+    _introTimer?.cancel();
     _pages.dispose();
     super.dispose();
   }
@@ -267,11 +327,9 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
   }
 
   Future<void> _next() async {
-    final isLast = lesson.index >= detail.lessons.last.index;
-    // Finish on page 1 of the last lesson only turns the page: the arrow alone
-    // never marks a lesson read and finishes the topic in one tap.
-    if (lesson.paged && isLast && _page < lesson.pages.length - 1) {
-      await _showPage(lesson.pages.length - 1);
+    // The arrow turns the page first, so a lesson is never left half read.
+    if (lesson.paged && _page < lesson.pages.length - 1) {
+      await _showPage(_page + 1);
       return;
     }
     await _marked;
@@ -280,9 +338,7 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
 
   @override
   Widget build(BuildContext context) {
-    final c = context.mx;
     final t = detail.summary;
-    final tint = hexColor(t.tint);
     final n = detail.lessons.length;
     final isLast = lesson.index >= detail.lessons.last.index;
 
@@ -293,41 +349,45 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
         ? pagedSpeech(lesson)
         : '${lesson.heading}.\n'
               '${lesson.readAloudText ?? plainText(parseMarkdownLite(lesson.body))}';
-    // Speaking is slower than reading: about 150 words a minute at 1x.
-    final words = spoken.split(RegExp(r'\s+')).where((w) => w.isNotEmpty);
-    final minutes = (words.length / (150 * speed)).ceil().clamp(1, 999);
-    final speedLabel = speed == 1.0 ? '1x' : '${speed}x';
 
     final hero = detail.image(
       lesson.imageIds.isEmpty ? null : lesson.imageIds.first,
     );
 
+    final onLastPage = !lesson.paged || _page >= lesson.pages.length - 1;
+    final top = MxFocusBar(
+      title: lesson.heading,
+      subtitle: 'Lesson ${lesson.index} of $n',
+      onClose: () => context.pop(),
+      actions: [
+        RoundButton(
+          icon: MxIcons.chat,
+          label: 'Ask about this lesson',
+          onPressed: () {
+            _endIntro();
+            context.push(AppRoute.chat.location({'titleId': t.id}));
+          },
+        ),
+      ],
+    );
+    if (_intro) {
+      return Column(
+        children: [
+          top,
+          Expanded(
+            child: _Intro(lesson: lesson, onStart: _endIntro),
+          ),
+        ],
+      );
+    }
     return Column(
       children: [
-        MxPushedTopBar(
-          kicker: t.name,
-          // Tint as text must stay readable on paper themes (11.9).
-          kickerColor: readableTint(tint, c.bg),
-          title: 'Lesson ${lesson.index} of $n',
-          onBack: () => context.pop(),
-          trailing: MxIconButton(
-            icon: MxIcons.book,
-            label: 'All lessons',
-            onPressed: () => showLessonsList(context, ref, detail, lesson.id),
+        top,
+        if (lesson.paged)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 4, 20, 14),
+            child: PagesBar(page: _page, count: lesson.pages.length),
           ),
-        ),
-        Padding(
-          padding: const EdgeInsets.fromLTRB(20, 0, 20, 10),
-          child: LessonSegments(
-            count: n,
-            current: lesson.index,
-            tint: tint,
-            done: {
-              for (final r in ref.watch(titleProgressProvider(t.id)).rows)
-                if (r.completedAt != null) r.lessonIndex,
-            },
-          ),
-        ),
         if (lesson.paged) ...[
           Expanded(
             child: PageView(
@@ -337,26 +397,16 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
                 for (var i = 0; i < lesson.pages.length; i++)
                   SingleChildScrollView(
                     key: PageStorageKey('${lesson.id}.p$i'),
-                    padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
+                    padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
                     child: LessonPageContent(
                       detail: detail,
                       lesson: lesson,
                       page: lesson.pages[i],
+                      leadIn: i == 0,
                       showSources: i == lesson.pages.length - 1,
                     ),
                   ),
               ],
-            ),
-          ),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 8),
-            child: PageIndicator(
-              page: _page,
-              count: lesson.pages.length,
-              onPrevious: _page > 0 ? () => _showPage(_page - 1) : null,
-              onNext: _page < lesson.pages.length - 1
-                  ? () => _showPage(_page + 1)
-                  : null,
             ),
           ),
         ] else
@@ -381,15 +431,7 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
                             child: TitleArt(data: titleArt(t, detail.image)),
                           ),
                         ),
-                      const SizedBox(height: 14),
-                      Semantics(
-                        header: true,
-                        child: Text(
-                          lesson.heading,
-                          style: MxText.lessonTitle.copyWith(color: c.text),
-                        ),
-                      ),
-                      const SizedBox(height: 14),
+                      const SizedBox(height: 18),
                       LessonBody(detail: detail, lesson: lesson),
                       const SizedBox(height: 16),
                     ],
@@ -398,11 +440,15 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
               ),
             ),
           ),
-        ReadAloudBar(
+        _Controls(
           playing: playing,
-          meta: 'About $minutes min · $speedLabel speed',
-          isLast: isLast,
-          onPlayPause: () => ref
+          previousLabel: _page > 0 ? 'Previous page' : 'Previous lesson',
+          onPrevious: _page > 0 ? () => _showPage(_page - 1) : widget.onPrevious,
+          nextLabel: !onLastPage
+              ? 'Next page'
+              : (isLast ? 'Finish lesson' : 'Next lesson'),
+          onNext: _next,
+          onPlay: () => ref
               .read(readAloudProvider.notifier)
               .toggle(
                 lessonId: lesson.id,
@@ -410,12 +456,101 @@ class _ReaderBodyState extends ConsumerState<_ReaderBody> {
                 speed: speed,
                 voiceName: settings['voice_name'],
               ),
-          onPrevious: widget.onPrevious,
-          onNext: _next,
         ),
       ],
     );
   }
+}
+
+/// Back, on and Listen, three round buttons at the foot of a lesson.
+class _Controls extends StatelessWidget {
+  const _Controls({
+    required this.playing,
+    required this.previousLabel,
+    required this.onPrevious,
+    required this.nextLabel,
+    required this.onNext,
+    required this.onPlay,
+  });
+
+  final bool playing;
+  final String previousLabel;
+  final VoidCallback? onPrevious;
+  final String nextLabel;
+  final VoidCallback onNext;
+  final VoidCallback onPlay;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.mx;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+      child: Row(
+        children: [
+          RoundButton(
+            icon: MxIcons.chevronLeft,
+            label: previousLabel,
+            diameter: 54,
+            fill: c.surfaceRaised,
+            onPressed: onPrevious,
+          ),
+          const SizedBox(width: 10),
+          RoundButton(
+            icon: MxIcons.chevronRight,
+            label: nextLabel,
+            diameter: 54,
+            fill: c.accent,
+            color: c.onAccent,
+            onPressed: onNext,
+          ),
+          const Spacer(),
+          RoundButton(
+            icon: playing ? MxIcons.pause : MxIcons.play,
+            label: playing ? 'Pause reading' : 'Listen to this lesson',
+            diameter: 54,
+            fill: playing ? c.accentContainer : c.surfaceRaised,
+            color: playing ? c.accentText : c.text,
+            onPressed: onPlay,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// "Lesson 4: Cleisthenes reforms Athens. Let's go." Tap, or wait.
+class _Intro extends StatelessWidget {
+  const _Intro({required this.lesson, required this.onStart});
+
+  final Lesson lesson;
+  final VoidCallback onStart;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    button: true,
+    hint: 'Starts the lesson',
+    child: GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: onStart,
+      child: Center(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 90),
+          child: MaxSays(
+            MaxPose.read,
+            height: 112,
+            child: Text(
+              "Lesson ${lesson.index}: ${lesson.heading}. Let's go.",
+              style: MxText.rowTitleL.copyWith(
+                fontSize: 18,
+                height: 1.4,
+                color: context.mx.text,
+              ),
+            ),
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 /// Lessons list sheet (DESIGN_SPEC 11.7 default): every lesson with its

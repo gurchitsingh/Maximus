@@ -118,7 +118,7 @@ void main() {
     final api = FakeChatApi();
     await _pump(tester, api);
 
-    expect(find.text('CHANAKYA'), findsOneWidget);
+    expect(find.text('Chanakya'), findsOneWidget);
     expect(find.text('Ask me anything about Chanakya.'), findsOneWidget);
     expect(find.text(chatRetentionNote), findsOneWidget);
     expect(chatRetentionNote, 'Chats are kept for 5 days.');

@@ -24,8 +24,10 @@ Future<void> _tap(WidgetTester tester, Finder f) async {
   await AppHarness.settle(tester);
 }
 
-Future<void> _openSettings(WidgetTester tester) =>
-    _tap(tester, find.bySemanticsLabel('Settings'));
+Future<void> _openSettings(WidgetTester tester) async {
+  await _tap(tester, find.bySemanticsLabel('Profile'));
+  await _tap(tester, find.bySemanticsLabel('Settings'));
+}
 
 Future<void> _type(WidgetTester tester, String hint, String text) async {
   final f = find.widgetWithText(TextField, hint);

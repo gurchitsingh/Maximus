@@ -1,5 +1,5 @@
 // S7 done-condition as widget tests: a full quiz on the bundled Roman history
-// bank, stored in drift, with the best score on Home.
+// bank, stored in drift, with the best score on Profile.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
@@ -63,13 +63,13 @@ Future<List<QuizQuestion>> _play(
   for (var i = 0; i < 6; i++) {
     expect(find.text('${i + 1} of 6'), findsOneWidget);
     shown.add(await _answer(tester, d, right: i < rightCount));
-    await _tap(tester, find.text(i == 5 ? 'See result' : 'Next'));
+    await _tap(tester, find.text(i == 5 ? 'See result' : 'Continue'));
   }
   return shown;
 }
 
 void main() {
-  testWidgets('full run: feedback, result stored, best score on Home', (
+  testWidgets('full run: feedback, result stored, best score on Profile', (
     tester,
   ) async {
     usePixel8(tester);
@@ -86,7 +86,10 @@ void main() {
     // Wrong answer: "Not quite", the correct option shows Right, explanation.
     final first = await _answer(tester, d, right: false);
     expect(find.text('Not quite'), findsOneWidget);
-    expect(find.text('Right'), findsOneWidget);
+    expect(
+      find.bySemanticsLabel('${first.options[first.correctIndex]}, Right'),
+      findsOneWidget,
+    );
     expect(find.text(first.explanation), findsOneWidget);
 
     // Further taps are ignored: the answer cannot change.
@@ -95,16 +98,16 @@ void main() {
       find.widgetWithText(AnswerOption, first.options[first.correctIndex]),
     );
     expect(find.text('Not quite'), findsOneWidget);
-    await _tap(tester, find.text('Next'));
+    await _tap(tester, find.text('Continue'));
 
     // Questions 2..6, all right: 5 out of 6.
     final shown = [first];
     for (var i = 1; i < 6; i++) {
       expect(find.text('${i + 1} of 6'), findsOneWidget);
       shown.add(await _answer(tester, d, right: true));
-      expect(find.text('Right'), findsOneWidget);
+      expect(find.text('Correct'), findsOneWidget);
       expect(find.text('Not quite'), findsNothing);
-      await _tap(tester, find.text(i == 5 ? 'See result' : 'Next'));
+      await _tap(tester, find.text(i == 5 ? 'See result' : 'Continue'));
     }
     expect(shown.map((q) => q.id).toSet(), hasLength(6));
 
@@ -128,6 +131,7 @@ void main() {
     });
 
     await _tap(tester, find.bySemanticsLabel('Back'));
+    await _tap(tester, find.text('Profile'));
     expect(find.text('5/6', skipOffstage: false), findsOneWidget);
 
     await h.dispose(tester);
@@ -173,8 +177,9 @@ void main() {
     expect(find.text('A start. The lessons will help.'), findsOneWidget);
     expect(find.byType(Confetti), findsNothing);
 
-    // Home keeps the best attempt.
+    // Profile keeps the best attempt.
     await _tap(tester, find.bySemanticsLabel('Back'));
+    await _tap(tester, find.text('Profile'));
     expect(find.text('6/6', skipOffstage: false), findsOneWidget);
     expect(find.text('0/6', skipOffstage: false), findsNothing);
     await h.dispose(tester);

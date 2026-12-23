@@ -1702,7 +1702,116 @@
       "quote": "The Soviet Union was formally dissolved on 26 December 1991"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "cold-war.f001",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l01",
+      "text": "In 1946, Churchill said an iron curtain had descended across Europe.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f002",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l02",
+      "text": "The Marshall Plan sent 13.3 billion dollars to help Western Europe recover after the war.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f003",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l03",
+      "text": "During the Berlin airlift, Western planes landed in Berlin more than 200,000 times.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f004",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l04",
+      "text": "The Korean War ended in an armistice in 1953, but no peace treaty was ever signed.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f005",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l05",
+      "text": "East Germany began building the Berlin Wall on 13 August 1961.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f006",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l06",
+      "text": "The Cuban Missile Crisis lasted 13 days in October 1962 and nearly led to nuclear war.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f007",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l07",
+      "text": "Saigon fell on 30 April 1975, ending the Vietnam War with a communist victory.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f008",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l08",
+      "text": "In 1972, the US opened contact with China and signed treaties with the USSR limiting nuclear arsenals.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f009",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l09",
+      "text": "The Soviet-Afghan War lasted from December 1979 to February 1989 and killed one to three million Afghans.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f010",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l10",
+      "text": "In 1985, Mikhail Gorbachev became Soviet leader and expanded political freedoms.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f011",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l11",
+      "text": "The Berlin Wall opened on 9 November 1989, and Germany was reunified on 3 October 1990.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "cold-war.f012",
+      "title_id": "cold-war",
+      "lesson_id": "cold-war.l12",
+      "text": "The Soviet Union was formally dissolved on 26 December 1991, ending the Cold War.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

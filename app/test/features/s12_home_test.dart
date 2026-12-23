@@ -98,20 +98,20 @@ void main() {
     );
   });
 
-  testWidgets('Home shows On This Day under Continue', (tester) async {
+  testWidgets('Home opens with On This Day, above Continue', (tester) async {
     usePixel8(tester);
     await AppHarness.pump(
       tester,
       overrides: [onThisDaySourceProvider.overrideWithValue(_TodayOtd())],
     );
     expect(find.byType(ResumeCard), findsOneWidget);
-    expect(find.text(onThisDayKicker(DateTime.now())), findsOneWidget);
+    expect(find.text('On this day, 44 BCE'), findsOneWidget);
     // The first linked item is featured (2.7).
-    expect(find.text('44 BCE · Roman Republic'), findsOneWidget);
+    expect(find.text('Read Roman history'), findsOneWidget);
     expect(find.text('From Wikipedia · CC BY-SA 4.0'), findsOneWidget);
     final top = tester.getTopLeft(find.byType(ResumeCard)).dy;
-    final otd = tester.getTopLeft(find.text('44 BCE · Roman Republic')).dy;
-    expect(otd, greaterThan(top));
+    final otd = tester.getTopLeft(find.text('On this day, 44 BCE')).dy;
+    expect(otd, lessThan(top));
   });
 
   testWidgets('Home hides On This Day when offline with no copy', (
@@ -123,7 +123,7 @@ void main() {
       overrides: [onThisDaySourceProvider.overrideWithValue(_OfflineOtd())],
     );
     expect(find.byType(ResumeCard), findsOneWidget);
-    expect(find.textContaining('ON THIS DAY'), findsNothing);
+    expect(find.textContaining('On this day'), findsNothing);
   });
 
   testWidgets('first run offline: connect to set up, with retry', (

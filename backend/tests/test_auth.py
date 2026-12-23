@@ -442,3 +442,13 @@ def test_unknown_kid_refetches_at_most_once_a_minute(client, google):
     for _ in range(5):
         client.post("/v1/auth/google", json={"id_token": google.token(kid="made-up")})
     assert google.fetches - before <= 1
+
+
+def test_rename_me(client, outbox):
+    d = signup(client)
+    h = bearer(d)
+    assert client.patch("/v1/me", json={"display_name": "  Gurchit   Singh "}, headers=h).json()["display_name"] == "Gurchit Singh"
+    assert client.get("/v1/me", headers=h).json()["display_name"] == "Gurchit Singh"
+    assert client.patch("/v1/me", json={"display_name": " "}, headers=h).json()["display_name"] is None
+    err(client.patch("/v1/me", json={}, headers=h), 422, "validation_error")
+    err(client.patch("/v1/me", json={"display_name": "Ada"}), 401, "unauthorized")

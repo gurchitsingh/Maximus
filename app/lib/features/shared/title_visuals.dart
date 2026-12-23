@@ -28,6 +28,7 @@ PosterData posterData(TitleSummary t, Catalogue c) => PosterData(
   tint: hexColor(t.tint),
   imageUrl: imageUrl(c.image(t.posterImageId)),
   titleId: t.id,
+  name: t.name,
 );
 
 /// Wide art (sheet banner, hero, resume card, thumbs): hero image, else the
@@ -59,8 +60,12 @@ ArtData imageArt(TitleSummary t, ContentImage? img) => ArtData(
   alt: img?.alt,
 );
 
+/// "12 lessons".
+String lessonCount(TitleSummary t) =>
+    '${t.lessonCount} ${t.lessonCount == 1 ? 'lesson' : 'lessons'}';
+
 String lessonsMeta(TitleSummary t) =>
-    '${t.lessonCount} ${t.lessonCount == 1 ? 'lesson' : 'lessons'} · '
+    '${t.lessonCount} ${t.lessonCount == 1 ? 'lesson' : 'lessons'}, '
     '${t.readingMinutes} min';
 
 void openTitleSheet(BuildContext context, String titleId) =>

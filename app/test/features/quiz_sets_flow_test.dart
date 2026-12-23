@@ -73,7 +73,7 @@ Future<List<QuizQuestion>> _play(
   for (var i = 0; i < count; i++) {
     expect(find.text('${i + 1} of $count'), findsOneWidget);
     shown.add(await _answer(tester, d, right: i < rightCount));
-    await _tap(tester, find.text(i == count - 1 ? 'See result' : 'Next'));
+    await _tap(tester, find.text(i == count - 1 ? 'See result' : 'Continue'));
   }
   return shown;
 }
@@ -92,35 +92,34 @@ void main() {
     expect(find.text('Quiz 1'), findsOneWidget);
     expect(find.text('1 of 5'), findsOneWidget);
 
-    // Wrong: the answer, explanation, quote and "From lesson N".
+    // Wrong: the right answer marked, why, and a way back to the lesson.
     final first = await _answer(tester, d, right: false);
     expect(pair1, contains(first.id));
     expect(find.text('Not quite'), findsOneWidget);
     expect(
-      find.text('Correct answer: ${first.options[first.correctIndex]}'),
+      find.bySemanticsLabel('${first.options[first.correctIndex]}, Right'),
       findsOneWidget,
     );
     expect(find.text(first.explanation), findsOneWidget);
-    expect(find.textContaining(first.quote!), findsOneWidget);
     final lesson = d.lesson(first.lessonId!)!;
-    expect(find.text('From lesson ${lesson.index}'), findsOneWidget);
+    expect(find.text('Read it again in lesson ${lesson.index}'), findsOneWidget);
 
-    // The link opens that lesson; Back returns to the same question.
-    await _tap(tester, find.text('From lesson ${lesson.index}'));
+    // The link opens that lesson; Back returns to the same answer.
+    await _tap(tester, find.text('Read it again in lesson ${lesson.index}'));
     expect(find.text('Lesson ${lesson.index} of 6'), findsOneWidget);
     await _tap(tester, find.bySemanticsLabel('Back'));
-    expect(find.text(first.prompt), findsOneWidget);
+    expect(find.text(first.explanation), findsOneWidget);
     expect(find.text('1 of 5'), findsOneWidget);
-    await _tap(tester, find.text('Next'));
+    await _tap(tester, find.text('Continue'));
 
-    // Right: "Correct!" and no lesson link.
+    // Right: "Correct" and no lesson link.
     final shown = [first];
     for (var i = 1; i < 5; i++) {
       expect(find.text('${i + 1} of 5'), findsOneWidget);
       shown.add(await _answer(tester, d, right: true));
-      expect(find.text('Correct!'), findsOneWidget);
-      expect(find.textContaining('From lesson'), findsNothing);
-      await _tap(tester, find.text(i == 4 ? 'See result' : 'Next'));
+      expect(find.text('Correct'), findsOneWidget);
+      expect(find.textContaining('Read it again'), findsNothing);
+      await _tap(tester, find.text(i == 4 ? 'See result' : 'Continue'));
     }
     // Only the pair's bank, never twice.
     expect(shown.map((q) => q.id).toSet(), hasLength(5));

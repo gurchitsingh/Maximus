@@ -21,12 +21,17 @@ import '../features/auth/sign_in_screen.dart';
 import '../features/auth/welcome_screen.dart';
 import '../features/chat/chat_screen.dart';
 import '../features/credits/credits_screen.dart';
+import '../features/explore/era_screen.dart';
+import '../features/explore/explore_screen.dart';
 import '../features/feed/feed_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/journey/journey_screen.dart';
+import '../features/library/library_lists.dart';
 import '../features/library/library_screen.dart';
+import '../features/library/my_topics.dart';
 import '../features/onboarding/onboarding_data.dart';
 import '../features/onboarding/onboarding_screens.dart';
+import '../features/profile/profile_screen.dart';
 import '../features/quiz/quiz_result_screen.dart';
 import '../features/quiz/quiz_screen.dart';
 import '../features/reader/reader_screen.dart';
@@ -40,14 +45,21 @@ enum AppRoute {
   signIn('/sign-in'),
   signUp('/sign-up'),
   forgotPassword('/forgot-password'),
-  onboardingTheme('/onboarding/theme'),
+  onboardingStory('/onboarding/story'),
   onboardingInterests('/onboarding/interests'),
   onboardingLeaders('/onboarding/leaders'),
-  onboardingMatches('/onboarding/matches'),
+  onboardingGoal('/onboarding/goal'),
+  onboardingTheme('/onboarding/theme'),
   onboardingSource('/onboarding/source'),
+  onboardingReady('/onboarding/ready'),
   home('/home'),
-  library('/library'),
+  explore('/explore'),
+  era('/explore/era/:group'),
   feed('/feed'),
+  library('/library'),
+  libraryList('/library/list/:list'),
+  myTopics('/library/topics'),
+  profile('/profile'),
   settings('/settings'),
   titleSheet('/sheet/:titleId'),
   reader('/title/:titleId/lesson/:lessonId'),
@@ -123,7 +135,7 @@ String? _beforeOnboarding(WidgetRef ref) =>
 /// else Sign in (the way in without onboarding).
 String _beforeSignUp(WidgetRef ref) =>
     ref.watch(settingsMapProvider).value?[SettingKeys.onboardingDone] == 'true'
-    ? AppRoute.onboardingSource.path
+    ? AppRoute.onboardingReady.path
     : AppRoute.signIn.path;
 
 /// [auth] reads the session for the redirect (CONTRACTS 19) and
@@ -154,7 +166,7 @@ GoRouter buildRouter({
       return authRedirect(
         path,
         auth(),
-        onboardingPath: onboardingPath?.call() ?? OnboardingStep.theme.path,
+        onboardingPath: onboardingPath?.call() ?? OnboardingStep.story.path,
         onboardingDone: onboardingDone?.call() ?? false,
       );
     },
@@ -188,9 +200,9 @@ GoRouter buildRouter({
       ),
       for (final (route, step, screen) in [
         (
-          AppRoute.onboardingTheme,
-          OnboardingStep.theme,
-          const OnboardingThemeScreen(),
+          AppRoute.onboardingStory,
+          OnboardingStep.story,
+          const OnboardingStoryScreen(),
         ),
         (
           AppRoute.onboardingInterests,
@@ -203,14 +215,24 @@ GoRouter buildRouter({
           const OnboardingLeadersScreen(),
         ),
         (
-          AppRoute.onboardingMatches,
-          OnboardingStep.matches,
-          const OnboardingMatchesScreen(),
+          AppRoute.onboardingGoal,
+          OnboardingStep.goal,
+          const OnboardingGoalScreen(),
+        ),
+        (
+          AppRoute.onboardingTheme,
+          OnboardingStep.theme,
+          const OnboardingThemeScreen(),
         ),
         (
           AppRoute.onboardingSource,
           OnboardingStep.source,
           const OnboardingSourceScreen(),
+        ),
+        (
+          AppRoute.onboardingReady,
+          OnboardingStep.ready,
+          const OnboardingReadyScreen(),
         ),
       ])
         GoRoute(
@@ -229,9 +251,10 @@ GoRouter buildRouter({
         branches: [
           for (final (route, screen) in [
             (AppRoute.home, const HomeScreen()),
-            (AppRoute.library, const LibraryScreen()),
+            (AppRoute.explore, const ExploreScreen()),
             (AppRoute.feed, const FeedScreen()),
-            (AppRoute.settings, const SettingsScreen()),
+            (AppRoute.library, const LibraryScreen()),
+            (AppRoute.profile, const ProfileScreen()),
           ])
             StatefulShellBranch(
               routes: [
@@ -252,14 +275,13 @@ GoRouter buildRouter({
           final id = state.pathParameters['titleId']!;
           return MxSheetPage<void>(
             key: state.pageKey,
-            banner: TitleSheetBanner(titleId: id),
             builder: (_) => TitleSheet(titleId: id),
           );
         },
       ),
       ShellRoute(
         parentNavigatorKey: rootKey,
-        builder: (_, state, child) => TopicShell(state: state, child: child),
+        builder: (_, _, child) => TopicShell(child: child),
         routes: [
           GoRoute(
             path: AppRoute.reader.path,
@@ -324,6 +346,35 @@ GoRouter buildRouter({
             ),
           ),
         ],
+      ),
+      GoRoute(
+        path: AppRoute.era.path,
+        name: AppRoute.era.name,
+        parentNavigatorKey: rootKey,
+        builder: (_, state) =>
+            EraScreen(groupKey: state.pathParameters['group']!),
+      ),
+      GoRoute(
+        path: AppRoute.libraryList.path,
+        name: AppRoute.libraryList.name,
+        parentNavigatorKey: rootKey,
+        builder: (_, state) => LibraryListScreen(
+          kind:
+              LibraryList.values.asNameMap()[state.pathParameters['list']] ??
+              LibraryList.study,
+        ),
+      ),
+      GoRoute(
+        path: AppRoute.myTopics.path,
+        name: AppRoute.myTopics.name,
+        parentNavigatorKey: rootKey,
+        builder: (_, _) => const MyTopicsScreen(),
+      ),
+      GoRoute(
+        path: AppRoute.settings.path,
+        name: AppRoute.settings.name,
+        parentNavigatorKey: rootKey,
+        builder: (_, _) => const SettingsScreen(),
       ),
       GoRoute(
         path: AppRoute.credits.path,

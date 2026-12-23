@@ -8,7 +8,7 @@ import 'package:maximus/features/onboarding/onboarding_data.dart';
 void main() {
   const user = AuthUser(id: 'u1', email: 'ada@example.com');
   const signedIn = SignedIn(user);
-  const ob = '/onboarding/theme';
+  const ob = '/onboarding/story';
 
   test('loading holds everything on Welcome', () {
     expect(authRedirect('/', const AuthLoading()), isNull);

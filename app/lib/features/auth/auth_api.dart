@@ -56,6 +56,12 @@ class AuthApi {
   Future<AuthUser> me() async =>
       AuthUser.fromJson((await client.send('GET', '/v1/me')) ?? const {});
 
+  /// Null or blank removes the name.
+  Future<AuthUser> rename(String? name) async => AuthUser.fromJson(
+    await client.send('PATCH', '/v1/me', body: {'display_name': name}) ??
+        const {},
+  );
+
   /// Email accounts send [password]; Google accounts need a fresh token.
   Future<void> deleteMe({String? password}) => client.send(
     'DELETE',

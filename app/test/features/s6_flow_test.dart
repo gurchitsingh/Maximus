@@ -20,20 +20,19 @@ Future<void> tapAndSettle(WidgetTester tester, Finder f) async {
 }
 
 void main() {
-  testWidgets('Library -> sheet: add to study list, rate, match % moves', (
+  testWidgets('Explore -> sheet: add to study list, rate, match % moves', (
     tester,
   ) async {
     usePixel8(tester);
     final h = await AppHarness.pump(tester);
 
-    await tapAndSettle(tester, find.text('Library'));
-    expect(find.text('Topics for you'), findsOneWidget);
+    await tapAndSettle(tester, find.text('Explore'));
     await tester.scrollUntilVisible(
-      find.text('Ancient and medieval'),
+      find.text('Ancient and medieval').last,
       300,
       scrollable: find.byType(Scrollable).first,
     );
-    expect(find.text('Ancient and medieval'), findsOneWidget);
+    expect(find.text('Ancient and medieval'), findsWidgets);
     // The people row sits below the fold of the lazy list.
     await tester.scrollUntilVisible(
       find.text('Think Like...'),
@@ -46,7 +45,8 @@ void main() {
 
     await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
     expect(find.text('Add to study list'), findsOneWidget);
-    expect(find.text('6 lessons · 14 min'), findsOneWidget);
+    expect(find.text('Lessons'), findsOneWidget);
+    expect(find.text('3 min'), findsOneWidget);
     expect(find.text('How does it look?'), findsOneWidget);
 
     await tapAndSettle(tester, find.text('Add to study list'));
@@ -68,7 +68,7 @@ void main() {
       findsOneWidget,
     );
 
-    await tapAndSettle(tester, find.bySemanticsLabel('Like'));
+    await tapAndSettle(tester, find.bySemanticsLabel('Like it'));
     expect(find.text('Noted. Similar topics move up.'), findsOneWidget);
     final ratings = await AppHarness.run(tester, h.db.select(h.db.ratings).get);
     expect(ratings.single.value, 1);
@@ -80,7 +80,7 @@ void main() {
     expect(after.pctOf('chanakya')!, greaterThanOrEqualTo(chanakyaBefore));
 
     // Re-tapping the chosen thumb clears the rating.
-    await tapAndSettle(tester, find.bySemanticsLabel('Like'));
+    await tapAndSettle(tester, find.bySemanticsLabel('Like it'));
     expect(find.text('How does it look?'), findsOneWidget);
     expect(
       // A removed rating is a tombstone until synced (CONTRACTS 15.5).
@@ -100,7 +100,7 @@ void main() {
     usePixel8(tester);
     final h = await AppHarness.pump(tester);
 
-    await tapAndSettle(tester, find.text('Library'));
+    await tapAndSettle(tester, find.text('Explore'));
     await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
     await tapAndSettle(tester, find.text('Start').last);
     // Start opens the journey map; Continue opens lesson 1.
@@ -108,9 +108,8 @@ void main() {
     await tapAndSettle(tester, find.text('Continue'));
     expect(find.text('Lesson 1 of 6'), findsOneWidget);
     expect(find.text('A village on seven hills'), findsOneWidget);
-    // Topic bar replaces the main nav; Quiz shows (10 >= 6 questions).
-    expect(find.text('Lessons'), findsOneWidget);
-    expect(find.text('Quiz'), findsOneWidget);
+    // The lesson has the whole page: no bar at the foot.
+    expect(find.byType(MxNavBar), findsNothing);
     expect(find.textContaining('Text adapted from'), findsWidgets);
 
     await tapAndSettle(tester, find.bySemanticsLabel('Listen to this lesson'));
@@ -149,27 +148,10 @@ void main() {
     expect(find.text('6 of 6 lessons read'), findsOneWidget);
     await tapAndSettle(tester, find.bySemanticsLabel('Back'));
     await tapAndSettle(tester, find.text('Home'));
-    expect(find.textContaining('CONTINUE · ROMAN HISTORY'), findsOneWidget);
+    expect(find.byType(ResumeCard), findsOneWidget);
     // Reading signals switch the badges on (lessons read, CONTRACTS 6.1).
     expect(containerOf(tester).read(matchProvider).badges, isTrue);
 
-    await h.dispose(tester);
-  });
-
-  testWidgets('Lessons list sheet jumps to a lesson', (tester) async {
-    usePixel8(tester);
-    final h = await AppHarness.pump(tester);
-    await tapAndSettle(tester, find.text('Library'));
-    await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
-    await tapAndSettle(tester, find.text('Start').last);
-    // Start opens the journey map; Continue opens lesson 1.
-    expect(find.text('Your journey'), findsOneWidget);
-    await tapAndSettle(tester, find.text('Continue'));
-
-    await tapAndSettle(tester, find.bySemanticsLabel('All lessons'));
-    expect(find.text('0 of 6 read'), findsOneWidget);
-    await tapAndSettle(tester, find.bySemanticsLabel(RegExp('^Lesson 4:')));
-    expect(find.text('Lesson 4 of 6'), findsOneWidget);
     await h.dispose(tester);
   });
 
@@ -188,7 +170,7 @@ void main() {
       );
     });
     await tapAndSettle(tester, find.text('Library'));
-    expect(find.text('Your study list'), findsWidgets);
+    await tapAndSettle(tester, find.bySemanticsLabel('Study list, 2 topics'));
     expect(find.text('Lesson 2 of 6'), findsOneWidget);
     expect(find.text('Not started'), findsOneWidget);
 
@@ -200,7 +182,7 @@ void main() {
     await h.dispose(tester);
   });
 
-  testWidgets('Home lists study rows and For you skips added titles', (
+  testWidgets('Home skips added titles in Topics for you', (
     tester,
   ) async {
     usePixel8(tester);
@@ -210,7 +192,6 @@ void main() {
       () => h.db.userStateDao.addToStudyList('roman-history'),
     );
     await AppHarness.settle(tester);
-    expect(find.text('Your study list'), findsOneWidget);
     expect(find.text('Topics for you'), findsOneWidget);
     // Roman history is on the list, so the For you row leaves it out.
     expect(find.bySemanticsLabel(RegExp('^ROMAN HISTORY')), findsNothing);
@@ -221,9 +202,15 @@ void main() {
   testWidgets('theme and text size persist in drift settings', (tester) async {
     usePixel8(tester);
     final h = await AppHarness.pump(tester);
+    await tapAndSettle(tester, find.bySemanticsLabel('Profile'));
     await tapAndSettle(tester, find.bySemanticsLabel('Settings'));
     await tapAndSettle(tester, find.text('Sepia'));
-    await tapAndSettle(tester, find.text('Large'));
+    // The text size slider: all the way to the right.
+    await tester.drag(
+      find.byKey(const Key('settings-text-size')),
+      const Offset(400, 0),
+    );
+    await AppHarness.settle(tester);
     await tapAndSettle(tester, find.text('1.2x'));
     final s = await AppHarness.run(tester, h.db.settingsDao.readAll);
     expect(s['theme'], 'sepia');
@@ -251,7 +238,7 @@ void main() {
     );
     String label() => (tester.widget<Text>(sheetButton.last)).data!;
 
-    await tapAndSettle(tester, find.text('Library'));
+    await tapAndSettle(tester, find.text('Explore'));
     await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
     expect(label(), 'Start');
 

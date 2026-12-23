@@ -7,17 +7,24 @@ import 'dart:async';
 import 'package:flutter/services.dart';
 
 abstract final class MxHaptics {
+  /// The Vibration switch in Settings.
+  static bool enabled = true;
+
+  static void _play(Future<void> Function() f) {
+    if (enabled) unawaited(f());
+  }
+
   /// A tile picked or cleared in onboarding.
-  static void pick() => unawaited(HapticFeedback.selectionClick());
+  static void pick() => _play(HapticFeedback.selectionClick);
 
   /// A quiz answer: light when right, firmer when wrong.
-  static void answer({required bool right}) => unawaited(
-    right ? HapticFeedback.lightImpact() : HapticFeedback.mediumImpact(),
+  static void answer({required bool right}) => _play(
+    right ? HapticFeedback.lightImpact : HapticFeedback.mediumImpact,
   );
 
   /// A title added to the study list (not when it is removed).
-  static void added() => unawaited(HapticFeedback.lightImpact());
+  static void added() => _play(HapticFeedback.lightImpact);
 
   /// A lesson read to its end.
-  static void lessonDone() => unawaited(HapticFeedback.heavyImpact());
+  static void lessonDone() => _play(HapticFeedback.heavyImpact);
 }

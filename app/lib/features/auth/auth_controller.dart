@@ -101,21 +101,30 @@ class AuthController extends Notifier<AuthState> {
   Future<void> forgotPassword(String email) =>
       _api.forgotPassword(email.trim());
 
+  /// Changes the name shown on Home and Profile. Throws when offline.
+  Future<void> rename(String name) async {
+    if (state is! SignedIn) return;
+    final generation = _tokens.generation;
+    await _store(await _api.rename(name), generation);
+  }
+
   /// GET /v1/me: fills in the sign-in methods. Offline
   /// keeps what is stored.
   Future<AuthUser?> refreshUser() async {
     if (state is! SignedIn) return null;
     final generation = _tokens.generation;
-    final user = await _api.me();
-    // Signed out while /v1/me was in flight: write nothing (L18).
+    return _store(await _api.me(), generation);
+  }
+
+  /// Keeps [user] unless the session ended while it was on its way (L18).
+  Future<AuthUser?> _store(AuthUser user, int generation) async {
     if (generation != _tokens.generation) return null;
     await _tokens.saveUser({
       'id': user.id,
       'email': user.email,
       'display_name': user.displayName,
     });
-    final s = state;
-    if (s is SignedIn) state = SignedIn(user);
+    if (state is SignedIn) state = SignedIn(user);
     return user;
   }
 

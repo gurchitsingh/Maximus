@@ -1568,7 +1568,107 @@
       "quote": "On 14 April 1935, Black Sunday, huge dust storms swept across the Great Plains"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "great-depression.f001",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l01",
+      "text": "The Dow Jones index rose tenfold in nine years and peaked at 381.17 in September 1929.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "great-depression.f002",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l02",
+      "text": "By July 1932, the US stock market had lost about 90 percent of its value before the crash.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "great-depression.f003",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l03",
+      "text": "By 1933, a quarter of American workers were unemployed.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "great-depression.f004",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l04",
+      "text": "By 1933, about 9,000 of America's 25,000 banks had gone out of business.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "great-depression.f005",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l05",
+      "text": "The Smoot-Hawley Tariff of 1930 raised tariffs on more than 20,000 imported goods.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "great-depression.f006",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l06",
+      "text": "On 14 April 1935, Black Sunday, huge dust storms swept across the Great Plains.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "great-depression.f007",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l07",
+      "text": "The 1933 Banking Act created the FDIC to insure people's bank deposits.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "great-depression.f008",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l08",
+      "text": "Three million young men worked in the Civilian Conservation Corps over its nine years.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "great-depression.f009",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l09",
+      "text": "Roosevelt signed the Social Security Act on 14 August 1935, creating old-age pensions and unemployment insurance.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "great-depression.f010",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l10",
+      "text": "In Germany, the Depression pushed unemployment to nearly 30 percent and fuelled political extremism.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "great-depression.f011",
+      "title_id": "great-depression",
+      "lesson_id": "great-depression.l11",
+      "text": "Most historians agree US full employment returned only when America entered the war in 1941.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

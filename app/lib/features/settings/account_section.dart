@@ -43,41 +43,49 @@ class AccountSection extends ConsumerWidget {
     ref.watch(accountRefreshProvider);
     final user = ref.watch(currentUserProvider);
     if (user == null) return const SizedBox.shrink();
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 22, 20, 0),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          const SectionLabel('Account'),
-          const SizedBox(height: 10),
-          SettingsRow(
-            label: 'Email',
-            value: user.email ?? user.displayName ?? 'Signed in',
-          ),
-          const SyncRow(),
-          SettingsRow(
-            label: 'Sign out',
-            showArrow: true,
-            onTap: () => signOutFlow(context, ref),
-          ),
-          SettingsRow(
-            label: 'Delete my account',
-            destructive: true,
-            onTap: () => showDeleteAccountDialog(context),
-          ),
-          SettingsRow(
-            label: 'Privacy policy',
-            showArrow: true,
-            onTap: () => _open(context, privacyPolicyUri()),
-          ),
-          SettingsRow(
-            label: 'Delete account on the web',
-            showArrow: true,
-            isLast: true,
-            onTap: () => _open(context, accountDeletionUri()),
-          ),
-        ],
-      ),
+    final name = (user.displayName ?? '').trim();
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        SettingsGroup(
+          label: 'Account',
+          children: [
+            SettingsRow(
+              label: 'Name',
+              value: name.isEmpty ? 'Add your name' : name,
+              showArrow: true,
+              onTap: () => showNameDialog(context, name),
+            ),
+            SettingsRow(label: 'Email', value: user.email ?? 'Signed in'),
+            const SyncRow(),
+            SettingsRow(
+              label: 'Sign out',
+              showArrow: true,
+              onTap: () => signOutFlow(context, ref),
+            ),
+          ],
+        ),
+        SettingsGroup(
+          label: 'Privacy',
+          children: [
+            SettingsRow(
+              label: 'Privacy policy',
+              showArrow: true,
+              onTap: () => _open(context, privacyPolicyUri()),
+            ),
+            SettingsRow(
+              label: 'Delete account on the web',
+              showArrow: true,
+              onTap: () => _open(context, accountDeletionUri()),
+            ),
+            SettingsRow(
+              label: 'Delete my account',
+              destructive: true,
+              onTap: () => showDeleteAccountDialog(context),
+            ),
+          ],
+        ),
+      ],
     );
   }
 
@@ -89,6 +97,76 @@ class AccountSection extends ConsumerWidget {
       );
     }
   }
+}
+
+Future<void> showNameDialog(BuildContext context, String name) =>
+    showDialog<void>(
+      context: context,
+      barrierColor: MxFixed.sheetBackdrop,
+      builder: (_) => _NameDialog(name),
+    );
+
+/// The name on Home and Profile. Kept on the account, so it needs internet.
+class _NameDialog extends ConsumerStatefulWidget {
+  const _NameDialog(this.name);
+
+  final String name;
+
+  @override
+  ConsumerState<_NameDialog> createState() => _NameDialogState();
+}
+
+class _NameDialogState extends ConsumerState<_NameDialog> {
+  late final _text = TextEditingController(text: widget.name);
+  bool _busy = false;
+  String? _error;
+
+  @override
+  void dispose() {
+    _text.dispose();
+    super.dispose();
+  }
+
+  Future<void> _save() async {
+    setState(() {
+      _busy = true;
+      _error = null;
+    });
+    try {
+      await ref.read(authControllerProvider.notifier).rename(_text.text.trim());
+      if (mounted) Navigator.of(context).pop();
+    } catch (e) {
+      if (mounted) {
+        setState(() {
+          _busy = false;
+          _error = authErrorMessage(e);
+        });
+      }
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) => _MxDialog(
+    title: 'Your name',
+    children: [
+      AuthField(
+        controller: _text,
+        hint: 'Name',
+        autofillHints: const [AutofillHints.name],
+        textInputAction: TextInputAction.done,
+        onSubmitted: (_) => _save(),
+        enabled: !_busy,
+      ),
+      if (_error != null) AuthMessage(_error!),
+      const SizedBox(height: 20),
+      BusyPrimaryButton(label: 'Save', busy: _busy, onPressed: _save),
+      const SizedBox(height: 10),
+      SecondaryButton(
+        label: 'Cancel',
+        onPressed: _busy ? null : () => Navigator.of(context).pop(),
+      ),
+    ],
+  );
 }
 
 Future<bool> _confirm(

@@ -1,5 +1,4 @@
 import 'package:flutter/services.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:maximus/core/widgets/poster_art.dart';
@@ -14,18 +13,8 @@ Widget _host(Widget child, {Brightness brightness = Brightness.light}) =>
       ),
     );
 
-String? _svgAsset(WidgetTester tester) {
-  final pic = tester.widget<SvgPicture>(find.byType(SvgPicture));
-  return (pic.bytesLoader as SvgAssetLoader).assetName;
-}
-
-Finder _wash(Gradient g) => find.byWidgetPredicate(
-  (w) =>
-      w is DecoratedBox &&
-      w.decoration is BoxDecoration &&
-      (w.decoration as BoxDecoration).gradient.runtimeType == g.runtimeType &&
-      w.key == null,
-);
+String _asset(WidgetTester tester) =>
+    (tester.widget<Image>(find.byType(Image)).image as AssetImage).assetName;
 
 void main() {
   late PosterManifest manifest;
@@ -36,74 +25,23 @@ void main() {
     );
   });
 
-  test('manifest covers the 19 drawn posters with the contract modes', () {
-    expect(manifest.entries.length, 19);
-    expect(manifest['roman-history']!.mode, PosterMode.pair);
-    expect(manifest['ancient-egypt']!.mode, PosterMode.pair);
-    for (final id in ['ww1', 'ww2', 'cold-war', 'american-civil-war']) {
-      expect(manifest[id]!.mode, PosterMode.single, reason: id);
-    }
-    expect(manifest['vikings']!.mode, PosterMode.wash);
-    expect(manifest['napoleon']!.mode, PosterMode.wash);
+  test('manifest covers the 26 painted posters', () {
+    expect(manifest.entries.length, 26);
     expect(manifest['roman-history']!.lines, ['ROMAN', 'HISTORY']);
+    expect(manifest['sikh-history'], isNotNull);
   });
 
   for (final b in Brightness.values) {
-    final dark = b == Brightness.dark;
-
-    testWidgets('pair loads ${dark ? 'evening' : 'day'} with no overlay ($b)', (
-      tester,
-    ) async {
+    final time = b == Brightness.dark ? 'evening' : 'day';
+    testWidgets('$b shows the $time painting', (tester) async {
       await tester.pumpWidget(
         _host(
-          BundledPosterArt(titleId: 'roman-history', manifest: manifest),
+          BundledPosterArt(titleId: 'vikings', manifest: manifest),
           brightness: b,
         ),
       );
       await tester.pump();
-      expect(
-        _svgAsset(tester),
-        'assets/posters/roman-history.${dark ? 'evening' : 'day'}.svg',
-      );
-      expect(_wash(const LinearGradient(colors: [])), findsNothing);
-      expect(_wash(const RadialGradient(colors: [])), findsNothing);
-    });
-
-    testWidgets(
-      'wash loads one svg plus the ${dark ? 'dusk' : 'sun'} overlay',
-      (tester) async {
-        await tester.pumpWidget(
-          _host(
-            BundledPosterArt(titleId: 'vikings', manifest: manifest),
-            brightness: b,
-          ),
-        );
-        await tester.pump();
-        expect(_svgAsset(tester), 'assets/posters/vikings.svg');
-        expect(
-          _wash(const LinearGradient(colors: [])),
-          dark ? findsOneWidget : findsNothing,
-        );
-        expect(
-          _wash(const RadialGradient(colors: [])),
-          dark ? findsNothing : findsOneWidget,
-        );
-      },
-    );
-
-    testWidgets('single is the same in both themes, no overlay ($b)', (
-      tester,
-    ) async {
-      await tester.pumpWidget(
-        _host(
-          BundledPosterArt(titleId: 'ww2', manifest: manifest),
-          brightness: b,
-        ),
-      );
-      await tester.pump();
-      expect(_svgAsset(tester), 'assets/posters/ww2.svg');
-      expect(_wash(const LinearGradient(colors: [])), findsNothing);
-      expect(_wash(const RadialGradient(colors: [])), findsNothing);
+      expect(_asset(tester), 'assets/posters/vikings.$time.webp');
     });
   }
 
@@ -125,7 +63,7 @@ void main() {
       expect(box.width / box.height, closeTo(crop.width / crop.height, 1e-6));
       final pos = tester.widget<Positioned>(
         find.ancestor(
-          of: find.byType(SvgPicture),
+          of: find.byType(Image),
           matching: find.byType(Positioned),
         ),
       );
@@ -146,7 +84,7 @@ void main() {
     await tester.runAsync(() => PosterManifest.load(rootBundle));
     await tester.pump();
     await tester.pump();
-    expect(_svgAsset(tester), 'assets/posters/ancient-greece.svg');
+    expect(_asset(tester), 'assets/posters/ancient-greece.day.webp');
   });
 
   testWidgets('title with no poster draws the fallback from caller colours', (
@@ -155,7 +93,7 @@ void main() {
     await tester.pumpWidget(
       _host(
         BundledPosterArt(
-          titleId: 'black-death',
+          titleId: 'dotcom-bubble',
           manifest: manifest,
           fallbackBg: const Color(0xFF112233),
           fallbackTint: const Color(0xFFAA5500),
@@ -163,7 +101,7 @@ void main() {
       ),
     );
     await tester.pump();
-    expect(find.byType(SvgPicture), findsNothing);
+    expect(find.byType(Image), findsNothing);
     final deco = tester.widget<DecoratedBox>(find.byKey(_fallbackKey));
     final g = (deco.decoration as BoxDecoration).gradient! as LinearGradient;
     expect(g.colors.last, const Color(0xFF112233));
@@ -174,13 +112,15 @@ void main() {
   ) async {
     final m = PosterManifest({
       'ghost': const PosterEntry(
-        mode: PosterMode.single,
         bg: Color(0xFF445566),
         tint: Color(0xFFCCBB99),
       ),
     });
     await tester.pumpWidget(
       _host(BundledPosterArt(titleId: 'ghost', manifest: m)),
+    );
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 50)),
     );
     await tester.pumpAndSettle();
     expect(find.byKey(_fallbackKey), findsOneWidget);

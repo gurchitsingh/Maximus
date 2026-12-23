@@ -48,7 +48,7 @@ void main() {
     await tapAndSettle(tester, find.text('Feed'));
     expect(find.byType(FeedCard), findsWidgets);
     expect(find.textContaining('SAMPLE:').hitTestable(), findsOneWidget);
-    expect(find.text('Go deeper').hitTestable(), findsOneWidget);
+    expect(find.text('See the topic').hitTestable(), findsOneWidget);
   });
 
   testWidgets('empty state when nothing can be shown', (tester) async {
@@ -66,7 +66,7 @@ void main() {
     await tapAndSettle(tester, find.text('Feed'));
     expect(find.text('Your feed is empty'), findsOneWidget);
     await tapAndSettle(tester, find.text('Browse topics'));
-    expect(find.text('FEATURED'), findsOneWidget);
+    expect(find.text('Explore by era'), findsOneWidget);
   });
 
   testWidgets('Save and Like persist and move match %', (tester) async {
@@ -134,7 +134,7 @@ void main() {
     expect(rows.single.seenAt, isNotNull);
   });
 
-  testWidgets('Go deeper: own card opens the lesson', (tester) async {
+  testWidgets('Read the lesson: own card opens the lesson', (tester) async {
     usePixel8(tester);
     final h = await AppHarness.pump(tester);
     await AppHarness.run(
@@ -142,15 +142,15 @@ void main() {
       () => h.db.userStateDao.addToStudyList('roman-history'),
     );
     await tapAndSettle(tester, find.text('Feed'));
-    await tapAndSettle(tester, find.text('Go deeper').hitTestable());
+    await tapAndSettle(tester, find.text('Read the lesson').hitTestable());
     expect(find.textContaining(RegExp(r'^Lesson \d of 6$')), findsOneWidget);
   });
 
-  testWidgets('Go deeper: try card opens the title sheet', (tester) async {
+  testWidgets('See the topic: try card opens the title sheet', (tester) async {
     usePixel8(tester);
     await AppHarness.pump(tester);
     await tapAndSettle(tester, find.text('Feed'));
-    await tapAndSettle(tester, find.text('Go deeper').hitTestable());
+    await tapAndSettle(tester, find.text('See the topic').hitTestable());
     expect(find.text('Add to study list'), findsOneWidget);
   });
 
@@ -205,14 +205,14 @@ void main() {
       tester,
     ) async {
       await pumpCard(tester, DateTime(2026, 11, 21, 9));
-      expect(find.text('ON THIS DAY · 21 NOVEMBER'), findsOneWidget);
+      expect(find.text('On this day, 21 November'), findsOneWidget);
       expect(find.text('44 BCE · Roman Republic'), findsOneWidget);
       expect(find.text('From Wikipedia · CC BY-SA 4.0'), findsOneWidget);
     });
 
     testWidgets('is hidden on any other date', (tester) async {
       await pumpCard(tester, DateTime(2026, 11, 23, 9));
-      expect(find.textContaining('ON THIS DAY'), findsNothing);
+      expect(find.textContaining('On this day'), findsNothing);
     });
   });
 }

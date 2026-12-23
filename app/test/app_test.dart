@@ -20,21 +20,23 @@ void main() {
 
     await tester.tap(find.text('Library'));
     await AppHarness.settle(tester);
-    expect(find.text('FEATURED'), findsOneWidget);
+    expect(find.text('Your lists'), findsOneWidget);
 
-    // The study list is the first Library section; there is no Study tab.
-    expect(find.text('Your study list'), findsOneWidget);
+    // The study list is the first Library stack; there is no Study tab.
+    expect(find.text('Study list'), findsOneWidget);
     expect(find.text('Study'), findsNothing);
 
     await tester.tap(find.text('Home'));
     await AppHarness.settle(tester);
+    await tester.tap(find.bySemanticsLabel('Profile'));
+    await AppHarness.settle(tester);
     await tester.tap(find.bySemanticsLabel('Settings'));
     await AppHarness.settle(tester);
-    expect(find.text('THEME'), findsOneWidget);
+    expect(find.text('Look'), findsOneWidget);
 
     await tester.tap(find.text('Sepia'));
     await AppHarness.settle(tester);
-    final ctx = tester.element(find.text('THEME'));
+    final ctx = tester.element(find.text('Look'));
     expect(Theme.of(ctx).extension<MxColors>(), MxColors.sepia);
     final container = ProviderScope.containerOf(ctx);
     expect(container.read(themeSettingsProvider).variant, MxThemeVariant.sepia);
@@ -54,6 +56,8 @@ void main() {
       await AppHarness.settle(tester);
       expect(tester.takeException(), isNull, reason: tab);
     }
+    await tester.tap(find.bySemanticsLabel('Profile'));
+    await AppHarness.settle(tester);
     await tester.tap(find.bySemanticsLabel('Settings'));
     await AppHarness.settle(tester);
     expect(tester.takeException(), isNull, reason: 'Settings');
@@ -71,8 +75,8 @@ void main() {
         }),
       ],
     );
-    expect(find.text('FEATURED'), findsOneWidget);
-    expect(find.text('Your study list'), findsOneWidget);
+    expect(find.text('Your lists'), findsOneWidget);
+    expect(find.text('Study list'), findsOneWidget);
   });
 
   for (final variant in MxThemeVariant.values) {
@@ -121,7 +125,7 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     await tester.tap(open);
     await tester.pump(const Duration(seconds: 1));
-    expect(find.text('8 lessons · 48 min'), findsOneWidget);
+    expect(find.text('8 lessons, 48 min'), findsOneWidget);
     expect(find.text('Add to study list'), findsWidgets);
   });
 }

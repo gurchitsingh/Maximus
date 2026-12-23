@@ -22,17 +22,17 @@ void main() {
       );
       expect(find.text(Rating.unratedNote), findsOneWidget);
 
-      await tester.tap(find.bySemanticsLabel('Like'));
+      await tester.tap(find.bySemanticsLabel('Like it'));
       await tester.pumpAndSettle();
       expect(value, Rating.up);
       expect(find.text('Noted. Similar topics move up.'), findsOneWidget);
 
-      await tester.tap(find.bySemanticsLabel('Not for me'));
+      await tester.tap(find.bySemanticsLabel('Dislike'));
       await tester.pumpAndSettle();
       expect(value, Rating.down);
       expect(find.text('Noted. You will see less like this.'), findsOneWidget);
 
-      await tester.tap(find.bySemanticsLabel('Not for me'));
+      await tester.tap(find.bySemanticsLabel('Dislike'));
       await tester.pumpAndSettle();
       expect(value, isNull);
     });
@@ -41,7 +41,7 @@ void main() {
       tester,
     ) async {
       await tester.pumpWidget(
-        themed(RatingButtons(value: Rating.okay, onChanged: (_) {})),
+        themed(RatingButtons(value: Rating.up, onChanged: (_) {})),
       );
       await tester.pumpAndSettle();
       final scales = tester
@@ -102,7 +102,7 @@ void main() {
     });
   });
 
-  testWidgets('AnswerOption shows icon and word, not colour alone', (
+  testWidgets('AnswerOption says and draws the result, not colour alone', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -115,8 +115,9 @@ void main() {
         ),
       ),
     );
-    expect(find.text('Right'), findsOneWidget);
-    expect(find.text('Not quite'), findsOneWidget);
+    expect(find.bySemanticsLabel('Carthage, Right'), findsOneWidget);
+    expect(find.bySemanticsLabel('Athens, Not quite'), findsOneWidget);
+    expect(find.byType(MxIcon), findsNWidgets(2));
   });
 
   testWidgets('nav bar marks the active tab and reports taps', (tester) async {
@@ -136,7 +137,7 @@ void main() {
     await tester.pump();
     expect(index, 2);
     final label = tester.widget<Text>(find.text('Feed'));
-    expect(label.style!.fontWeight, FontWeight.w800);
-    expect(label.style!.color, MxColors.dark.accentText);
+    expect(label.style!.fontWeight, FontWeight.w700);
+    expect(label.style!.color, MxColors.dark.text);
   });
 }

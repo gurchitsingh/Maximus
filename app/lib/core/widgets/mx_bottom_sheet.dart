@@ -88,7 +88,6 @@ class MxSheetFrame extends StatelessWidget {
         decoration: BoxDecoration(
           color: c.surface,
           borderRadius: radius,
-          border: Border.all(color: c.divider),
           boxShadow: MxElevation.l2,
         ),
         child: ClipRRect(
@@ -100,7 +99,7 @@ class MxSheetFrame extends StatelessWidget {
               children: [
                 if (banner != null)
                   SizedBox(
-                    height: 200,
+                    height: 264,
                     child: Stack(
                       fit: StackFit.expand,
                       children: [

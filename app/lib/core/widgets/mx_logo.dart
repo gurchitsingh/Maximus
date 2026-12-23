@@ -55,7 +55,7 @@ class _DiscPainter extends CustomPainter {
   bool shouldRepaint(_DiscPainter old) => old.color != color;
 }
 
-/// Mark 52 + "Maximus" Figtree 700 34, -0.02em, gap 16.
+/// Mark 52 + "Maximus" Lexend 700 34, -0.02em, gap 16.
 class MxLockup extends StatelessWidget {
   const MxLockup({super.key});
 
@@ -70,7 +70,7 @@ class MxLockup extends StatelessWidget {
         Text(
           kAppName,
           style: TextStyle(
-            fontFamily: MxFonts.figtree,
+            fontFamily: MxFonts.lexend,
             fontSize: 34,
             fontWeight: FontWeight.w700,
             letterSpacing: -0.02 * 34,

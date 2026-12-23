@@ -1,5 +1,4 @@
 import 'package:flutter/services.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:maximus/core/widgets/widgets.dart';
@@ -17,10 +16,8 @@ Widget _host(Widget child, Brightness b, {Size size = const Size(160, 240)}) =>
       ),
     );
 
-String _asset(WidgetTester tester) {
-  final pic = tester.widget<SvgPicture>(find.byType(SvgPicture));
-  return (pic.bytesLoader as SvgAssetLoader).assetName;
-}
+String _asset(WidgetTester tester) =>
+    (tester.widget<Image>(find.byType(Image)).image as AssetImage).assetName;
 
 void main() {
   late PosterManifest manifest;
@@ -40,11 +37,17 @@ void main() {
   // title id -> [light asset, dark asset]
   const bundled = {
     'roman-history': [
-      'assets/posters/roman-history.day.svg',
-      'assets/posters/roman-history.evening.svg',
+      'assets/posters/roman-history.day.webp',
+      'assets/posters/roman-history.evening.webp',
     ],
-    'vikings': ['assets/posters/vikings.svg', 'assets/posters/vikings.svg'],
-    'ww1': ['assets/posters/ww1.svg', 'assets/posters/ww1.svg'],
+    'vikings': [
+      'assets/posters/vikings.day.webp',
+      'assets/posters/vikings.evening.webp',
+    ],
+    'ww1': [
+      'assets/posters/ww1.day.webp',
+      'assets/posters/ww1.evening.webp',
+    ],
   };
 
   for (final b in Brightness.values) {
@@ -83,7 +86,7 @@ void main() {
         await tester.pumpWidget(
           _host(
             PosterImage(
-              titleId: 'black-death',
+              titleId: 'dotcom-bubble',
               crop: crop,
               fallback: _fallback,
               manifest: manifest,
@@ -146,7 +149,7 @@ void main() {
         expect(find.byType(BundledPosterArt), findsOneWidget);
         expect(
           _asset(tester),
-          'assets/posters/ancient-egypt.${b == Brightness.dark ? 'evening' : 'day'}.svg',
+          'assets/posters/ancient-egypt.${b == Brightness.dark ? 'evening' : 'day'}.webp',
         );
       });
 
@@ -162,7 +165,7 @@ void main() {
           ArtData(
             bg: Color(0xFF000000),
             tint: Color(0xFFFFFFFF),
-            titleId: 'black-death',
+            titleId: 'dotcom-bubble',
             crop: PosterCrop.square,
           ),
         ]) {
@@ -193,7 +196,7 @@ void main() {
         expect(find.byType(TintedGradient), findsNothing);
 
         await tester.pumpWidget(
-          _host(PosterCard(data: data('sikh-history'), width: 128), b),
+          _host(PosterCard(data: data('dotcom-bubble'), width: 128), b),
         );
         await tester.pump();
         expect(find.byType(BundledPosterArt), findsNothing);

@@ -17,6 +17,7 @@ import 'package:maximus/features/on_this_day/on_this_day_card.dart';
 import 'package:maximus/features/reader/reader_screen.dart';
 
 import '../app_harness.dart';
+import '../fakes/v2_content.dart';
 import '../fakes/v2_quiz_content.dart';
 import '../helpers.dart';
 
@@ -76,13 +77,12 @@ void main() {
       await add(tester, h.db, 'roman-history');
       final card = find.byType(ResumeCard);
       expect(card, findsOneWidget);
-      expect(find.text('CONTINUE · ROMAN HISTORY'), findsOneWidget);
-      expect(find.text('Lesson 1: A village on seven hills'), findsOneWidget);
-      expect(find.text('0 of 6 lessons read'), findsOneWidget);
       expect(
-        find.descendant(of: card, matching: find.text('Continue')),
+        find.descendant(of: card, matching: find.text('Roman history')),
         findsOneWidget,
       );
+      expect(find.text('Lesson 1: A village on seven hills'), findsOneWidget);
+      expect(find.text('0 of 6 lessons read'), findsOneWidget);
     });
 
     testWidgets('it is there with an empty study list and no history', (
@@ -152,11 +152,10 @@ void main() {
     await add(tester, h.db, 'roman-history');
     double y(Finder f) => tester.getTopLeft(f).dy;
     final ys = [
+      y(find.text('On this day, 44 BCE')),
       y(find.byType(ResumeCard)),
-      y(find.text('Your study list')),
       y(find.text('Topics for you')),
       y(find.text('Only a test fact.')),
-      y(find.text(onThisDayKicker(DateTime.now()))),
     ];
     expect(ys, [...ys]..sort());
   });
@@ -169,47 +168,79 @@ void main() {
   });
 
   group('Library', () {
-    testWidgets('the study list is above the featured title', (tester) async {
+    testWidgets('three stacks, each opening its list', (tester) async {
       final h = await pump(tester);
       await add(tester, h.db, 'roman-history');
       await tapAndSettle(tester, find.text('Library'));
-      expect(
-        tester.getTopLeft(find.text('Your study list')).dy,
-        lessThan(tester.getTopLeft(find.byType(HeroBanner)).dy),
-      );
-    });
-
-    testWidgets('one primary action: Continue with a study list', (
-      tester,
-    ) async {
-      final h = await pump(tester);
-      await add(tester, h.db, 'roman-history');
-      await tapAndSettle(tester, find.text('Library'));
-      expect(find.byType(PrimaryButton), findsOneWidget);
+      for (final l in [
+        'Study list, 1 topic',
+        'Saved facts, 0 facts',
+        'Finished, 0 topics',
+      ]) {
+        expect(find.bySemanticsLabel(l), findsOneWidget, reason: l);
+      }
+      await tapAndSettle(tester, find.bySemanticsLabel('Study list, 1 topic'));
       expect(find.widgetWithText(PrimaryButton, 'Continue'), findsOneWidget);
-      expect(find.byType(PillCta), findsNothing);
       await tapAndSettle(tester, find.text('Continue'));
       expect(find.text('Lesson 1 of 6'), findsOneWidget);
     });
 
-    testWidgets('one primary action: Browse topics with an empty list', (
-      tester,
-    ) async {
-      await pump(tester);
+    testWidgets('a finished topic moves to Finished', (tester) async {
+      final h = await pump(tester);
+      for (var i = 1; i <= 6; i++) {
+        await complete(tester, h.db, i);
+      }
       await tapAndSettle(tester, find.text('Library'));
-      expect(find.text('Your study list is empty'), findsOneWidget);
-      expect(find.byType(PrimaryButton), findsOneWidget);
+      await tapAndSettle(tester, find.bySemanticsLabel('Finished, 1 topic'));
+      expect(
+        find.bySemanticsLabel('Roman history, 6 lessons'),
+        findsOneWidget,
+      );
+    });
+
+    testWidgets('a saved fact can be read again and let go', (tester) async {
+      final h = await pump(tester);
+      final fact = await AppHarness.run(tester, () async {
+        final j = jsonDecode(
+          File('assets/dev/roman-history.json').readAsStringSync(),
+        ) as Map<String, dynamic>;
+        final f = (j['feed_facts'] as List).first as Map<String, dynamic>;
+        await h.db.userStateDao.toggleFactSaved(
+          factId: f['id'] as String,
+          titleId: 'roman-history',
+        );
+        return f['text'] as String;
+      });
+      await AppHarness.settle(tester);
+      await tapAndSettle(tester, find.text('Library'));
+      await tapAndSettle(tester, find.bySemanticsLabel('Saved facts, 1 fact'));
+      expect(find.text(fact), findsOneWidget);
+      await tapAndSettle(tester, find.bySemanticsLabel('Remove this fact'));
+      expect(find.text('No saved facts yet'), findsOneWidget);
+    });
+
+    testWidgets('a finished lesson leaves its idea', (tester) async {
+      usePixel8(tester);
+      final h = await AppHarness.pump(tester, contentSource: V2DevSource());
+      await tapAndSettle(tester, find.text('Library'));
       expect(find.widgetWithText(PrimaryButton, 'Browse topics'), findsOne);
-      expect(find.byType(PillCta), findsNothing);
+      await complete(tester, h.db, 1);
+      await tapAndSettle(
+        tester,
+        find.bySemanticsLabel('Idea: A village on seven hills, Roman history'),
+      );
+      expect(find.text(v2Key), findsOneWidget);
+      await tapAndSettle(tester, find.text('Read the lesson'));
+      expect(find.text('Lesson 1 of 6'), findsOneWidget);
     });
   });
 
   group('tabs', () {
-    testWidgets('four tabs, same labels and icons on every tab', (
+    testWidgets('five tabs, same labels and icons on every tab', (
       tester,
     ) async {
       await pump(tester);
-      for (final label in ['Library', 'Feed', 'Settings', 'Home']) {
+      for (final label in ['Explore', 'Feed', 'Library', 'Profile', 'Home']) {
         await tester.tap(find.bySemanticsLabel(label).last);
         await AppHarness.settle(tester);
         final bar = tester.widget<MxNavBar>(find.byType(MxNavBar));
@@ -217,9 +248,10 @@ void main() {
           [for (final i in bar.items) (i.label, i.icon)],
           [
             ('Home', MxIcons.home),
-            ('Library', MxIcons.library),
-            ('Feed', MxIcons.feed),
-            ('Settings', MxIcons.settings),
+            ('Explore', MxIcons.explore),
+            ('Feed', MxIcons.cards),
+            ('Library', MxIcons.shelf),
+            ('Profile', MxIcons.profile),
           ],
         );
         expect(bar.items[bar.currentIndex].label, label);
@@ -243,7 +275,7 @@ void main() {
           .setMockMethodCallHandler(SystemChannels.platform, null);
     });
 
-    for (final tab in ['Library', 'Feed', 'Settings']) {
+    for (final tab in ['Explore', 'Feed', 'Library', 'Profile']) {
       testWidgets('from $tab goes to Home', (tester) async {
         await pump(tester);
         await tester.tap(find.bySemanticsLabel(tab).last);
@@ -272,21 +304,21 @@ void main() {
 
     testWidgets('from a title sheet closes the sheet only', (tester) async {
       await pump(tester);
-      await tapAndSettle(tester, find.text('Library'));
-      await tapAndSettle(tester, find.byType(HeroBanner));
+      await tapAndSettle(tester, find.text('Explore'));
+      await tapAndSettle(tester, find.bySemanticsLabel('ROMAN HISTORY').first);
       expect(find.text('Add to study list'), findsOneWidget);
       expect(await systemBack(tester), isTrue);
       expect(find.text('Add to study list'), findsNothing);
-      expect(find.byType(HeroBanner), findsOneWidget);
+      expect(find.text('Because you liked'), findsNothing);
     });
 
     testWidgets('onboarding step 2 goes to step 1', (tester) async {
       usePixel8(tester);
       await AppHarness.pump(tester, onboarded: false);
       await tapAndSettle(tester, find.text('Continue'));
-      expect(find.text('Step 2 of 5'), findsOneWidget);
+      expect(find.bySemanticsLabel('Step 2 of 7'), findsOneWidget);
       expect(await systemBack(tester), isTrue);
-      expect(find.text('Step 1 of 5'), findsOneWidget);
+      expect(find.bySemanticsLabel('Step 1 of 7'), findsOneWidget);
     });
 
     testWidgets('Create account goes back to Sign in', (tester) async {
@@ -305,7 +337,7 @@ void main() {
     ) async {
       usePixel8(tester);
       await AppHarness.pump(tester, onboarded: false);
-      expect(find.text('Step 1 of 5'), findsOneWidget);
+      expect(find.bySemanticsLabel('Step 1 of 7'), findsOneWidget);
       expect(await systemBack(tester), isFalse);
     });
   });
@@ -313,11 +345,10 @@ void main() {
   testWidgets('onboarding ends on Home with Continue visible', (tester) async {
     usePixel8(tester);
     await AppHarness.pump(tester, onboarded: false);
-    for (var i = 1; i <= 3; i++) {
+    for (var i = 1; i <= 6; i++) {
       await tapAndSettle(tester, find.text('Skip'));
     }
     await tapAndSettle(tester, find.text('Continue'));
-    await tapAndSettle(tester, find.text('Skip'));
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(find.byType(ResumeCard), findsOneWidget);
   });

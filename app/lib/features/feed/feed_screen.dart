@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/router.dart';
+import '../../core/theme/app_theme.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/api/api_error.dart';
@@ -14,6 +15,7 @@ import '../../data/providers.dart';
 import '../../data/repositories/feed_repository.dart';
 import '../../domain/feed/feed_ranker.dart';
 import '../shared/title_visuals.dart';
+import '../streak/streak.dart' show StreakButton;
 import 'feed_card.dart';
 import 'feed_providers.dart';
 import 'feed_skeleton.dart';
@@ -296,12 +298,12 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
             title: 'Your feed is empty',
             body: 'Add a topic to your study list and its facts land here.',
             actionLabel: 'Browse topics',
-            onAction: () => context.go(AppRoute.library.path),
+            onAction: () => context.go(AppRoute.explore.path),
           ),
         ),
       );
     }
-    return PageView.builder(
+    final pages = PageView.builder(
       controller: _page,
       scrollDirection: Axis.vertical,
       // Builds the neighbour so its art is ready before the swipe lands.
@@ -324,6 +326,28 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
           onDislike: () => unawaited(_react(e, -1)),
         );
       },
+    );
+    return Stack(
+      children: [
+        pages,
+        Positioned(
+          top: MediaQuery.paddingOf(context).top + 18,
+          right: 24,
+          child: DecoratedBox(
+            decoration: const ShapeDecoration(
+              color: MxFixed.topicTagBg,
+              shape: StadiumBorder(),
+            ),
+            // Always on a picture, so always the dark look.
+            child: Theme(
+              data: MxTheme.build(MxThemeVariant.dark),
+              child: StreakButton(
+                onStart: () => context.go(AppRoute.home.path),
+              ),
+            ),
+          ),
+        ),
+      ],
     );
   }
 }

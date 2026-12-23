@@ -65,41 +65,39 @@ class MxColors extends ThemeExtension<MxColors> {
   final Color divider;
 
   static const dark = MxColors(
-    bg: Color(0xFF0F0D0A),
-    surface: Color(0xFF1A1611),
-    surfaceRaised: Color(0xFF262017),
-    text: Color(0xFFF4EDE0),
-    textMuted: Color(0xFFB5A998),
-    accent: Color(0xFFC8933A),
-    accentText: Color(0xFFC8933A),
-    accentOnLight: Color(0xFFC8933A),
-    accentContainer: Color(0x38C8933A), // rgba(200,147,58,0.22)
-    onAccent: Color(0xFF1A1208),
-    success: Color(0xFF6FCF8E),
-    successContainer: Color(0x246FCF8E), // 0.14
-    error: Color(0xFFFF8A7A),
-    errorContainer: Color(0x24FF8A7A), // 0.14
-    divider: Color(0x1FF4EDE0), // 12% of text
+    bg: Color(0xFF1D1D1D),
+    surface: Color(0xFF282828),
+    surfaceRaised: Color(0xFF363636),
+    text: Color(0xFFFFFFFF),
+    textMuted: Color(0xFFABABA8),
+    accent: Color(0xFFD9AE63),
+    accentText: Color(0xFFD9AE63),
+    accentOnLight: Color(0xFFD9AE63),
+    accentContainer: Color(0x33D9AE63), // 0.2
+    onAccent: Color(0xFF1B1D21),
+    success: Color(0xFF41C691),
+    successContainer: Color(0x2E1FA673), // 0.18
+    error: Color(0xFFF08A7A),
+    errorContainer: Color(0x2ED9604F), // 0.18
+    divider: Color(0x1FFFFFFF), // 12% of text
   );
 
   static const light = MxColors(
-    bg: Color(0xFFF7F1E6),
+    bg: Color(0xFFF6F6F4),
     surface: Color(0xFFFFFFFF),
-    surfaceRaised: Color(0xFFEFE6D6),
-    text: Color(0xFF1C1710),
-    textMuted: Color(0xFF5E5445),
-    accent: Color(0xFFC8933A),
-    accentText: Color(0xFF8A5A0C),
-    accentOnLight: Color(
-      0xFF946410,
-    ), // 4.57 on bg, 5.14 on white, 4.15 on raised
-    accentContainer: Color(0x40C8933A), // 0.25
-    onAccent: Color(0xFF1A1208),
-    success: Color(0xFF1F7A45),
-    successContainer: Color(0x1F1F7A45), // 0.12
-    error: Color(0xFFB3392B),
-    errorContainer: Color(0x1AB3392B), // 0.10
-    divider: Color(0x241C1710), // 14% of text
+    surfaceRaised: Color(0xFFE9E9E5),
+    text: Color(0xFF1B1D21),
+    textMuted: Color(0xFF62656B),
+    accent: Color(0xFFD9AE63),
+    accentText: Color(0xFF7F5720),
+    accentOnLight: Color(0xFF8A5F28),
+    accentContainer: Color(0x40D9AE63), // 0.25
+    onAccent: Color(0xFF1B1D21),
+    success: Color(0xFF14774F),
+    successContainer: Color(0x1F14774F), // 0.12
+    error: Color(0xFFB03A2C),
+    errorContainer: Color(0x1AB03A2C), // 0.10
+    divider: Color(0x241B1D21), // 14% of text
   );
 
   /// Not in the design bundle. Same roles as light on a warmer, darker paper.
@@ -193,31 +191,31 @@ class MxColors extends ThemeExtension<MxColors> {
 
 /// Colours that are the same in every theme (DESIGN_SPEC 1.2).
 abstract final class MxFixed {
-  static const scrim = Color(0xFF0A0805); // rgba(10,8,5,α); α per component
-  static const textOnArt = Color(0xFFF4EDE0);
+  static const scrim = Color(0xFF0E0B14); // violet-black, matches the poster dusk; α per component
+  static const textOnArt = Color(0xFFFFFFFF);
   static const celebrationBody = Color(0xFFE3D9C6);
-  static const badgeBg = Color(0xE60F0D0A); // rgba(15,13,10,0.9)
+  static const badgeBg = Color(0xE61D1D1D); // 0.9
   static const accentBright = Color(0xFFE7B25A); // 11.18: on-image accent text
-  static const feedActionBg = Color(0x9E0F0D0A); // 0.62
-  static const topicTagBg = Color(0xCC0F0D0A); // 0.8
+  static const feedActionBg = Color(0x9E121212); // 0.62
+  static const topicTagBg = Color(0xCC121212); // 0.8
   static const sheetBackdrop = Color(0x9E000000); // 0.62
-  static const celebrationBackdrop = Color(0xC70A0805); // 0.78
-  static const ring = Color(0xFFC8933A);
+  static const celebrationBackdrop = Color(0xC7121212); // 0.78
+  static const ring = Color(0xFFD9AE63);
   static const inkOnTint = Color(
     0xFF1A1208,
   ); // 11.17: one ink for all tint buttons
-  static const splashBg = Color(0xFF0F0D0A);
+  static const splashBg = Color(0xFF000000);
   static const heroTitle = Color(0xFFFBE2AE);
   static const heroShadow = Color(0xFF1E0D05);
   static const artTrack = Color(0x40F4EDE0); // 0.25
   static const artOutline = Color(0x4DF4EDE0); // 0.3, "Not now"
   static const dragHandleOnArt = Color(0xB3F4EDE0); // 0.7
   static const confetti = [
-    Color(0xFFE8553A),
-    Color(0xFFC8933A),
-    Color(0xFFF2C14E),
-    Color(0xFF6C8CFF),
-    Color(0xFF6FCF8E),
+    Color(0xFFF4C95D),
+    Color(0xFFEB5242),
+    Color(0xFF1FA673),
+    Color(0xFF6FB1E0),
+    Color(0xFFFFFFFF),
   ];
 
   /// Scrim with alpha [a] (0..1).
@@ -235,7 +233,7 @@ abstract final class MxSpace {
   static const double headingToContent = 12;
   static const double posterRowGap = 12;
   static const double topBarHeight = 64;
-  static const double navBarHeight = 68;
+  static const double navBarHeight = 66;
   static const double minTouch = 48;
 }
 
@@ -252,8 +250,8 @@ abstract final class MxRadius {
   static const double emptyArt = 24;
   static const double sheet = 28;
 
-  /// Poster corner: max(10, 0.075·w).
-  static double poster(double w) => w * 0.075 < 10 ? 10 : w * 0.075;
+  /// Poster corner. A book cover: barely rounded, 4 on thumbnails.
+  static double poster(double w) => w < 90 ? 4 : 6;
 }
 
 /// Elevation (DESIGN_SPEC 5). Depth comes from surface steps; only two shadows.

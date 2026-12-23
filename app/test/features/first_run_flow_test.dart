@@ -96,16 +96,17 @@ Future<void> _pick(WidgetTester tester, List<String> names) async {
   }
 }
 
-/// Welcome to the end of the source step, with picks.
+/// Welcome to the end of onboarding, with picks.
 Future<void> _onboard(WidgetTester tester, {String? source}) async {
   await _tap(tester, find.text('Get started'));
-  await _tap(tester, find.text('Light'));
-  await _tap(tester, find.text('Continue'));
+  await _tap(tester, find.text('Continue')); // the story
   await _pick(tester, ['Ancient Greece', 'Mongol Empire', 'WW2']);
-  await _tap(tester, find.text('Continue'));
+  await _tap(tester, find.text('Continue with 3'));
   await _pick(tester, ['Napoleon']);
-  await _tap(tester, find.text('See my matches'));
-  await tester.pump(const Duration(seconds: 2));
+  await _tap(tester, find.text('Continue'));
+  await _tap(tester, find.text('2 lessons'));
+  await _tap(tester, find.text('Continue'));
+  await _tap(tester, find.text('Light'));
   await _tap(tester, find.text('Continue'));
   expect(find.text('How did you find us?'), findsOneWidget);
   if (source == null) {
@@ -114,6 +115,8 @@ Future<void> _onboard(WidgetTester tester, {String? source}) async {
     await _tap(tester, find.text(source));
     await _tap(tester, find.text('Continue'));
   }
+  expect(find.text('Your first lesson of the day'), findsOneWidget);
+  await _tap(tester, find.text('Continue'));
 }
 
 Future<void> _signUp(WidgetTester tester, String email) async {
@@ -179,7 +182,7 @@ void main() {
 
       await _onboard(tester, source: 'Instagram');
       expect(h.backend.calls, isEmpty, reason: 'no account needed so far');
-      expect(find.text('Create your account'), findsOneWidget);
+      expect(find.text('Shall I remember all this for you?'), findsOneWidget);
       expect(find.text('Continue with Google'), findsOneWidget);
       expect(find.text('Sign in'), findsOneWidget);
 
@@ -234,30 +237,33 @@ void main() {
 
       await _start(tester, db: db);
       await _tap(tester, find.text('Get started'));
-      expect(find.text('What are you into?'), findsOneWidget);
-      expect(find.textContaining('2 picked'), findsOneWidget);
+      expect(find.textContaining('What are you into?'), findsOneWidget);
+      expect(find.text('Pick 1 more'), findsOneWidget);
       await _pick(tester, ['Napoleon']);
-      await _tap(tester, find.text('Continue'));
+      await _tap(tester, find.text('Continue with 3'));
 
       // Both leaders map to Roman history, so the names must be stored.
       await _pick(tester, ['Julius Caesar', 'Marcus Aurelius']);
       await _kill(tester);
       await _start(tester, db: db);
       await _tap(tester, find.text('Get started'));
-      expect(find.text('Who do you admire?'), findsOneWidget);
-      expect(find.textContaining('2 picked'), findsOneWidget);
-      await _tap(tester, find.text('See my matches'));
-      expect(
-        find.text('Because you chose Julius Caesar, Marcus Aurelius.'),
-        findsOneWidget,
+      expect(find.textContaining('Whose mind interests you?'), findsOneWidget);
+      final picked = tester.widgetList<MxPressable>(
+        find.byWidgetPredicate((w) => w is MxPressable && w.toggled == true),
       );
+      expect(picked.map((w) => w.semanticLabel), [
+        'Julius Caesar',
+        'Marcus Aurelius',
+      ]);
+      await _tap(tester, find.text('Continue'));
+      expect(find.text('How much a day feels right?'), findsOneWidget);
     });
 
     testWidgets('before sign-up: Get started goes to Sign up and the picks '
         'still reach the account', (tester) async {
       final db = AppDatabase(NativeDatabase.memory());
       await _start(tester, db: db);
-      await _onboard(tester, source: 'Friend');
+      await _onboard(tester, source: 'A friend');
       await _kill(tester);
 
       final h = await _start(tester, db: db);
@@ -331,6 +337,7 @@ void main() {
       router.routerDelegate.addListener(note);
       addTearDown(() => router.routerDelegate.removeListener(note));
 
+      await _tap(tester, find.bySemanticsLabel('Profile'));
       await _tap(tester, find.bySemanticsLabel('Settings'));
       await _tap(tester, find.text('Sign out'));
       await _tap(tester, find.widgetWithText(PrimaryButton, 'Sign out'));
@@ -346,13 +353,14 @@ void main() {
       await _start(tester);
       await _onboard(tester);
       await _signUp(tester, 'lin@example.com');
+      await _tap(tester, find.bySemanticsLabel('Profile'));
       await _tap(tester, find.bySemanticsLabel('Settings'));
       await _tap(tester, find.text('Sign out'));
       await _tap(tester, find.widgetWithText(PrimaryButton, 'Sign out'));
       await _tap(tester, find.text('Get started'));
-      expect(find.text('How do you like to read?'), findsOneWidget);
+      expect(find.bySemanticsLabel('Step 1 of 7'), findsOneWidget);
       await _tap(tester, find.text('Continue'));
-      expect(find.textContaining('0 picked'), findsOneWidget);
+      expect(find.text('Pick 3 more'), findsOneWidget);
     });
 
     testWidgets('signing up without onboarding asks for it, then Home', (
@@ -362,12 +370,11 @@ void main() {
       await _tap(tester, find.text('I already have an account'));
       await _tap(tester, find.text('Create an account'));
       await _signUp(tester, 'lin@example.com');
-      expect(find.text('Step 1 of 5'), findsOneWidget);
-      for (var i = 0; i < 3; i++) {
+      expect(find.bySemanticsLabel('Step 1 of 7'), findsOneWidget);
+      for (var i = 0; i < 6; i++) {
         await _tap(tester, find.text('Skip'));
       }
       await _tap(tester, find.text('Continue'));
-      await _tap(tester, find.text('Skip'));
       expect(find.byType(HomeScreen), findsOneWidget);
     });
   });
@@ -378,11 +385,13 @@ void main() {
       await _start(tester);
       await _onboard(tester, source: 'YouTube');
       for (final p in [
+        '/onboarding/ready',
         '/onboarding/source',
-        '/onboarding/matches',
+        '/onboarding/theme',
+        '/onboarding/goal',
         '/onboarding/leaders',
         '/onboarding/interests',
-        '/onboarding/theme',
+        '/onboarding/story',
         '/',
       ]) {
         expect(await _back(tester), isTrue, reason: p);
@@ -422,13 +431,15 @@ void main() {
       await _onboard(tester);
       expect(await _setting(tester, h, 'found_us'), isNull, reason: 'skipped');
       await _back(tester);
-      expect(find.text('Step 5 of 5'), findsOneWidget);
-      for (final s in ['Friend', 'Instagram', 'YouTube', 'Other']) {
+      await _back(tester);
+      expect(find.bySemanticsLabel('Step 6 of 7'), findsOneWidget);
+      for (final s in ['A friend', 'Instagram', 'YouTube', 'Somewhere else']) {
         expect(find.text(s), findsOneWidget);
       }
-      await _tap(tester, find.text('Friend'));
+      await _tap(tester, find.text('A friend'));
       await _tap(tester, find.text('Play Store'));
       expect(await _setting(tester, h, 'found_us'), 'play_store');
+      await _tap(tester, find.text('Continue'));
       await _tap(tester, find.text('Continue'));
       await _signUp(tester, 'lin@example.com');
       expect(await _setting(tester, h, 'found_us'), 'play_store');

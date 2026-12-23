@@ -1307,7 +1307,89 @@
       "quote": "A new technology can be real and important"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "dotcom-bubble.f001",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l01",
+      "text": "Between 1995 and March 2000, the Nasdaq stock index rose by 600 percent.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "dotcom-bubble.f002",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l02",
+      "text": "Microsoft's free Internet Explorer won the first browser war against Netscape, which ran from 1995 to 2001.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "dotcom-bubble.f003",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l03",
+      "text": "By late 1999, the Nasdaq index had a price-to-earnings ratio of over 200.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "dotcom-bubble.f004",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l04",
+      "text": "Pets.com sold shares at 11 dollars in February 2000 and shut down nine months later.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "dotcom-bubble.f005",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l05",
+      "text": "Webvan lost over 800 million dollars and went bankrupt in 2001.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "dotcom-bubble.f006",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l06",
+      "text": "On 10 January 2000, AOL announced a 180 billion dollar deal to buy the media giant Time Warner.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "dotcom-bubble.f007",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l07",
+      "text": "The Nasdaq index peaked on 10 March 2000 and lost 25 percent in one week in April.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "dotcom-bubble.f008",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l08",
+      "text": "By October 2002, the Nasdaq had fallen 78 percent and stocks had lost about 5 trillion dollars in value.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "dotcom-bubble.f009",
+      "title_id": "dotcom-bubble",
+      "lesson_id": "dotcom-bubble.l09",
+      "text": "The Nasdaq did not close above its March 2000 record until 23 April 2015.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

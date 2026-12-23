@@ -494,7 +494,7 @@ class PillCta extends StatelessWidget {
   }
 }
 
-enum MxTextButtonStyle { skip, link, toggleLink }
+enum MxTextButtonStyle { skip, link, toggleLink, plain }
 
 /// Text button: h48, transparent.
 class MxTextButton extends StatelessWidget {
@@ -516,6 +516,7 @@ class MxTextButton extends StatelessWidget {
       MxTextButtonStyle.skip => (MxText.skip, c.textMuted),
       MxTextButtonStyle.link => (MxText.chip, c.accentText),
       MxTextButtonStyle.toggleLink => (MxText.segment, c.accentText),
+      MxTextButtonStyle.plain => (MxText.chip, c.text),
     };
     return _growingBox(
       minHeight: MxSpace.minTouch,
@@ -562,6 +563,46 @@ class MxIconButton extends StatelessWidget {
         semanticLabel: label,
         child: Center(
           child: MxIcon(icon, size: size, color: color ?? context.mx.text),
+        ),
+      ),
+    );
+  }
+}
+
+/// Quiet round button on a card-coloured circle: close, chat, page turns.
+class RoundButton extends StatelessWidget {
+  const RoundButton({
+    super.key,
+    required this.icon,
+    required this.label,
+    required this.onPressed,
+    this.diameter = 48,
+    this.fill,
+    this.color,
+    this.toggled,
+  });
+
+  final MxIcons icon;
+  final String label;
+  final VoidCallback? onPressed;
+  final double diameter;
+  final Color? fill;
+  final Color? color;
+  final bool? toggled;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.mx;
+    return SizedBox.square(
+      dimension: diameter,
+      child: MxPressable(
+        onPressed: onPressed,
+        fill: fill ?? c.surface,
+        overlay: c.text.withValues(alpha: 0.08),
+        semanticLabel: label,
+        toggled: toggled,
+        child: Center(
+          child: MxIcon(icon, size: 21, color: color ?? c.text),
         ),
       ),
     );
@@ -628,7 +669,7 @@ class FeedActionButton extends StatelessWidget {
         boxShadow: MxElevation.l1,
       ),
       child: SizedBox.square(
-        dimension: 52,
+        dimension: 48,
         child: MxPressable(
           onPressed: onPressed,
           fill: active ? MxFixed.ring : MxFixed.feedActionBg,

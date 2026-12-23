@@ -42,7 +42,7 @@ class SectionHeader extends StatelessWidget {
   }
 }
 
-/// "THEME", "TEXT SIZE": muted caps label above a control group.
+/// "Theme", "Text size": muted label above a control group.
 class SectionLabel extends StatelessWidget {
   const SectionLabel(this.text, {super.key});
 
@@ -53,7 +53,7 @@ class SectionLabel extends StatelessWidget {
     return Semantics(
       header: true,
       child: Text(
-        text.toUpperCase(),
+        text,
         style: MxText.labelCaps.copyWith(color: context.mx.textMuted),
       ),
     );
@@ -72,7 +72,7 @@ class Kicker extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Text(
-      text.toUpperCase(),
+      text,
       style: MxText.kicker.copyWith(color: color ?? context.mx.accentText),
     );
   }

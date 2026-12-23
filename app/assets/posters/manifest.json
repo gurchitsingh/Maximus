@@ -1,6 +1,5 @@
 {
   "roman-history": {
-    "mode": "pair",
     "bg": "#2B0E0C",
     "tint": "#E8553A",
     "lettering": "roman",
@@ -10,7 +9,6 @@
     ]
   },
   "ancient-greece": {
-    "mode": "wash",
     "bg": "#1E3A5F",
     "tint": "#6FB1E0",
     "lettering": "roman",
@@ -20,7 +18,6 @@
     ]
   },
   "ancient-egypt": {
-    "mode": "pair",
     "bg": "#F0B35A",
     "tint": "#E8A33D",
     "lettering": "carved",
@@ -30,7 +27,6 @@
     ]
   },
   "ancient-india": {
-    "mode": "wash",
     "bg": "#8A3B12",
     "tint": "#F2A64A",
     "lettering": "carved",
@@ -40,7 +36,6 @@
     ]
   },
   "vikings": {
-    "mode": "wash",
     "bg": "#12303A",
     "tint": "#7FC3D1",
     "lettering": "brush",
@@ -50,7 +45,6 @@
     ]
   },
   "mongol-empire": {
-    "mode": "wash",
     "bg": "#D9A441",
     "tint": "#B5481F",
     "lettering": "brush",
@@ -60,7 +54,6 @@
     ]
   },
   "renaissance": {
-    "mode": "wash",
     "bg": "#6B2D2D",
     "tint": "#E8B27A",
     "lettering": "roman",
@@ -70,7 +63,6 @@
     ]
   },
   "ottoman-empire": {
-    "mode": "wash",
     "bg": "#0F4C4A",
     "tint": "#F2C14E",
     "lettering": "carved",
@@ -80,7 +72,6 @@
     ]
   },
   "indian-independence": {
-    "mode": "wash",
     "bg": "#F08A24",
     "tint": "#2B8A4A",
     "lettering": "brush",
@@ -90,7 +81,6 @@
     ]
   },
   "industrial-revolution": {
-    "mode": "wash",
     "bg": "#3A3F44",
     "tint": "#D9A441",
     "lettering": "carved",
@@ -100,7 +90,6 @@
     ]
   },
   "american-revolution": {
-    "mode": "wash",
     "bg": "#1B2A52",
     "tint": "#7C9CFF",
     "lettering": "brush",
@@ -110,7 +99,6 @@
     ]
   },
   "french-revolution": {
-    "mode": "wash",
     "bg": "#E9D9B2",
     "tint": "#6C8CFF",
     "lettering": "brush",
@@ -120,7 +108,6 @@
     ]
   },
   "napoleon": {
-    "mode": "wash",
     "bg": "#1F2A44",
     "tint": "#E2B65A",
     "lettering": "brush",
@@ -129,7 +116,6 @@
     ]
   },
   "russian-revolution": {
-    "mode": "wash",
     "bg": "#7A1414",
     "tint": "#F2C14E",
     "lettering": "stencil",
@@ -139,7 +125,6 @@
     ]
   },
   "british-empire": {
-    "mode": "wash",
     "bg": "#1C2E4A",
     "tint": "#E06A6A",
     "lettering": "roman",
@@ -149,7 +134,6 @@
     ]
   },
   "american-civil-war": {
-    "mode": "single",
     "bg": "#26324D",
     "tint": "#9DB2D6",
     "lettering": "stencil",
@@ -159,7 +143,6 @@
     ]
   },
   "ww1": {
-    "mode": "single",
     "bg": "#4A4232",
     "tint": "#E06A4F",
     "lettering": "stencil",
@@ -169,7 +152,6 @@
     ]
   },
   "ww2": {
-    "mode": "single",
     "bg": "#1B261F",
     "tint": "#B8C25A",
     "lettering": "stencil",
@@ -179,13 +161,75 @@
     ]
   },
   "cold-war": {
-    "mode": "single",
     "bg": "#14213D",
     "tint": "#8FD3F0",
     "lettering": "stencil",
     "lines": [
       "COLD",
       "WAR"
+    ]
+  },
+  "space-history": {
+    "bg": "#0E1A33",
+    "tint": "#F2C14E",
+    "lettering": "stencil",
+    "lines": [
+      "SPACE",
+      "HISTORY"
+    ]
+  },
+  "maratha-empire": {
+    "bg": "#7A2E12",
+    "tint": "#F2A64A",
+    "lettering": "brush",
+    "lines": [
+      "MARATHA",
+      "EMPIRE"
+    ]
+  },
+  "sikh-history": {
+    "bg": "#0F2A5A",
+    "tint": "#F2A64A",
+    "lettering": "roman",
+    "lines": [
+      "SIKH",
+      "HISTORY"
+    ]
+  },
+  "great-depression": {
+    "bg": "#3A3A32",
+    "tint": "#D9A441",
+    "lettering": "stencil",
+    "lines": [
+      "GREAT",
+      "DEPRESSION"
+    ]
+  },
+  "rajput-history": {
+    "bg": "#6B1F2A",
+    "tint": "#E8C547",
+    "lettering": "carved",
+    "lines": [
+      "RAJPUT",
+      "HISTORY"
+    ]
+  },
+  "green-revolution": {
+    "bg": "#1E3A1E",
+    "tint": "#E8C547",
+    "lettering": "brush",
+    "lines": [
+      "GREEN",
+      "REVOLUTION"
+    ]
+  },
+  "black-death": {
+    "bg": "#1C1C24",
+    "tint": "#C0C8A0",
+    "lettering": "brush",
+    "lines": [
+      "BLACK",
+      "DEATH"
     ]
   }
 }

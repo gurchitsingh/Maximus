@@ -1593,7 +1593,116 @@
       "quote": "banned British goods from Europe"
     }
   ],
-  "feed_facts": [],
+  "feed_facts": [
+    {
+      "id": "napoleon.f001",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l01",
+      "text": "Napoleon was born in Ajaccio, Corsica, on 15 August 1769, a year after Corsica passed to France.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f002",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l02",
+      "text": "Napoleon rose quickly after winning the siege of Toulon in 1793 and defeating royalists in Paris in 1795.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f003",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l03",
+      "text": "Napoleon's victories in Italy forced Austria to sign the Treaty of Campo Formio in 1797.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f004",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l04",
+      "text": "During the French expedition to Egypt, the Rosetta Stone was found, later allowing hieroglyphs to be read.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f005",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l05",
+      "text": "Under the constitution of December 1799, real power lay with Bonaparte as First Consul.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f006",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l06",
+      "text": "The Napoleonic Code of 1804 was the first modern legal code adopted with a Europe-wide scope.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f007",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l07",
+      "text": "On 2 December 1804, at Notre-Dame, Napoleon crowned himself Emperor and then crowned Joséphine.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f008",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l08",
+      "text": "At Austerlitz on 2 December 1805, Napoleon defeated a Russian and Austrian army and ended the Third Coalition.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f009",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l09",
+      "text": "Napoleon's Berlin Decree of 21 November 1806 banned British goods from Europe and began the Continental System.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f010",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l10",
+      "text": "Of over 450,000 men who invaded Russia in 1812, only about 120,000 survived.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f011",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l11",
+      "text": "The Battle of Leipzig in October 1813 was the largest battle of the Napoleonic Wars.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    },
+    {
+      "id": "napoleon.f012",
+      "title_id": "napoleon",
+      "lesson_id": "napoleon.l12",
+      "text": "At Waterloo on 18 June 1815, Wellington's army and Blücher's Prussians defeated Napoleon for the last time.",
+      "image_id": null,
+      "status": "needs_check",
+      "review_note": null
+    }
+  ],
   "person": null,
   "sources": [
     {

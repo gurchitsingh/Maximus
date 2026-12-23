@@ -9,7 +9,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../app/router.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
-import '../../core/util/colors.dart';
 import '../../core/widgets/widgets.dart';
 import '../../data/db/app_database.dart';
 import '../../data/models/title.dart';
@@ -17,6 +16,7 @@ import '../../data/providers.dart';
 import '../../data/repositories/quiz_repository.dart';
 import '../../domain/quiz/quiz_scoring.dart';
 import '../../domain/quiz/quiz_sets.dart';
+import '../journey/journey.dart' show JourneyKind, JourneyNode;
 import '../journey/journey_screen.dart' show journeyProvider;
 import '../reader/reader_screen.dart';
 import '../shared/title_visuals.dart';
@@ -136,16 +136,25 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          Center(
+            child: Max(
+              celebratesQuizScore(r.score) ? MaxPose.cheer : MaxPose.point,
+              height: 104,
+            ),
+          ),
+          const SizedBox(height: 8),
           Semantics(
             header: true,
             child: Text(
               '${r.score} out of ${r.total}',
+              textAlign: TextAlign.center,
               style: MxText.scoreXL.copyWith(color: c.accentText),
             ),
           ),
           const SizedBox(height: 6),
           Text(
             quizResultMessage(r.score),
+            textAlign: TextAlign.center,
             style: MxText.readerHeading.copyWith(color: c.text),
           ),
           const SizedBox(height: 16),
@@ -170,7 +179,7 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
       children: [
         content,
         if (celebrate)
-          IgnorePointer(child: Confetti(extra: hexColor(d.summary.tint))),
+          const IgnorePointer(child: Confetti()),
       ],
     );
   }
@@ -197,36 +206,84 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
 
   Widget _miniResult(BuildContext context, String key, QuizResultRow r) {
     final c = context.mx;
-    return SingleChildScrollView(
-      padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            '${quizName(key)} done',
-            style: MxText.sub.copyWith(color: c.textMuted),
-          ),
-          const SizedBox(height: 6),
-          Semantics(
-            header: true,
-            child: Text(
-              '${r.score} of ${r.total}',
-              style: MxText.scoreXL.copyWith(color: c.accentText),
+    final cat = ref.watch(catalogueProvider).value;
+    final title = cat?.title(widget.titleId);
+    final nodes =
+        ref.watch(journeyProvider(widget.titleId)).value?.nodes ??
+        const <JourneyNode>[];
+    final here = nodes.indexWhere((n) => n.quiz == key);
+    // The quiz just done, what is next, and the one after.
+    final rows = here < 0
+        ? const <JourneyNode>[]
+        : nodes.skip(here).take(3).toList();
+    return Column(
+      children: [
+        Expanded(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 20),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                SizedBox(
+                  height: 128,
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      const Max(MaxPose.celebrate, height: 108),
+                      if (title != null)
+                        Transform.rotate(
+                          angle: 0.14,
+                          child: PosterCard(
+                            data: posterData(title, cat!),
+                            width: 72,
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 20),
+                Semantics(
+                  header: true,
+                  child: Text(
+                    'Nice work',
+                    textAlign: TextAlign.center,
+                    style: MxText.display.copyWith(color: c.text),
+                  ),
+                ),
+                const SizedBox(height: 10),
+                Text(
+                  '${r.score} of ${r.total}',
+                  textAlign: TextAlign.center,
+                  style: MxText.cardTitle.copyWith(color: c.accentText),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  r.score == r.total
+                      ? 'Every answer right.'
+                      : r.missedIds.length == 1
+                      ? 'One to look at again.'
+                      : '${r.missedIds.length} to look at again.',
+                  textAlign: TextAlign.center,
+                  style: MxText.bodyL.copyWith(color: c.textMuted),
+                ),
+                const SizedBox(height: 24),
+                for (final (i, n) in rows.indexed) ...[
+                  if (i > 0) const SizedBox(height: 12),
+                  _StepRow(node: n, titleId: widget.titleId, order: i),
+                ],
+              ],
             ),
           ),
-          const SizedBox(height: 6),
-          Text(
-            r.score == r.total
-                ? 'Every answer right.'
-                : r.missedIds.length == 1
-                ? 'One to look at again.'
-                : '${r.missedIds.length} to look at again.',
-            style: MxText.readerHeading.copyWith(color: c.text),
+        ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+          child: PrimaryButton(
+            label: 'Continue',
+            onPressed: () => _continue(key),
           ),
-          const SizedBox(height: 24),
-          PrimaryButton(label: 'Continue', onPressed: () => _continue(key)),
-        ],
-      ),
+        ),
+      ],
     );
   }
 
@@ -270,6 +327,9 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          if (ref.watch(catalogueProvider).value case final cat?)
+            Center(child: IdeaDeck(cover: posterData(d.summary, cat))),
+          const SizedBox(height: 20),
           Text('Final test', style: MxText.sub.copyWith(color: c.textMuted)),
           const SizedBox(height: 6),
           Semantics(
@@ -316,8 +376,95 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
       children: [
         content,
         if (celebrate)
-          IgnorePointer(child: Confetti(extra: hexColor(d.summary.tint))),
+          const IgnorePointer(child: Confetti()),
       ],
+    );
+  }
+}
+
+/// One step on the way: done with a tick, next with a gold edge, later dim.
+class _StepRow extends ConsumerWidget {
+  const _StepRow({
+    required this.node,
+    required this.titleId,
+    required this.order,
+  });
+
+  final JourneyNode node;
+  final String titleId;
+
+  /// 0 = just done, 1 = next, 2 = after that.
+  final int order;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final c = context.mx;
+    final cat = ref.watch(catalogueProvider).value;
+    final title = cat?.title(titleId);
+    final lesson = node.kind == JourneyKind.lesson;
+    return Opacity(
+      opacity: order == 2 ? 0.55 : 1,
+      child: Container(
+        padding: const EdgeInsets.all(14),
+        decoration: BoxDecoration(
+          color: c.surface,
+          borderRadius: BorderRadius.circular(MxRadius.emptyArt),
+          border: Border.all(
+            color: order == 1 ? c.accent : c.surface,
+            width: 2,
+          ),
+        ),
+        child: Row(
+          children: [
+            Container(
+              width: 48,
+              height: 48,
+              clipBehavior: Clip.antiAlias,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: c.surfaceRaised,
+                borderRadius: BorderRadius.circular(lesson ? 24 : 16),
+              ),
+              child: lesson && title != null
+                  ? TitleArt(
+                      data: titleArt(
+                        title,
+                        cat!.image,
+                        crop: PosterCrop.square,
+                      ),
+                    )
+                  : MxIcon(MxIcons.trophy, size: 22, color: c.accentText),
+            ),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    order == 0 ? '${node.label} done' : node.label,
+                    style: MxText.sub.copyWith(color: c.textMuted),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    node.description,
+                    style: MxText.rowTitle.copyWith(
+                      height: 1.25,
+                      color: c.text,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            if (order < 2)
+              MxIcon(
+                order == 0 ? MxIcons.check : MxIcons.chevronRight,
+                size: 20,
+                strokeWidth: order == 0 ? 3 : 2,
+                color: order == 0 ? c.success : c.textMuted,
+              ),
+          ],
+        ),
+      ),
     );
   }
 }

@@ -45,8 +45,10 @@ Future<void> _type(WidgetTester tester, String hint, String text) async {
   await tester.pump();
 }
 
-Future<void> _openSettings(WidgetTester tester) =>
-    _tap(tester, find.bySemanticsLabel('Settings'));
+Future<void> _openSettings(WidgetTester tester) async {
+  await _tap(tester, find.bySemanticsLabel('Profile'));
+  await _tap(tester, find.bySemanticsLabel('Settings'));
+}
 
 Finder get _home => find.bySemanticsLabel('Home');
 bool _createEnabled(WidgetTester tester) {
@@ -66,7 +68,7 @@ void main() {
     expect(find.text('Welcome back'), findsNothing);
     await _toSignIn(tester);
     expect(find.text('Continue with Google'), findsOneWidget);
-    expect(find.text('or with email'), findsOneWidget);
+    expect(find.text('or use your email'), findsOneWidget);
     expect(find.text('Forgot password?'), findsOneWidget);
     expect(find.textContaining('Apple'), findsNothing);
     expect(_home, findsNothing, reason: 'no tabs while signed out');
@@ -143,7 +145,7 @@ void main() {
     );
     await _toSignIn(tester);
     await _tap(tester, find.text('Create an account'));
-    expect(find.text('Create your account'), findsOneWidget);
+    expect(find.text('Shall I remember all this for you?'), findsOneWidget);
     expect(find.text('Forgot password?'), findsNothing);
     expect(find.widgetWithText(TextField, 'Your name'), findsNothing);
     expect(find.text('10 to 128 characters'), findsOneWidget);
@@ -289,7 +291,7 @@ void main() {
     );
     final refresh = h.store.values[TokenKeys.refreshToken]!;
     await _openSettings(tester);
-    expect(find.text('ACCOUNT'), findsOneWidget);
+    expect(find.text('Account'), findsOneWidget);
     expect(find.text(AppHarness.email), findsOneWidget);
 
     await _tap(tester, find.text('Sign out'));
@@ -460,7 +462,7 @@ void main() {
       );
       await _toSignIn(tester);
       await _tap(tester, find.text('Create an account'));
-      expect(find.text('Create your account'), findsOneWidget);
+      expect(find.text('Shall I remember all this for you?'), findsOneWidget);
       await _tap(tester, find.text('Sign in'));
       await _tap(tester, find.text('Forgot password?'));
       expect(find.text('Reset your password'), findsOneWidget);

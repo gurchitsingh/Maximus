@@ -79,6 +79,11 @@ class OnboardingController extends Notifier<OnboardingPicks> {
       .settingsDao
       .write(SettingKeys.onboardingStep, step.name);
 
+  Future<void> saveGoal(int lessons) => ref
+      .read(databaseProvider)
+      .settingsDao
+      .write(SettingKeys.dailyGoal, '$lessons');
+
   Future<void> saveFoundUs(FoundUs answer) => ref
       .read(databaseProvider)
       .settingsDao

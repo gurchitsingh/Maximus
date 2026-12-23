@@ -63,6 +63,19 @@ List<Override> _overrides({CreditsSource? credits}) => [
   ttsVoicesProvider.overrideWith((_) async => FakeVoices.voices),
 ];
 
+/// Settings is a long page: brings a row on screen first.
+Future<void> tapRow(WidgetTester tester, String label) async {
+  await showRow(tester, label);
+  await tapAndSettle(tester, find.text(label));
+}
+
+Future<void> showRow(WidgetTester tester, String label) =>
+    tester.scrollUntilVisible(
+      find.text(label),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+
 Future<void> tapAndSettle(WidgetTester tester, Finder f) async {
   await tester.ensureVisible(f);
   await tester.pump();
@@ -70,8 +83,10 @@ Future<void> tapAndSettle(WidgetTester tester, Finder f) async {
   await AppHarness.settle(tester);
 }
 
-Future<void> openSettings(WidgetTester tester) =>
-    tapAndSettle(tester, find.bySemanticsLabel('Settings'));
+Future<void> openSettings(WidgetTester tester) async {
+  await tapAndSettle(tester, find.bySemanticsLabel('Profile'));
+  await tapAndSettle(tester, find.bySemanticsLabel('Settings'));
+}
 
 void main() {
   test('app version constant matches pubspec.yaml', () {
@@ -127,13 +142,14 @@ void main() {
     for (final t in [
       'Voice',
       'Device default',
-      'Clear my data',
-      'Topics, scores, settings',
-      'About',
+      'About Maximus',
       'Version 1.0',
       'Credits',
+      'Clear my data',
+      'Topics, scores, settings',
     ]) {
-      expect(find.text(t), findsOneWidget, reason: t);
+      await showRow(tester, t);
+      expect(find.text(t), findsWidgets, reason: t);
     }
     await h.dispose(tester);
   });
@@ -144,7 +160,7 @@ void main() {
     usePixel8(tester);
     final h = await AppHarness.pump(tester, overrides: _overrides());
     await openSettings(tester);
-    await tapAndSettle(tester, find.text('Voice'));
+    await tapRow(tester, 'Voice');
     expect(find.text('English (US) 1'), findsOneWidget);
     await tapAndSettle(tester, find.text('English (India) 1'));
     final s = await AppHarness.run(tester, h.db.settingsDao.readAll);
@@ -157,8 +173,7 @@ void main() {
     usePixel8(tester);
     final h = await AppHarness.pump(tester, overrides: _overrides());
     await openSettings(tester);
-    await tapAndSettle(tester, find.text('About'));
-    expect(find.text('About Maximus'), findsOneWidget);
+    await tapRow(tester, 'About Maximus');
     expect(find.text('$appVersion (build $appBuild)'), findsOneWidget);
     await h.dispose(tester);
   });
@@ -169,8 +184,8 @@ void main() {
     usePixel8(tester);
     final h = await AppHarness.pump(tester, overrides: _overrides());
     await openSettings(tester);
-    await tapAndSettle(tester, find.text('Credits'));
-    expect(find.text('Figtree'), findsOneWidget);
+    await tapRow(tester, 'Credits');
+    expect(find.text('Lexend'), findsOneWidget);
     expect(
       find.textContaining('Creative Commons Attribution-ShareAlike'),
       findsOneWidget,
@@ -195,8 +210,8 @@ void main() {
       overrides: _overrides(credits: source),
     );
     await openSettings(tester);
-    await tapAndSettle(tester, find.text('Credits'));
-    expect(find.text('Figtree'), findsOneWidget);
+    await tapRow(tester, 'Credits');
+    expect(find.text('Lexend'), findsOneWidget);
     expect(find.text('Connect to load content credits.'), findsOneWidget);
     await h.dispose(tester);
   });
@@ -220,7 +235,7 @@ void main() {
     await openSettings(tester);
 
     // Cancel: nothing changes.
-    await tapAndSettle(tester, find.text('Clear my data'));
+    await tapRow(tester, 'Clear my data');
     expect(find.text('Clear my data?'), findsOneWidget);
     await tapAndSettle(tester, find.text('Keep my data'));
     expect(find.text('Clear my data?'), findsNothing);
@@ -233,7 +248,7 @@ void main() {
 
     // Confirm: personal tables and settings reset, content cache stays,
     // a new install id is made, the app leaves Settings.
-    await tapAndSettle(tester, find.text('Clear my data'));
+    await tapRow(tester, 'Clear my data');
     await tapAndSettle(
       tester,
       find.descendant(
@@ -267,7 +282,7 @@ void main() {
     );
     // The reset includes onboarding_done, so the app starts over with
     // onboarding (and has left Settings).
-    expect(find.text('Step 1 of 5'), findsOneWidget);
+    expect(find.bySemanticsLabel('Step 1 of 7'), findsOneWidget);
     expect(find.text('Settings'), findsNothing);
     await h.dispose(tester);
   });
@@ -292,4 +307,29 @@ void main() {
       expect((await offline.fonts()).map((f) => f.family), contains('Cinzel'));
     },
   );
+
+  testWidgets('daily goal, topics, vibration and name are saved', (
+    tester,
+  ) async {
+    usePixel8(tester);
+    final h = await AppHarness.pump(tester, overrides: _overrides());
+    await openSettings(tester);
+    Future<String?> stored(String k) =>
+        AppHarness.run(tester, () => h.db.settingsDao.read(k));
+
+    await tapRow(tester, 'Daily goal');
+    await tapAndSettle(tester, find.text('3 lessons'));
+    expect(await stored('daily_goal'), '3');
+    expect(find.text('3 lessons'), findsOneWidget);
+
+    await tapRow(tester, 'Vibration');
+    expect(await stored('vibration'), 'off');
+
+    await tapRow(tester, 'Name');
+    await tester.enterText(find.byType(TextField), 'Gurchit');
+    await tapAndSettle(tester, find.text('Save'));
+    expect(find.text('Gurchit'), findsOneWidget);
+    expect(h.backend.users[AppHarness.email]!.name, 'Gurchit');
+    await h.dispose(tester);
+  });
 }

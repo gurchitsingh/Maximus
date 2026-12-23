@@ -49,6 +49,12 @@ def user_json(u: User) -> dict:
             "has_google": u.google_sub is not None, "created_at": z(u.created_at)}
 
 
+def rename(db: Session, user: User, name: str | None) -> dict:
+    user.display_name = clean_name(name)
+    db.commit()
+    return user_json(user)
+
+
 def _issue(db: Session, user: User, now: datetime, family_id: uuid.UUID | None = None) -> dict:
     refresh = tokens.new_opaque()
     db.add(RefreshToken(user_id=user.id, token_hash=tokens.hash_opaque(refresh), family_id=family_id or uuid.uuid4(),

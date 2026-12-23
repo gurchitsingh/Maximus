@@ -7,7 +7,7 @@ import 'package:maximus/core/widgets/widgets.dart';
 import '../../helpers.dart';
 
 void main() {
-  testWidgets('no art: tinted gradient with both lettering lines', (
+  testWidgets('no art: tinted gradient with the name in normal case', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -15,8 +15,7 @@ void main() {
     );
     expect(find.byType(TintedGradient), findsOneWidget);
     expect(find.byType(CachedNetworkImage), findsNothing);
-    expect(find.text('ROMAN'), findsOneWidget);
-    expect(find.text('HISTORY'), findsOneWidget);
+    expect(find.text('Roman\nHistory'), findsOneWidget);
     expect(tester.getSize(find.byType(PosterCard)), const Size(128, 192));
   });
 

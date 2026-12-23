@@ -97,6 +97,7 @@ abstract final class MatchWeights {
   static const topicPick = 3.0;
   static const leaderPick = 3.0;
   static const leaderLink = 2.0;
+  static const ratingLove = 6.0;
   static const ratingUp = 4.0;
   static const ratingOkay = 0.0;
   static const ratingDown = -4.0;
@@ -177,6 +178,7 @@ List<_Signal> _collect(MatchSignals sig, Map<String, MatchTitle> byId) {
   }
   sig.ratings.forEach((id, v) {
     final (w, k) = switch (v) {
+      2 => (MatchWeights.ratingLove, SignalKind.ratingUp),
       1 => (MatchWeights.ratingUp, SignalKind.ratingUp),
       -1 => (MatchWeights.ratingDown, SignalKind.ratingDown),
       _ => (MatchWeights.ratingOkay, SignalKind.ratingOkay),

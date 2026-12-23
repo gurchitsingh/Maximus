@@ -3,7 +3,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 const _fonts = {
-  'Figtree': 'assets/fonts/Figtree/OFL.txt',
+  'Lexend': 'assets/fonts/Lexend/OFL.txt',
   'Cinzel': 'assets/fonts/Cinzel/OFL.txt',
   'Caveat Brush': 'assets/fonts/CaveatBrush/OFL.txt',
   'Big Shoulders Stencil Display': 'assets/fonts/BigShouldersStencil/OFL.txt',
