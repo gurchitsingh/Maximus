@@ -123,7 +123,7 @@ void main() {
 
   test('result copy follows the score bands', () {
     for (final s in [0, 1, 2]) {
-      expect(quizResultMessage(s), 'A start. The lessons will help.');
+      expect(quizResultMessage(s), 'Wanna try again?');
     }
     for (final s in [3, 4]) {
       expect(quizResultMessage(s), 'Good going. A few to revisit.');

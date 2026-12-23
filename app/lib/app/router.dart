@@ -2,6 +2,8 @@
 // and the topic shell; S7 adds the quiz; the chat is features/chat.
 // S18 adds Welcome, the sign-in routes and the auth redirect. First run:
 // Welcome, onboarding (no account), Sign up, Home.
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -29,6 +31,7 @@ import '../features/journey/journey_screen.dart';
 import '../features/library/library_lists.dart';
 import '../features/library/library_screen.dart';
 import '../features/library/my_topics.dart';
+import '../features/onboarding/onboarding_controller.dart';
 import '../features/onboarding/onboarding_data.dart';
 import '../features/onboarding/onboarding_screens.dart';
 import '../features/profile/profile_screen.dart';
@@ -107,6 +110,27 @@ Page<void> _fadePage(GoRouterState state, Widget child) => CustomTransitionPage(
   transitionDuration: MxMotion.fade,
   reverseTransitionDuration: MxMotion.fade,
   transitionsBuilder: (_, a, _, c) => FadeTransition(opacity: a, child: c),
+);
+
+/// A page that opens over another: it rises a little while it fades in, and
+/// sinks away on Back.
+Page<void> _risePage(GoRouterState state, Widget child) => CustomTransitionPage(
+  key: state.pageKey,
+  child: child,
+  transitionDuration: MxMotion.pageIn,
+  reverseTransitionDuration: MxMotion.fade,
+  transitionsBuilder: (context, a, _, c) => FadeTransition(
+    opacity: a,
+    child: MxMotion.reduced(context)
+        ? c
+        : SlideTransition(
+            position: Tween(
+              begin: const Offset(0, 0.06),
+              end: Offset.zero,
+            ).chain(CurveTween(curve: Curves.easeOutCubic)).animate(a),
+            child: c,
+          ),
+  ),
 );
 
 /// Screens reached with `go` have nothing under them, so Android Back would
@@ -299,7 +323,7 @@ GoRouter buildRouter({
           GoRoute(
             path: AppRoute.journey.path,
             name: AppRoute.journey.name,
-            pageBuilder: (_, state) => _fadePage(
+            pageBuilder: (_, state) => _risePage(
               state,
               JourneyScreen(titleId: state.pathParameters['titleId']!),
             ),
@@ -307,7 +331,7 @@ GoRouter buildRouter({
           GoRoute(
             path: AppRoute.journeyQuiz.path,
             name: AppRoute.journeyQuiz.name,
-            pageBuilder: (_, state) => _fadePage(
+            pageBuilder: (_, state) => _risePage(
               state,
               QuizScreen(
                 key: ValueKey('quiz:${state.pathParameters['quiz']}'),
@@ -319,7 +343,7 @@ GoRouter buildRouter({
           GoRoute(
             path: AppRoute.chat.path,
             name: AppRoute.chat.name,
-            pageBuilder: (_, state) => _fadePage(
+            pageBuilder: (_, state) => _risePage(
               state,
               ChatScreen(titleId: state.pathParameters['titleId']!),
             ),
@@ -327,7 +351,7 @@ GoRouter buildRouter({
           GoRoute(
             path: AppRoute.quiz.path,
             name: AppRoute.quiz.name,
-            pageBuilder: (_, state) => _fadePage(
+            pageBuilder: (_, state) => _risePage(
               state,
               QuizScreen(titleId: state.pathParameters['titleId']!),
             ),
@@ -335,7 +359,7 @@ GoRouter buildRouter({
           GoRoute(
             path: AppRoute.quizResult.path,
             name: AppRoute.quizResult.name,
-            pageBuilder: (_, state) => _fadePage(
+            pageBuilder: (_, state) => _risePage(
               state,
               QuizResultScreen(
                 titleId: state.pathParameters['titleId']!,
@@ -422,6 +446,24 @@ final routerProvider = Provider<GoRouter>((ref) {
     (_, _) => refresh.value++,
   );
   ref.listen(syncAuthBridgeProvider, (_, _) {});
+  // The first launch was redesigned (topics, leaders, a daily goal). Someone
+  // who finished the old one never chose a goal: they see the new one once.
+  void offerNewFirstLaunch() {
+    final settings = ref.read(settingsMapProvider).value;
+    if (settings == null ||
+        settings[SettingKeys.onboardingDone] != 'true' ||
+        settings[SettingKeys.dailyGoal] != null ||
+        ref.read(authControllerProvider) is! SignedIn ||
+        ref.read(syncStatusProvider).hydrating ||
+        ref.read(lastSyncedAtProvider).value == null) {
+      return;
+    }
+    unawaited(ref.read(onboardingProvider.notifier).startOver());
+  }
+
+  ref.listen(settingsMapProvider, (_, _) => offerNewFirstLaunch());
+  ref.listen(lastSyncedAtProvider, (_, _) => offerNewFirstLaunch());
+  ref.listen(syncStatusProvider, (_, _) => offerNewFirstLaunch());
   // Only a signed-in user is sent to onboarding, and only once it is known
   // that they need it: settings read, and the account pulled at least once
   // (14.5). Until then, Home.

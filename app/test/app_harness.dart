@@ -101,18 +101,24 @@ class AppHarness {
     if (signedIn) h.signInStored();
     if (onboarded) {
       // Clean, like a seeded default, so it is not an unsynced change.
-      await run(
-        tester,
-        () => h.db
-            .into(h.db.settings)
-            .insertOnConflictUpdate(
-              SettingsCompanion.insert(
-                key: 'onboarding_done',
-                value: 'true',
-                dirty: const Value(false),
+      for (final (key, value) in [
+        ('onboarding_done', 'true'),
+        // Without a goal it would be the old first launch, shown again.
+        ('daily_goal', '1'),
+      ]) {
+        await run(
+          tester,
+          () => h.db
+              .into(h.db.settings)
+              .insertOnConflictUpdate(
+                SettingsCompanion.insert(
+                  key: key,
+                  value: value,
+                  dirty: const Value(false),
+                ),
               ),
-            ),
-      );
+        );
+      }
     }
     if (signedIn && !onboarded) {
       // Signed in, onboarding is only decided after a first sync.

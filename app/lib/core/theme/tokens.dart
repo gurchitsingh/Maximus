@@ -273,6 +273,10 @@ abstract final class MxMotion {
   static const celebration = Duration(milliseconds: 1600);
   static const fade = Duration(milliseconds: 150);
 
+  /// A page rising into place over the one under it.
+  static const pageIn = Duration(milliseconds: 280);
+  static const barFill = Duration(milliseconds: 700);
+
   // Micro-interactions (core/widgets/micro_motion.dart).
   static const pressDown = Duration(milliseconds: 90);
   static const pressUp = Duration(milliseconds: 140);

@@ -736,9 +736,11 @@ class OnboardingReadyScreen extends ConsumerWidget {
                   Positioned(
                     right: 14,
                     top: 6,
-                    child: Transform.rotate(
-                      angle: 0.15,
-                      child: PosterCard(data: cover, width: 104),
+                    child: PopIn(
+                      child: Transform.rotate(
+                        angle: 0.15,
+                        child: PosterCard(data: cover, width: 104),
+                      ),
                     ),
                   ),
                 const Positioned(
@@ -760,7 +762,7 @@ class OnboardingReadyScreen extends ConsumerWidget {
           ),
           const SizedBox(height: 10),
           Text(
-            'Three minutes, then an idea to keep.',
+            'Two minutes, then an idea to keep.',
             textAlign: TextAlign.center,
             style: MxText.bodyL.copyWith(color: c.textMuted),
           ),

@@ -283,12 +283,18 @@ class JourneyPath extends StatelessWidget {
         }
         return SizedBox(
           height: step * nodes.length,
-          child: CustomPaint(
-            painter: _PathPainter(
-              centres: centres,
-              walked: walked,
-              done: c.success,
-              ahead: c.surfaceRaised,
+          // The last steps of the walk draw themselves on opening.
+          child: PlayOnce(
+            delay: const Duration(milliseconds: 200),
+            duration: const Duration(milliseconds: 900),
+            builder: (_, t, child) => CustomPaint(
+              painter: _PathPainter(
+                centres: centres,
+                walked: walked - (walked < 3 ? walked : 3) * (1 - t),
+                done: c.success,
+                ahead: c.surfaceRaised,
+              ),
+              child: child,
             ),
             child: Column(
               children: [
@@ -321,7 +327,9 @@ class _PathPainter extends CustomPainter {
   });
 
   final List<Offset> centres;
-  final int walked;
+
+  /// Steps walked; a fraction is part of the way to the next.
+  final double walked;
   final Color done;
   final Color ahead;
 
@@ -330,16 +338,22 @@ class _PathPainter extends CustomPainter {
     for (var i = 1; i < centres.length; i++) {
       final a = centres[i - 1], b = centres[i];
       final mid = (a.dy + b.dy) / 2;
-      canvas.drawPath(
-        Path()
-          ..moveTo(a.dx, a.dy)
-          ..cubicTo(a.dx, mid, b.dx, mid, b.dx, b.dy),
-        Paint()
-          ..color = i <= walked ? done : ahead
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 5
-          ..strokeCap = StrokeCap.round,
-      );
+      final path = Path()
+        ..moveTo(a.dx, a.dy)
+        ..cubicTo(a.dx, mid, b.dx, mid, b.dx, b.dy);
+      Paint line(Color color) => Paint()
+        ..color = color
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 5
+        ..strokeCap = StrokeCap.round;
+      final part = walked - (i - 1);
+      if (part < 1) canvas.drawPath(path, line(ahead));
+      if (part >= 1) {
+        canvas.drawPath(path, line(done));
+      } else if (part > 0) {
+        final m = path.computeMetrics().first;
+        canvas.drawPath(m.extractPath(0, m.length * part), line(done));
+      }
     }
   }
 
@@ -469,6 +483,7 @@ class JourneyNodeTile extends ConsumerWidget {
                 child: Stack(
                   clipBehavior: Clip.none,
                   children: [
+                    if (current) _Glow(size: _size, round: !quiz),
                     face,
                     if (done)
                       Positioned(
@@ -505,6 +520,38 @@ class JourneyNodeTile extends ConsumerWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// A ring that swells out of the next step three times, then rests.
+class _Glow extends StatelessWidget {
+  const _Glow({required this.size, required this.round});
+
+  final double size;
+  final bool round;
+
+  @override
+  Widget build(BuildContext context) {
+    final color = context.mx.accent;
+    return PlayOnce(
+      delay: const Duration(milliseconds: 900),
+      duration: const Duration(milliseconds: 3600),
+      curve: Curves.linear,
+      builder: (_, t, _) {
+        final wave = t >= 1 ? 1.0 : (t * 3) % 1;
+        return Transform.scale(
+          scale: 1 + 0.38 * Curves.easeOut.transform(wave),
+          child: Container(
+            width: size,
+            height: size,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(round ? size / 2 : 22),
+              color: color.withValues(alpha: t == 0 ? 0 : 0.4 * (1 - wave)),
+            ),
+          ),
+        );
+      },
     );
   }
 }

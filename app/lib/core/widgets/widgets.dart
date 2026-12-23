@@ -2,6 +2,7 @@
 export 'buttons.dart';
 export 'cards.dart';
 export 'chips.dart';
+export 'enter.dart';
 export 'match_badge.dart';
 export 'max.dart';
 export 'micro_motion.dart';

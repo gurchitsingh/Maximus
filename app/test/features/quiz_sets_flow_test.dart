@@ -79,6 +79,25 @@ Future<List<QuizQuestion>> _play(
 }
 
 void main() {
+  testWidgets('fewer than three right asks to try again', (tester) async {
+    usePixel8(tester);
+    final h = await _pump(tester);
+    await openJourney(tester);
+    await _openNode(tester, 'Quiz 1');
+    final d = await _detail(tester);
+    for (var i = 0; i < 5; i++) {
+      await _answer(tester, d, right: i < 2);
+      await _tap(tester, find.text(i == 4 ? 'See result' : 'Continue'));
+    }
+    expect(find.text('2 of 5'), findsOneWidget);
+    expect(find.text('Wanna try again?'), findsOneWidget);
+    expect(find.text('Nice work'), findsNothing);
+    expect(find.text('Continue'), findsOneWidget);
+    await _tap(tester, find.text('Try again'));
+    expect(find.text('1 of 5'), findsOneWidget);
+    await h.dispose(tester);
+  });
+
   testWidgets('mini quiz: 5 of the pair bank, feedback, lesson link, '
       'result, Continue, best score on the map', (tester) async {
     usePixel8(tester);

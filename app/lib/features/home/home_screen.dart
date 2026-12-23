@@ -160,6 +160,23 @@ class _HomeBar extends ConsumerWidget {
   }
 }
 
+/// A new topic every Monday, in catalogue order, the same for everyone.
+@visibleForTesting
+TitleSummary? topicOfTheWeek(List<TitleSummary> titles, DateTime day) {
+  final topics = [
+    for (final t in titles)
+      if (t.kind == 'topic') t,
+  ]..sort((a, b) => a.id.compareTo(b.id));
+  if (topics.isEmpty) return null;
+  // 1 January 2024 was a Monday. UTC, so a clock change never moves the day.
+  final days = DateTime.utc(
+    day.year,
+    day.month,
+    day.day,
+  ).difference(DateTime.utc(2024)).inDays;
+  return topics[(days / 7).floor() % topics.length];
+}
+
 class _HomeBody extends ConsumerWidget {
   const _HomeBody({required this.catalogue});
 
@@ -178,7 +195,9 @@ class _HomeBody extends ConsumerWidget {
     final otd = ref.watch(onThisDayProvider(day)).value;
     final otdTitle = c.title(otd?.featured.linkedTitleId ?? '');
     final hero = otdTitle ?? forYou.firstOrNull ?? c.titles.first;
-    final weekly = c.title(c.featuredId ?? '');
+    final weekly = topicOfTheWeek(c.titles, day);
+    // No picks, likes or lessons yet: nothing is "for you" so far.
+    final knownTaste = forYou.any((t) => match.pctOf(t.id) != null);
 
     // The two topic groups the person's matches fall in most.
     final groups = <String, int>{};
@@ -209,22 +228,28 @@ class _HomeBody extends ConsumerWidget {
           title: hero,
           catalogue: c,
           onThisDay: otdTitle == null ? null : otd,
+          picked: match.pctOf(hero.id) != null,
           onTap: () => open(hero.id),
         ),
-        Padding(
-          padding: const EdgeInsets.fromLTRB(20, 6, 20, 0),
-          child: Text(
-            greetingLine(now, ref.watch(currentUserProvider)?.displayName),
-            style: MxText.body.copyWith(color: context.mx.textMuted),
+        Enter(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 6, 20, 0),
+            child: Text(
+              greetingLine(now, ref.watch(currentUserProvider)?.displayName),
+              style: MxText.body.copyWith(color: context.mx.textMuted),
+            ),
           ),
         ),
-        _ContinueSlot(catalogue: c),
-        PosterRow(
-          title: 'Topics for you',
+        Enter(order: 1, child: _ContinueSlot(catalogue: c)),
+        Enter(
+          order: 2,
+          child: PosterRow(
+          title: knownTaste ? 'Topics for you' : 'Topics to start with',
           posterWidth: 137,
           items: [for (final t in forYou) item(t)],
-          onTap: open,
-          onSeeAll: () => context.go(AppRoute.explore.path),
+            onTap: open,
+            onSeeAll: () => context.go(AppRoute.explore.path),
+          ),
         ),
         const FactOfTheDayCard(),
         // A date no topic covers still gets its card, just not the picture.

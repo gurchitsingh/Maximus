@@ -11,10 +11,14 @@ class MxProgressBar extends StatelessWidget {
     this.fill,
     this.track,
     this.quiz = false,
+    this.from = 0,
   });
 
   /// 0..1.
   final double value;
+
+  /// Where the bar starts to fill from when it first shows.
+  final double from;
 
   /// Defaults to accent. Topic rows pass the topic tint.
   final Color? fill;
@@ -37,9 +41,17 @@ class MxProgressBar extends StatelessWidget {
           borderRadius: r,
         ),
         alignment: Alignment.centerLeft,
-        child: FractionallySizedBox(
-          widthFactor: value.clamp(0, 1).toDouble(),
-          heightFactor: 1,
+        child: TweenAnimationBuilder(
+          tween: Tween(begin: from, end: value.clamp(0, 1).toDouble()),
+          duration: MxMotion.reduced(context)
+              ? Duration.zero
+              : MxMotion.barFill,
+          curve: Curves.easeOutCubic,
+          builder: (_, v, child) => FractionallySizedBox(
+            widthFactor: v,
+            heightFactor: 1,
+            child: child,
+          ),
           child: DecoratedBox(
             decoration: BoxDecoration(
               color: fill ?? c.accentOnLight,

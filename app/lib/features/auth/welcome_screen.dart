@@ -35,28 +35,14 @@ class WelcomeScreen extends ConsumerWidget {
   }
 }
 
-/// While the session loads: the mark and one line.
+/// While the session loads: the mark alone, just where Android's own splash
+/// draws it, so the two read as one.
 class _Opening extends StatelessWidget {
   const _Opening();
 
   @override
-  Widget build(BuildContext context) => Center(
-    child: Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 48),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          const MxLogo(size: 118, color: MxFixed.ring),
-          const SizedBox(height: 34),
-          Text(
-            'History is made by people who did not know how it would end.',
-            textAlign: TextAlign.center,
-            style: MxText.bodyL.copyWith(color: context.mx.textMuted),
-          ),
-        ],
-      ),
-    ),
-  );
+  Widget build(BuildContext context) =>
+      const Center(child: MxLogo(size: 118, color: MxFixed.ring));
 }
 
 /// A painting that fades into the page, the name, and the two ways in.
@@ -76,9 +62,11 @@ class _Welcome extends ConsumerWidget {
             right: 0,
             top: 0,
             height: h * 0.66,
-            child: const PosterImage(
-              titleId: 'ancient-greece',
-              fallback: SizedBox.shrink(),
+            child: const SlowZoom(
+              child: PosterImage(
+                titleId: 'ancient-greece',
+                fallback: SizedBox.shrink(),
+              ),
             ),
           ),
           Positioned(
@@ -123,7 +111,7 @@ class _Welcome extends ConsumerWidget {
                     ),
                     const SizedBox(height: 12),
                     Text(
-                      'History in three-minute lessons.',
+                      'History in two-minute lessons.',
                       textAlign: TextAlign.center,
                       style: MxText.bodyL.copyWith(color: c.text),
                     ),

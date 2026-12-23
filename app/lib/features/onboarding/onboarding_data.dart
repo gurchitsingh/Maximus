@@ -73,12 +73,13 @@ abstract final class OnboardingInterests {
   static const max = 5;
 }
 
-/// Lessons a day, with the time they take.
+/// Lessons a day, with the time they take: a lesson is about 200 words, so
+/// one to two minutes.
 abstract final class OnboardingGoals {
   static const all = <int, String>{
-    1: 'about 3 min',
-    2: 'about 6 min',
-    3: 'about 9 min',
+    1: 'about 2 min',
+    2: 'about 4 min',
+    3: 'about 6 min',
   };
 
   static String label(int n) => n == 1 ? '1 lesson' : '$n lessons';

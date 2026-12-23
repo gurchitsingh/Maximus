@@ -52,6 +52,8 @@ class MxSheetPage<T> extends Page<T> {
   final WidgetBuilder builder;
   final Widget? banner;
 
+  static const _open = 0.96;
+
   @override
   Route<T> createRoute(BuildContext context) => ModalBottomSheetRoute<T>(
     settings: this,
@@ -63,15 +65,34 @@ class MxSheetPage<T> extends Page<T> {
     sheetAnimationStyle: MxMotion.reduced(context)
         ? AnimationStyle.noAnimation
         : null,
-    builder: (ctx) => MxSheetFrame(banner: banner, child: builder(ctx)),
+    // At the top of its page, pulling down carries the whole sheet with the
+    // finger; let go past a quarter of the way, or flick, and it closes.
+    builder: (ctx) => DraggableScrollableSheet(
+      expand: false,
+      initialChildSize: _open,
+      maxChildSize: _open,
+      minChildSize: _open * 0.5,
+      snap: true,
+      builder: (ctx, scroll) => MxSheetFrame(
+        banner: banner,
+        controller: scroll,
+        child: builder(ctx),
+      ),
+    ),
   );
 }
 
 /// The visual frame of a sheet. Separate so the gallery can show it inline.
 class MxSheetFrame extends StatelessWidget {
-  const MxSheetFrame({super.key, required this.child, this.banner});
+  const MxSheetFrame({
+    super.key,
+    required this.child,
+    this.banner,
+    this.controller,
+  });
 
   final Widget child;
+  final ScrollController? controller;
   final Widget? banner;
 
   static const radius = BorderRadius.vertical(
@@ -93,6 +114,7 @@ class MxSheetFrame extends StatelessWidget {
         child: ClipRRect(
           borderRadius: radius,
           child: SingleChildScrollView(
+            controller: controller,
             child: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.stretch,
