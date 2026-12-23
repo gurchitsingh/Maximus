@@ -113,7 +113,7 @@ class QuestionOfTheDay extends ConsumerWidget {
                   ),
                 ),
               ),
-              const Max(MaxPose.think, height: 132),
+              const Max(MaxPose.think, height: 164),
             ],
           ),
         ),

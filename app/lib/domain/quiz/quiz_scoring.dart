@@ -38,11 +38,17 @@ class QuizAttempt {
   ];
 }
 
+const tryAgainMessage = 'Wanna try again?';
+
+/// Fewer than three right (and not all of them): offer another go instead of
+/// praise.
+bool isLowScore(int score, int total) => score < 3 && score < total;
+
 /// The result line under the score.
 String quizResultMessage(int score) => switch (score) {
   >= 5 => 'Ave! Very nicely done.',
   >= 3 => 'Good going. A few to revisit.',
-  _ => 'A start. The lessons will help.',
+  _ => tryAgainMessage,
 };
 
 /// A perfect or near-perfect score gets one gentle confetti (owner, S7).

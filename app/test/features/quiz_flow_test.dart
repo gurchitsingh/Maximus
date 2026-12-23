@@ -174,7 +174,7 @@ void main() {
     final second = await _play(tester, d, rightCount: 0);
     expect(second.take(4).toSet(), unseen);
     expect(find.text('0 out of 6'), findsOneWidget);
-    expect(find.text('A start. The lessons will help.'), findsOneWidget);
+    expect(find.text('Wanna try again?'), findsOneWidget);
     expect(find.byType(Confetti), findsNothing);
 
     // Profile keeps the best attempt.

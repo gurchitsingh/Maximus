@@ -56,12 +56,14 @@ class FeedCard extends StatelessWidget {
                     height: art,
                     child: image == null
                         // No photo of its own: the topic's painting.
-                        ? TitleArt(
-                            data: ArtData(
-                              bg: _plainCard,
-                              tint: _plainCard,
-                              titleId: t.id,
-                              crop: PosterCrop.poster,
+                        ? SlowZoom(
+                            child: TitleArt(
+                              data: ArtData(
+                                bg: _plainCard,
+                                tint: _plainCard,
+                                titleId: t.id,
+                                crop: PosterCrop.poster,
+                              ),
                             ),
                           )
                         : TitleArt(data: imageArt(t, image)),
@@ -111,7 +113,13 @@ class FeedCard extends StatelessWidget {
                             crossAxisAlignment: CrossAxisAlignment.end,
                             children: [
                               Expanded(
-                                child: _FactText(entry.fact.text, year: year),
+                                child: Enter(
+                                  order: 1,
+                                  child: _FactText(
+                                    entry.fact.text,
+                                    year: year,
+                                  ),
+                                ),
                               ),
                               const SizedBox(width: 12),
                               _FeedActions(

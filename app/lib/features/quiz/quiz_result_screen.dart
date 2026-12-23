@@ -216,6 +216,7 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
     final rows = here < 0
         ? const <JourneyNode>[]
         : nodes.skip(here).take(3).toList();
+    final low = isLowScore(r.score, r.total);
     return Column(
       children: [
         Expanded(
@@ -230,13 +231,19 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     crossAxisAlignment: CrossAxisAlignment.end,
                     children: [
-                      const Max(MaxPose.celebrate, height: 108),
+                      Max(
+                        low ? MaxPose.shrug : MaxPose.celebrate,
+                        height: 108,
+                      ),
                       if (title != null)
-                        Transform.rotate(
-                          angle: 0.14,
-                          child: PosterCard(
-                            data: posterData(title, cat!),
-                            width: 72,
+                        PopIn(
+                          order: 1,
+                          child: Transform.rotate(
+                            angle: 0.14,
+                            child: PosterCard(
+                              data: posterData(title, cat!),
+                              width: 72,
+                            ),
                           ),
                         ),
                     ],
@@ -246,16 +253,19 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
                 Semantics(
                   header: true,
                   child: Text(
-                    'Nice work',
+                    low ? tryAgainMessage : 'Nice work',
                     textAlign: TextAlign.center,
                     style: MxText.display.copyWith(color: c.text),
                   ),
                 ),
                 const SizedBox(height: 10),
-                Text(
-                  '${r.score} of ${r.total}',
-                  textAlign: TextAlign.center,
-                  style: MxText.cardTitle.copyWith(color: c.accentText),
+                CountUp(
+                  value: r.score,
+                  builder: (_, n) => Text(
+                    '$n of ${r.total}',
+                    textAlign: TextAlign.center,
+                    style: MxText.cardTitle.copyWith(color: c.accentText),
+                  ),
                 ),
                 const SizedBox(height: 4),
                 Text(
@@ -270,7 +280,14 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
                 const SizedBox(height: 24),
                 for (final (i, n) in rows.indexed) ...[
                   if (i > 0) const SizedBox(height: 12),
-                  _StepRow(node: n, titleId: widget.titleId, order: i),
+                  Enter(
+                    order: i + 2,
+                    child: _StepRow(
+                      node: n,
+                      titleId: widget.titleId,
+                      order: i,
+                    ),
+                  ),
                 ],
               ],
             ),
@@ -278,19 +295,33 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
         ),
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
-          child: PrimaryButton(
-            label: 'Continue',
-            onPressed: () => _continue(key),
-          ),
+          child: low
+              ? Column(
+                  children: [
+                    PrimaryButton(
+                      label: 'Try again',
+                      onPressed: () => _retake(key),
+                    ),
+                    MxTextButton(
+                      label: 'Continue',
+                      style: MxTextButtonStyle.plain,
+                      onPressed: () => _continue(key),
+                    ),
+                  ],
+                )
+              : PrimaryButton(
+                  label: 'Continue',
+                  onPressed: () => _continue(key),
+                ),
         ),
       ],
     );
   }
 
-  void _retake() => context.pushReplacement(
+  void _retake(String key) => context.pushReplacement(
     AppRoute.journeyQuiz.location({
       'titleId': widget.titleId,
-      'quiz': finalQuizKey,
+      'quiz': key,
     }),
   );
 
@@ -345,7 +376,10 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
             style: MxText.rowTitle.copyWith(color: c.text),
           ),
           const SizedBox(height: 6),
-          Text(band.line, style: MxText.readerHeading.copyWith(color: c.text)),
+          Text(
+            isLowScore(r.score, r.total) ? tryAgainMessage : band.line,
+            style: MxText.readerHeading.copyWith(color: c.text),
+          ),
           if (reread.isNotEmpty) ...[
             const SizedBox(height: 20),
             Semantics(
@@ -362,7 +396,8 @@ class _QuizResultScreenState extends ConsumerState<QuizResultScreen> {
             ],
           ],
           const SizedBox(height: 16),
-          PrimaryButton(label: 'Retake', onPressed: _retake),
+          PrimaryButton(label: 'Retake', onPressed: () => _retake(finalQuizKey),
+          ),
           const SizedBox(height: 10),
           SecondaryButton(
             label: 'Read again',

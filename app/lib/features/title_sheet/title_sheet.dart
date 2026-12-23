@@ -66,7 +66,11 @@ class TitleSheet extends ConsumerWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         const SizedBox(height: 6),
-        Center(child: PosterCard(data: posterData(t, cat), width: 164)),
+        Center(
+          child: PopIn(
+            child: PosterCard(data: posterData(t, cat), width: 164),
+          ),
+        ),
         if (reading) ...[
           const SizedBox(height: 18),
           Center(

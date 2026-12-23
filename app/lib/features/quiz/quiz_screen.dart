@@ -278,7 +278,11 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
               children: [
                 Row(
                   children: [
-                    Expanded(child: MxProgressBar(value: filled, quiz: true)),
+                    Expanded(child: MxProgressBar(
+                        value: filled,
+                        from: _index / _questions.length,
+                        quiz: true,
+                      )),
                     const SizedBox(width: 12),
                     Text(
                       '${_index + 1} of ${_questions.length}',
@@ -313,15 +317,19 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                 const SizedBox(height: 22),
                 for (var i = 0; i < q.options.length; i++) ...[
                   if (i > 0) const SizedBox(height: 10),
-                  AnswerMotion(
+                  // Dealt out one after the other.
+                  Enter(
                     key: ValueKey('${q.id}:$i'),
-                    state: stateOf(i),
-                    picked: picked == i,
-                    dimmed: answered && picked != i && i != q.correctIndex,
-                    child: AnswerOption(
-                      label: q.options[i],
+                    order: i,
+                    child: AnswerMotion(
                       state: stateOf(i),
-                      onPressed: answered ? null : () => _answer(i),
+                      picked: picked == i,
+                      dimmed: answered && picked != i && i != q.correctIndex,
+                      child: AnswerOption(
+                        label: q.options[i],
+                        state: stateOf(i),
+                        onPressed: answered ? null : () => _answer(i),
+                      ),
                     ),
                   ),
                 ],

@@ -19,11 +19,15 @@ class HomeHero extends StatelessWidget {
     required this.catalogue,
     required this.onTap,
     this.onThisDay,
+    this.picked = true,
   });
 
   final TitleSummary title;
   final Catalogue catalogue;
   final OnThisDay? onThisDay;
+
+  /// The person's own choices led here; false before they made any.
+  final bool picked;
   final VoidCallback onTap;
 
   @override
@@ -32,7 +36,7 @@ class HomeHero extends StatelessWidget {
     final otd = onThisDay;
     final event = otd?.featured;
     final tag = event == null
-        ? 'Picked for you'
+        ? (picked ? 'Picked for you' : 'A good place to start')
         : 'On this day, ${event.year < 0 ? '${-event.year} BCE' : event.year}';
     final heading = event?.text ?? title.name;
     final link = event == null ? 'Start here' : 'Read ${title.name}';
@@ -50,11 +54,13 @@ class HomeHero extends StatelessWidget {
             alignment: Alignment.bottomLeft,
             children: [
               Positioned.fill(
-                child: TitleArt(
-                  data: titleArt(
-                    title,
-                    catalogue.image,
-                    crop: PosterCrop.poster,
+                child: SlowZoom(
+                  child: TitleArt(
+                    data: titleArt(
+                      title,
+                      catalogue.image,
+                      crop: PosterCrop.poster,
+                    ),
                   ),
                 ),
               ),
@@ -149,7 +155,7 @@ class HomeHero extends StatelessWidget {
   }
 }
 
-/// A warm band, the same every week: its cover, Max looking at it, and one
+/// A warm band with this week's topic (a new one every Monday): its cover, Max looking at it, and one
 /// line about it.
 class TopicOfTheWeek extends StatelessWidget {
   const TopicOfTheWeek({

@@ -160,6 +160,8 @@ class _MaxState extends State<Max> with SingleTickerProviderStateMixin {
       width: w,
       fit: BoxFit.contain,
       gaplessPlayback: true,
+      // Large pictures shown small: smooth, not jagged.
+      filterQuality: FilterQuality.medium,
       excludeFromSemantics: true,
       // A missing picture leaves its space empty, never an error box.
       errorBuilder: (_, _, _) => SizedBox(height: h, width: w),

@@ -125,10 +125,21 @@ class OnboardingController extends Notifier<OnboardingPicks> {
 
   /// Marks onboarding done (stored locally, synced). Signed in, the router
   /// then leaves the onboarding routes for Home on its own.
-  Future<void> finish() => ref
-      .read(databaseProvider)
-      .settingsDao
-      .write(SettingKeys.onboardingDone, 'true');
+  Future<void> finish() async {
+    final dao = ref.read(databaseProvider).settingsDao;
+    // Skipping the goal keeps the gentlest one.
+    if (await dao.read(SettingKeys.dailyGoal) == null) await saveGoal(1);
+    await dao.write(SettingKeys.onboardingDone, 'true');
+  }
+
+  /// The first launch again, from its first page.
+  Future<void> startOver() async {
+    await saveStep(OnboardingStep.story);
+    await ref
+        .read(databaseProvider)
+        .settingsDao
+        .write(SettingKeys.onboardingDone, 'false');
+  }
 }
 
 final onboardingProvider =

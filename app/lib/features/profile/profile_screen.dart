@@ -283,19 +283,28 @@ class _Collected extends ConsumerWidget {
                       alignment: Alignment.center,
                       children: [
                         for (final (i, d) in covers.indexed.toList().reversed)
-                          Transform.translate(
-                            offset: Offset(
-                              // Two covers lean on each other; three fan out.
-                              covers.length == 2
-                                  ? const [44.0, -52.0][i]
-                                  : const [0.0, -88.0, 88.0][i],
-                              const [8.0, 18.0, 18.0][i],
+                          // They open from one pile.
+                          PlayOnce(
+                            delay: const Duration(milliseconds: 150),
+                            duration: const Duration(milliseconds: 650),
+                            curve: Curves.easeOutBack,
+                            child: PosterCard(
+                              data: d,
+                              width: i == 0 ? 132 : 112,
                             ),
-                            child: Transform.rotate(
-                              angle: const [-0.09, -0.2, 0.16][i],
-                              child: PosterCard(
-                                data: d,
-                                width: i == 0 ? 132 : 112,
+                            builder: (_, t, child) => Transform.translate(
+                              offset: Offset(
+                                // Two covers lean on each other; three fan
+                                // out.
+                                t *
+                                    (covers.length == 2
+                                        ? const [44.0, -52.0][i]
+                                        : const [0.0, -88.0, 88.0][i]),
+                                const [8.0, 18.0, 18.0][i],
+                              ),
+                              child: Transform.rotate(
+                                angle: t * const [-0.09, -0.2, 0.16][i],
+                                child: child,
                               ),
                             ),
                           ),
@@ -311,9 +320,12 @@ class _Collected extends ConsumerWidget {
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.end,
               children: [
-                Text(
-                  '$lessons',
-                  style: MxText.display.copyWith(color: c.text),
+                CountUp(
+                  value: lessons,
+                  builder: (_, n) => Text(
+                    '$n',
+                    style: MxText.display.copyWith(color: c.text),
+                  ),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
