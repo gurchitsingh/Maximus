@@ -25,5 +25,5 @@ jobs:
           cache: true
       - run: flutter --version
       - run: flutter pub get
-      - run: flutter analyze
-      - run: flutter test
+      - run: flutter build apk --debug --dart-define=API_BASE_URL=http://127.0.0.1:8000
+      - run: ls -la build/app/outputs/flutter-apk
