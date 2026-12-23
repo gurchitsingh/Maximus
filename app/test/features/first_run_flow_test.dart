@@ -153,7 +153,7 @@ const _picks = {
 };
 
 /// An account that finished onboarding on another phone.
-FakeAuthBackend _veteran() {
+FakeAuthBackend _veteran({bool goal = true}) {
   final at = DateTime.utc(2026, 12, 1);
   final b = FakeAuthBackend();
   final u = b.addUser(AppHarness.email, password: AppHarness.password);
@@ -166,6 +166,9 @@ FakeAuthBackend _veteran() {
       'position': 0,
       'picked_at': zTime(at),
     }, at);
+  if (goal) {
+    b.sync.put(u.id, SyncKind.setting, 'daily_goal', {'value': '2'}, at);
+  }
   return b;
 }
 
@@ -303,6 +306,23 @@ void main() {
   });
 
   group('onboarding is shown once', () {
+    testWidgets('an account from before the daily goal sees the new first '
+        'launch, once', (tester) async {
+      final h = await _start(tester, backend: _veteran(goal: false));
+      await _tap(tester, find.text('I already have an account'));
+      await _signIn(tester);
+      await AppHarness.settle(tester);
+      expect(_path(tester), '/onboarding/story');
+      for (var i = 0; i < 6; i++) {
+        await _tap(tester, find.text(i == 0 ? 'Continue' : 'Skip'));
+      }
+      await _tap(tester, find.text('Continue'));
+      expect(find.byType(HomeScreen), findsOneWidget);
+      expect(await _setting(tester, h, 'daily_goal'), '1');
+      // Skipping kept the picks the account already had.
+      expect(_accountPicks(h, AppHarness.email), {'topic_pick:roman-history'});
+    });
+
     testWidgets('a finished account never sees it while the first sync '
         'fails', (tester) async {
       final backend = _veteran()..sync.failPulls = true;
