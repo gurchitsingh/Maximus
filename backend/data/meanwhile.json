@@ -1,6 +1,190 @@
 {
   "years": [
     {
+      "year": -305,
+      "places": [
+        {
+          "place": "India",
+          "text": "Around now, Chandragupta allies with Seleucus.",
+          "image": "topic:ancient-india",
+          "lesson": {
+            "title_id": "ancient-india",
+            "index": 1
+          }
+        },
+        {
+          "place": "Egypt",
+          "text": "Ptolemy declares himself ruler of Egypt.",
+          "image": "topic:ancient-egypt",
+          "lesson": {
+            "title_id": "ancient-egypt",
+            "index": 10
+          }
+        }
+      ]
+    },
+    {
+      "year": -48,
+      "places": [
+        {
+          "place": "Pharsalus",
+          "text": "Julius Caesar beats his rival Pompey.",
+          "image": "leader:julius-caesar",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 3
+          }
+        },
+        {
+          "place": "Alexandria",
+          "text": "Cleopatra meets Julius Caesar in the royal palace.",
+          "image": "leader:cleopatra-vii",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 3
+          }
+        }
+      ]
+    },
+    {
+      "year": 1348,
+      "places": [
+        {
+          "place": "Italy",
+          "text": "Plague reaches Genoa, Pisa and Venice.",
+          "image": "topic:black-death",
+          "lesson": {
+            "title_id": "black-death",
+            "index": 2
+          }
+        },
+        {
+          "place": "England",
+          "text": "Plague crosses the Channel from France.",
+          "image": "topic:black-death",
+          "lesson": {
+            "title_id": "black-death",
+            "index": 3
+          }
+        }
+      ]
+    },
+    {
+      "year": 1453,
+      "places": [
+        {
+          "place": "Constantinople",
+          "text": "The Ottomans capture the city.",
+          "image": "topic:ottoman-empire",
+          "lesson": {
+            "title_id": "ottoman-empire",
+            "index": 4
+          }
+        },
+        {
+          "place": "Italy",
+          "text": "Greek scholars flee west with old manuscripts.",
+          "image": "topic:renaissance",
+          "lesson": {
+            "title_id": "renaissance",
+            "index": 2
+          }
+        }
+      ]
+    },
+    {
+      "year": 1665,
+      "places": [
+        {
+          "place": "Purandar",
+          "text": "Shivaji Maharaj signs a treaty with the Mughals.",
+          "image": "leader:shivaji-maharaj",
+          "lesson": {
+            "title_id": "maratha-empire",
+            "index": 3
+          }
+        },
+        {
+          "place": "London",
+          "text": "Plague strikes the city again.",
+          "image": "topic:black-death",
+          "lesson": {
+            "title_id": "black-death",
+            "index": 9
+          }
+        }
+      ]
+    },
+    {
+      "year": 1666,
+      "places": [
+        {
+          "place": "Agra",
+          "text": "Shivaji Maharaj escapes from house arrest.",
+          "image": "leader:shivaji-maharaj",
+          "lesson": {
+            "title_id": "maratha-empire",
+            "index": 4
+          }
+        },
+        {
+          "place": "London",
+          "text": "The Great Fire burns many of the city's records.",
+          "image": "topic:black-death",
+          "lesson": {
+            "title_id": "black-death",
+            "index": 9
+          }
+        }
+      ]
+    },
+    {
+      "year": 1720,
+      "places": [
+        {
+          "place": "India",
+          "text": "Bajirao becomes Peshwa, or prime minister.",
+          "image": "topic:maratha-empire",
+          "lesson": {
+            "title_id": "maratha-empire",
+            "index": 8
+          }
+        },
+        {
+          "place": "Marseille",
+          "text": "A ship brings plague to the port.",
+          "image": "topic:black-death",
+          "lesson": {
+            "title_id": "black-death",
+            "index": 10
+          }
+        }
+      ]
+    },
+    {
+      "year": 1789,
+      "places": [
+        {
+          "place": "Paris",
+          "text": "Louis XVI summons the Estates General.",
+          "image": "topic:french-revolution",
+          "lesson": {
+            "title_id": "french-revolution",
+            "index": 2
+          }
+        },
+        {
+          "place": "United States",
+          "text": "The new Constitution takes effect.",
+          "image": "topic:american-revolution",
+          "lesson": {
+            "title_id": "american-revolution",
+            "index": 10
+          }
+        }
+      ]
+    },
+    {
       "year": 1799,
       "places": [
         {
@@ -51,6 +235,245 @@
           "lesson": {
             "title_id": "industrial-revolution",
             "index": 1
+          }
+        }
+      ]
+    },
+    {
+      "year": 1830,
+      "places": [
+        {
+          "place": "Amritsar",
+          "text": "Ranjit Singh has Harmandir Sahib covered in gold leaf.",
+          "image": "topic:sikh-history",
+          "lesson": {
+            "title_id": "sikh-history",
+            "index": 11
+          }
+        },
+        {
+          "place": "England",
+          "text": "The Liverpool to Manchester railway opens.",
+          "image": "topic:industrial-revolution",
+          "lesson": {
+            "title_id": "industrial-revolution",
+            "index": 7
+          }
+        }
+      ]
+    },
+    {
+      "year": 1839,
+      "places": [
+        {
+          "place": "Lahore",
+          "text": "Ranjit Singh dies after ruling for almost forty years.",
+          "image": "leader:ranjit-singh",
+          "lesson": {
+            "title_id": "sikh-history",
+            "index": 11
+          }
+        },
+        {
+          "place": "Constantinople",
+          "text": "The Sultan issues a reform edict.",
+          "image": "topic:ottoman-empire",
+          "lesson": {
+            "title_id": "ottoman-empire",
+            "index": 10
+          }
+        }
+      ]
+    },
+    {
+      "year": 1858,
+      "places": [
+        {
+          "place": "India",
+          "text": "The British Crown takes over rule of the country.",
+          "image": "topic:indian-independence",
+          "lesson": {
+            "title_id": "indian-independence",
+            "index": 2
+          }
+        },
+        {
+          "place": "Britain",
+          "text": "Parliament passes the Government of India Act.",
+          "image": "topic:british-empire",
+          "lesson": {
+            "title_id": "british-empire",
+            "index": 8
+          }
+        }
+      ]
+    },
+    {
+      "year": 1905,
+      "places": [
+        {
+          "place": "India",
+          "text": "Lord Curzon divides Bengal in two.",
+          "image": "topic:indian-independence",
+          "lesson": {
+            "title_id": "indian-independence",
+            "index": 3
+          }
+        },
+        {
+          "place": "Russia",
+          "text": "Many peasants seize land and tools.",
+          "image": "topic:russian-revolution",
+          "lesson": {
+            "title_id": "russian-revolution",
+            "index": 2
+          }
+        }
+      ]
+    },
+    {
+      "year": 1919,
+      "places": [
+        {
+          "place": "India",
+          "text": "The Rowlatt Act is passed and Indians protest.",
+          "image": "topic:indian-independence",
+          "lesson": {
+            "title_id": "indian-independence",
+            "index": 4
+          }
+        },
+        {
+          "place": "France",
+          "text": "The peace treaty is signed at Versailles.",
+          "image": "topic:ww1",
+          "lesson": {
+            "title_id": "ww1",
+            "index": 12
+          }
+        }
+      ]
+    },
+    {
+      "year": 1930,
+      "places": [
+        {
+          "place": "India",
+          "text": "Gandhi breaks the salt law at Dandi.",
+          "image": "topic:indian-independence",
+          "lesson": {
+            "title_id": "indian-independence",
+            "index": 7
+          }
+        },
+        {
+          "place": "New York",
+          "text": "The Bank of United States fails after a run.",
+          "image": "topic:great-depression",
+          "lesson": {
+            "title_id": "great-depression",
+            "index": 4
+          }
+        }
+      ]
+    },
+    {
+      "year": 1947,
+      "places": [
+        {
+          "place": "India",
+          "text": "India and Pakistan become independent.",
+          "image": "topic:indian-independence",
+          "lesson": {
+            "title_id": "indian-independence",
+            "index": 12
+          }
+        },
+        {
+          "place": "Britain",
+          "text": "The Prime Minister names the last Viceroy of India.",
+          "image": "topic:british-empire",
+          "lesson": {
+            "title_id": "indian-independence",
+            "index": 12
+          }
+        }
+      ]
+    },
+    {
+      "year": 1949,
+      "places": [
+        {
+          "place": "India",
+          "text": "India agrees to stay in the Commonwealth.",
+          "image": "topic:indian-independence",
+          "lesson": {
+            "title_id": "british-empire",
+            "index": 11
+          }
+        },
+        {
+          "place": "Berlin",
+          "text": "The Soviets lift the blockade.",
+          "image": "topic:cold-war",
+          "lesson": {
+            "title_id": "cold-war",
+            "index": 3
+          }
+        }
+      ]
+    },
+    {
+      "year": 1961,
+      "places": [
+        {
+          "place": "United States",
+          "text": "Kennedy sets the goal of landing on the Moon.",
+          "image": "topic:space-history",
+          "lesson": {
+            "title_id": "space-history",
+            "index": 4
+          }
+        },
+        {
+          "place": "Berlin",
+          "text": "East Germany begins building the Berlin Wall.",
+          "image": "topic:cold-war",
+          "lesson": {
+            "title_id": "cold-war",
+            "index": 5
+          }
+        },
+        {
+          "place": "Egypt",
+          "text": "Tours of Tutankhamun's tomb are allowed.",
+          "image": "topic:ancient-egypt",
+          "lesson": {
+            "title_id": "ancient-egypt",
+            "index": 8
+          }
+        }
+      ]
+    },
+    {
+      "year": 1968,
+      "places": [
+        {
+          "place": "India",
+          "text": "The Green Revolution begins under Indira Gandhi.",
+          "image": "topic:green-revolution",
+          "lesson": {
+            "title_id": "green-revolution",
+            "index": 4
+          }
+        },
+        {
+          "place": "United States",
+          "text": "Apollo 7 makes the first successful crewed flight.",
+          "image": "topic:space-history",
+          "lesson": {
+            "title_id": "space-history",
+            "index": 4
           }
         }
       ]
