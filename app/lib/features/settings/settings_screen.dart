@@ -15,6 +15,9 @@ import '../../data/db/app_database.dart';
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
 import '../onboarding/onboarding_data.dart';
+import '../reminder/reminder_scheduler.dart';
+import '../reminder/reminder_sheet.dart';
+import '../reminder/reminder_sync.dart';
 import '../streak/streak.dart' show dailyGoalProvider;
 import 'about_sheet.dart';
 import 'account_section.dart';
@@ -39,6 +42,10 @@ class SettingsScreen extends ConsumerWidget {
     final stored = ref.watch(settingsMapProvider).value ?? const {};
     final goal = ref.watch(dailyGoalProvider);
     final topics = ref.watch(pickedTopicIdsProvider);
+    final reminds = ref.watch(reminderSchedulerProvider).supported;
+    final reminder = parseReminderTime(stored[SettingKeys.reminderTime]);
+    // Watches for "Clear my data" and sign-out, which happen on this page.
+    keepReminderFresh(context);
     void write(String key, String value) =>
         ref.read(databaseProvider).settingsDao.write(key, value);
     return Scaffold(
@@ -67,6 +74,15 @@ class SettingsScreen extends ConsumerWidget {
                         showArrow: true,
                         onTap: () => _showTopics(context),
                       ),
+                      if (reminds)
+                        SettingsRow(
+                          label: 'Daily reminder',
+                          value: reminder == null
+                              ? 'Off'
+                              : reminderClock(reminder),
+                          showArrow: true,
+                          onTap: () => showReminderSheet(context),
+                        ),
                     ],
                   ),
                   SettingsGroup(
