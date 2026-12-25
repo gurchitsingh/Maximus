@@ -59,16 +59,15 @@ A chapter is done when its last card has been reached. Notes are private: they a
 - A question missed in any quiz comes back after 3 days, then 7, then 21, then it is done. Right moves it on, wrong starts it again. At most one a day on Home.
 - `TodaySection` on Home shows the idea that is due and the open test, and hides when there is neither.
 
-## 6. Who owns what
+## 6. Fix round, 25 December 2026
+Set 1 is joined on `leaders/joined`. The owner's decisions: everyone picks 2 or 3 leaders in onboarding (no skipping); Cleopatra's card about her sister, the Surat card, "Chats are kept for 5 days" and "Clear this chat" stay as they are.
+
 Edit only your own paths. Everything else is read only.
 
 | Session | Paths |
 |---|---|
-| Leader chapters | `backend/data/leaders/**`, `tools/validate_leaders.py`, `backend/tests/test_leader_content.py`, `docs/review/leaders/**` |
-| Leader pages | `app/lib/features/leaders/**`, `app/test/features/leaders/**` |
-| Problems and playbook | `app/lib/features/leader_problems/**`, `app/lib/features/playbook/**`, `app/test/features/playbook/**` |
-| Leader chat | `backend/app/routers/leader_chat.py`, `backend/app/services/leader_chat/**`, `backend/tests/test_leader_chat.py`, `app/lib/features/leader_chat/**`, `app/test/features/leader_chat/**` |
-| Weekly test | `app/lib/features/weekly/**`, `app/lib/features/recall/**`, `app/lib/domain/weekly/**`, `app/test/features/weekly/**`, `app/test/domain/weekly/**` |
-| Meanwhile | `backend/data/meanwhile.json`, `backend/tests/test_meanwhile_content.py`, `app/lib/features/meanwhile/**`, `app/test/features/meanwhile/**` |
-| Saved progress | `app/lib/data/db/**`, `app/lib/data/records/**`, `app/lib/data/sync/**`, `app/drift_schemas/**`, `app/test/generated_migrations/**`, `app/test/data/db/**`, `app/test/data/sync/**`, `app/test/data/records/**`, `backend/app/services/sync.py`, `backend/tests/test_sync.py`, `docs/CONTRACTS.md` section 15 |
-| Share, reminder, sources | `app/lib/features/share/**`, `app/lib/features/reminder/**`, `app/lib/features/settings/settings_screen.dart`, `app/lib/features/ideas/lesson_end.dart`, `app/pubspec.yaml`, `app/pubspec.lock`, `app/android/**`, `app/test/features/share/**`, `app/test/features/reminder/**`, `app/test/features/s9_settings_test.dart` |
+| Leader picks | `app/lib/features/onboarding/**`, `app/lib/features/shared/picked_leaders.dart`, `app/lib/app/router.dart`, `app/lib/data/db/tables/user_tables.dart`, `app/lib/data/db/daos/settings_dao.dart`, `backend/app/services/sync.py`, `backend/tests/test_sync.py`, `docs/CONTRACTS.md` section 15, `app/test/features/onboarding_flow_test.dart`, `app/test/features/first_run_flow_test.dart`, `app/test/features/onboarding/**`, `app/test/data/db/**`, `app/test/data/sync/**` |
+| Meanwhile fixes | `backend/data/meanwhile.json`, `backend/tests/test_meanwhile_content.py`, `app/lib/features/meanwhile/**`, `app/test/features/meanwhile/**` |
+| Leader fixes | `app/lib/features/leaders/**`, `app/lib/features/playbook/**`, `app/lib/features/leader_problems/**`, `app/lib/data/models/leader.dart`, `backend/data/leaders/**`, `tools/validate_leaders.py`, `backend/tests/test_leader_content.py`, `docs/review/leaders/**`, `app/test/features/leaders/**`, `app/test/features/playbook/**` |
+| Reminder and privacy | `app/lib/app/app.dart`, `app/lib/features/reminder/**`, `app/android/**`, `app/test/features/reminder/**`, `app/test/app_harness.dart`, `backend/app/templates/privacy.html`, `docs/store/PRIVACY_POLICY.md`, `docs/CONTRACTS.md` section 16 |
+| Chat with the real AI | `backend/app/services/leader_chat/**`, `backend/tests/test_leader_chat.py`, `docs/review/leader-chat-real.md` |

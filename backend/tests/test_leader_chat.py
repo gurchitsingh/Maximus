@@ -175,7 +175,7 @@ def test_an_invented_quote_is_refused(talk):
 
 
 def test_invented_numbers_and_real_ones(talk):
-    assert refused(ask(talk, reply="In 1821 I lost everything. Go on.\nCHAPTERS: 4"))
+    assert refused(ask(talk, reply="In 1777 I lost everything. Go on.\nCHAPTERS: 4"))
     assert ask(talk, reply="In 1812 I led 450,000 men into Russia. Know when to stop.\nCHAPTERS: 3")["kind"] == "answer"
 
 

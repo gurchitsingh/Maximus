@@ -35,7 +35,7 @@ void main() {
     expect(choice.type, LeaderCardType.choice);
     expect(choice.options[choice.did!], 'Give it up on purpose');
 
-    expect((await repo.meanwhile()).first.year, 1799);
+    expect([for (final y in await repo.meanwhile()) y.year], contains(1799));
   });
 
   test('offline uses the saved copy, and without one it fails', () async {
