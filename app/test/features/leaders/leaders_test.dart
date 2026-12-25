@@ -107,7 +107,7 @@ void main() {
   });
 
   testWidgets('The hub dims the leaders who are not ready', (tester) async {
-    await _pump(tester);
+    await _pump(tester, picked: const ['napoleon']);
     await _open(tester, AppRoute.leaders.path);
     expect(find.text('Your leaders'), findsOneWidget);
     expect(find.text('Start from my problem'), findsOneWidget);
