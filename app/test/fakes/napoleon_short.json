@@ -1,0 +1,140 @@
+{
+  "id": "napoleon",
+  "title_id": "napoleon",
+  "hook": "The bullied boy who became Emperor",
+  "chapters": [
+    {
+      "id": "who",
+      "name": "Who he was",
+      "cards": [
+        {
+          "id": "who-1",
+          "type": "story",
+          "image": "leader:napoleon",
+          "title": "He outworked the people who laughed at him",
+          "body": "At the academy in Brienne, boys bullied him for his accent, his birthplace and his size. An examiner praised his hard work in mathematics.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "rise",
+      "name": "How he won power",
+      "cards": [
+        {
+          "id": "rise-1",
+          "type": "story",
+          "image": "scene:napoleon-toulon",
+          "title": "At first, nobody listened",
+          "body": "His general ignored his plan for Toulon. A new general saw its value and used it. The win made his name.",
+          "big": "1793",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "name": "How he kept it",
+      "cards": [
+        {
+          "id": "keep-1",
+          "type": "choice",
+          "image": "scene:napoleon-austerlitz",
+          "title": "You hold the high ground at Austerlitz. Two armies are coming. What do you do?",
+          "body": "",
+          "options": [
+            "Keep the high ground",
+            "Give it up on purpose",
+            "Ask for peace"
+          ],
+          "did": 1,
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 8
+          }
+        },
+        {
+          "id": "keep-2",
+          "type": "reveal",
+          "image": "scene:napoleon-austerlitz",
+          "title": "He gave it up on purpose",
+          "body": "He pretended his army was weak. The enemy attacked and thinned out their centre. Then he took the heights and won.",
+          "take": "Let people underestimate you. Then be ready.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 8
+          }
+        },
+        {
+          "id": "keep-3",
+          "type": "cost",
+          "image": "scene:napoleon-russia",
+          "title": "About 120,000 survived",
+          "body": "In 1812 he marched to Moscow and found it empty and burning. The tsar would not make peace.",
+          "big": "450,000 went in",
+          "take": "Know when to stop. Pride is an expensive guide.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "overcome",
+      "name": "What he overcame",
+      "cards": [
+        {
+          "id": "overcome-1",
+          "type": "story",
+          "image": "scene:napoleon-egypt",
+          "title": "He lost his fleet. A year later he ran France.",
+          "body": "Nelson destroyed his ships and cut off his army in Egypt. In November 1799 he took power in Paris.",
+          "big": "1798",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "name": "Make it yours",
+      "cards": [
+        {
+          "id": "yours-1",
+          "type": "try",
+          "image": "scene:napoleon-crown",
+          "title": "Own your entrance",
+          "body": "In 1804 he took the crown and placed it on his own head.",
+          "take": "Before you speak, stop, look up and take one breath.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 7
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Napoleon",
+      "url": "https://en.wikipedia.org/wiki/Napoleon"
+    },
+    {
+      "name": "Siege of Toulon",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Toulon_(1793)"
+    },
+    {
+      "name": "Battle of Austerlitz",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
+    }
+  ]
+}

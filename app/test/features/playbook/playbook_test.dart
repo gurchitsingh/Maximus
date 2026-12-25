@@ -2,6 +2,7 @@
 import 'dart:async';
 import 'dart:convert';
 
+import 'package:drift/drift.dart' show BooleanExpressionOperators;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -49,13 +50,14 @@ Future<Map<String, dynamic>> records(
   AppHarness h,
   RecordKind kind,
 ) async {
-  final all = await AppHarness.run(tester, h.db.settingsDao.readAll);
-  final prefix = 'rec:${kind.value}:';
-  return {
-    for (final MapEntry(:key, :value) in all.entries)
-      if (key.startsWith(prefix))
-        key.substring(prefix.length): (jsonDecode(value) as Map)['data'],
-  };
+  final rows = await AppHarness.run(
+    tester,
+    () => (h.db.select(h.db.records)..where(
+          (t) => t.kind.equals(kind.value) & t.deleted.not(),
+        ))
+        .get(),
+  );
+  return {for (final r in rows) r.key: jsonDecode(r.data)};
 }
 
 Future<void> tap(WidgetTester tester, String text) async {
@@ -115,8 +117,7 @@ void main() {
     expect(find.text('What do you do after you win?'), findsOneWidget);
     expect(find.text('Austerlitz, 1805'), findsOneWidget);
     expect(find.text('Whose way would you take?'), findsOneWidget);
-    // One pair in the data: no way on.
-    expect(find.text('Next pair'), findsNothing);
+    expect(find.text('Next pair'), findsOneWidget);
     expect(find.textContaining('%'), findsNothing);
 
     // The name is on the portrait and on the button.

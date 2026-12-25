@@ -1,4 +1,5 @@
-// Home row, hub, one leader and the chapter cards, on the real Napoleon data.
+// Home row, hub, one leader and the chapter cards, on a short Napoleon that does not change.
+import 'package:drift/drift.dart' show BooleanExpressionOperators;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -18,14 +19,14 @@ import '../../helpers.dart';
 
 Future<AppHarness> _pump(
   WidgetTester tester, {
-  List<String> picked = const ['napoleon', 'marcus-aurelius'],
+  List<String> picked = const ['napoleon', 'ashoka'],
   StorySource? source,
 }) {
   usePixel8(tester);
   return AppHarness.pump(
     tester,
     overrides: [
-      storySourceProvider.overrideWithValue(source ?? FakeStorySource()),
+      storySourceProvider.overrideWithValue(source ?? FakeStorySource(shortNapoleon: true)),
       pickedLeaderIdsProvider.overrideWithValue(picked),
     ],
   );
@@ -48,12 +49,14 @@ Future<List<String>> _keys(
   AppHarness h,
   RecordKind kind,
 ) async {
-  final all = await AppHarness.run(tester, h.db.settingsDao.readAll);
-  final prefix = 'rec:${kind.value}:';
-  return [
-    for (final k in all.keys)
-      if (k.startsWith(prefix)) k.substring(prefix.length),
-  ]..sort();
+  final rows = await AppHarness.run(
+    tester,
+    () => (h.db.select(h.db.records)..where(
+          (t) => t.kind.equals(kind.value) & t.deleted.not(),
+        ))
+        .get(),
+  );
+  return [for (final r in rows) r.key]..sort();
 }
 
 Future<void> _finish(

@@ -6,12 +6,21 @@ import 'dart:io';
 import 'package:maximus/data/repositories/story_repository.dart';
 
 class FakeStorySource implements StorySource {
+  FakeStorySource({this.shortNapoleon = false});
+
+  /// Napoleon as test/fakes/napoleon_short.json: seven cards that stay the
+  /// same while the real chapters are edited.
+  final bool shortNapoleon;
+
   static Map<String, dynamic> _read(String path) =>
       jsonDecode(File('../backend/data/$path').readAsStringSync())
           as Map<String, dynamic>;
 
-  static Map<String, dynamic>? _leader(String id) =>
-      File('../backend/data/leaders/$id.json').existsSync()
+  Map<String, dynamic>? _leader(String id) =>
+      id == 'napoleon' && shortNapoleon
+      ? jsonDecode(File('test/fakes/napoleon_short.json').readAsStringSync())
+            as Map<String, dynamic>
+      : File('../backend/data/leaders/$id.json').existsSync()
       ? _read('leaders/$id.json')
       : null;
 

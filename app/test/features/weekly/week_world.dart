@@ -4,6 +4,7 @@
 // point to.
 import 'dart:convert';
 
+import 'package:drift/drift.dart' show BooleanExpressionOperators;
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
@@ -117,19 +118,20 @@ Future<List<StoredRecord>> records(
   AppDatabase db,
   RecordKind kind,
 ) async {
-  final all = await AppHarness.run(tester, db.settingsDao.readAll);
-  final prefix = 'rec:${kind.value}:';
+  final rows = await AppHarness.run(
+    tester,
+    () => (db.select(db.records)..where(
+          (t) => t.kind.equals(kind.value) & t.deleted.not(),
+        ))
+        .get(),
+  );
   return [
-    for (final MapEntry(:key, :value) in all.entries)
-      if (key.startsWith(prefix))
-        StoredRecord(
-          key.substring(prefix.length),
-          (jsonDecode(value) as Map)['data'] as Map<String, dynamic>,
-          DateTime.fromMillisecondsSinceEpoch(
-            (jsonDecode(value) as Map)['at'] as int,
-            isUtc: true,
-          ),
-        ),
+    for (final r in rows)
+      StoredRecord(
+        r.key,
+        jsonDecode(r.data) as Map<String, dynamic>,
+        r.updatedAt,
+      ),
   ];
 }
 
