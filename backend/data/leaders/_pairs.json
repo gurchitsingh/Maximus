@@ -9,17 +9,135 @@
         {
           "label": "The win",
           "a": "Kalinga, around 261 BCE",
-          "b": "Austerlitz, 1805"
+          "b": "Austerlitz, 1805",
+          "lesson_a": {
+            "title_id": "ancient-india",
+            "index": 3
+          },
+          "lesson_b": {
+            "title_id": "napoleon",
+            "index": 8
+          }
         },
         {
           "label": "What came next",
           "a": "He stopped conquering and spread right conduct",
-          "b": "He invaded Spain, then Russia"
+          "b": "He invaded Spain, then Russia",
+          "lesson_a": {
+            "title_id": "ancient-india",
+            "index": 4
+          },
+          "lesson_b": {
+            "title_id": "napoleon",
+            "index": 9
+          }
         },
         {
           "label": "How it ended",
           "a": "His Lion Capital is now the emblem of India",
-          "b": "He died in exile on Saint Helena"
+          "b": "He died in exile on Saint Helena",
+          "lesson_a": {
+            "title_id": "ancient-india",
+            "index": 4
+          },
+          "lesson_b": {
+            "title_id": "napoleon",
+            "index": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "share-power",
+      "question": "Would you share power?",
+      "a": "marcus-aurelius",
+      "b": "cleopatra-vii",
+      "rows": [
+        {
+          "label": "The moment",
+          "a": "The Senate planned to make him the only emperor",
+          "b": "Her father's will named her and her brother",
+          "lesson_a": {
+            "title_id": "marcus-aurelius",
+            "index": 5
+          },
+          "lesson_b": {
+            "title_id": "cleopatra-vii",
+            "index": 2
+          }
+        },
+        {
+          "label": "The choice",
+          "a": "He refused unless Lucius got equal powers",
+          "b": "Official papers named her alone, without her brother",
+          "lesson_a": {
+            "title_id": "marcus-aurelius",
+            "index": 5
+          },
+          "lesson_b": {
+            "title_id": "cleopatra-vii",
+            "index": 2
+          }
+        },
+        {
+          "label": "What came next",
+          "a": "Rome had two emperors for the first time",
+          "b": "Her brother gained the upper hand and she had to flee",
+          "lesson_a": {
+            "title_id": "marcus-aurelius",
+            "index": 5
+          },
+          "lesson_b": {
+            "title_id": "cleopatra-vii",
+            "index": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "when-losing",
+      "question": "What do you do when you are losing?",
+      "a": "shivaji-maharaj",
+      "b": "napoleon",
+      "rows": [
+        {
+          "label": "The trouble",
+          "a": "Purandar was near capture, 1665",
+          "b": "No peace in Moscow, 1812",
+          "lesson_a": {
+            "title_id": "chhatrapati-shivaji-maharaj",
+            "index": 6
+          },
+          "lesson_b": {
+            "title_id": "napoleon",
+            "index": 10
+          }
+        },
+        {
+          "label": "The choice",
+          "a": "He came to terms, and gave up 23 forts to keep 12",
+          "b": "He stayed five weeks, then retreated as winter set in",
+          "lesson_a": {
+            "title_id": "chhatrapati-shivaji-maharaj",
+            "index": 6
+          },
+          "lesson_b": {
+            "title_id": "napoleon",
+            "index": 10
+          }
+        },
+        {
+          "label": "How it ended",
+          "a": "From 1670 he won back much of the land",
+          "b": "Of 450,000 men, about 120,000 survived",
+          "lesson_a": {
+            "title_id": "chhatrapati-shivaji-maharaj",
+            "index": 7
+          },
+          "lesson_b": {
+            "title_id": "napoleon",
+            "index": 10
+          }
         }
       ]
     }
