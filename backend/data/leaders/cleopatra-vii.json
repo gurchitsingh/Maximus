@@ -1,0 +1,182 @@
+{
+  "id": "cleopatra-vii",
+  "title_id": "cleopatra-vii",
+  "hook": "The young queen who fought to keep Egypt",
+  "chapters": [
+    {
+      "id": "who",
+      "name": "Who she was",
+      "cards": [
+        {
+          "id": "who-1",
+          "type": "story",
+          "image": "leader:cleopatra-vii",
+          "title": "She learned the language her family refused",
+          "body": "Her family ruled Egypt as Greek monarchs and refused to learn Egyptian. She was the first ruler of her dynasty known to have learned it.",
+          "take": "Learn how the people around you speak. It shows respect.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 1
+          }
+        },
+        {
+          "id": "who-2",
+          "type": "story",
+          "image": "leader:cleopatra-vii",
+          "title": "She saw her father lose his throne",
+          "body": "He was driven out of Egypt when she was about 11. He stayed near Rome, apparently with her. In 55 BC, a Roman army put him back on the throne.",
+          "big": "58 BC",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "rise",
+      "name": "How she won power",
+      "cards": [
+        {
+          "id": "rise-1",
+          "type": "story",
+          "image": "leader:cleopatra-vii",
+          "title": "She began with debt and hunger",
+          "body": "Her father left the throne to her and her younger brother, along with a debt to Rome. A drought and a low Nile had ruined the harvest. She ordered the royal granaries to feed the starving.",
+          "big": "51 BC",
+          "take": "In a new role, start with what hurts people most.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 2
+          }
+        },
+        {
+          "id": "rise-2",
+          "type": "story",
+          "image": "leader:cleopatra-vii",
+          "title": "She went to see Caesar herself",
+          "body": "Caesar told her and her brother to disband their armies. She sent messengers first. Then she came to Alexandria herself, without telling her brother. Caesar took her side.",
+          "take": "When it really matters, speak for yourself.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "name": "How she kept it",
+      "cards": [
+        {
+          "id": "keep-1",
+          "type": "choice",
+          "image": "leader:cleopatra-vii",
+          "title": "Antony, who rules the east, summons you. What do you do?",
+          "body": "",
+          "options": [
+            "Hurry to him at once",
+            "Put him off, then arrive in style",
+            "Refuse and stay in Egypt"
+          ],
+          "did": 1,
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 5
+          }
+        },
+        {
+          "id": "keep-2",
+          "type": "reveal",
+          "image": "leader:cleopatra-vii",
+          "title": "She put him off, then arrived in style",
+          "body": "At first she rebuffed his letters. Then she sailed up the river to Tarsos in a great pleasure barge. She hosted Antony and his officers for two nights of banquets, and cleared her name.",
+          "take": "You do not have to answer at once. Take time, then arrive prepared.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 5
+          }
+        },
+        {
+          "id": "keep-3",
+          "type": "cost",
+          "image": "leader:cleopatra-vii",
+          "title": "Her own sister was put to death",
+          "body": "At Tarsos, she also persuaded Antony to execute her sister Arsinoe.",
+          "take": "Never win by hurting someone. In a family fight, ask a person you both trust to help.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "overcome",
+      "name": "What she overcame",
+      "cards": [
+        {
+          "id": "overcome-1",
+          "type": "story",
+          "image": "leader:cleopatra-vii",
+          "title": "Forced out, she came back with an army",
+          "body": "Her brother had powerful allies at court. She lost the fight and had to flee Alexandria. By 48 BC, she had raised an army in Roman Syria and marched back towards Egypt.",
+          "big": "48 BC",
+          "take": "Losing your place is not the end. Find new help and try again.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 2
+          }
+        },
+        {
+          "id": "overcome-2",
+          "type": "story",
+          "image": "leader:cleopatra-vii",
+          "title": "One plan failed, so she tried another",
+          "body": "She planned to flee by the Red Sea, but a rival king burned her fleet. She bargained with Octavian and asked that her children inherit Egypt. No deal came. Egypt became a Roman province.",
+          "big": "30 BC",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "name": "Make it yours",
+      "cards": [
+        {
+          "id": "yours-1",
+          "type": "try",
+          "image": "leader:cleopatra-vii",
+          "title": "Speak their language",
+          "body": "Her tutor taught her Greek speaking and philosophy. The ancient writer Plutarch implies she spoke many languages, perhaps even Latin.",
+          "take": "Learn to say hello in the language of someone you know. Use it today.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 1
+          }
+        },
+        {
+          "id": "yours-2",
+          "type": "try",
+          "image": "leader:cleopatra-vii",
+          "title": "Have a way out",
+          "body": "At the Battle of Actium, her ships carried their sails. She used them to slip through the fighting and escape. It may have been a plan to break the blockade. The war was still lost.",
+          "take": "Before something hard, write down your plan B in one line.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 7
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cleopatra",
+      "url": "https://en.wikipedia.org/wiki/Cleopatra"
+    }
+  ]
+}

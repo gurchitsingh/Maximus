@@ -1,0 +1,181 @@
+{
+  "id": "marcus-aurelius",
+  "title_id": "marcus-aurelius",
+  "hook": "The quiet thinker who had to rule Rome",
+  "chapters": [
+    {
+      "id": "who",
+      "name": "Who he was",
+      "cards": [
+        {
+          "id": "who-1",
+          "type": "story",
+          "image": "leader:marcus-aurelius",
+          "title": "He was raised by his grandfather",
+          "body": "His father probably died when Marcus was three. Nurses cared for him, and his grandfather raised him. Marcus later thanked his grandfather for teaching him good character and how to avoid a bad temper.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 1
+          }
+        },
+        {
+          "id": "who-2",
+          "type": "story",
+          "image": "leader:marcus-aurelius",
+          "title": "The rich boy who slept on the ground",
+          "body": "His family was rich, but a teacher seems to have introduced him to philosophy. He studied in a rough Greek cloak. He slept on the ground until his mother persuaded him to use a bed.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "rise",
+      "name": "How he won power",
+      "cards": [
+        {
+          "id": "rise-1",
+          "type": "story",
+          "image": "leader:marcus-aurelius",
+          "title": "He was chosen, and it made him sad",
+          "body": "Emperor Hadrian chose Antoninus to rule next. Under his terms, Antoninus adopted Marcus. That made Marcus an heir to the throne. He reportedly greeted the news with sadness instead of joy.",
+          "big": "138",
+          "take": "You can feel unsure about a big chance and still do it well.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 2
+          }
+        },
+        {
+          "id": "rise-2",
+          "type": "story",
+          "image": "leader:marcus-aurelius",
+          "title": "He learned the work before he led",
+          "body": "He spent the whole reign of Antoninus at the emperor's side. As Antoninus grew old, Marcus took on more and more of the work. In 161, the dying emperor passed the state to him.",
+          "big": "161",
+          "take": "Work beside someone good before it is your turn.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "name": "How he kept it",
+      "cards": [
+        {
+          "id": "keep-1",
+          "type": "choice",
+          "image": "leader:marcus-aurelius",
+          "title": "The Senate wants you to rule alone. What do you do?",
+          "body": "",
+          "options": [
+            "Accept, and rule alone",
+            "Share power with your adoptive brother",
+            "Say no, and study philosophy"
+          ],
+          "did": 1,
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 5
+          }
+        },
+        {
+          "id": "keep-2",
+          "type": "reveal",
+          "image": "leader:marcus-aurelius",
+          "title": "He would only do it with his brother",
+          "body": "He refused to take office unless Lucius received equal powers. The Senate accepted. It was the first time two emperors ruled Rome. Marcus still held more authority.",
+          "take": "Sharing a job is not weakness. Agree on who does what.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 5
+          }
+        },
+        {
+          "id": "keep-3",
+          "type": "cost",
+          "image": "leader:marcus-aurelius",
+          "title": "Friends and relatives got the jobs",
+          "body": "Experienced governors in the north had been replaced by friends and relatives of the imperial family. The frontier was weak. In 166, the Marcomanni and other tribes crossed the Danube.",
+          "big": "166",
+          "take": "Pick people for what they can do, not for how close they are to you.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "overcome",
+      "name": "What he overcame",
+      "cards": [
+        {
+          "id": "overcome-1",
+          "type": "story",
+          "image": "leader:marcus-aurelius",
+          "title": "Plague and war came together",
+          "body": "The Antonine Plague reached Rome in 166. In the same year, tribes crossed the Danube. After a long struggle, Marcus pushed back the invaders.",
+          "big": "5 to 10 million died",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 7
+          }
+        },
+        {
+          "id": "overcome-2",
+          "type": "story",
+          "image": "leader:marcus-aurelius",
+          "title": "He lost his partner and carried on",
+          "body": "He and Lucius set out for the northern war together. On the way back to Rome, Lucius fell ill. He died early in 169, probably of the plague. Marcus now ruled alone.",
+          "take": "When you lose someone, you do not have to carry it in silence. Talk to one person.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "name": "Make it yours",
+      "cards": [
+        {
+          "id": "yours-1",
+          "type": "try",
+          "image": "leader:marcus-aurelius",
+          "title": "Write to yourself",
+          "body": "While on campaign between 170 and 180, he wrote his Meditations in Greek. The notes were for his own guidance.",
+          "take": "Tonight, write two lines: what went well, and what you will do better.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 8
+          }
+        },
+        {
+          "id": "yours-2",
+          "type": "try",
+          "image": "leader:marcus-aurelius",
+          "title": "Do right where you are",
+          "body": "Palace life did not fit easily with his love of philosophy. He told himself that if life is possible in a palace, a right life is possible there too.",
+          "take": "Think of a place you find hard. Choose one good thing to do there today.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 3
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Marcus Aurelius",
+      "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+    }
+  ]
+}

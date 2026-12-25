@@ -17,6 +17,18 @@
             "title_id": "napoleon",
             "index": 1
           }
+        },
+        {
+          "id": "who-2",
+          "type": "story",
+          "image": "leader:napoleon",
+          "title": "He came from a newly conquered island",
+          "body": "Corsica had passed to France just one year before he was born. His father had fought for its independence. At nine, he was sent to school in mainland France.",
+          "take": "Where you start does not decide where you stop.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 1
+          }
         }
       ]
     },
@@ -34,6 +46,30 @@
           "lesson": {
             "title_id": "napoleon",
             "index": 2
+          }
+        },
+        {
+          "id": "rise-2",
+          "type": "story",
+          "image": "leader:napoleon",
+          "title": "He struck before his enemies could join together",
+          "body": "At 26 he was given the French army in Italy. The forces against him were larger, so speed mattered. In October 1797, Austria signed a peace treaty.",
+          "take": "Split a big problem into parts. Start on one part today.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 3
+          }
+        },
+        {
+          "id": "rise-3",
+          "type": "story",
+          "image": "leader:napoleon",
+          "title": "He took the top job in a coup",
+          "body": "The government in Paris had lost the support of the people. On 9 November 1799, he helped to overthrow it without bloodshed. A new constitution gave him the real power, as First Consul.",
+          "big": "1799",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 5
           }
         }
       ]
@@ -101,6 +137,30 @@
             "title_id": "napoleon",
             "index": 4
           }
+        },
+        {
+          "id": "overcome-2",
+          "type": "story",
+          "image": "leader:napoleon",
+          "title": "He came back from exile, then lost for good",
+          "body": "In 1815 he slipped off the island of Elba with about 1,000 men. On 20 March he entered Paris. In June, he was defeated at Waterloo.",
+          "big": "1815",
+          "take": "A comeback is only the start. Plan what you will do next.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 12
+          }
+        },
+        {
+          "id": "overcome-3",
+          "type": "story",
+          "image": "scene:napoleon-exile",
+          "title": "Sent to a far island, he told his own story",
+          "body": "The British sent him to Saint Helena, a remote island in the South Atlantic. He lived in a damp house and dictated his memoirs. He died in 1821.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 12
+          }
         }
       ]
     },
@@ -119,6 +179,18 @@
             "title_id": "napoleon",
             "index": 7
           }
+        },
+        {
+          "id": "yours-2",
+          "type": "try",
+          "image": "scene:napoleon-code",
+          "title": "Finish the job",
+          "body": "Several groups had tried to write one code of law for France. None had succeeded. He chaired many meetings of a new group, and the code became law in 1804. It was not fair to women.",
+          "take": "Pick one thing you left half done. Give it ten minutes today.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 6
+          }
         }
       ]
     }
@@ -135,6 +207,42 @@
     {
       "name": "Battle of Austerlitz",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
+    },
+    {
+      "name": "Italian campaigns of the French Revolutionary Wars",
+      "url": "https://en.wikipedia.org/wiki/Italian_campaigns_of_the_French_Revolutionary_Wars"
+    },
+    {
+      "name": "Coup of 18 Brumaire",
+      "url": "https://en.wikipedia.org/wiki/Coup_of_18_Brumaire"
+    },
+    {
+      "name": "Battle of Trafalgar",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+    },
+    {
+      "name": "French invasion of Russia",
+      "url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia"
+    },
+    {
+      "name": "French invasion of Egypt and Syria",
+      "url": "https://en.wikipedia.org/wiki/French_invasion_of_Egypt_and_Syria"
+    },
+    {
+      "name": "Hundred Days",
+      "url": "https://en.wikipedia.org/wiki/Hundred_Days"
+    },
+    {
+      "name": "Battle of Waterloo",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+    },
+    {
+      "name": "Coronation of Napoleon",
+      "url": "https://en.wikipedia.org/wiki/Coronation_of_Napoleon"
+    },
+    {
+      "name": "Napoleonic Code",
+      "url": "https://en.wikipedia.org/wiki/Napoleonic_Code"
     }
   ]
 }

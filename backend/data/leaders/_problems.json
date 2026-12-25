@@ -11,6 +11,14 @@
             "title_id": "napoleon",
             "index": 7
           }
+        },
+        {
+          "leader_id": "cleopatra-vii",
+          "line": "She was the first ruler of her dynasty known to have learned Egyptian.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 1
+          }
         }
       ]
     },
@@ -25,6 +33,22 @@
             "title_id": "napoleon",
             "index": 1
           }
+        },
+        {
+          "leader_id": "shivaji-maharaj",
+          "line": "Brahmins at his court refused to crown him. He was crowned at Raigad.",
+          "lesson": {
+            "title_id": "chhatrapati-shivaji-maharaj",
+            "index": 7
+          }
+        },
+        {
+          "leader_id": "marcus-aurelius",
+          "line": "Herodes Atticus mocked the Stoics. Marcus became one anyway.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 3
+          }
         }
       ]
     },
@@ -38,6 +62,134 @@
           "lesson": {
             "title_id": "napoleon",
             "index": 4
+          }
+        },
+        {
+          "leader_id": "shivaji-maharaj",
+          "line": "He had to surrender land. In four months he won much of it back.",
+          "lesson": {
+            "title_id": "chhatrapati-shivaji-maharaj",
+            "index": 7
+          }
+        },
+        {
+          "leader_id": "cleopatra-vii",
+          "line": "Forced to flee her city, she raised an army and marched back.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "outsider",
+      "text": "I feel like an outsider",
+      "matches": [
+        {
+          "leader_id": "napoleon",
+          "line": "He always spoke French with a Corsican accent.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 1
+          }
+        },
+        {
+          "leader_id": "shivaji-maharaj",
+          "line": "As a boy he moved from fort to fort with his mother.",
+          "lesson": {
+            "title_id": "chhatrapati-shivaji-maharaj",
+            "index": 1
+          }
+        },
+        {
+          "leader_id": "marcus-aurelius",
+          "line": "He struggled to fit palace life with his love of philosophy.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "not-ready",
+      "text": "I do not feel ready",
+      "matches": [
+        {
+          "leader_id": "marcus-aurelius",
+          "line": "War came and he was unprepared. Lucius led it, and he stayed to run Rome.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 6
+          }
+        },
+        {
+          "leader_id": "napoleon",
+          "line": "At 26 he was given an army. The forces against him were larger.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 3
+          }
+        },
+        {
+          "leader_id": "shivaji-maharaj",
+          "line": "He was 16 when he captured Torna Fort.",
+          "lesson": {
+            "title_id": "chhatrapati-shivaji-maharaj",
+            "index": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "all-at-once",
+      "text": "Everything is going wrong at once",
+      "matches": [
+        {
+          "leader_id": "marcus-aurelius",
+          "line": "Plague and invasion came together. After a long struggle, he pushed the invaders back.",
+          "lesson": {
+            "title_id": "marcus-aurelius",
+            "index": 7
+          }
+        },
+        {
+          "leader_id": "cleopatra-vii",
+          "line": "She began with debt and famine. She opened the royal granaries.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 2
+          }
+        },
+        {
+          "leader_id": "shivaji-maharaj",
+          "line": "Besieged at Panhala with supplies cut off, he escaped at night.",
+          "lesson": {
+            "title_id": "chhatrapati-shivaji-maharaj",
+            "index": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "text": "My family is not on my side",
+      "matches": [
+        {
+          "leader_id": "shivaji-maharaj",
+          "line": "His father disowned his rebellious acts.",
+          "lesson": {
+            "title_id": "chhatrapati-shivaji-maharaj",
+            "index": 2
+          }
+        },
+        {
+          "leader_id": "cleopatra-vii",
+          "line": "Her brother's side drove her out. She found support abroad.",
+          "lesson": {
+            "title_id": "cleopatra-vii",
+            "index": 2
           }
         }
       ]
