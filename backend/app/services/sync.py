@@ -7,10 +7,11 @@ seq values commit in order and a pull never skips a record. SQLite (dev and test
 import json
 import re
 import uuid
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictInt, ValidationError
+from pydantic import (AfterValidator, BaseModel, ConfigDict, Field, StrictBool, StrictInt, ValidationError,
+                      model_validator)
 from sqlalchemy import delete, func, select, update
 from sqlalchemy.orm import Session
 
@@ -31,11 +32,37 @@ LESSON = r"^[a-z0-9]+(?:-[a-z0-9]+)*\.l[0-9]{2,3}$"
 # A feed fact, or a lesson whose key idea is saved (".l04"): both are cards the user keeps.
 FACT = r"^[a-z0-9]+(?:-[a-z0-9]+)*\.(?:f[0-9]{2,4}|l[0-9]{2,3})$"
 QUESTION = r"^[a-z0-9]+(?:-[a-z0-9]+)*\.q[0-9]{2,4}$"
+# Leader records (LEADERS_CONTRACT 4): "napoleon.who" and "napoleon.yours-1".
+CHAPTER = r"^[a-z0-9]+(?:-[a-z0-9]+)*\.(?:who|rise|keep|overcome|yours)$"
+CARD = CHAPTER[:-1] + r"-[1-9][0-9]?$"
 UUID4 = r"^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
 _Z = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d{1,6})?Z$")
 
 Slug = Annotated[str, Field(pattern=SLUG, max_length=100)]
 Stamp = Annotated[str, Field(pattern=_Z.pattern)]
+
+
+def _is_day(value: str) -> bool:
+    try:
+        return date.fromisoformat(value).isoformat() == value
+    except ValueError:
+        return False
+
+
+def _is_monday(value: str) -> bool:
+    return _is_day(value) and date.fromisoformat(value).weekday() == 0
+
+
+def _day(value: str) -> str:
+    if not _is_day(value):
+        raise ValueError("not a day")
+    return value
+
+
+def _storable(value: str) -> str:
+    if "\x00" in value:  # Postgres JSONB refuses it
+        raise ValueError("NUL in text")
+    return value
 
 
 class _Data(BaseModel):
@@ -91,6 +118,49 @@ class FeedItemData(_Data):
     seen_at: Stamp | None
 
 
+class ChapterData(_Data):
+    pass
+
+
+class HabitData(_Data):
+    status: Literal["new", "worked", "not_yet"]
+    note: Annotated[str, Field(max_length=500), AfterValidator(_storable)] = ""  # private: never log it
+
+
+class PairChoiceData(_Data):
+    leader_id: Slug
+
+
+class TestPart(_Data):
+    id: Slug
+    right: StrictInt = Field(ge=0, le=20)
+    total: StrictInt = Field(ge=1, le=20)
+
+    @model_validator(mode="after")
+    def _right_fits(self):
+        if self.right > self.total:
+            raise ValueError("right is over total")
+        return self
+
+
+class WeeklyTestData(_Data):
+    score: StrictInt = Field(ge=0, le=20)
+    total: StrictInt = Field(ge=5, le=20)
+    parts: list[TestPart] = Field(max_length=20)
+    wrong_ids: list[Annotated[str, Field(pattern=QUESTION, max_length=200)]] = Field(max_length=20)
+
+    @model_validator(mode="after")
+    def _score_fits(self):
+        if self.score > self.total:
+            raise ValueError("score is over total")
+        return self
+
+
+class RecallData(_Data):
+    box: StrictInt = Field(ge=1, le=4)
+    due: Annotated[str, AfterValidator(_day)]
+
+
 # kind -> (data model, the record id the data implies)
 KINDS = {
     "setting": (SettingData, None),
@@ -100,6 +170,11 @@ KINDS = {
     "progress": (ProgressData, lambda d: d.lesson_id),
     "quiz_result": (QuizResultData, lambda d: d.id),
     "feed_item": (FeedItemData, lambda d: d.fact_id),
+    "leader_chapter": (ChapterData, None),
+    "leader_habit": (HabitData, None),
+    "leader_pair": (PairChoiceData, None),
+    "weekly_test": (WeeklyTestData, None),
+    "recall": (RecallData, None),
 }
 ID_RULES = {
     "setting": lambda i: i in SYNCED_SETTINGS,
@@ -109,6 +184,11 @@ ID_RULES = {
     "progress": lambda i: re.fullmatch(LESSON, i) is not None,
     "quiz_result": lambda i: re.fullmatch(UUID4, i) is not None,
     "feed_item": lambda i: re.fullmatch(FACT, i) is not None,
+    "leader_chapter": lambda i: re.fullmatch(CHAPTER, i) is not None,
+    "leader_habit": lambda i: re.fullmatch(CARD, i) is not None,
+    "leader_pair": lambda i: re.fullmatch(SLUG, i) is not None,
+    "weekly_test": _is_monday,
+    "recall": lambda i: re.fullmatch(QUESTION, i) is not None,
 }
 
 

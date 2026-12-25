@@ -29,12 +29,18 @@ VALID = {
                               "wrong_ids": ["roman-history.q002"], "content_version": 1, "taken_at": T0}),
     "feed_item": ("roman-history.f001", {"fact_id": "roman-history.f001", "title_id": "roman-history",
                                          "saved": True, "reaction": 1, "seen_at": T0}),
+    "leader_chapter": ("napoleon.who", {}),
+    "leader_habit": ("napoleon.yours-1", {"status": "worked", "note": "Before my talk.\nIt helped \U0001f642"}),
+    "leader_pair": ("after-you-win", {"leader_id": "ashoka"}),
+    "weekly_test": ("2026-12-21", {"score": 12, "total": 15, "wrong_ids": ["napoleon.q012"],
+                                   "parts": [{"id": "napoleon", "right": 4, "total": 5}]}),
+    "recall": ("napoleon.q012", {"box": 1, "due": "2026-12-28"}),
 }
 
 
 def rec(kind="rating", rid=None, data=None, updated_at=T0, deleted=False):
     vid, vdata = VALID[kind]
-    return {"kind": kind, "id": rid or vid, "data": None if deleted else (data or vdata), "updated_at": updated_at,
+    return {"kind": kind, "id": rid or vid, "data": None if deleted else (vdata if data is None else data), "updated_at": updated_at,
             "deleted": deleted}
 
 
@@ -202,6 +208,66 @@ def test_a_saved_lesson_idea_syncs(client, user):
     data = {"fact_id": "roman-history.l04", "title_id": "roman-history", "saved": True, "reaction": 0, "seen_at": None}
     assert push(client, user, rec("feed_item", rid="roman-history.l04", data=data))["applied"]
     assert pull(client, user)["records"][0]["data"] == data
+
+
+TEST = VALID["weekly_test"][1]
+
+
+@pytest.mark.parametrize("bad", [
+    rec("leader_chapter", rid="napoleon"),
+    rec("leader_chapter", rid="napoleon.youth"),                # not one of the five chapters
+    rec("leader_chapter", data={"done": True}),
+    rec("leader_habit", rid="napoleon.yours"),                  # a chapter, not a card
+    rec("leader_habit", data={"status": "done", "note": ""}),
+    rec("leader_habit", data={"note": "no status"}),
+    rec("leader_habit", data={"status": "new", "note": "x" * 501}),
+    rec("leader_habit", data={"status": "new", "note": None}),
+    rec("leader_habit", data={"status": "new", "note": "a\x00b"}),
+    rec("leader_habit", data={"status": "new", "note": "", "mood": "good"}),
+    rec("leader_pair", data={"leader_id": "Ashoka the Great"}),
+    rec("weekly_test", rid="2026-12-22"),                       # a Tuesday
+    rec("weekly_test", rid="20261221"),
+    rec("weekly_test", data=dict(TEST, score=16)),
+    rec("weekly_test", data=dict(TEST, score=3, total=4)),      # no test under 5
+    rec("weekly_test", data=dict(TEST, total=21)),
+    rec("weekly_test", data=dict(TEST, parts=[{"id": "napoleon", "right": 6, "total": 5}])),
+    rec("weekly_test", data=dict(TEST, wrong_ids=["napoleon.l01"])),
+    rec("recall", rid="napoleon.who"),
+    rec("recall", data={"box": 0, "due": "2026-12-28"}),
+    rec("recall", data={"box": 5, "due": "2026-12-28"}),
+    rec("recall", data={"box": True, "due": "2026-12-28"}),
+    rec("recall", data={"box": 1, "due": "2026-02-30"}),
+    rec("recall", data={"box": 1, "due": "2026-12-28T00:00:00Z"}),
+])
+def test_bad_leader_records_are_refused(client, user, bad):
+    out = push(client, user, bad)
+    assert out["applied"] == []
+    assert out["rejected"] == [{"kind": bad["kind"], "id": bad["id"], "reason": "invalid_data"}]
+
+
+@pytest.mark.parametrize("note", ["", "x" * 500, "\U0001f642" * 500])
+def test_a_note_may_have_500_characters(client, user, note):
+    data = {"status": "not_yet", "note": note}
+    assert push(client, user, rec("leader_habit", data=data))["applied"]
+    assert pull(client, user)["records"][0]["data"] == data
+
+
+def test_a_deleted_habit_forgets_its_note(client, user, seeded):
+    push(client, user, rec("leader_habit"))
+    push(client, user, rec("leader_habit", deleted=True, updated_at=T1))
+    with seeded() as db:
+        row = db.scalar(select(UserRecord))
+        assert row.deleted is True and row.data is None
+
+
+def test_notes_are_never_logged(client, user, caplog, capfd):
+    caplog.set_level("DEBUG")
+    secret = "my private worry"
+    push(client, user, rec("leader_habit", data={"status": "new", "note": secret}))
+    push(client, user, rec("leader_habit", data={"status": "new", "note": secret + "x" * 500}, updated_at=T1))
+    pull(client, user)
+    out, err = capfd.readouterr()
+    assert secret not in caplog.text + out + err
 
 
 def test_too_large_data(client, user):

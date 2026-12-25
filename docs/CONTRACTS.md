@@ -860,6 +860,13 @@ The phone's drift database is the working copy. The server is the backup and the
 | `progress` | `lesson_id` | `{lesson_id, title_id, lesson_index, last_opened_at, completed_at}` | `lesson_progress` |
 | `quiz_result` | client-made uuid v4 | `{id, title_id, score, total, question_ids, wrong_ids, content_version, taken_at}` | `quiz_results` (append-only: never edited, only tombstoned) |
 | `feed_item` | `fact_id` | `{fact_id, title_id, saved, reaction, seen_at}` | `feed_state` |
+| `leader_chapter` | `<leader_id>.<chapter>`, chapter one of `who`, `rise`, `keep`, `overcome`, `yours` (`napoleon.who`) | `{}` | `records` |
+| `leader_habit` | `<leader_id>.<card_id>` (`napoleon.yours-1`) | `{status: new, worked or not_yet, note}`; `note` is text of at most 500 characters (code points, no NUL) and may be left out | `records` |
+| `leader_pair` | pair id | `{leader_id}` | `records` |
+| `weekly_test` | the Monday of the week (`2026-12-21`; any other day is refused) | `{score, total (5 to 20), parts: [{id, right, total}], wrong_ids: [question ids]}`; at most 20 parts and 20 wrong ids, `score` and `right` never over their `total` | `records` |
+| `recall` | question id | `{box: 1 to 4, due: "2026-12-28"}` | `records` |
+
+The last five are the records of `docs/LEADERS_CONTRACT.md` 4 (25 Dec 2026). They share one local table, `records` (`kind`, `key`, `data` JSON, plus the sync columns), read and written only through `RecordStore`. They follow plain last-write-wins. **Notes are private text**: neither the app nor the server logs a record's `data`, nor an error that could quote it, and deleting a habit empties its `data` on the phone at once and on the server when the tombstone arrives.
 
 Not synced: `quiz_seen` (per device cycle), `cached_docs`, `cached_titles`, `install_id`. **Chat** has its own endpoints (16).
 
@@ -910,7 +917,7 @@ Tombstones are kept **90 days**, then purged by a daily job. A pull whose `since
 
 | Rule | Detail |
 |---|---|
-| Local columns | Each synced table gains `updated_at` (UTC milliseconds, never earlier than the previous stamp + 1 ms, D49), `deleted` (BOOL, default false) and `dirty` (BOOL, default true for locally made changes). New table `sync_state` (`key`, `value`): `cursor`, `last_sync_at`, `user_id`. Drift migration: `schemaVersion` +1 (5.2); existing rows get `updated_at = their own time column`, `dirty = true`, so the first sign-in uploads them |
+| Local columns | Each synced table gains `updated_at` (UTC milliseconds, never earlier than the previous stamp + 1 ms, D49), `deleted` (BOOL, default false) and `dirty` (BOOL, default true for locally made changes). New table `sync_state` (`key`, `value`): `cursor`, `last_sync_at`, `user_id`. Drift migration: `schemaVersion` +1 (5.2); existing rows get `updated_at = their own time column`, `dirty = true`, so the first sign-in uploads them. Schema v3 (25 Dec 2026) adds `records` and moves the `rec:` rows of `settings` into it, keeping their time, `dirty = true` |
 | Reads | Every query ignores `deleted = true` rows |
 | Writes | Set `updated_at = now UTC`, `dirty = true`. Deleting sets `deleted = true`, `dirty = true` (a row is physically removed only after its tombstone is acknowledged) |
 | When it runs | After sign-in; at app start; on app resume; when the network returns; 5 s after a local change (debounced, only if something is dirty); every 15 minutes while the app is open; "Sync now" in Settings. One run at a time; a trigger during a run queues one more run (D53). Sign-in, app start, network regained and "Sync now" skip any backoff wait |
