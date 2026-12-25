@@ -29,6 +29,7 @@ typedef LocalStamp = ({DateTime updatedAt, bool deleted, bool dirty});
     LessonProgress,
     QuizResults,
     FeedState,
+    Records,
     SyncState,
   ],
 )
@@ -83,6 +84,7 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
     n += await count(lessonProgress, lessonProgress.dirty);
     n += await count(quizResults, quizResults.dirty);
     n += await count(feedState, feedState.dirty);
+    n += await count(records, records.dirty);
     return n;
   }
 
@@ -113,6 +115,9 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
     }
     for (final r in await (select(feedState)..where((t) => t.dirty)).get()) {
       out.add(feedRecord(r));
+    }
+    for (final r in await (select(records)..where((t) => t.dirty)).get()) {
+      out.add(storedRecord(r));
     }
     return out;
   }
@@ -302,6 +307,17 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
             dirty: const Value(false),
           ),
         );
+      case final kind when SyncKind.records.contains(kind):
+        await into(records).insertOnConflictUpdate(
+          RecordsCompanion.insert(
+            kind: kind,
+            key: r.id,
+            data: jsonEncode(d),
+            updatedAt: Value(at),
+            deleted: const Value(false),
+            dirty: const Value(false),
+          ),
+        );
     }
   }
 
@@ -347,6 +363,12 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
           feedState,
         )..where((t) => t.factId.equals(id))).getSingleOrNull();
         return r == null ? null : s(r.updatedAt, r.deleted, r.dirty);
+      case _ when SyncKind.records.contains(kind):
+        final r =
+            await (select(records)
+                  ..where((t) => t.kind.equals(kind) & t.key.equals(id)))
+                .getSingleOrNull();
+        return r == null ? null : s(r.updatedAt, r.deleted, r.dirty);
     }
     return null;
   }
@@ -381,6 +403,10 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
         await (update(feedState)..where((t) => t.factId.equals(id))).write(
           const FeedStateCompanion(dirty: Value(false)),
         );
+      case _ when SyncKind.records.contains(kind):
+        await (update(records)
+              ..where((t) => t.kind.equals(kind) & t.key.equals(id)))
+            .write(const RecordsCompanion(dirty: Value(false)));
     }
   }
 
@@ -420,6 +446,10 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
         await (delete(quizResults)..where((t) => t.syncId.equals(id))).go();
       case SyncKind.feedItem:
         await (delete(feedState)..where((t) => t.factId.equals(id))).go();
+      case _ when SyncKind.records.contains(kind):
+        await (delete(
+          records,
+        )..where((t) => t.kind.equals(kind) & t.key.equals(id))).go();
     }
   }
 
@@ -505,6 +535,19 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
         updatedAt: Value(at),
         deleted: tomb.deleted,
         dirty: tomb.dirty,
+      ),
+    );
+    // Never before the row's own stamp, so a note written on a device whose
+    // clock is ahead is cleared too; its text goes now, not at the next sync.
+    await (update(records)..where((t) => t.deleted.not())).write(
+      RecordsCompanion.custom(
+        data: const Constant('{}'),
+        updatedAt: FunctionCallExpression('max', [
+          Constant(at.millisecondsSinceEpoch),
+          records.updatedAt + const Constant(1),
+        ]),
+        deleted: const Constant(true),
+        dirty: const Constant(true),
       ),
     );
   });
@@ -605,6 +648,14 @@ class SyncDao extends DatabaseAccessor<AppDatabase> with _$SyncDaoMixin {
       'reaction': r.reaction,
       'seen_at': r.seenAt == null ? null : zTime(r.seenAt!),
     },
+  );
+
+  static SyncRecord storedRecord(RecordRow r) => _rec(
+    r.kind,
+    r.key,
+    r.updatedAt,
+    r.deleted,
+    () => jsonDecode(r.data) as Map<String, dynamic>,
   );
 }
 

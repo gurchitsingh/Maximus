@@ -11,6 +11,7 @@ mixin _$SyncDaoMixin on DatabaseAccessor<AppDatabase> {
   $LessonProgressTable get lessonProgress => attachedDatabase.lessonProgress;
   $QuizResultsTable get quizResults => attachedDatabase.quizResults;
   $FeedStateTable get feedState => attachedDatabase.feedState;
+  $RecordsTable get records => attachedDatabase.records;
   $SyncStateTable get syncState => attachedDatabase.syncState;
   SyncDaoManager get managers => SyncDaoManager(this);
 }
@@ -35,6 +36,8 @@ class SyncDaoManager {
       $$QuizResultsTableTableManager(_db.attachedDatabase, _db.quizResults);
   $$FeedStateTableTableManager get feedState =>
       $$FeedStateTableTableManager(_db.attachedDatabase, _db.feedState);
+  $$RecordsTableTableManager get records =>
+      $$RecordsTableTableManager(_db.attachedDatabase, _db.records);
   $$SyncStateTableTableManager get syncState =>
       $$SyncStateTableTableManager(_db.attachedDatabase, _db.syncState);
 }

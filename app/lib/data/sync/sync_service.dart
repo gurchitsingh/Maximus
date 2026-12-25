@@ -156,6 +156,7 @@ class SyncService {
             db.lessonProgress,
             db.quizResults,
             db.feedState,
+            db.records,
           ]),
         )
         .listen((_) => onLocalWrite());
@@ -294,7 +295,8 @@ class SyncService {
           : SyncResult.failed;
     } on Object catch (e, st) {
       // A local bug must not break the app: report in debug, retry later.
-      debugPrint('sync failed: $e\n$st');
+      // Only the type: a database error quotes its values, notes included.
+      debugPrint('sync failed: ${e.runtimeType}\n$st');
       r = SyncResult.failed;
     }
     if (epoch != _epoch) return SyncResult.skipped;
@@ -411,10 +413,11 @@ class SyncService {
             if (await _dao.applyPulled(r) && r.kind == SyncKind.setting) {
               settingsChanged = true;
             }
-          } on FormatException catch (e) {
-            debugPrint('sync: skipped ${r.kind}/${r.id}: $e');
-          } on TypeError catch (e) {
-            debugPrint('sync: skipped ${r.kind}/${r.id}: $e');
+          } on FormatException {
+            // Never the error itself: it quotes the data (private notes).
+            debugPrint('sync: skipped ${r.kind}/${r.id}: bad format');
+          } on TypeError {
+            debugPrint('sync: skipped ${r.kind}/${r.id}: wrong type');
           }
         }
         await _dao.setCursor(page.cursor);

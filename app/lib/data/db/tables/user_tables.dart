@@ -161,6 +161,22 @@ class FeedState extends Table with SyncColumns {
   Set<Column> get primaryKey => {factId};
 }
 
+/// What the person did in the leader pages, the weekly test and recall
+/// (LEADERS_CONTRACT 4, schema v3). Read and written through `RecordStore`.
+/// A habit's `data` holds a private note: never log a row of this table.
+@DataClassName('RecordRow')
+class Records extends Table with SyncColumns {
+  /// `RecordKind.value`, which is also the sync kind.
+  TextColumn get kind => text()();
+  TextColumn get key => text()();
+
+  /// JSON object. `{}` on a tombstone, so a removed note is gone at once.
+  TextColumn get data => text()();
+
+  @override
+  Set<Column> get primaryKey => {kind, key};
+}
+
 /// Sync bookkeeping (CONTRACTS 15.5): `cursor`, `last_sync_at`, `user_id`.
 /// Wiped on sign-out; not personal content.
 @DataClassName('SyncStateRow')

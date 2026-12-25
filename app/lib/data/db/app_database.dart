@@ -6,6 +6,8 @@
 //   dart run drift_dev schema steps drift_schemas/ lib/data/db/schema_versions.dart
 //   dart run drift_dev schema generate drift_schemas/ test/generated_migrations/
 // and add the step to `onUpgrade`. Never edit a step that has shipped.
+import 'dart:convert';
+
 import 'package:drift/drift.dart';
 import 'package:drift_flutter/drift_flutter.dart';
 
@@ -32,6 +34,7 @@ part 'app_database.g.dart';
     QuizResults,
     QuizSeen,
     FeedState,
+    Records,
     CachedDocs,
     CachedTitles,
     SyncState,
@@ -63,8 +66,9 @@ class AppDatabase extends _$AppDatabase {
 
   /// v2 (S15): sync columns on every synced table, quiz_results.sync_id,
   /// feed_state.updated_at in milliseconds, the sync_state table.
+  /// v3: the records table; `rec:` rows move there from settings.
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -75,7 +79,10 @@ class AppDatabase extends _$AppDatabase {
     beforeOpen: (_) => settingsDao.seedDefaults(),
   );
 
-  static final _steps = stepByStep(from1To2: migrateV1ToV2);
+  static final _steps = stepByStep(
+    from1To2: migrateV1ToV2,
+    from2To3: migrateV2ToV3,
+  );
 
   /// "Clear my data" (CONTRACTS 15.5, D38): tombstones every synced row so
   /// the account and other devices clear too, empties quiz_seen, resets the
@@ -109,6 +116,7 @@ class AppDatabase extends _$AppDatabase {
     quizResults,
     quizSeen,
     feedState,
+    records,
   ];
 }
 
@@ -212,4 +220,46 @@ Future<void> migrateV1ToV2(Migrator m, Schema2 s) async {
     ),
   );
   await m.createTable(s.syncState);
+}
+
+/// v2 to v3: leader, weekly test and recall records leave the settings
+/// table (`rec:<kind>:<key>` = `{at, data}`) for their own table. They keep
+/// the time they were made and are dirty, so the next sync uploads them. A
+/// row that cannot be read is dropped: it must never stop the app opening.
+Future<void> migrateV2ToV3(Migrator m, Schema3 s) async {
+  await m.createTable(s.records);
+  final db = m.database;
+  final rows = await db
+      .customSelect(
+        "SELECT key, value FROM settings WHERE substr(key, 1, 4) = 'rec:' "
+        'ORDER BY rowid',
+      )
+      .get();
+  for (final row in rows) {
+    final name = row.read<String>('key').substring(4);
+    final colon = name.indexOf(':');
+    if (colon <= 0) continue;
+    final int at;
+    final String data;
+    try {
+      final j = jsonDecode(row.read<String>('value')) as Map<String, dynamic>;
+      at = j['at'] as int;
+      data = jsonEncode(j['data'] as Map<String, dynamic>);
+    } on Object {
+      continue;
+    }
+    await db.customInsert(
+      'INSERT INTO records (kind, "key", data, updated_at, deleted, dirty) '
+      'VALUES (?, ?, ?, ?, 0, 1)',
+      variables: [
+        Variable(name.substring(0, colon)),
+        Variable(name.substring(colon + 1)),
+        Variable(data),
+        Variable(at),
+      ],
+    );
+  }
+  await db.customStatement(
+    "DELETE FROM settings WHERE substr(key, 1, 4) = 'rec:'",
+  );
 }

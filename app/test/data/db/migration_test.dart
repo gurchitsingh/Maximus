@@ -5,6 +5,7 @@ import 'package:drift/drift.dart' hide isNull, isNotNull;
 import 'package:drift_dev/api/migrations_native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:maximus/data/db/app_database.dart';
+import 'package:maximus/data/records/record_store.dart';
 import 'package:maximus/data/sync/sync_record.dart';
 
 import '../../generated_migrations/schema.dart';
@@ -28,7 +29,75 @@ void main() {
     await db.close();
   });
 
-  test('v1 to v2 keeps every row and adds the sync columns', () async {
+  for (final from in [1, 2]) {
+    test('v$from to v3: schema matches a fresh v3 database', () async {
+      final schema = await verifier.schemaAt(from);
+      final db = AppDatabase(schema.newConnection());
+      await verifier.migrateAndValidate(db, 3);
+      await db.close();
+    });
+  }
+
+  test('v2 to v3 moves the rec: rows out of settings, and nothing '
+      'else', () async {
+    final schema = await verifier.schemaAt(2);
+    final at = ms(opened).millisecondsSinceEpoch + 123;
+    void setting(String key, String value) => schema.rawDatabase.execute(
+      'INSERT INTO settings (key, value, updated_at, deleted, dirty) '
+      'VALUES (?, ?, 5, 0, 0)',
+      [key, value],
+    );
+    setting('theme', 'light');
+    setting('recent', 'not a record');
+    setting('rec:leader_chapter:napoleon.who', '{"at":$at,"data":{}}');
+    setting(
+      'rec:leader_habit:napoleon.yours-1',
+      '{"at":$at,"data":{"status":"worked","note":"It\'s \\"mine\\": yes"}}',
+    );
+    setting(
+      'rec:weekly_test:2026-12-21',
+      '{"at":$at,"data":{"score":5,"total":5,"parts":[],"wrong_ids":[]}}',
+    );
+    setting('rec:recall:roman-history.q001', 'broken');
+    schema.rawDatabase.execute(
+      "INSERT INTO ratings (title_id, value, rated_at, updated_at, deleted, "
+      "dirty) VALUES ('chanakya', 1, $done, 7, 0, 0)",
+    );
+
+    final db = AppDatabase(schema.newConnection());
+    await verifier.migrateAndValidate(db, 3);
+
+    final settings = await db.settingsDao.readAll();
+    expect(settings.keys.where((k) => k.startsWith('rec:')), isEmpty);
+    expect(settings['theme'], 'light');
+    expect(settings['recent'], 'not a record');
+
+    final store = DriftRecordStore(db);
+    final chapter = (await store.watch(RecordKind.chapter).first).single;
+    expect(chapter.key, 'napoleon.who');
+    expect(chapter.data, isEmpty);
+    expect(chapter.updatedAt.millisecondsSinceEpoch, at);
+    expect((await store.watch(RecordKind.habit).first).single.data, {
+      'status': 'worked',
+      'note': 'It\'s "mine": yes',
+    });
+    expect(
+      (await store.watch(RecordKind.weeklyTest).first).single.key,
+      '2026-12-21',
+    );
+    expect(await store.watch(RecordKind.recall).first, isEmpty);
+
+    // Ready to upload; rows that were already in sync stay so.
+    final dirty = await db.syncDao.dirtyRecords();
+    expect(dirty.map((r) => r.kind), [
+      SyncKind.chapter,
+      SyncKind.habit,
+      SyncKind.weeklyTest,
+    ]);
+    await db.close();
+  });
+
+  test('v1 to v3 keeps every row and adds the sync columns', () async {
     final schema = await verifier.schemaAt(1);
     void sql(String s) => schema.rawDatabase.execute(s);
     sql(
@@ -76,7 +145,7 @@ void main() {
     );
 
     final db = AppDatabase(schema.newConnection());
-    await verifier.migrateAndValidate(db, 2);
+    await verifier.migrateAndValidate(db, 3);
 
     // Settings: values kept; only non-default values are dirty, stamped at
     // the epoch so the account's own values win; install_id never dirty.

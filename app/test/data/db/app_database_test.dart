@@ -20,8 +20,8 @@ void main() {
   });
   tearDown(() => db.close());
 
-  test('schema version 2 and every 5.1 table exists', () async {
-    expect(db.schemaVersion, 2);
+  test('schema version 3 and every 5.1 table exists', () async {
+    expect(db.schemaVersion, 3);
     final names = db.allTables.map((t) => t.actualTableName).toSet();
     expect(names, {
       'settings',
@@ -35,6 +35,7 @@ void main() {
       'cached_docs',
       'cached_titles',
       'sync_state', // v2 (CONTRACTS 15.5)
+      'records', // v3 (LEADERS_CONTRACT 4)
     });
   });
 
@@ -197,6 +198,15 @@ void main() {
             titleId: 'roman-history',
             updatedAt: now,
             saved: const Value(true),
+          ),
+        );
+    await db
+        .into(db.records)
+        .insert(
+          RecordsCompanion.insert(
+            kind: 'leader_habit',
+            key: 'napoleon.yours-1',
+            data: '{"status":"new","note":"private"}',
           ),
         );
     await db.contentCacheDao.putTitle(

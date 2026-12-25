@@ -3,10 +3,13 @@
 // Screens use [recordStoreProvider] and never touch the database for this.
 import 'dart:convert';
 
+import 'package:drift/drift.dart';
+import 'package:flutter/widgets.dart' show StringCharacters;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:meta/meta.dart';
 
 import '../db/app_database.dart';
+import '../db/daos/settings_dao.dart' show stampAfter;
 import '../providers.dart';
 
 enum RecordKind {
@@ -53,56 +56,97 @@ abstract interface class RecordStore {
   Future<void> remove(RecordKind kind, String key);
 }
 
-/// Keeps records in the settings table, on this device only. The saved
-/// progress session replaces it with a table that syncs.
-class SettingsRecordStore implements RecordStore {
-  SettingsRecordStore(this.db);
+/// Keeps records in the `records` table, which syncs (CONTRACTS 15).
+/// Rows can hold private notes: never log them.
+class DriftRecordStore implements RecordStore {
+  DriftRecordStore(this.db);
 
   final AppDatabase db;
 
-  static String _key(RecordKind kind, String key) => 'rec:${kind.value}:$key';
+  /// The longest note the server takes, in code points.
+  static const maxNote = 500;
+
+  Expression<bool> _is(RecordKind kind, String key) =>
+      db.records.kind.equals(kind.value) & db.records.key.equals(key);
 
   @override
-  Stream<List<StoredRecord>> watch(RecordKind kind) {
-    final prefix = _key(kind, '');
-    return db.settingsDao.watchAll().map(
-      (all) => [
-        for (final MapEntry(:key, :value) in all.entries)
-          if (key.startsWith(prefix)) _parse(key.substring(prefix.length), value),
-      ],
-    );
-  }
-
-  static StoredRecord _parse(String key, String value) {
-    final j = jsonDecode(value) as Map<String, dynamic>;
-    return StoredRecord(
-      key,
-      j['data'] as Map<String, dynamic>,
-      DateTime.fromMillisecondsSinceEpoch(j['at'] as int, isUtc: true),
-    );
-  }
+  Stream<List<StoredRecord>> watch(RecordKind kind) =>
+      (db.select(db.records)
+            ..where((t) => t.kind.equals(kind.value) & t.deleted.not())
+            ..orderBy([(t) => OrderingTerm.asc(t.rowId)]))
+          .watch()
+          .map(
+            (rows) => [
+              for (final r in rows)
+                StoredRecord(
+                  r.key,
+                  jsonDecode(r.data) as Map<String, dynamic>,
+                  r.updatedAt,
+                ),
+            ],
+          );
 
   @override
   Future<void> put(
     RecordKind kind,
     String key, [
     Map<String, dynamic> data = const {},
-  ]) => db.settingsDao.write(
-    _key(kind, key),
-    jsonEncode({
-      'at': db.clock().toUtc().millisecondsSinceEpoch,
-      'data': data,
-    }),
-  );
+  ]) => db.transaction(() async {
+    final old = await _row(kind, key);
+    await db
+        .into(db.records)
+        .insertOnConflictUpdate(
+          RecordsCompanion.insert(
+            kind: kind.value,
+            key: key,
+            data: jsonEncode(_fit(data)),
+            updatedAt: Value(stampAfter(db.clock(), old?.updatedAt)),
+            deleted: const Value(false),
+            dirty: const Value(true),
+          ),
+        );
+  });
 
+  /// A tombstone until the server has it, with the data gone at once.
   @override
-  Future<void> remove(RecordKind kind, String key) => (db.delete(
-    db.settings,
-  )..where((t) => t.key.equals(_key(kind, key)))).go();
+  Future<void> remove(RecordKind kind, String key) => db.transaction(() async {
+    final old = await _row(kind, key);
+    if (old == null || old.deleted) return;
+    await (db.update(db.records)..where((_) => _is(kind, key))).write(
+      RecordsCompanion(
+        data: const Value('{}'),
+        updatedAt: Value(stampAfter(db.clock(), old.updatedAt)),
+        deleted: const Value(true),
+        dirty: const Value(true),
+      ),
+    );
+  });
+
+  Future<RecordRow?> _row(RecordKind kind, String key) =>
+      (db.select(db.records)..where((_) => _is(kind, key))).getSingleOrNull();
+
+  /// Cuts a note that is too long between whole characters. A text field
+  /// counts one emoji as one, the server may count it as several, and a
+  /// refused note would silently never reach the account.
+  static Map<String, dynamic> _fit(Map<String, dynamic> data) {
+    final note = data['note'];
+    if (note is! String || note.runes.length <= maxNote) return data;
+    final out = StringBuffer();
+    var n = 0;
+    for (final c in note.characters) {
+      n += c.runes.length;
+      if (n > maxNote) break;
+      out.write(c);
+    }
+    return {...data, 'note': out.toString()};
+  }
 }
 
+/// The first name of this store. Other branches still use it in tests.
+typedef SettingsRecordStore = DriftRecordStore;
+
 final recordStoreProvider = Provider<RecordStore>(
-  (ref) => SettingsRecordStore(ref.watch(databaseProvider)),
+  (ref) => DriftRecordStore(ref.watch(databaseProvider)),
 );
 
 final recordsProvider = StreamProvider.family<List<StoredRecord>, RecordKind>(

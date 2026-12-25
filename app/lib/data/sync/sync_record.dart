@@ -12,6 +12,16 @@ abstract final class SyncKind {
   static const quizResult = 'quiz_result';
   static const feedItem = 'feed_item';
 
+  // LEADERS_CONTRACT 4; the same words as `RecordKind.value`.
+  static const chapter = 'leader_chapter';
+  static const habit = 'leader_habit';
+  static const pairChoice = 'leader_pair';
+  static const weeklyTest = 'weekly_test';
+  static const recall = 'recall';
+
+  /// The kinds kept in the `records` table.
+  static const records = {chapter, habit, pairChoice, weeklyTest, recall};
+
   static const all = {
     setting,
     interest,
@@ -20,6 +30,7 @@ abstract final class SyncKind {
     progress,
     quizResult,
     feedItem,
+    ...records,
   };
 }
 
