@@ -19,10 +19,12 @@ import '../auth/auth_controller.dart' show currentUserProvider;
 import '../explore/explore_screen.dart' show EraChips, openExploreSearch;
 import '../factday/fact_of_the_day_card.dart';
 import '../journey/journey_screen.dart' show journeyProvider;
+import '../leaders/leaders_row.dart';
 import '../on_this_day/on_this_day_card.dart';
 import '../shared/catalogue_states.dart';
 import '../shared/title_visuals.dart';
 import '../streak/streak.dart';
+import '../weekly/today_section.dart';
 import 'continue_target.dart';
 import 'home_hero.dart';
 
@@ -241,6 +243,9 @@ class _HomeBody extends ConsumerWidget {
           ),
         ),
         Enter(order: 1, child: _ContinueSlot(catalogue: c)),
+        // Each hides itself when it has nothing to show.
+        const TodaySection(),
+        const LeadersRow(),
         Enter(
           order: 2,
           child: PosterRow(

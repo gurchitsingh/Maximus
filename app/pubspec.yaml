@@ -55,6 +55,8 @@ flutter:
     - assets/posters/
     # Leader portraits for the "pick leaders" step, one per OnboardingLeaders key.
     - assets/leaders/
+    # Scenes for the leader chapters, named by "scene:<name>" in the data.
+    - assets/leader_scenes/
     # Max the guide: one picture per MaxPose, moved in core/widgets/max.dart.
     - assets/max/
 

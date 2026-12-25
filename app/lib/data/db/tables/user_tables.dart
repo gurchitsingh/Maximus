@@ -199,6 +199,9 @@ abstract final class SettingKeys {
   /// "off" turns touch feedback off. This device only.
   static const vibration = 'vibration';
 
+  /// Daily reminder as "19:00", or "off". This device only.
+  static const reminderTime = 'reminder_time';
+
   /// Removed by "Clear my data" (sign-out removes every key).
   static const firstRun = {
     onboardingStep,
@@ -207,6 +210,7 @@ abstract final class SettingKeys {
     foundUs,
     dailyGoal,
     vibration,
+    reminderTime,
   };
 
   /// Settings chosen during onboarding: the account's own value wins over

@@ -1,0 +1,46 @@
+{
+  "problems": [
+    {
+      "id": "speaking",
+      "text": "I have to speak in front of people",
+      "matches": [
+        {
+          "leader_id": "napoleon",
+          "line": "He planned his own coronation, down to placing the crown on his head.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "disrespected",
+      "text": "Someone disrespected me",
+      "matches": [
+        {
+          "leader_id": "napoleon",
+          "line": "Bullied at school for his accent and his size.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "failed",
+      "text": "I failed",
+      "matches": [
+        {
+          "leader_id": "napoleon",
+          "line": "He lost his fleet in Egypt. A year later he ran France.",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 4
+          }
+        }
+      ]
+    }
+  ]
+}

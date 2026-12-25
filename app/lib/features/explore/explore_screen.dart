@@ -13,6 +13,7 @@ import '../../data/models/catalogue.dart';
 import '../../data/models/title.dart';
 import '../../data/providers.dart';
 import '../../domain/match/rows.dart';
+import '../meanwhile/meanwhile_tile.dart';
 import '../shared/catalogue_states.dart';
 import '../shared/title_visuals.dart';
 import 'question_of_the_day.dart';
@@ -186,6 +187,7 @@ class _Browse extends ConsumerWidget {
         const SizedBox(height: MxSpace.headingToContent),
         _EraTiles(catalogue: c),
         const QuestionOfTheDay(),
+        const MeanwhileTile(),
         if (liked != null)
           PosterRow(
             title: 'Because you liked ${liked.name}',

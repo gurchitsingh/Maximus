@@ -9,6 +9,7 @@ import 'data/api/api_client.dart' show apiBaseUrl, requireHttpsInRelease;
 import 'data/db/app_database.dart';
 import 'data/providers.dart';
 import 'data/repositories/credits_repository.dart';
+import 'data/repositories/story_repository.dart';
 import 'features/feed/feed_providers.dart';
 import 'features/on_this_day/on_this_day_card.dart';
 import 'features/settings/account_section.dart' show appBaseUrl;
@@ -48,6 +49,9 @@ Future<void> main() async {
             (ref) => ref.watch(apiContentSourceProvider),
           ),
           creditsSourceProvider.overrideWith(
+            (ref) => ref.watch(apiContentSourceProvider),
+          ),
+          storySourceProvider.overrideWith(
             (ref) => ref.watch(apiContentSourceProvider),
           ),
         ],

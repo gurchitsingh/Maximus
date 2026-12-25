@@ -28,19 +28,30 @@ import '../features/explore/explore_screen.dart';
 import '../features/feed/feed_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/journey/journey_screen.dart';
+import '../features/leader_chat/leader_chat_screen.dart';
+import '../features/leader_problems/leader_match_screen.dart';
+import '../features/leader_problems/leader_pair_screen.dart';
+import '../features/leader_problems/leader_problems_screen.dart';
+import '../features/leaders/chapter_screen.dart';
+import '../features/leaders/leader_screen.dart';
+import '../features/leaders/leaders_screen.dart';
 import '../features/library/library_lists.dart';
 import '../features/library/library_screen.dart';
 import '../features/library/my_topics.dart';
+import '../features/meanwhile/meanwhile_screen.dart';
 import '../features/onboarding/onboarding_controller.dart';
 import '../features/onboarding/onboarding_data.dart';
 import '../features/onboarding/onboarding_screens.dart';
+import '../features/playbook/playbook_screen.dart';
 import '../features/profile/profile_screen.dart';
 import '../features/quiz/quiz_result_screen.dart';
 import '../features/quiz/quiz_screen.dart';
 import '../features/reader/reader_screen.dart';
+import '../features/recall/recall_screen.dart';
 import '../features/settings/settings_screen.dart';
 import '../features/title_sheet/title_sheet.dart';
 import '../features/topic/topic_shell.dart';
+import '../features/weekly/weekly_screen.dart';
 import 'shell.dart';
 
 enum AppRoute {
@@ -71,6 +82,17 @@ enum AppRoute {
   chat('/title/:titleId/chat'),
   quiz('/title/:titleId/quiz'),
   quizResult('/title/:titleId/quiz/result'),
+  leaders('/leaders'),
+  leader('/leaders/:leaderId'),
+  leaderChapter('/leaders/:leaderId/chapter/:chapterId'),
+  leaderChat('/leaders/:leaderId/chat'),
+  leaderProblems('/leader-problems'),
+  leaderMatch('/leader-problems/:problemId'),
+  leaderPair('/leader-pairs/:pairId'),
+  playbook('/playbook'),
+  weeklyTest('/weekly-test'),
+  recall('/recall'),
+  meanwhile('/meanwhile'),
   credits('/settings/credits'),
   gallery('/dev/gallery');
 
@@ -394,6 +416,45 @@ GoRouter buildRouter({
         parentNavigatorKey: rootKey,
         builder: (_, _) => const MyTopicsScreen(),
       ),
+      // Learn from a Leader and the other new pages (docs/LEADERS_CONTRACT.md).
+      for (final (route, screen) in <(AppRoute, Widget Function(GoRouterState))>[
+        (AppRoute.leaders, (_) => const LeadersScreen()),
+        (
+          AppRoute.leader,
+          (s) => LeaderScreen(leaderId: s.pathParameters['leaderId']!),
+        ),
+        (
+          AppRoute.leaderChapter,
+          (s) => ChapterScreen(
+            key: ValueKey(s.uri.path),
+            leaderId: s.pathParameters['leaderId']!,
+            chapterId: s.pathParameters['chapterId']!,
+          ),
+        ),
+        (
+          AppRoute.leaderChat,
+          (s) => LeaderChatScreen(leaderId: s.pathParameters['leaderId']!),
+        ),
+        (AppRoute.leaderProblems, (_) => const LeaderProblemsScreen()),
+        (
+          AppRoute.leaderMatch,
+          (s) => LeaderMatchScreen(problemId: s.pathParameters['problemId']!),
+        ),
+        (
+          AppRoute.leaderPair,
+          (s) => LeaderPairScreen(pairId: s.pathParameters['pairId']!),
+        ),
+        (AppRoute.playbook, (_) => const PlaybookScreen()),
+        (AppRoute.weeklyTest, (_) => const WeeklyScreen()),
+        (AppRoute.recall, (_) => const RecallScreen()),
+        (AppRoute.meanwhile, (_) => const MeanwhileScreen()),
+      ])
+        GoRoute(
+          path: route.path,
+          name: route.name,
+          parentNavigatorKey: rootKey,
+          pageBuilder: (_, state) => _risePage(state, screen(state)),
+        ),
       GoRoute(
         path: AppRoute.settings.path,
         name: AppRoute.settings.name,

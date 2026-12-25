@@ -1,0 +1,64 @@
+{
+  "leaders": [
+    {
+      "id": "alexander-the-great",
+      "name": "Alexander the Great",
+      "voice": "leader"
+    },
+    {
+      "id": "julius-caesar",
+      "name": "Julius Caesar",
+      "voice": "leader"
+    },
+    {
+      "id": "cleopatra-vii",
+      "name": "Cleopatra VII",
+      "voice": "leader"
+    },
+    {
+      "id": "marcus-aurelius",
+      "name": "Marcus Aurelius",
+      "voice": "leader"
+    },
+    {
+      "id": "genghis-khan",
+      "name": "Genghis Khan",
+      "voice": "leader"
+    },
+    {
+      "id": "napoleon",
+      "name": "Napoleon",
+      "voice": "leader"
+    },
+    {
+      "id": "ashoka",
+      "name": "Ashoka",
+      "voice": "leader"
+    },
+    {
+      "id": "shivaji-maharaj",
+      "name": "Chhatrapati Shivaji Maharaj",
+      "voice": "leader"
+    },
+    {
+      "id": "ranjit-singh",
+      "name": "Maharaja Ranjit Singh",
+      "voice": "leader"
+    },
+    {
+      "id": "elizabeth-i",
+      "name": "Elizabeth I",
+      "voice": "leader"
+    },
+    {
+      "id": "guru-gobind-singh-ji",
+      "name": "Guru Gobind Singh Ji",
+      "voice": "max"
+    },
+    {
+      "id": "maharana-pratap",
+      "name": "Maharana Pratap",
+      "voice": "leader"
+    }
+  ]
+}

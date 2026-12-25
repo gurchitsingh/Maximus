@@ -1,0 +1,71 @@
+  lead(o, c, sw) {
+    const s = this.state, st = (x) => () => this.setState(x), W = (k) => U(LI[k]), P = (n) => U(LEAD.find((l) => l[0] === n)[2]), up = (x) => this.setState((y) => Object.assign({ n: y.n + 1 }, x));
+    const ACC = '#D9AE63', CH = ['Who he was', 'How he won power', 'How he kept it', 'What he overcame', 'Make it yours'];
+    const K = [
+      { ch: 0, img: P('Napoleon'), op: '50% 12%', t: 'He outworked the people who laughed at him', b: 'At the academy in Brienne, boys bullied him for his accent, his birthplace and his size. An examiner praised his hard work in mathematics.', src: 'From lesson 1' },
+      { ch: 1, img: W('toulon'), op: '50% 30%', big: '1793', t: 'At first, nobody listened', b: 'His general ignored his plan for Toulon. A new general saw its value and used it. The win made his name.', src: 'From lesson 2' },
+      { ch: 2, img: W('austerlitz'), op: '50% 22%', ask: true, t: 'You hold the high ground at Austerlitz. Two armies are coming. What do you do?', o: ['Keep the high ground', 'Give it up on purpose', 'Ask for peace'] },
+      { ch: 2, img: W('austerlitz'), op: '50% 22%', t: 'He gave it up on purpose', b: 'He pretended his army was weak. The enemy attacked and thinned out their centre. Then he took the heights and won.', take: 'Let people underestimate you. Then be ready.', src: 'From lesson 8' },
+      { ch: 2, img: W('russia'), op: '50% 40%', big: '450,000 went in', t: 'About 120,000 survived', b: 'In 1812 he marched to Moscow and found it empty and burning. The tsar would not make peace.', take: 'Know when to stop. Pride is an expensive guide.', src: 'From lesson 10' },
+      { ch: 3, img: W('egypt'), op: '50% 40%', big: '1798', t: 'He lost his fleet. A year later he ran France.', b: 'Nelson destroyed his ships and cut off his army in Egypt. In November 1799 he took power in Paris.', src: 'From lessons 4 and 5' },
+      { ch: 4, img: W('crown'), op: '50% 34%', tryy: true, t: 'Own your entrance', b: 'In 1804 he took the crown and placed it on his own head.', takeH: 'Try today', take: 'Before you speak, stop, look up and take one breath.' }
+    ];
+    const kc = Math.min(s.kc || 0, K.length - 1), k = K[kc], done = s.ld == null ? 2 : s.ld;
+    const P1 = [1, 1, 3, 1, 1], first = [0, 1, 2, 5, 6];
+    const kGo = (n) => { if (n < 0) return this.back(); if (n >= K.length) return this.back(); up({ kc: n }); };
+    const said = s.kp == null ? '' : 'You said: ' + K[2].o[s.kp].toLowerCase() + '. ';
+    const mine = [['Napoleon', done * 20 + '%', done + ' of 5'], ['Marcus Aurelius', '', 'Not started'], ['Chhatrapati Shivaji Maharaj', '', 'Not started']];
+    const ready = ['Napoleon', 'Marcus Aurelius', 'Chhatrapati Shivaji Maharaj', 'Cleopatra VII'];
+    const openL = (n) => () => { if (n === 'Napoleon') this.go('lead'); };
+    const PR = [
+      ['I have to speak in front of people', [['Napoleon', 'He planned his own coronation, down to placing the crown on his head.'], ['Cleopatra VII', 'She was the first ruler of her dynasty known to have learned Egyptian.']]],
+      ['Someone disrespected me', [['Napoleon', 'Bullied at school for his accent and his size.'], ['Chhatrapati Shivaji Maharaj', 'Brahmins at his court refused to crown him. He was crowned at Raigad.'], ['Marcus Aurelius', 'Herodes Atticus mocked the Stoics. Marcus became one anyway.']]],
+      ['I failed', [['Chhatrapati Shivaji Maharaj', 'He had to give up 23 forts. Later he was crowned at Raigad.'], ['Cleopatra VII', 'Driven out of Egypt, she raised an army and marched back.'], ['Napoleon', 'He lost his fleet in Egypt. A year later he ran France.']]],
+      ['I feel like an outsider', [['Napoleon', 'A Corsican who always spoke French with an accent.'], ['Chhatrapati Shivaji Maharaj', 'As a boy he moved from fort to fort with his mother.']]]
+    ];
+    const ANS = {
+      'I have to speak in front of people': ['I planned my coronation with care: the cathedral, the carriage, the crown. Decide how you will walk in, and learn your first line by heart. Who will be in the room?', 'Chapter 5'],
+      'I failed': ['In 1798 Nelson destroyed my fleet in Egypt. In November 1799 I took power in Paris. A loss is one page. But learn from Russia too: I did not stop in time. What went wrong for you?', 'Chapters 3 and 4'],
+      'Someone disrespected me': ['At Brienne they mocked my accent, my birthplace and my size. I put my effort into mathematics, and an examiner praised it. Answer once, calmly. Then let your work speak.', 'Chapter 1']
+    };
+    const ask = (q) => { const a = ANS[q] || ['I can only answer from my own life. Tell me more: is this about people, about work, or about a loss?', '']; this.setState((x) => ({ lmsgs: (x.lmsgs || []).concat({ me: true, t: q }), ltyping: true, ldraft: '' })); clearTimeout(this.lt); this.lt = setTimeout(() => { if (!this.gone) this.setState((x) => ({ ltyping: false, lmsgs: x.lmsgs.concat({ him: true, t: a[0], src: a[1] }) })); }, 1200); };
+    const open = done >= 5 || (s.lmsgs || []).length > 0;
+    // weekly test and recall
+    const WQ = [
+      { f: 'Ancient Greece', q: GREECE[3].q[0].q, o: GREECE[3].q[0].o, a: GREECE[3].q[0].a, w: GREECE[3].q[0].w },
+      { f: 'Napoleon', q: 'What did Napoleon find when he entered Moscow?', o: ['The tsar waiting to make peace', 'A huge Russian army', 'The city deserted and in flames', 'A city full of food and supplies'], a: 2, w: 'On 14 September 1812 he entered Moscow and found it deserted and in flames.' },
+      { f: 'Sikh history', q: 'In what year did Ranjit Singh capture Lahore?', o: ['1801', '1799', '1813', '1849'], a: 1, w: 'In 1799, Ranjit Singh captured Lahore.' }
+    ];
+    const rec = s.qm === 'recall', wi = Math.min(s.wi || 0, 2), q = rec ? GREECE[2].q[1] : WQ[wi], wp = s.wp == null ? -1 : s.wp, wa = wp >= 0, wg = wp === q.a, wpo = !wa ? 'thinking' : wg ? 'cheer' : 'worried';
+    const YEARS = [
+      [1799, [['Paris', 'Napoleon takes power in a coup.', P('Napoleon'), '50% 16%', 'napoleon'], ['Lahore', 'Ranjit Singh captures the city.', P('Maharaja Ranjit Singh'), '50% 16%', 'sikh-history'], ['Egypt', 'Napoleon leaves his army behind.', W('egypt'), '50% 45%', 'napoleon']]],
+      [1801, [['Lahore', 'Ranjit Singh is crowned Maharaja.', P('Maharaja Ranjit Singh'), '50% 16%', 'sikh-history'], ['England and Wales', 'The population has grown to over 9 million.', o.posterOf('industrial-revolution'), '50% 60%', 'industrial-revolution']]]
+    ];
+    const yi = s.yi || 0, Y = YEARS[yi], two = s.two == null ? -1 : s.two, rt = s.rt == null ? 2 : s.rt;
+    const fanTr = (n) => { const d = n - 1; return 'rotate(' + d * 11 + 'deg) translate(' + d * 62 + 'px,' + (d ? 12 : 0) + 'px) scale(' + (d ? 0.9 : 1) + ')'; };
+    const wf = [['Sikh history', o.posterOf('sikh-history')], ['Napoleon', P('Napoleon')], ['Ancient Greece', o.posterOf('ancient-greece')]];
+    return {
+      nap: { img: P('Napoleon') }, meanA: P('Napoleon'), meanB: P('Maharaja Ranjit Singh'), toLead: () => this.go('lhub'), toPlay: () => this.go('lplay'), toProb: () => this.go('lprob', { prob: null }), toTwo: () => this.go('ltwo'), toMean: () => this.go('mean'), toWeek: () => this.go('wstart'), toRecall: () => this.go('wq', { qm: 'recall', wp: null }),
+      myLead: mine.map((m) => ({ name: m[0], img: P(m[0]), pct: m[1], sub: m[2], has: !!m[1], neww: !m[1], open: openL(m[0]) })),
+      allLead: LEAD.slice().sort((a, b) => ready.includes(b[0]) - ready.includes(a[0])).map((l) => ({ name: l[0], img: U(l[2]), sub: ready.includes(l[0]) ? '5 chapters' : 'Coming soon', op: ready.includes(l[0]) ? 1 : 0.42, open: openL(l[0]) })),
+      chaps: CH.map((n, x) => ({ n: x + 1, name: n, done: x < done, todo: x >= done, bd: x === done ? ACC : 'transparent', bw: x === done ? '5px' : '2px', op: x > done ? 0.6 : 1, ib: x < done ? c.green : x === done ? ACC : c.up, ic: x < done ? '#FFFFFF' : x === done ? '#1B1D21' : c.mu, go: () => { if (x <= done) this.go('lstory', { kc: first[x], kp: null }); } })),
+      leadCta: done >= 5 ? 'Ask Napoleon' : 'Continue chapter ' + (done + 1), leadGo: () => done >= 5 ? this.go('ltalk') : this.go('lstory', { kc: first[done], kp: null }),
+      talkLock: !open, talkOp: open ? 1 : 0.5, talkSub: open ? 'Tell him what is bothering you' : 'Opens after chapter 5', toTalk: () => { if (open) this.go('ltalk'); },
+      k: { img: k.img, op: k.op, ih: k.ask ? '412px' : k.take ? '462px' : '590px', chap: CH[k.ch], big: k.big || '', t: k.t, b: kc === 3 ? said + k.b : k.b || '', ask: !!k.ask, plain: !k.ask && !k.tryy, try: !!k.tryy, take: k.take || '', takeH: k.takeH || 'Our take', src: k.src || '' },
+      kseg: K.map((x, n) => ({ c: n <= kc ? ACC : 'rgba(255,255,255,.35)' })), kopts: (k.o || []).map((t, n) => ({ t, tap: () => up({ kp: n, kc: kc + 1 }) })), kNext: () => { const nx = K[kc + 1]; if (nx && nx.ch > k.ch && nx.ch > done) this.setState({ ld: nx.ch }); kGo(kc + 1); }, kPrev: () => kGo(kc - 1),
+      tryB: s.tried ? 'Saved to your playbook' : "I'll try it today", tryBg: s.tried ? c.up : ACC, tryC: s.tried ? c.ink : '#1B1D21', tryIt: () => { if (s.tried) this.go('lead'); else this.setState({ tried: true, ld: 5 }); },
+      talk: [{ him: true, t: 'You know my story now. What is troubling you?', src: '' }].concat(s.lmsgs || []), ltyping: !!s.ltyping, lchips: Object.keys(ANS).filter((t) => !(s.lmsgs || []).some((m) => m.me && m.t.indexOf(t) === 0)).map((t) => ({ t, tap: () => ask(t) })), ldraft: s.ldraft || '', setLdraft: (e) => this.setState({ ldraft: e.target.value }), sendL: () => { if ((s.ldraft || '').trim()) ask(s.ldraft.trim()); },
+      noProb: s.prob == null, hasProb: s.prob != null, probs: PR.map((p, n) => ({ t: p[0], tap: () => this.go('lprob', { prob: n }) })), probT: s.prob == null ? '' : PR[s.prob][0], match: s.prob == null ? [] : PR[s.prob][1].map((m, n) => ({ name: m[0], why: m[1], img: P(m[0]), d: n * 0.09 + 's', open: openL(m[0]) })),
+      twoA: { name: 'Ashoka', img: P('Ashoka') }, twoB: { name: 'Napoleon', img: P('Napoleon') }, twoQ: two < 0 ? 'Whose way would you take?' : 'Saved in your playbook', twoV: ['Ashoka', 'Napoleon'].map((t, n) => ({ t, on: two === n, b: two === n ? ACC : c.up, c: two === n ? '#1B1D21' : c.ink, tap: st({ two: n }) })),
+      pbAsk: !s.pb, pbDone: !!s.pb, pbYes: st({ pb: 1 }), pbNo: st({ pb: 2 }), habits: [['Let people underestimate you. Then be ready.', 'Napoleon, worked', true], ['Know when to stop.', 'Napoleon, not tried yet', false]].map((h) => ({ t: h[0], s: h[1], ok: h[2] })),
+      wfan: wf.map((w, n) => ({ name: w[0], img: w[1], tr: fanTr(n), z: n === 1 ? 3 : 2, an: 'mxDrop .45s cubic-bezier(.2,1.2,.4,1) ' + (0.1 + [1, 0, 2][n] * 0.12) + 's both' })), wlist: [['Ancient Greece', '3 lessons'], ['Sikh history', '2 lessons'], ['Napoleon', '2 chapters']].map((w) => ({ t: w[0], s: w[1] })), wGo: () => this.go('wq', { qm: 'week', wi: 0, wp: null }),
+      wHead: rec ? 'Do you remember?' : 'Weekly test', wFrom: rec ? 'You read this 3 days ago' : q.f, wPct: rec ? '100%' : (wi + 5) / 15 * 100 + '%', wNum: rec ? '1 of 1' : wi + 5 + ' of 15', wAns: wa, wVerd: wg ? 'Correct' : 'Not quite', wVc: wg ? '#41C691' : '#F08A7A', wText: wa ? q.w : q.q, wMax: this.pose(wpo), wMaxS: this.still(wpo),
+      wopts: q.o.map((t, x) => { const r = wa && x === q.a, w = wa && x === wp && !wg, me = wa && x === wp; return { t, ok: r, no: w, bg: 'var(--card)', bd: r ? 'var(--green)' : w ? '#D9604F' : 'transparent', bw: me ? '5px' : '2px', op: !wa || r || w ? 1 : 0.35, an: w ? 'mxShake .4s both' : 'none', pick: () => { if (this.state.wp == null) up({ wp: x }); } }; }),
+      wNext: () => { if (rec) return this.back(); if (wi < 2) up({ wi: wi + 1, wp: null }); else this.go('wend'); },
+      wres: [['Ancient Greece', '5 of 5', '100%'], ['Napoleon', '4 of 5', '80%'], ['Sikh history', '3 of 5', '60%']].map((w) => ({ t: w[0], s: w[1], p: w[2] })), wmiss: [['Ranjit Singh takes Lahore', 'Sikh history, lesson 10', 'sikh-history'], ['The march on Moscow', 'Napoleon, lesson 10', 'napoleon']].map((w) => ({ t: w[0], s: w[1], open: () => this.open(w[2]) })),
+      year: Y[0], yPo: yi ? 1 : 0.35, yNo: yi < YEARS.length - 1 ? 1 : 0.35, yPrev: () => { if (yi) up({ yi: yi - 1 }); }, yNext: () => { if (yi < YEARS.length - 1) up({ yi: yi + 1 }); }, places: Y[1].map((p, n) => ({ w: p[0], t: p[1], img: p[2], op: p[3], d: n * 0.1 + 's', open: () => this.open(p[4]) })),
+      closeOv: st({ ov: '' }), openSrc: st({ ov: 'src' }), openShare: st({ ov: 'share' }), ovSrc: s.ov === 'src', ovShare: s.ov === 'share', ovRem: s.ov === 'rem', srcs: [['Napoleon', 'Napoleon'], ['Siege of Toulon', 'Siege_of_Toulon_(1793)'], ['Battle of Austerlitz', 'Battle_of_Austerlitz']].map((r) => ({ t: r[0], u: 'https://en.wikipedia.org/wiki/' + r[1] })),
+      shImg: o.lpImg, shText: o.lkey,
+      times: [['8 am', 'Morning'], ['1 pm', 'Lunch'], ['7 pm', 'Evening'], ['10 pm', 'Before bed']].map((t, n) => ({ t: t[0], s: t[1], on: rt === n, ring: rt === n ? ACC : 'transparent', bw: rt === n ? '5px' : '2px', tap: st({ rt: n }) })), remT: ['8 am', '1 pm', '7 pm', '10 pm'][rt], remOk: st({ rem: true, ov: '' }), remNo: st({ rem: false, ov: '' }), tR: () => this.setState(s.rem ? { rem: false } : { ov: 'rem' })
+    };
+  }

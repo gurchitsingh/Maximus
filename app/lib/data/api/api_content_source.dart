@@ -12,6 +12,7 @@ import '../repositories/content_source.dart';
 import '../repositories/credits_repository.dart';
 import '../repositories/feed_repository.dart';
 import '../repositories/on_this_day_repository.dart';
+import '../repositories/story_repository.dart';
 import 'api_client.dart';
 import 'api_error.dart';
 import 'media_url.dart';
@@ -19,7 +20,12 @@ import 'media_url.dart';
 final _slug = RegExp(r'^[a-z0-9]+(-[a-z0-9]+)*$');
 
 class ApiContentSource
-    implements ContentSource, FeedSource, OnThisDaySource, CreditsSource {
+    implements
+        ContentSource,
+        FeedSource,
+        OnThisDaySource,
+        CreditsSource,
+        StorySource {
   ApiContentSource(this.client, this.cache, {this.prefetchImages});
 
   final ApiClient client;
@@ -38,6 +44,10 @@ class ApiContentSource
   @override
   Future<String> onThisDayJson(String mmdd) =>
       _doc('otd:$mmdd', '/v1/on-this-day', query: {'date': mmdd});
+
+  /// Leaders and Meanwhile (docs/LEADERS_CONTRACT.md).
+  @override
+  Future<String> storyJson(String path) => _doc('story:$path', '/v1/$path');
 
   /// `Cache-Control: no-store`: never cached, never conditional.
   @override

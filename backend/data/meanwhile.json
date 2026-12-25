@@ -1,0 +1,59 @@
+{
+  "years": [
+    {
+      "year": 1799,
+      "places": [
+        {
+          "place": "Paris",
+          "text": "Napoleon takes power in a coup.",
+          "image": "leader:napoleon",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 5
+          }
+        },
+        {
+          "place": "Lahore",
+          "text": "Ranjit Singh captures the city.",
+          "image": "leader:ranjit-singh",
+          "lesson": {
+            "title_id": "sikh-history",
+            "index": 10
+          }
+        },
+        {
+          "place": "Egypt",
+          "text": "Napoleon leaves his army behind.",
+          "image": "scene:napoleon-egypt",
+          "lesson": {
+            "title_id": "napoleon",
+            "index": 4
+          }
+        }
+      ]
+    },
+    {
+      "year": 1801,
+      "places": [
+        {
+          "place": "Lahore",
+          "text": "Ranjit Singh is crowned Maharaja.",
+          "image": "leader:ranjit-singh",
+          "lesson": {
+            "title_id": "sikh-history",
+            "index": 10
+          }
+        },
+        {
+          "place": "England and Wales",
+          "text": "The population has grown to over 9 million.",
+          "image": "topic:industrial-revolution",
+          "lesson": {
+            "title_id": "industrial-revolution",
+            "index": 1
+          }
+        }
+      ]
+    }
+  ]
+}

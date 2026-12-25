@@ -1,0 +1,14 @@
+# Learn from a Leader, weekly test, Meanwhile, recall, share, source, reminder.
+# X(): << >> is Python, {{ }} stays for the canvas.
+import re as _re
+def X(s): return _re.sub(r'<<(.+?)>>',lambda m:str(eval(m[1],globals())),s,flags=_re.S)
+I['spark']=P('M12 3.500l1.900 5.600 5.600 1.900-5.600 1.900L12 18.500l-1.900-5.600L4.500 11l5.600-1.900z')
+I['globe']='<circle cx="12" cy="12" r="9"></circle>'+P('M3 12h18','M12 3c2.600 2.700 3.800 5.700 3.800 9S14.600 18.300 12 21c-2.600-2.700-3.800-5.700-3.800-9S9.400 5.700 12 3z')
+I['bell']=P('M6 16.500V11a6 6 0 0 1 12 0v5.500l1.500 2h-15z','M10 21h4')
+GL='background: rgba(0,0,0,.55); color: #FFFFFF'
+shade='<span style="position: absolute; left: 0; right: 0; bottom: 0; height: 60%; background: linear-gradient(transparent, rgba(0,0,0,.72))"></span>'
+# portrait box, same family as the topic covers
+def port(v,w,h,fs=15,name=True): return f'<span style="position: relative; display: block; width: {w}px; height: {h}px; border-radius: 6px; overflow: hidden; background: #1B1D21; box-shadow: 0 8px 20px rgba(0,0,0,0.28)"><img src="{{{{{v}.img}}}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">'+(shade+f'<span style="position: absolute; left: 8px; right: 8px; bottom: 11px; text-align: center; font: 800 {fs}px/1.12 {F}; color: #FFFFFF">{{{{{v}.name}}}}</span>' if name else '')+'</span>'
+portRow=lambda l:'<div style="flex: none; display: flex; gap: 14px; overflow-x: auto; padding: 2px 20px 6px">'+FOR(l,'l',f'<button type="button" onClick="{{{{l.open}}}}" style="flex: none; width: 137px; padding: 0; border: 0; background: transparent; cursor: pointer; text-align: left; font-family: {F}">'+port('l',137,205)+IF('l.has',f'<span style="display: flex; align-items: center; gap: 8px; margin-top: 12px">{bar("l.pct",7)}<span style="flex: none; {T(12,600,"var(--mu)")}">{{{{l.sub}}}}</span></span>')+IF('l.neww',f'<span style="display: block; margin-top: 9px; {T(13,400,"var(--mu)",lh=1.3)}">{{{{l.sub}}}}</span>')+'</button>')+'</div>'
+# one line you can tap: icon, two lines of text, arrow
+def slim(ico,a,b,on,x=''): return f'<button type="button" onClick="{{{{{on}}}}}" style="width: 100%; min-height: 72px; box-sizing: border-box; border: 0; padding: 12px 16px 12px 14px; border-radius: 22px; background: var(--card); cursor: pointer; text-align: left; display: flex; align-items: center; gap: 14px; font-family: {F}; {x}"><span style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: var(--up); color: var(--acc); display: flex; align-items: center; justify-content: center">{ico}</span><span style="flex: 1; min-width: 0"><span style="display: block; {T(16,600,lh=1.3)}">{a}</span><span style="display: block; margin-top: 1px; {T(13,400,"var(--mu)",lh=1.35)}">{b}</span></span><span style="color: var(--mu); display: flex">{i("fwd",18)}</span></button>'

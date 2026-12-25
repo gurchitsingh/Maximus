@@ -1,0 +1,27 @@
+{
+  "pairs": [
+    {
+      "id": "after-you-win",
+      "question": "What do you do after you win?",
+      "a": "ashoka",
+      "b": "napoleon",
+      "rows": [
+        {
+          "label": "The win",
+          "a": "Kalinga, around 261 BCE",
+          "b": "Austerlitz, 1805"
+        },
+        {
+          "label": "What came next",
+          "a": "He stopped conquering and spread right conduct",
+          "b": "He invaded Spain, then Russia"
+        },
+        {
+          "label": "How it ended",
+          "a": "His Lion Capital is now the emblem of India",
+          "b": "He died in exile on Saint Helena"
+        }
+      ]
+    }
+  ]
+}
