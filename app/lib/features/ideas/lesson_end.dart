@@ -7,6 +7,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/theme/tokens.dart';
 import '../../core/theme/typography.dart';
 import '../../core/widgets/widgets.dart';
+import '../reminder/reminder_sync.dart';
+import '../share/share_idea_sheet.dart';
 import 'idea_card.dart';
 import 'ideas.dart';
 
@@ -56,6 +58,13 @@ class _LessonEndScreenState extends ConsumerState<LessonEndScreen> {
   bool _turned = false;
   bool _done = false;
 
+  @override
+  void initState() {
+    super.initState();
+    // A lesson just ended, so the reminder has a new one to name.
+    keepReminderFresh(context);
+  }
+
   void _close([LessonEnd? end]) => Navigator.of(context).pop(end);
 
   void _continue() {
@@ -91,6 +100,13 @@ class _LessonEndScreenState extends ConsumerState<LessonEndScreen> {
                       style: MxText.rowTitle.copyWith(color: c.text),
                     ),
                   ),
+                  if (_turned && !_done)
+                    MxIconButton(
+                      icon: MxIcons.share,
+                      size: 20,
+                      label: 'Share this idea',
+                      onPressed: () => showShareIdeaSheet(context, widget.idea),
+                    ),
                   MxIconButton(
                     icon: MxIcons.x,
                     size: 20,
@@ -101,7 +117,9 @@ class _LessonEndScreenState extends ConsumerState<LessonEndScreen> {
                 ],
               ),
             ),
-            Expanded(child: _done ? _WellDone(practice: widget.practice) : _card()),
+            Expanded(
+              child: _done ? _WellDone(practice: widget.practice) : _card(),
+            ),
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
               child: _done
