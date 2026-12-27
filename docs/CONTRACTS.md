@@ -939,6 +939,7 @@ Chat requires a signed-in user (`Authorization` bearer). This **replaces** the r
 |---|---|
 | `POST /v1/titles/{id}/chat` request | `{message}` only (1..500 chars). `install_id` and `history` are removed: the server builds the last 6 turns from the stored history. 401 `unauthorized` if signed out |
 | Reply | Unchanged (`kind`, `text`, `lesson_refs`, `remaining_today`), plus `message_id` (the stored assistant message) |
+| Leader chat | `POST /v1/leaders/{id}/chat` (LEADERS_CONTRACT 3) shares these caps, table and retention, with `title_id` `leader-<id>`. Its `kind` can also be `help` (someone may be in danger: a fixed, server-written text), its reply has `chapter_refs`, and its stored `lesson_refs` are `{"chapter": "keep"}` objects. A `help` reply past a daily cap is neither counted nor stored |
 | Caps | Per account `CHAT_ACCOUNT_DAILY_CAP` (default 20 per UTC day, counted in `chat_usage` keyed by `user_id`); the global cap stays, counted in `chat_usage_global` (2.10), which deleting an account does not lower (SECURITY_AUDIT_2 L15). `chat_daily_cap` now means "this account used its daily chats" |
 | Stored | Both turns are saved after a successful answer. Refusals (`out_of_scope`) are saved too, so the history reads naturally. Failures (`chat_resting`, 4xx) save nothing |
 | Retention | `CHAT_RETENTION_DAYS`, default **5**, rolling per message (D46): each message expires 5 days after its own `created_at`, not after the last message of the chat. A daily job (and a lazy check on the first chat of the day) hard-deletes older rows |
@@ -946,11 +947,11 @@ Chat requires a signed-in user (`Authorization` bearer). This **replaces** the r
 
 | Method | Path | Result |
 |---|---|---|
-| GET | `/v1/me/chat/{title_id}` | query `limit` (1..100, default 50), `before` (message id, optional). 200 `{messages: [{id, role: "user"\|"assistant", text, kind: "answer"\|"out_of_scope"\|null, lesson_refs, created_at}], has_more}`, oldest first within the page, newest page first |
+| GET | `/v1/me/chat/{title_id}` | query `limit` (1..100, default 50), `before` (message id, optional). 200 `{messages: [{id, role: "user"\|"assistant", text, kind: "answer"\|"out_of_scope"\|"help"\|null, lesson_refs, created_at}], has_more}`, oldest first within the page, newest page first |
 | DELETE | `/v1/me/chat/{title_id}` | 204. Removes that title's history |
 | DELETE | `/v1/me/chat` | 204. Removes all of the user's chat history |
 
-Table `user_chat_messages`: `id` (uuid), `user_id` FK, `title_id`, `role`, `text` (≤1200), `kind` NULL, `lesson_refs` JSON, `created_at`. Index (`user_id`, `title_id`, `created_at`).
+Table `user_chat_messages`: `id` (uuid), `user_id` FK, `title_id`, `role`, `text` (≤1200), `kind` NULL (`answer`, `out_of_scope` or, in a leader chat, `help`), `lesson_refs` JSON (a leader chat stores `{"chapter": ...}` references), `created_at`. Index (`user_id`, `title_id`, `created_at`).
 **App differs from the older line here (D56):** there is no drift `chat_messages` table. The app keeps the last loaded page (up to 100 messages) per title in provider memory for the session and refreshes it from `GET /v1/me/chat/{title_id}` on every open, so history is not readable offline (the composer is disabled then anyway). The server side above is unchanged. Each chat screen has a "Delete this chat" action; Settings has "Delete all chats". Settings shows "Chats are kept 5 days".
 
 ---

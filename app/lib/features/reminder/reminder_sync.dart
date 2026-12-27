@@ -75,6 +75,10 @@ final reminderSyncProvider = Provider<ReminderSync>((ref) {
   ref.listen(progressProvider, (_, _) => again());
   ref.listen(studyListProvider, (_, _) => again());
   ref.listen(catalogueProvider, (_, _) => again());
+  // Back from the background: the time zone, the clock or the permission
+  // may have changed.
+  final life = AppLifecycleListener(onShow: again);
+  ref.onDispose(life.dispose);
   unawaited(sync.refresh());
   return sync;
 });

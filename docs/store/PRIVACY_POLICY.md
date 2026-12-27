@@ -6,7 +6,7 @@
 
 # Privacy policy
 
-Last updated: TODO (set the date when the owner approves this text)
+Last updated 26 December 2026
 
 Maximus (working title, final name TODO) is a history study app. This page says what we keep about you, why,
 where, for how long, who else sees it, and how to delete it.
@@ -24,7 +24,11 @@ You must create an account to use the app. We keep:
 - **Study data:** the topics and leaders you picked at the start, your study list, your ratings of titles, your
   lesson progress, your quiz results (score, which questions you got wrong), the feed cards you saved or reacted
   to, and your settings (theme, text size, read-aloud voice and speed, whether onboarding is done).
-- **Chat messages:** what you type in a title's chat and the answers, with the references to the lessons used.
+- **Leader pages:** the leader chapters you finished, the habits you are trying with your private notes about
+  them, and your choices between leaders. Your notes are never sent to the chat or written to our server logs.
+- **Weekly test:** your results and the questions to repeat.
+- **Chat messages:** what you type in a title's chat or a chat with a leader, and the answers, with the references
+  to the lessons or chapters used.
 - **Chat usage count:** how many chats your account has used today, to enforce a daily limit.
 
 We do not collect your location, contacts, photos, files, microphone input, advertising id or device identifiers.
@@ -54,7 +58,8 @@ anything else.
 ## How long we keep it
 
 - **Chat messages: 5 days.** Each message is deleted 5 days after it was written, one by one, so the oldest go
-  first. You can delete one title's chat or all your chats at any time in the app.
+  first. Chats with a leader are kept and deleted like the other chats. You can delete one chat or all your chats
+  at any time in the app.
 - **Everything else:** until you delete it, or delete your account. Deleted study items are kept as empty
   "deleted" markers for up to 90 days so your other devices learn about the deletion; they hold no content.
 - **Password-reset and deletion links:** valid for 1 hour and one use.
@@ -79,7 +84,7 @@ We do not sell your data and we do not share it for advertising. These companies
 | Neon | The database: all data listed above | Database hosting |
 | Resend (resend.com) | Your email address and the text of the reset or deletion email | Sending those emails. TODO: confirm Resend is the provider actually configured at launch (`EMAIL_PROVIDER=resend`) |
 | Google | If you use "Continue with Google": Google handles that sign-in and we receive an ID token with your email and name | Sign-in |
-| OpenRouter and Google Gemini | **The text of your chat question, the lessons of the title you are in, and your last few chat turns.** Not your email or account id. Which of the two answers depends on availability | To write the chat answer |
+| OpenRouter and Google Gemini | **The text of your chat question, your last few chat turns, and the lessons of the title you are in (in a leader chat, the leader's chapters and their lessons).** Not your email or account id. Which of the two answers depends on availability | To write the chat answer |
 
 UNVERIFIED: what OpenRouter, the free model's provider behind it, and Google's Gemini free API do with the chat
 text they receive (for example whether they keep it or use it to improve their products). Read their current
@@ -152,4 +157,4 @@ Not edited (docs only). The backend page needs these changes before launch:
 3. "a display name if you give one": the server also stores the name from the Google profile (`google.py`, up to 80 characters).
 4. No mention of 60-day sign-in sessions, 90-day deletion markers, or the chat usage counter.
 5. No age statement, no Wikipedia CC BY-SA credit, no developer name, no backup statement.
-6. The "last updated" date is 24 November 2026 and the contact line falls back to "the Google Play listing" until `CONTACT_EMAIL` is set.
+6. The contact line falls back to "the Google Play listing" until `CONTACT_EMAIL` is set.

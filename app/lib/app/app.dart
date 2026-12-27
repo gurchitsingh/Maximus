@@ -8,6 +8,7 @@ import '../core/util/haptics.dart';
 import '../core/widgets/mx_logo.dart';
 import '../data/db/tables/user_tables.dart' show SettingKeys;
 import '../data/providers.dart' show settingsMapProvider;
+import '../features/reminder/reminder_sync.dart';
 import 'router.dart';
 
 /// Upper bound for the OS text scale (115%).
@@ -18,6 +19,8 @@ class MaximusApp extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    // From the start: after a restart the text and time are set again.
+    keepReminderFresh(context);
     final settings = ref.watch(themeSettingsProvider);
     MxHaptics.enabled = ref.watch(
       settingsMapProvider.select(

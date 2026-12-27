@@ -24,6 +24,7 @@ import 'package:maximus/features/auth/google_auth.dart';
 import 'package:maximus/features/reader/read_aloud.dart';
 import 'package:maximus/features/reader/reader_screen.dart'
     show lessonIntroProvider;
+import 'package:maximus/features/reminder/reminder_scheduler.dart';
 
 import 'fakes/fake_auth.dart';
 
@@ -60,6 +61,26 @@ class SyncDevSource implements ContentSource {
   }
 }
 
+/// Stands in for the notification plugin, which widget tests never touch.
+class NoReminders implements ReminderScheduler {
+  @override
+  bool get supported => true;
+
+  @override
+  Future<bool> requestPermission() async => false;
+
+  @override
+  Future<void> schedule({
+    required int hour,
+    required int minute,
+    required String title,
+    required String body,
+  }) async {}
+
+  @override
+  Future<void> cancel() async {}
+}
+
 class AppHarness {
   AppHarness._(this.db, this.tts, this.backend, this.store, this.google);
 
@@ -83,6 +104,7 @@ class AppHarness {
     bool signedIn = true,
     FakeAuthBackend? backend,
     FakeGoogleAuth? google,
+    ReminderScheduler? reminders,
     // Automatic sync (start on sign-in, triggers). Off by default so the
     // pre-S15 tests see exactly their own calls; sign-out still pushes.
     bool sync = false,
@@ -144,6 +166,9 @@ class AppHarness {
           googleAuthProvider.overrideWithValue(h.google),
           connectivityProvider.overrideWithValue(h.net.stream),
           lessonIntroProvider.overrideWithValue(false),
+          reminderSchedulerProvider.overrideWithValue(
+            reminders ?? NoReminders(),
+          ),
           if (!sync) syncAuthBridgeProvider.overrideWith((_) {}),
           ...overrides,
         ],
