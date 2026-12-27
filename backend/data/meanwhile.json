@@ -70,29 +70,6 @@
       ]
     },
     {
-      "year": 1453,
-      "places": [
-        {
-          "place": "Constantinople",
-          "text": "The Ottomans capture the city.",
-          "image": "topic:ottoman-empire",
-          "lesson": {
-            "title_id": "ottoman-empire",
-            "index": 4
-          }
-        },
-        {
-          "place": "Italy",
-          "text": "Greek scholars flee west with old manuscripts.",
-          "image": "topic:renaissance",
-          "lesson": {
-            "title_id": "renaissance",
-            "index": 2
-          }
-        }
-      ]
-    },
-    {
       "year": 1665,
       "places": [
         {
@@ -286,29 +263,6 @@
       ]
     },
     {
-      "year": 1858,
-      "places": [
-        {
-          "place": "India",
-          "text": "The British Crown takes over rule of the country.",
-          "image": "topic:indian-independence",
-          "lesson": {
-            "title_id": "indian-independence",
-            "index": 2
-          }
-        },
-        {
-          "place": "Britain",
-          "text": "Parliament passes the Government of India Act.",
-          "image": "topic:british-empire",
-          "lesson": {
-            "title_id": "british-empire",
-            "index": 8
-          }
-        }
-      ]
-    },
-    {
       "year": 1905,
       "places": [
         {
@@ -390,12 +344,12 @@
           }
         },
         {
-          "place": "Britain",
-          "text": "The Prime Minister names the last Viceroy of India.",
-          "image": "topic:british-empire",
+          "place": "United States",
+          "text": "Truman asks Congress to help Greece and Turkey.",
+          "image": "topic:cold-war",
           "lesson": {
-            "title_id": "indian-independence",
-            "index": 12
+            "title_id": "cold-war",
+            "index": 2
           }
         }
       ]
@@ -406,7 +360,7 @@
         {
           "place": "India",
           "text": "India agrees to stay in the Commonwealth.",
-          "image": "topic:indian-independence",
+          "image": "topic:british-empire",
           "lesson": {
             "title_id": "british-empire",
             "index": 11
@@ -469,7 +423,7 @@
         },
         {
           "place": "United States",
-          "text": "Apollo 7 makes the first successful crewed flight.",
+          "text": "Apollo 7 is the first successful crewed Apollo flight.",
           "image": "topic:space-history",
           "lesson": {
             "title_id": "space-history",

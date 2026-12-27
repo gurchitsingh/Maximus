@@ -12,6 +12,7 @@ import '../../data/models/meanwhile.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/story_repository.dart';
 import '../shared/story_image.dart';
+import '../shared/title_visuals.dart';
 import 'meanwhile_words.dart';
 
 class MeanwhileScreen extends ConsumerWidget {
@@ -190,11 +191,17 @@ class _PlaceCard extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final open = place.lesson == null ? null : () => _open(context, ref);
+    // A topic cover stands for the whole topic, not for this year, so it
+    // never fills a card.
+    if (place.image.startsWith('topic:')) {
+      return _CalmCard(place, onOpen: open);
+    }
     return MxPressable(
       borderRadius: BorderRadius.circular(MxRadius.sheet),
       fill: context.mx.surface,
       semanticLabel: '${place.place}. ${place.text} Open the lesson.',
-      onPressed: place.lesson == null ? null : () => _open(context, ref),
+      onPressed: open,
       child: ExcludeSemantics(
         child: Stack(
           children: [
@@ -252,6 +259,111 @@ class _PlaceCard extends ConsumerWidget {
               ),
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+/// A place with no picture of the event: the words large, and the topic's small
+/// cover with its name as the way to read more.
+class _CalmCard extends ConsumerWidget {
+  const _CalmCard(this.place, {required this.onOpen});
+
+  final MeanwhilePlace place;
+  final VoidCallback? onOpen;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final c = context.mx;
+    final catalogue = ref.watch(catalogueProvider).value;
+    final title = catalogue?.title(place.image.substring('topic:'.length));
+    return MxPressable(
+      borderRadius: BorderRadius.circular(MxRadius.sheet),
+      fill: c.surface,
+      semanticLabel: [
+        '${place.place}. ${place.text}',
+        if (onOpen != null)
+          'Read more${title == null ? '' : ' in ${title.name}'}.',
+      ].join(' '),
+      onPressed: onOpen,
+      child: ExcludeSemantics(
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Align(
+                alignment: Alignment.centerLeft,
+                child: DecoratedBox(
+                  decoration: ShapeDecoration(
+                    color: c.surfaceRaised,
+                    shape: const StadiumBorder(),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 14,
+                      vertical: 8,
+                    ),
+                    child: Text(
+                      place.place,
+                      style: MxText.hint.copyWith(color: c.text),
+                    ),
+                  ),
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(4, 20, 4, 22),
+                child: Text(
+                  place.text,
+                  style: MxText.feedFact.copyWith(color: c.text),
+                ),
+              ),
+              Divider(height: 1, color: c.divider),
+              const SizedBox(height: 14),
+              Row(
+                children: [
+                  if (catalogue != null && title != null) ...[
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(MxRadius.poster(44)),
+                      child: SizedBox(
+                        width: 44,
+                        height: 66,
+                        child: TitleArt(
+                          data: titleArt(
+                            title,
+                            catalogue.image,
+                            crop: PosterCrop.poster,
+                          ),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 14),
+                  ],
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        if (title != null)
+                          Text(
+                            title.name,
+                            style: MxText.rowTitle.copyWith(color: c.text),
+                          ),
+                        if (onOpen != null) ...[
+                          const SizedBox(height: 4),
+                          Text(
+                            'Read more',
+                            style: MxText.hint.copyWith(color: c.accentText),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
         ),
       ),
     );

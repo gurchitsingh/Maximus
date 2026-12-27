@@ -10,27 +10,6 @@ YEARS = json.loads((DATA / "meanwhile.json").read_text("utf-8"))["years"]
 TITLES = {p.stem: json.loads(p.read_text("utf-8")) for p in (DATA / "titles").glob("*.json")}
 PLACES = [(y["year"], p) for y in YEARS for p in y["places"]]
 
-# What each topic poster shows. A poster may only stand for these places.
-POSTERS = {
-    "american-revolution": {"United States"},
-    "ancient-egypt": {"Egypt"},
-    "ancient-india": {"India"},
-    "black-death": {"Italy", "England", "London", "Marseille"},
-    "british-empire": {"Britain", "London"},
-    "cold-war": {"Berlin"},
-    "french-revolution": {"Paris"},
-    "great-depression": {"New York"},
-    "green-revolution": {"India"},
-    "indian-independence": {"India"},
-    "industrial-revolution": {"England", "England and Wales"},
-    "maratha-empire": {"India"},
-    "ottoman-empire": {"Constantinople"},
-    "renaissance": {"Italy"},
-    "russian-revolution": {"Russia"},
-    "sikh-history": {"Amritsar"},
-    "space-history": {"United States"},
-    "ww1": {"France"},
-}
 # How a lesson names the person in a portrait.
 PEOPLE = {
     "cleopatra-vii": ("Cleopatra",),
@@ -101,6 +80,8 @@ def test_pictures_match():
         kind, name = p["image"].split(":", 1)
         if kind == "leader":
             assert (ASSETS / "leaders" / f"{name}.webp").is_file(), p["image"]
+            # A portrait only where that person is in the event.
+            assert any(n in p["text"] for n in PEOPLE[name]), (year, p["image"])
             assert any(n in lesson_text(p["lesson"]) for n in PEOPLE[name]), (year, p["image"])
         elif kind == "scene":
             assert (ASSETS / "leader_scenes" / f"{name}.webp").is_file(), p["image"]
@@ -108,4 +89,24 @@ def test_pictures_match():
         else:
             assert kind == "topic" and name in TITLES, p["image"]
             assert (ASSETS / "posters" / f"{name}.day.webp").is_file(), p["image"]
-            assert p["place"] in POSTERS.get(name, set()), (year, p["place"], p["image"])
+            # The small cover on the card is the topic the link reads.
+            assert name == p["lesson"]["title_id"], (year, p["place"], p["image"])
+
+
+def test_each_place_tells_its_own_event():
+    # One lesson twice in a year is likely one event from two sides. In 48 BCE
+    # the same lesson tells a battle and, later, a meeting.
+    for y in YEARS:
+        refs = [(p["lesson"]["title_id"], p["lesson"]["index"]) for p in y["places"]]
+        assert y["year"] == -48 or len(refs) == len(set(refs)), y["year"]
+    # Their only other line was the same event seen from elsewhere.
+    assert not {1453, 1858} & {y["year"] for y in YEARS}
+    assert [p["place"] for y in YEARS if y["year"] == 1947 for p in y["places"]] == [
+        "India",
+        "United States",
+    ]
+
+
+def test_apollo_7_was_the_first_apollo_crew_not_the_first_crew():
+    (line,) = [p["text"] for _, p in PLACES if "Apollo 7" in p["text"]]
+    assert "crewed Apollo flight" in line

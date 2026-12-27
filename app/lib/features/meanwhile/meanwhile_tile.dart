@@ -19,7 +19,13 @@ class MeanwhileTile extends ConsumerWidget {
     final years = ref.watch(meanwhileProvider).value;
     if (years == null || years.isEmpty) return const SizedBox.shrink();
     final year = years[featuredIndex(years)];
-    final two = year.places.take(2).toList();
+    // Topic covers are not pictures of the year: only portraits and scenes.
+    final pictured = year.places
+        .where((p) => !p.image.startsWith('topic:'))
+        .take(2)
+        .toList();
+    final two = pictured.isNotEmpty ? pictured : year.places.take(2).toList();
+    final ink = pictured.isEmpty ? context.mx.text : MxFixed.textOnArt;
     final line =
         '${yearLabel(year.year)}, in ${two.map((p) => p.place).join(' and ')}';
     return Padding(
@@ -32,29 +38,34 @@ class MeanwhileTile extends ConsumerWidget {
         child: ExcludeSemantics(
           child: Stack(
             children: [
-              Positioned.fill(
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    for (final p in two) Expanded(child: StoryImage(p.image)),
-                  ],
+              if (pictured.isNotEmpty) ...[
+                Positioned.fill(
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      for (final p in pictured)
+                        Expanded(child: StoryImage(p.image)),
+                    ],
+                  ),
                 ),
-              ),
-              const Positioned.fill(
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      begin: Alignment.topCenter,
-                      end: Alignment.bottomCenter,
-                      stops: [0.3, 1],
-                      colors: [Colors.transparent, Color(0xD6000000)],
+                const Positioned.fill(
+                  child: DecoratedBox(
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        begin: Alignment.topCenter,
+                        end: Alignment.bottomCenter,
+                        stops: [0.3, 1],
+                        colors: [Colors.transparent, Color(0xD6000000)],
+                      ),
                     ),
                   ),
                 ),
-              ),
+              ],
               // Grows past 200 when large text needs it.
               ConstrainedBox(
-                constraints: const BoxConstraints(minHeight: 200),
+                constraints: BoxConstraints(
+                  minHeight: pictured.isEmpty ? 0 : 200,
+                ),
                 child: Padding(
                   padding: const EdgeInsets.fromLTRB(20, 20, 20, 18),
                   child: Column(
@@ -64,15 +75,10 @@ class MeanwhileTile extends ConsumerWidget {
                     children: [
                       Text(
                         'Meanwhile in the world',
-                        style: MxText.otdTitle.copyWith(
-                          color: MxFixed.textOnArt,
-                        ),
+                        style: MxText.otdTitle.copyWith(color: ink),
                       ),
                       const SizedBox(height: 6),
-                      Text(
-                        line,
-                        style: MxText.hint.copyWith(color: MxFixed.textOnArt),
-                      ),
+                      Text(line, style: MxText.hint.copyWith(color: ink)),
                     ],
                   ),
                 ),
