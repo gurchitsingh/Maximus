@@ -1,5 +1,6 @@
 // The habits the person saved (docs/LEADERS_CONTRACT.md, picture 13): today's
-// first, then the rest. Tapping a habit edits or removes it.
+// first, then the rest, then the choices made between two leaders. Tapping a
+// habit edits or removes it; tapping a choice opens its pair.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -34,15 +35,35 @@ class _PlaybookScreenState extends ConsumerState<PlaybookScreen> {
 
   Widget _body(BuildContext context) {
     final saved = ref.watch(recordsProvider(RecordKind.habit));
+    final chosen = ref.watch(recordsProvider(RecordKind.pairChoice));
     final records = saved.value;
-    if (records == null) {
-      return saved.hasError
+    final picks = chosen.value;
+    if (records == null || picks == null) {
+      return saved.hasError || chosen.hasError
           ? ErrorState(
-              onRetry: () => ref.invalidate(recordsProvider(RecordKind.habit)),
+              onRetry: () {
+                ref.invalidate(recordsProvider(RecordKind.habit));
+                ref.invalidate(recordsProvider(RecordKind.pairChoice));
+              },
             )
           : const LoadingState();
     }
-    if (records.isEmpty) return const _NoHabits();
+
+    // The pair's question and the leader's name come from the leaders index,
+    // asked for only when there is a choice to show.
+    final index = picks.isEmpty ? null : ref.watch(leadersIndexProvider);
+    if (index != null && index.isLoading && !index.hasValue) {
+      return const LoadingState();
+    }
+    final choices = <(LeaderPair, LeaderSummary)>[];
+    for (final r in [
+      ...picks,
+    ]..sort((a, b) => b.updatedAt.compareTo(a.updatedAt))) {
+      final pair = index?.value?.pairs.where((p) => p.id == r.key).firstOrNull;
+      final id = r.data['leader_id'];
+      final leader = id is String ? index?.value?.leader(id) : null;
+      if (pair != null && leader != null) choices.add((pair, leader));
+    }
 
     final leaders = <String, AsyncValue<Leader>>{
       for (final r in records)
@@ -64,8 +85,7 @@ class _PlaybookScreenState extends ConsumerState<PlaybookScreen> {
       if (leader != null && card != null) habits.add(Habit(r, leader, card));
     }
     habits.sort((a, b) => b.record.updatedAt.compareTo(a.record.updatedAt));
-    if (habits.isEmpty) {
-      if (!leaders.values.any((l) => l.hasError)) return const _NoHabits();
+    if (habits.isEmpty && leaders.values.any((l) => l.hasError)) {
       return ErrorState(
         onRetry: () {
           for (final id in leaders.keys) {
@@ -74,37 +94,54 @@ class _PlaybookScreenState extends ConsumerState<PlaybookScreen> {
         },
       );
     }
+    if (habits.isEmpty && choices.isEmpty) {
+      // Choices that could not be read are not an empty playbook.
+      return index != null && index.hasError && !index.hasValue
+          ? ErrorState(onRetry: () => ref.invalidate(leadersIndexProvider))
+          : const _NoHabits();
+    }
 
-    final today =
-        habits.where((h) => h.key == _today).firstOrNull ?? todaysHabit(habits);
-    _today = today.key;
+    final today = habits.isEmpty
+        ? null
+        : habits.where((h) => h.key == _today).firstOrNull ??
+              todaysHabit(habits);
+    _today = today?.key;
     final rest = [
       for (final h in habits)
-        if (h.key != today.key) h,
+        if (h.key != today?.key) h,
     ];
+    Widget heading(String text) => Semantics(
+      header: true,
+      child: Text(text, style: MxText.section.copyWith(color: context.mx.text)),
+    );
     return ListView(
       padding: const EdgeInsets.fromLTRB(20, 24, 20, 40),
       keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
       children: [
-        _TodayCard(
-          key: ValueKey(today.key),
-          habit: today,
-          onEdit: () => _edit(today),
-        ),
+        if (today != null)
+          _TodayCard(
+            key: ValueKey(today.key),
+            habit: today,
+            onEdit: () => _edit(today),
+          ),
         if (rest.isNotEmpty) ...[
           const SizedBox(height: 36),
-          Semantics(
-            header: true,
-            child: Text(
-              'Your habits',
-              style: MxText.section.copyWith(color: context.mx.text),
-            ),
-          ),
+          heading('Your habits'),
           const SizedBox(height: 16),
           for (final h in rest)
             Padding(
               padding: const EdgeInsets.only(bottom: 12),
               child: _HabitRow(habit: h, onPressed: () => _edit(h)),
+            ),
+        ],
+        if (choices.isNotEmpty) ...[
+          if (today != null) const SizedBox(height: 36),
+          heading('Your choices'),
+          const SizedBox(height: 16),
+          for (final (pair, leader) in choices)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 12),
+              child: _ChoiceRow(pair: pair, leader: leader),
             ),
         ],
       ],
@@ -279,6 +316,36 @@ class _HabitRow extends StatelessWidget {
               ),
             ),
           ],
+        ],
+      ),
+    );
+  }
+}
+
+/// One choice between two leaders; opens the pair.
+class _ChoiceRow extends StatelessWidget {
+  const _ChoiceRow({required this.pair, required this.leader});
+
+  final LeaderPair pair;
+  final LeaderSummary leader;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.mx;
+    return TapCard(
+      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+      onPressed: () =>
+          context.push(AppRoute.leaderPair.location({'pairId': pair.id})),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            pair.question,
+            style: MxText.rowTitle.copyWith(color: c.text, height: 1.35),
+          ),
+          const SizedBox(height: 3),
+          Text(leader.name, style: MxText.sub.copyWith(color: c.textMuted)),
         ],
       ),
     );

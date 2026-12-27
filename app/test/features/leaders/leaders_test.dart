@@ -26,7 +26,9 @@ Future<AppHarness> _pump(
   return AppHarness.pump(
     tester,
     overrides: [
-      storySourceProvider.overrideWithValue(source ?? FakeStorySource(shortNapoleon: true)),
+      storySourceProvider.overrideWithValue(
+        source ?? FakeStorySource(shortNapoleon: true),
+      ),
       pickedLeaderIdsProvider.overrideWithValue(picked),
     ],
   );
@@ -51,10 +53,9 @@ Future<List<String>> _keys(
 ) async {
   final rows = await AppHarness.run(
     tester,
-    () => (h.db.select(h.db.records)..where(
-          (t) => t.kind.equals(kind.value) & t.deleted.not(),
-        ))
-        .get(),
+    () => (h.db.select(
+      h.db.records,
+    )..where((t) => t.kind.equals(kind.value) & t.deleted.not())).get(),
   );
   return [for (final r in rows) r.key]..sort();
 }
@@ -212,6 +213,26 @@ void main() {
     await _tap(tester, find.text('Saved to your playbook'));
     expect(find.byType(ChapterScreen), findsNothing);
     expect(find.widgetWithText(PrimaryButton, 'Ask Napoleon'), findsOneWidget);
+  });
+
+  testWidgets('Finishing a chapter again keeps its first record', (
+    tester,
+  ) async {
+    final h = await _pump(tester);
+    await _finish(tester, h, ['who']);
+    Future<DateTime> savedAt() async => (await AppHarness.run(
+      tester,
+      () => h.db.select(h.db.records).getSingle(),
+    )).updatedAt;
+    final first = await savedAt();
+    await _open(tester, '/leaders/napoleon/chapter/who');
+    expect(await savedAt(), first);
+  });
+
+  testWidgets('A card from two lessons names both', (tester) async {
+    await _pump(tester, source: FakeStorySource());
+    await _open(tester, '/leaders/napoleon/chapter/overcome');
+    expect(find.text('From lessons 4 and 5'), findsOneWidget);
   });
 
   testWidgets('Reduce motion shows each card at once', (tester) async {

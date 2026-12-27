@@ -4,7 +4,7 @@ Lines after ">" are copied from the lesson named and prove the line above them.
 
 ## Things to check
 
-- **"I failed", Napoleon.** The earlier line stays. Lesson 4 proves the fleet and his return. That he then ran France is in lesson 5: "Real power lay with Bonaparte as First Consul."
+- **"I failed", Napoleon** names two lessons. Lesson 4 proves the fleet and his return. Lesson 5 proves that he then ran France.
 - **"I have to speak in front of people" has two leaders.** Marcus Aurelius and Shivaji Maharaj have nothing in their lessons that answers it honestly.
 - **"My family is not on my side"** has two leaders for the same reason.
 - **New in the data:** each row of a pair now names its two lessons (`lesson_a`, `lesson_b`), so its history can be checked. The app ignores them.
@@ -41,13 +41,15 @@ Lines after ">" are copied from the lesson named and prove the line above them.
 
 ## I failed
 
-**Napoleon** (`napoleon`, lesson 4): He lost his fleet in Egypt. A year later he ran France.
+**Napoleon** (`napoleon`, lessons 4 and 5): He lost his fleet in Egypt. A year later he ran France.
 
 > At Aboukir Bay, the British admiral Horatio Nelson destroyed the French fleet.
 >
 > Napoleon's army was cut off from France.
 >
 > But in October 1799, he left his army in Egypt and returned to France.
+>
+> Real power lay with Bonaparte as First Consul.
 
 **Chhatrapati Shivaji Maharaj** (`chhatrapati-shivaji-maharaj`, lesson 7): He had to surrender land. In four months he won much of it back.
 

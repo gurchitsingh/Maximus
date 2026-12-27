@@ -59,17 +59,21 @@ class LeaderSummary {
 
 @immutable
 class ProblemMatch {
-  const ProblemMatch(this.leaderId, this.line, this.lesson);
+  const ProblemMatch(this.leaderId, this.line, this.lesson, [this.also]);
 
   factory ProblemMatch.fromJson(Json j) => ProblemMatch(
     j['leader_id'] as String,
     j['line'] as String,
     LessonRef.maybe(j['lesson']),
+    LessonRef.maybe(j['also']),
   );
 
   final String leaderId;
   final String line;
   final LessonRef? lesson;
+
+  /// A second lesson, when the line needs two.
+  final LessonRef? also;
 }
 
 /// "Start from my problem".
@@ -173,6 +177,7 @@ class LeaderCard {
     this.options = const [],
     this.did,
     this.lesson,
+    this.also,
   });
 
   factory LeaderCard.fromJson(Json j) => LeaderCard(
@@ -192,6 +197,7 @@ class LeaderCard {
     options: [for (final o in j['options'] as List? ?? const []) o as String],
     did: j['did'] as int?,
     lesson: LessonRef.maybe(j['lesson']),
+    also: LessonRef.maybe(j['also']),
   );
 
   final String id;
@@ -214,6 +220,9 @@ class LeaderCard {
   /// Index in [options] of what the leader really did.
   final int? did;
   final LessonRef? lesson;
+
+  /// A second lesson, when the card's history needs two.
+  final LessonRef? also;
 }
 
 @immutable

@@ -62,6 +62,10 @@
           "lesson": {
             "title_id": "napoleon",
             "index": 4
+          },
+          "also": {
+            "title_id": "napoleon",
+            "index": 5
           }
         },
         {

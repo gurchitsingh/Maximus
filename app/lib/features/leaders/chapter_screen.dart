@@ -76,9 +76,19 @@ class _StoryState extends ConsumerState<_Story> {
   /// What was picked on each choice card, by card id.
   final _picks = <String, int>{};
 
+  /// Listened to here: a page underneath is paused and would not load them.
+  late final ProviderSubscription<AsyncValue<List<StoredRecord>>> _done;
+
+  /// Chapter records reached and not yet looked up.
+  final _toSave = <String>{};
+
   @override
   void initState() {
     super.initState();
+    _done = ref.listenManual(
+      recordsProvider(RecordKind.chapter),
+      (_, _) => _save(),
+    );
     _reached();
   }
 
@@ -86,9 +96,20 @@ class _StoryState extends ConsumerState<_Story> {
   void _reached() {
     final (chapter, card) = _cards[_at];
     if (card.id != chapter.cards.last.id) return;
-    ref
-        .read(recordStoreProvider)
-        .put(RecordKind.chapter, '${widget.leader.id}.${chapter.id}');
+    _toSave.add('${widget.leader.id}.${chapter.id}');
+    _save();
+  }
+
+  /// Once only: saving it again would make the weekly test count an old
+  /// chapter as this week's reading. Waits for the records to load first.
+  void _save() {
+    final saved = _done.read().value;
+    if (saved == null) return;
+    for (final key in _toSave) {
+      if (saved.any((r) => r.key == key)) continue;
+      ref.read(recordStoreProvider).put(RecordKind.chapter, key);
+    }
+    _toSave.clear();
   }
 
   void _close() => Navigator.of(context).maybePop();
@@ -390,7 +411,9 @@ class _StoryState extends ConsumerState<_Story> {
                             MxIcon(MxIcons.info, size: 17, color: c.textMuted),
                             Flexible(
                               child: Text(
-                                'From lesson ${lesson.index}',
+                                card.also == null
+                                    ? 'From lesson ${lesson.index}'
+                                    : 'From lessons ${lesson.index} and ${card.also!.index}',
                                 style: MxText.hint.copyWith(
                                   fontWeight: FontWeight.w500,
                                   color: c.textMuted,

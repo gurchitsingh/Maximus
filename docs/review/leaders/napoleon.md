@@ -7,7 +7,7 @@ Hook: The bullied boy who became Emperor
 ## Left out, and things to check
 
 - **Kept as it was.** All 7 earlier cards have the same ids and words. No fact needed correcting.
-- **Please check overcome-1.** It names lesson 4, which proves the fleet and his return to France. Its last line, taking power in Paris in November 1799, is proved by lesson 5: "On 9 November 1799, 18 Brumaire in the revolutionary calendar, they carried out a coup." A card can name only one lesson.
+- **overcome-1 names two lessons.** Lesson 4 proves the fleet and his return to France. Its last line, taking power in Paris in November 1799, is proved by lesson 5. The card shows "From lessons 4 and 5".
 - **The Austerlitz question (keep-1) is over 60 characters.** It is in your approved pictures, so the words stay and the checker allows this one title.
 - **Left out:** slavery brought back in 1802 and his brother doubling the yes votes (lesson 5), looting in Italy (lesson 3), Joséphine, and the blockade of Britain (lesson 9).
 
@@ -135,7 +135,7 @@ Our take: Know when to stop. Pride is an expensive guide.
 
 ### `overcome-1` He lost his fleet. A year later he ran France.
 
-Type: story. Picture: `scene:napoleon-egypt`. Lesson 4, The expedition to Egypt.
+Type: story. Picture: `scene:napoleon-egypt`. Lesson 4, The expedition to Egypt, and lesson 5, Bonaparte becomes First Consul.
 
 Large text: 1798
 
@@ -146,6 +146,8 @@ Nelson destroyed his ships and cut off his army in Egypt. In November 1799 he to
 > Napoleon's army was cut off from France.
 >
 > But in October 1799, he left his army in Egypt and returned to France.
+>
+> On 9 November 1799, 18 Brumaire in the revolutionary calendar, they carried out a coup.
 
 ### `overcome-2` He came back from exile, then lost for good
 

@@ -52,10 +52,9 @@ Future<Map<String, dynamic>> records(
 ) async {
   final rows = await AppHarness.run(
     tester,
-    () => (h.db.select(h.db.records)..where(
-          (t) => t.kind.equals(kind.value) & t.deleted.not(),
-        ))
-        .get(),
+    () => (h.db.select(
+      h.db.records,
+    )..where((t) => t.kind.equals(kind.value) & t.deleted.not())).get(),
   );
   return {for (final r in rows) r.key: jsonDecode(r.data)};
 }
@@ -133,6 +132,41 @@ void main() {
     expect(saved, {
       'after-you-win': {'leader_id': 'napoleon'},
     });
+  });
+
+  testWidgets('choices show in the playbook and open their pair', (t) async {
+    final h = await open(
+      t,
+      AppRoute.leaderPair.location({'pairId': 'after-you-win'}),
+    );
+    await t.tap(find.text('Napoleon').last);
+    await AppHarness.settle(t);
+    unawaited(
+      GoRouter.of(t.element(find.byType(Navigator).last))
+          .push(AppRoute.playbook.path),
+    );
+    await AppHarness.settle(t);
+
+    // Choices alone are not an empty playbook.
+    expect(find.text('No habits yet'), findsNothing);
+    expect(find.text('Your choices'), findsOneWidget);
+    expect(find.text('Napoleon'), findsOneWidget);
+    expect(find.text('Your habits'), findsNothing);
+
+    await tap(t, 'What do you do after you win?');
+    expect(find.text('Saved in your playbook'), findsOneWidget);
+    expect((await records(t, h, RecordKind.pairChoice)).length, 1);
+  });
+
+  testWidgets('no choices, no section', (t) async {
+    await open(
+      t,
+      AppRoute.playbook.path,
+      habits: {
+        'napoleon.yours-1': {'status': 'new', 'note': ''},
+      },
+    );
+    expect(find.text('Your choices'), findsNothing);
   });
 
   testWidgets('an empty playbook leads to the leaders', (t) async {

@@ -25,7 +25,7 @@ CHAPTERS = {
     "yours": "Make it yours",
 }
 TYPES = {"story", "choice", "reveal", "cost", "try"}
-FIELDS = {"id", "type", "image", "title", "body", "big", "take", "options", "did", "lesson"}
+FIELDS = {"id", "type", "image", "title", "body", "big", "take", "options", "did", "lesson", "also"}
 MAX_TITLE, MAX_BODY_WORDS, MAX_HOOK, MAX_BIG = 60, 45, 60, 24
 MAX_TAKE_WORDS, MAX_OPTION, MAX_LINE, MAX_CELL = 25, 45, 90, 60
 # In the owner's approved pictures, so its words stay.
@@ -60,19 +60,25 @@ def lesson_text(ref):
     return _squash(" ".join(parts))
 
 
-def _history(where, texts, ref, title_id=None):
-    """The lesson exists, is about this leader, and holds every number the history uses."""
-    source = lesson_text(ref)
-    if source is None:
-        return [f"{where}: lesson {ref} does not exist"]
-    out = []
-    if title_id and ref["title_id"] != title_id:
-        out.append(f"{where}: lesson is from {ref['title_id']}, not {title_id}")
+def _history(where, texts, ref, title_id=None, also=None):
+    """The lessons exist, are about this leader, and hold every number the history uses."""
+    out, sources = [], []
+    for one in [ref] if also is None else [ref, also]:
+        source = lesson_text(one)
+        if source is None:
+            return [f"{where}: lesson {one} does not exist"]
+        if title_id and one["title_id"] != title_id:
+            out.append(f"{where}: lesson is from {one['title_id']}, not {title_id}")
+        sources.append(source)
+    if also == ref:
+        out.append(f"{where}: also names the same lesson")
+    source = " ".join(sources)
     known = set(NUMBER.findall(source))
     for number in NUMBER.findall(" ".join(texts)):
         word = WORD_NUMBERS.get(number)
         if number not in known and not (word and re.search(rf"\b{word}\b", source)):
-            out.append(f"{where}: {number} is not in lesson {ref['index']} of {ref['title_id']}")
+            named = " or ".join(str(r["index"]) for r in (ref, also) if r)
+            out.append(f"{where}: {number} is not in lesson {named} of {ref['title_id']}")
     return out
 
 
@@ -138,7 +144,7 @@ def check_card(where, card, title_id):
     for text in (card["title"], card["body"], card.get("big", ""), card.get("take", ""), *options):
         out += _plain(where, text)
     out += _image(where, card["image"])
-    out += _history(where, [card["title"], card["body"], card.get("big", "")], card["lesson"], title_id)
+    out += _history(where, [card["title"], card["body"], card.get("big", "")], card["lesson"], title_id, card.get("also"))
     return out
 
 
@@ -215,7 +221,7 @@ def check_problems(problems, ready):
             if not 0 < len(m["line"]) <= MAX_LINE:
                 out.append(f"{at}: line empty or over {MAX_LINE} characters")
             out += _plain(at, m["line"])
-            out += _history(at, [m["line"]], m.get("lesson"), ready[m["leader_id"]])
+            out += _history(at, [m["line"]], m.get("lesson"), ready[m["leader_id"]], m.get("also"))
     return out
 
 
@@ -256,7 +262,7 @@ def check_review(leader_id, doc, text):
         proof = re.findall(r"^> (.+)$", sections[card_id], flags=re.M)
         if not proof:
             out.append(f"{where}: no proving sentence")
-        source = lesson_text(card["lesson"]) or ""
+        source = " ".join(lesson_text(card[k]) or "" for k in ("lesson", "also") if k in card)
         out += [f"{where}: not in the lesson: {p}" for p in proof if p not in source]
     return out
 

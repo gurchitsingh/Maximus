@@ -61,6 +61,30 @@ def test_validator_catches_a_bad_card(card_id, change, message):
     assert any(message in p for p in v.check_leader("napoleon", doc))
 
 
+def test_a_second_lesson_proves_what_the_first_does_not():
+    doc = load("napoleon")
+    two = card(doc, "overcome-1")
+    assert two["also"] == {"title_id": "napoleon", "index": 5}
+    match = next(m for p in load("_problems")["problems"] if p["id"] == "failed"
+                 for m in p["matches"] if m["leader_id"] == "napoleon")
+    assert match["also"] == two["also"]
+    two["big"] = "13 December"
+    assert v.check_leader("napoleon", doc) == []
+    del two["also"]
+    assert any("13 is not in lesson 4" in p for p in v.check_leader("napoleon", doc))
+
+
+@pytest.mark.parametrize("also, message", [
+    ({"title_id": "napoleon", "index": 99}, "does not exist"),
+    ({"title_id": "ww1", "index": 1}, "lesson is from ww1"),
+    ({"title_id": "napoleon", "index": 4}, "same lesson"),
+])
+def test_validator_catches_a_bad_second_lesson(also, message):
+    doc = load("napoleon")
+    card(doc, "overcome-1")["also"] = also
+    assert any(message in p for p in v.check_leader("napoleon", doc))
+
+
 def test_validator_catches_a_short_chapter_and_a_wrong_order():
     doc = load("napoleon")
     doc["chapters"][0]["cards"].pop()
