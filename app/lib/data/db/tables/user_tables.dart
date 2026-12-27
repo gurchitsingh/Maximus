@@ -209,6 +209,11 @@ abstract final class SettingKeys {
   /// takes only the five answers (15.1).
   static const foundUs = 'found_us';
 
+  /// The 2 or 3 leaders chosen, as leader keys in pick order, comma
+  /// separated. Synced, absent until chosen; the server takes only the 12
+  /// known keys (15.1).
+  static const pickedLeaders = 'picked_leaders';
+
   /// Lessons a day ("1" to "5"). Synced, absent until chosen.
   static const dailyGoal = 'daily_goal';
 
@@ -223,6 +228,7 @@ abstract final class SettingKeys {
     onboardingStep,
     onboardingTopics,
     onboardingLeaders,
+    pickedLeaders,
     foundUs,
     dailyGoal,
     vibration,
@@ -231,7 +237,13 @@ abstract final class SettingKeys {
 
   /// Settings chosen during onboarding: the account's own value wins over
   /// one chosen before signing in.
-  static const onboardingPicks = {theme, textSize, foundUs, dailyGoal};
+  static const onboardingPicks = {
+    theme,
+    textSize,
+    foundUs,
+    dailyGoal,
+    pickedLeaders,
+  };
 
   /// install_id is generated, so it is not in this map.
   static const defaults = {
@@ -251,5 +263,6 @@ abstract final class SettingKeys {
     voiceName,
     foundUs,
     dailyGoal,
+    pickedLeaders,
   };
 }

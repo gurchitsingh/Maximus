@@ -1,5 +1,6 @@
 // Onboarding: one question per screen, asked by Max, with a progress bar,
-// Back and Skip, so there is never a dead end. Needs no account.
+// Back and Skip, so there is never a dead end. Only the leaders have no
+// Skip: everyone picks 2 or 3. Needs no account.
 //   1 what the app is, 2 topics, 3 leaders, 4 daily goal, 5 look and text
 //   size, 6 how did you find us, 7 the first lesson of the day. Then Sign up
 //   (Home when signed in).
@@ -38,6 +39,7 @@ class _StepFrame extends ConsumerStatefulWidget {
     this.pose = MaxPose.search,
     this.onSkip,
     this.onBack,
+    this.alone = false,
   });
 
   final OnboardingStep step;
@@ -51,6 +53,9 @@ class _StepFrame extends ConsumerStatefulWidget {
   final VoidCallback? onSkip;
   final VoidCallback? onBack;
 
+  /// The only step shown: no progress bar, and not a step to resume on.
+  final bool alone;
+
   @override
   ConsumerState<_StepFrame> createState() => _StepFrameState();
 }
@@ -59,6 +64,7 @@ class _StepFrameState extends ConsumerState<_StepFrame> {
   @override
   void initState() {
     super.initState();
+    if (widget.alone) return;
     unawaited(ref.read(onboardingProvider.notifier).saveStep(widget.step));
   }
 
@@ -73,6 +79,7 @@ class _StepFrameState extends ConsumerState<_StepFrame> {
       :onPrimary,
       :onSkip,
       :onBack,
+      :alone,
     ) = widget;
     final c = context.mx;
     return Scaffold(
@@ -94,10 +101,12 @@ class _StepFrameState extends ConsumerState<_StepFrame> {
                   ] else
                     const SizedBox(width: 20),
                   Expanded(
-                    child: StepBar(
-                      current: step.number,
-                      count: OnboardingStep.total,
-                    ),
+                    child: alone
+                        ? const SizedBox.shrink()
+                        : StepBar(
+                            current: step.number,
+                            count: OnboardingStep.total,
+                          ),
                   ),
                   if (onSkip != null)
                     MxTextButton(
@@ -381,23 +390,27 @@ class _LeadersState extends ConsumerState<OnboardingLeadersScreen> {
   @override
   Widget build(BuildContext context) {
     final picks = ref.watch(onboardingProvider).leaders;
-    final ready = picks.length >= OnboardingLeaders.min;
+    final missing = OnboardingLeaders.min - picks.length;
+    final ready = missing <= 0;
+    final alone = ref.watch(leadersOnlyProvider);
     final w = (MediaQuery.sizeOf(context).width - 40 - 14) / 2;
     return _StepFrame(
       step: _step,
       ask: _full
           ? 'That is ${OnboardingLeaders.max}. Tap one to swap it out.'
-          : 'Whose mind interests you? Pick up to ${OnboardingLeaders.max}.',
+          : 'Whose mind interests you? Pick ${OnboardingLeaders.min} or '
+                '${OnboardingLeaders.max}.',
       pose: ready ? MaxPose.point : MaxPose.think,
-      primaryLabel: ready ? 'Continue' : 'Pick one leader',
+      primaryLabel: ready ? 'Continue' : 'Pick $missing more',
       onPrimary: ready
           ? () async {
               await ref.read(onboardingProvider.notifier).saveLeaders();
-              if (context.mounted) _go(context, _step.next);
+              // Alone, the router goes Home once the leaders are saved.
+              if (!alone && context.mounted) _go(context, _step.next);
             }
           : null,
-      onSkip: () => _go(context, _step.next),
-      onBack: () => _go(context, _step.previous),
+      onBack: alone ? null : () => _go(context, _step.previous),
+      alone: alone,
       body: Wrap(
         spacing: 14,
         runSpacing: 18,

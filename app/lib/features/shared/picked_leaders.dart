@@ -5,17 +5,18 @@ import '../../data/db/app_database.dart';
 import '../../data/providers.dart';
 import '../onboarding/onboarding_data.dart';
 
-/// The keys tapped on this device; on another device only the topic each
-/// leader maps to is synced, so the first leader of that topic stands in.
+/// The synced picks; else the keys tapped on this device. An account from
+/// before the leaders were synced has only the topic each leader maps to,
+/// so there the first leader of that topic stands in.
 final pickedLeaderIdsProvider = Provider<List<String>>((ref) {
-  final stored =
-      ref.watch(settingsMapProvider).value?[SettingKeys.onboardingLeaders] ??
-      '';
-  final keys = [
-    for (final k in stored.split(','))
-      if (OnboardingLeaders.byKey(k) != null) k,
-  ];
-  if (keys.isNotEmpty) return keys;
+  final settings = ref.watch(settingsMapProvider).value;
+  for (final key in [
+    SettingKeys.pickedLeaders,
+    SettingKeys.onboardingLeaders,
+  ]) {
+    final leaders = OnboardingLeaders.parse(settings?[key]);
+    if (leaders.isNotEmpty) return leaders;
+  }
   return [
     for (final i in ref.watch(interestsProvider).value ?? const <InterestRow>[])
       if (i.kind == 'leader_pick')

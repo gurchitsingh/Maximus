@@ -192,6 +192,7 @@ GoRouter buildRouter({
   AuthState Function()? auth,
   bool Function()? onboardingDone,
   String Function()? onboardingPath,
+  bool Function()? leadersOnly,
   Listenable? refreshListenable,
 }) {
   // One key per router, so a second app instance (tests) never shares it.
@@ -208,6 +209,11 @@ GoRouter buildRouter({
       if (!kDebugMode && path.startsWith('/dev')) return AppRoute.home.path;
       if (auth == null) {
         return path == AppRoute.splash.path ? AppRoute.home.path : null;
+      }
+      // A finished account that owes its leaders: that one step, then Home.
+      if (auth() is SignedIn && (leadersOnly?.call() ?? false)) {
+        final leaders = OnboardingStep.leaders.path;
+        return path == leaders ? null : leaders;
       }
       return authRedirect(
         path,
@@ -287,7 +293,9 @@ GoRouter buildRouter({
           pageBuilder: (_, state) => _fadePage(
             state,
             _backTo(
-              (ref) => step.previous?.path ?? _beforeOnboarding(ref),
+              (ref) => ref.watch(leadersOnlyProvider)
+                  ? null
+                  : step.previous?.path ?? _beforeOnboarding(ref),
               screen,
             ),
           ),
@@ -522,9 +530,31 @@ final routerProvider = Provider<GoRouter>((ref) {
     unawaited(ref.read(onboardingProvider.notifier).startOver());
   }
 
-  ref.listen(settingsMapProvider, (_, _) => offerNewFirstLaunch());
-  ref.listen(lastSyncedAtProvider, (_, _) => offerNewFirstLaunch());
-  ref.listen(syncStatusProvider, (_, _) => offerNewFirstLaunch());
+  // Someone who finished with fewer than 2 leaders sees only that step, once
+  // the account has been pulled. Without a goal, the new first launch above
+  // asks for the leaders too.
+  void askForLeaders() {
+    final settings = ref.read(settingsMapProvider).value;
+    final ready =
+        settings != null &&
+        settings[SettingKeys.onboardingDone] == 'true' &&
+        settings[SettingKeys.dailyGoal] != null &&
+        ref.read(authControllerProvider) is SignedIn &&
+        !ref.read(syncStatusProvider).hydrating &&
+        ref.read(lastSyncedAtProvider).value != null;
+    unawaited(ref.read(leadersOnlyProvider.notifier).check(ready: ready));
+  }
+
+  void decide() {
+    offerNewFirstLaunch();
+    askForLeaders();
+  }
+
+  ref.listen(settingsMapProvider, (_, _) => decide());
+  ref.listen(lastSyncedAtProvider, (_, _) => decide());
+  ref.listen(syncStatusProvider, (_, _) => decide());
+  ref.listen(authControllerProvider, (_, _) => decide());
+  ref.listen(leadersOnlyProvider, (_, _) => refresh.value++);
   // Only a signed-in user is sent to onboarding, and only once it is known
   // that they need it: settings read, and the account pulled at least once
   // (14.5). Until then, Home.
@@ -539,6 +569,7 @@ final routerProvider = Provider<GoRouter>((ref) {
   final router = buildRouter(
     auth: () => ref.read(authControllerProvider),
     onboardingDone: onboardingDone,
+    leadersOnly: () => ref.read(leadersOnlyProvider),
     onboardingPath: () => OnboardingStep.byName(
       ref.read(settingsMapProvider).value?[SettingKeys.onboardingStep],
     ).path,

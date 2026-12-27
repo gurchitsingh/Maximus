@@ -85,6 +85,13 @@ class SettingsDao extends DatabaseAccessor<AppDatabase>
   @override
   Future<void> write(String key, String value) => _put(key, value);
 
+  /// A value from before [key] synced: sent to the account, but stamped at
+  /// the epoch so it never overwrites one the account already has (15.5).
+  Future<void> writeIfAbsent(String key, String value) => into(settings).insert(
+    SettingsCompanion.insert(key: key, value: value, dirty: const Value(true)),
+    mode: InsertMode.insertOrIgnore,
+  );
+
   Future<void> _put(String key, String value, {bool force = false}) =>
       transaction(() async {
         final old = await (select(

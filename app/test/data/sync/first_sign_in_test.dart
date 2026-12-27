@@ -159,6 +159,28 @@ void main() {
     expect(await db.settingsDao.read(SettingKeys.foundUs), 'youtube');
   });
 
+  test("the account's leaders beat ones picked before signing in", () async {
+    server.put(ada.id, SyncKind.setting, 'picked_leaders', {
+      'value': 'marcus-aurelius,julius-caesar',
+    }, before);
+    await db.settingsDao.write(SettingKeys.pickedLeaders, 'napoleon,ashoka');
+    expect(await sync.flush(), SyncResult.ok);
+    expect(
+      await db.settingsDao.read(SettingKeys.pickedLeaders),
+      'marcus-aurelius,julius-caesar',
+    );
+  });
+
+  test('picked leaders reach a new account, the taps never do', () async {
+    await db.settingsDao.write(SettingKeys.onboardingLeaders, 'napoleon');
+    await db.settingsDao.write(SettingKeys.pickedLeaders, 'napoleon,ashoka');
+    expect(await sync.flush(), SyncResult.ok);
+    Map<String, dynamic>? sent(String key) =>
+        server.record(ada.id, SyncKind.setting, key)?.data;
+    expect(sent('picked_leaders'), {'value': 'napoleon,ashoka'});
+    expect(sent('onboarding_leaders'), isNull);
+  });
+
   test('last_sync_at stays empty until the first sync succeeds', () async {
     server.failPulls = true;
     await sync.flush();

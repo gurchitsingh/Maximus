@@ -49,7 +49,9 @@ class OnboardingController extends Notifier<OnboardingPicks> {
     if (ref.mounted && state.topics.isEmpty && state.leaders.isEmpty) {
       state = OnboardingPicks(
         topics: list(SettingKeys.onboardingTopics),
-        leaders: list(SettingKeys.onboardingLeaders),
+        leaders: OnboardingLeaders.parse(
+          s[SettingKeys.onboardingLeaders] ?? s[SettingKeys.pickedLeaders],
+        ),
       );
     }
   }
@@ -118,10 +120,17 @@ class OnboardingController extends Notifier<OnboardingPicks> {
       .userStateDao
       .setInterests('topic_pick', state.topics);
 
-  Future<void> saveLeaders() => ref
-      .read(databaseProvider)
-      .userStateDao
-      .setInterests('leader_pick', OnboardingLeaders.topicIds(state.leaders));
+  /// The topic of each leader for match %, and the leaders themselves,
+  /// which two leaders of one topic would otherwise lose.
+  Future<void> saveLeaders() async {
+    final leaders = state.leaders;
+    final db = ref.read(databaseProvider);
+    await db.userStateDao.setInterests(
+      'leader_pick',
+      OnboardingLeaders.topicIds(leaders),
+    );
+    await db.settingsDao.write(SettingKeys.pickedLeaders, leaders.join(','));
+  }
 
   /// Marks onboarding done (stored locally, synced). Signed in, the router
   /// then leaves the onboarding routes for Home on its own.
@@ -146,3 +155,55 @@ final onboardingProvider =
     NotifierProvider<OnboardingController, OnboardingPicks>(
       OnboardingController.new,
     );
+
+/// True while a finished account is asked for its leaders: only the leaders
+/// step shows, then Home. In memory only, so `onboarding_done` stays true
+/// and other phones notice nothing.
+class LeadersOnly extends Notifier<bool> {
+  int _run = 0;
+  bool _adopted = false;
+
+  @override
+  bool build() => false;
+
+  /// [ready]: signed in, onboarding finished and the account pulled at
+  /// least once. Reads the database itself, so no late stream can make an
+  /// account with leaders look like one without. The latest call wins.
+  Future<void> check({required bool ready}) async {
+    final run = ++_run;
+    final needed = ready && await _needed();
+    if (ref.mounted && run == _run && state != needed) state = needed;
+  }
+
+  Future<bool> _needed() async {
+    final db = ref.read(databaseProvider);
+    final s = await db.settingsDao.readAll();
+    bool enough(int n) => n >= OnboardingLeaders.min;
+    if (enough(OnboardingLeaders.parse(s[SettingKeys.pickedLeaders]).length)) {
+      return false;
+    }
+    // Already asking: the taps so far must not end it before Continue.
+    if (state) return true;
+    // Picked on this phone before the leaders were synced.
+    final tapped = OnboardingLeaders.parse(s[SettingKeys.onboardingLeaders]);
+    if (enough(tapped.length)) {
+      if (!_adopted) {
+        _adopted = true;
+        await db.settingsDao.writeIfAbsent(
+          SettingKeys.pickedLeaders,
+          tapped.take(OnboardingLeaders.max).join(','),
+        );
+      }
+      return false;
+    }
+    // Picked on another phone back then: one topic per leader is known.
+    final picks = await db.select(db.interests).get();
+    return !enough(
+      picks.where((i) => i.kind == 'leader_pick' && !i.deleted).length,
+    );
+  }
+}
+
+final leadersOnlyProvider = NotifierProvider<LeadersOnly, bool>(
+  LeadersOnly.new,
+);

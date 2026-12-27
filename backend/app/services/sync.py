@@ -23,9 +23,14 @@ MAX_RECORDS = 500
 MAX_BODY_BYTES = 512 * 1024
 MAX_DATA_BYTES = 8 * 1024
 MAX_FUTURE = timedelta(minutes=5)
-SYNCED_SETTINGS = frozenset({"onboarding_done", "theme", "text_size", "voice_speed", "voice_name", "found_us", "daily_goal"})
+SYNCED_SETTINGS = frozenset({"onboarding_done", "theme", "text_size", "voice_speed", "voice_name", "found_us", "daily_goal",
+                             "picked_leaders"})
 FOUND_US = frozenset({"friend", "instagram", "youtube", "play_store", "other"})
 DAILY_GOALS = frozenset({"1", "2", "3", "4", "5"})  # lessons a day
+# The onboarding leaders: data/leaders/_index.json and OnboardingLeaders in the app.
+LEADERS = frozenset({"alexander-the-great", "julius-caesar", "cleopatra-vii", "marcus-aurelius", "genghis-khan",
+                     "napoleon", "ashoka", "shivaji-maharaj", "ranjit-singh", "elizabeth-i", "guru-gobind-singh-ji",
+                     "maharana-pratap"})
 
 SLUG = r"^[a-z0-9]+(?:-[a-z0-9]+)*$"
 LESSON = r"^[a-z0-9]+(?:-[a-z0-9]+)*\.l[0-9]{2,3}$"
@@ -57,6 +62,12 @@ def _day(value: str) -> str:
     if not _is_day(value):
         raise ValueError("not a day")
     return value
+
+
+def _is_leader_pick(value: str) -> bool:
+    """2 or 3 different known leaders, comma separated in pick order."""
+    ids = value.split(",")
+    return 2 <= len(ids) <= 3 and len(set(ids)) == len(ids) and LEADERS.issuperset(ids)
 
 
 def _storable(value: str) -> str:
@@ -244,6 +255,8 @@ def validate(raw) -> tuple[str, str, dict | None, datetime, bool]:
     if kind == "setting" and rid == "found_us" and parsed.value not in FOUND_US:
         raise Rejected("invalid_data")
     if kind == "setting" and rid == "daily_goal" and parsed.value not in DAILY_GOALS:
+        raise Rejected("invalid_data")
+    if kind == "setting" and rid == "picked_leaders" and not _is_leader_pick(parsed.value):
         raise Rejected("invalid_data")
     if implied_id is not None and implied_id(parsed) != rid:
         raise Rejected("invalid_data")

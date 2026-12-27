@@ -46,8 +46,14 @@ abstract final class OnboardingLeaders {
     LeaderTag('maharana-pratap', 'Maharana Pratap', 'rajput-history'),
   ];
 
-  static const min = 1;
+  static const min = 2;
   static const max = 3;
+
+  /// The known leaders in a stored, comma separated list, in pick order.
+  static List<String> parse(String? stored) => [
+    for (final k in {...(stored ?? '').split(',')})
+      if (byKey(k) != null) k,
+  ];
 
   static LeaderTag? byKey(String key) {
     for (final l in all) {

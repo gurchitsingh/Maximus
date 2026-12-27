@@ -1,6 +1,7 @@
 """GET/POST /v1/me/sync (CONTRACTS 15): last write wins, tombstones, server seq cursor."""
 import json
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 import pytest
 from sqlalchemy import select
@@ -202,6 +203,26 @@ def test_daily_goal_syncs(client, user, goal):
 @pytest.mark.parametrize("goal", ["", "0", "6", "two"])
 def test_daily_goal_refuses_other_values(client, user, goal):
     assert push(client, user, rec("setting", rid="daily_goal", data={"value": goal}))["applied"] == []
+
+
+@pytest.mark.parametrize("value", ["julius-caesar,marcus-aurelius", "napoleon,ashoka,cleopatra-vii"])
+def test_picked_leaders_sync(client, user, value):
+    assert push(client, user, rec("setting", rid="picked_leaders", data={"value": value}))["applied"]
+    assert pull(client, user)["records"][0]["data"] == {"value": value}
+
+
+@pytest.mark.parametrize("value", [
+    "", "napoleon", "napoleon,napoleon", "napoleon,", "napoleon, ashoka", "napoleon,stalin",
+    "napoleon,ashoka,cleopatra-vii,genghis-khan",
+])
+def test_picked_leaders_refuses_other_values(client, user, value):
+    out = push(client, user, rec("setting", rid="picked_leaders", data={"value": value}))
+    assert out["applied"] == [] and out["rejected"][0]["reason"] == "invalid_data"
+
+
+def test_picked_leaders_knows_every_leader():
+    index = Path(__file__).parents[1] / "data" / "leaders" / "_index.json"
+    assert sync.LEADERS == {x["id"] for x in json.loads(index.read_text(encoding="utf-8"))["leaders"]}
 
 
 def test_a_saved_lesson_idea_syncs(client, user):

@@ -348,6 +348,27 @@ void main() {
     expect(ids, isNot(contains(SettingKeys.foundUs)));
   });
 
+  test('Clear my data tombstones the picked leaders', () async {
+    await db.settingsDao.write(SettingKeys.pickedLeaders, 'napoleon,ashoka');
+    await db.clearMyData();
+    expect(await db.settingsDao.read(SettingKeys.pickedLeaders), isNull);
+    final tomb = (await db.syncDao.dirtyRecords()).singleWhere(
+      (r) => r.id == SettingKeys.pickedLeaders,
+    );
+    expect(tomb.deleted, isTrue);
+  });
+
+  test('writeIfAbsent keeps a stored value and loses to any other', () async {
+    const key = SettingKeys.pickedLeaders;
+    await db.settingsDao.writeIfAbsent(key, 'napoleon,ashoka');
+    await db.settingsDao.writeIfAbsent(key, 'cleopatra-vii,ashoka');
+    expect(await db.settingsDao.read(key), 'napoleon,ashoka');
+    final sent = (await db.syncDao.dirtyRecords()).singleWhere(
+      (r) => r.id == key,
+    );
+    expect(sent.updatedAt.millisecondsSinceEpoch, 0);
+  });
+
   test('a pulled found_us deletion removes the answer', () async {
     await db.settingsDao.write(SettingKeys.foundUs, 'friend');
     await db.syncDao.applyPulled(

@@ -1,5 +1,6 @@
-// Onboarding: the story, 3 to 5 topics, 1 to 3 leaders, a daily goal, look and
-// text size, how did you find us, the first lesson. Skippable.
+// Onboarding: the story, 3 to 5 topics, 2 or 3 leaders, a daily goal, look and
+// text size, how did you find us, the first lesson. All but the leaders
+// can be skipped.
 // Here the person is signed in (onboarding after "Clear my data"); the
 // signed-out first run is in first_run_flow_test.dart.
 import 'dart:io';
@@ -89,6 +90,15 @@ void main() {
       },
     );
 
+    test('a stored list keeps the known leaders once, in order', () {
+      expect(OnboardingLeaders.parse(null), isEmpty);
+      expect(OnboardingLeaders.parse(''), isEmpty);
+      expect(OnboardingLeaders.parse('napoleon,nobody,ashoka,napoleon'), [
+        'napoleon',
+        'ashoka',
+      ]);
+    });
+
     test('a topic shared by two leaders is stored once', () {
       expect(OnboardingLeaders.topicIds(['julius-caesar', 'marcus-aurelius']), [
         'roman-history',
@@ -141,10 +151,16 @@ void main() {
     }
     await _tap(tester, find.text('Continue with 3'));
 
-    // Leaders: Continue is closed until one is picked.
+    // Leaders: no Skip, and Continue is closed until two are picked.
     expect(_step(3), findsOneWidget);
-    expect(find.text('Pick one leader'), findsOneWidget);
+    expect(find.textContaining('Pick 2 or 3.'), findsOneWidget);
+    expect(find.text('Skip'), findsNothing);
+    expect(find.text('Pick 2 more'), findsOneWidget);
     await _tap(tester, find.text('Julius Caesar'));
+    final button = tester.widget<PrimaryButton>(
+      find.widgetWithText(PrimaryButton, 'Pick 1 more'),
+    );
+    expect(button.onPressed, isNull);
     await _tap(tester, find.text('Marcus Aurelius'));
     await _tap(tester, find.text('Continue'));
 
@@ -191,23 +207,29 @@ void main() {
     expect(s['theme'], 'light');
     expect(s['text_size'], 'large');
     expect(s['daily_goal'], '2');
+    expect(s['picked_leaders'], 'julius-caesar,marcus-aurelius');
   });
 
-  testWidgets('every step can be skipped and nothing is stored', (
-    tester,
-  ) async {
+  testWidgets('every step but the leaders can be skipped', (tester) async {
     final h = await _firstRun(tester);
     for (var i = 1; i <= 6; i++) {
       expect(_step(i), findsOneWidget);
-      await _tap(tester, find.text('Skip'));
+      if (i == OnboardingStep.leaders.number) {
+        await _tap(tester, find.text('Napoleon'));
+        await _tap(tester, find.text('Ashoka'));
+        await _tap(tester, find.text('Continue'));
+      } else {
+        await _tap(tester, find.text('Skip'));
+      }
     }
     expect(_step(7), findsOneWidget);
     await _tap(tester, find.text('Continue'));
     expect(find.byType(HomeScreen), findsOneWidget);
-    expect(
-      await AppHarness.run(tester, () => h.db.select(h.db.interests).get()),
-      isEmpty,
+    final rows = await AppHarness.run(
+      tester,
+      () => h.db.select(h.db.interests).get(),
     );
+    expect(rows.map((r) => r.kind).toSet(), {'leader_pick'});
   });
 
   testWidgets('Back returns to the step before', (tester) async {
